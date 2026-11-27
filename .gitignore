@@ -1,4 +1,6 @@
-# Secrets & local configs (KHÔNG BAO GIỜ commit lên GitHub)
+# ==============================================================================
+# Secrets, Credentials & Local Channel Configs (NEVER commit to Git)
+# ==============================================================================
 .env
 *.env
 !.env.example
@@ -6,27 +8,80 @@
 **/.secrets/
 *client_secret*.json
 *token*.json
+*.pem
+*.key
 publisher/config/channels.json
 
-# Local data, DB & media
+# ==============================================================================
+# Runtime State, Local Databases, Logs & Lockfiles
+# ==============================================================================
 publisher/data/
-publisher/videos/
-publisher/output/
 *.db
+*.db-journal
+*.db-wal
 *.sqlite
 *.sqlite3
+uploader_bot/data/upload_state.json
+uploader_bot/data/upload_history.jsonl
+emulator_bot/data/seen_updates.json
+*.log
+*.lock
+.pipeline.lock
 
-# Python environments & caches
+# ==============================================================================
+# Rendered Media Outputs & Temporary Render Workspaces
+# ==============================================================================
+output/
+publisher/videos/
+publisher/output/
+_work/
+**/_work/
+remotion_renderer/public/jobs/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.mp3
+*.m4a
+*.wav
+!remotion_renderer/public/sfx/**/*.wav
+
+# ==============================================================================
+# Python Environments & Caches
+# ==============================================================================
 .venv/
 **/.venv/
+venv/
 __pycache__/
 **/__pycache__/
 *.py[cod]
+*$py.class
 .pytest_cache/
 **/.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
 
-# OS / IDE
+# ==============================================================================
+# Node.js / Remotion Dependencies & Build Caches
+# ==============================================================================
+node_modules/
+**/node_modules/
+remotion_renderer/.remotion/
+remotion_renderer/out/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==============================================================================
+# OS / IDE / Editor Files
+# ==============================================================================
 .DS_Store
 Thumbs.db
+desktop.ini
 .vscode/
 .idea/
+*.swp
+*.swo

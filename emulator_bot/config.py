@@ -1,0 +1,129 @@
+from __future__ import annotations
+
+import os
+import shutil
+import sys
+from pathlib import Path
+
+BOT_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = BOT_DIR.parent
+REGISTRY_PATH = PROJECT_ROOT / "training_data" / "emulator_news_bot" / "sources_registry.json"
+GTA6_TOPICS_BANK_PATH = PROJECT_ROOT / "training_data" / "emulator_news_bot" / "gta6_topics_bank.json"
+SEEN_UPDATES_PATH = BOT_DIR / "data" / "seen_updates.json"
+OUTPUT_ROOT = PROJECT_ROOT / "output" / "emulator_news"
+PUBLISHER_DIR = PROJECT_ROOT / "publisher"
+REMOTION_DIR = PROJECT_ROOT / "remotion_renderer"
+
+DEFAULT_FFMPEG = Path(r"D:\App\ffmpeg\ffmpeg-8.0.1-essentials_build\bin\ffmpeg.exe")
+DEFAULT_FFPROBE = Path(r"D:\App\ffmpeg\ffmpeg-8.0.1-essentials_build\bin\ffprobe.exe")
+
+# Video / Audio Master Specifications (matched to publisher/src/media.py)
+VIDEO_WIDTH = 1080
+VIDEO_HEIGHT = 1920
+VIDEO_FPS = 30
+TARGET_LUFS = -14.0
+
+# TikTok UI Safe Zone vertical bands (percentage of 1920px height)
+BANNER_TOP_Y_PCT = 0.145        # ~278px (clear of top nav)
+CARD_STAGE_TOP_PCT = 0.265      # ~509px
+CARD_STAGE_BOTTOM_PCT = 0.528   # ~1014px
+SUBTITLE_TOP_PCT = 0.545        # ~1046px
+SUBTITLE_BOTTOM_PCT = 0.625     # ~1200px
+PROGRESS_TOP_PCT = 0.640        # ~1229px
+RIGHT_SAFE_MARGIN_PX = 200      # ~18.5% right clearance for TikTok icon bar
+BOTTOM_SAFE_TOP_PX = 1440       # 75% height -> bottom 25% kept clean
+
+# TTS & Renderer Defaults
+DEFAULT_TTS_PROVIDER = os.getenv("EMULATOR_BOT_TTS_PROVIDER", "auto")  # auto | cit | edge
+DEFAULT_TTS_VOICE = os.getenv("EMULATOR_BOT_TTS_VOICE", "vi-VN-NamMinhNeural")
+DEFAULT_TTS_RATE = os.getenv("EMULATOR_BOT_TTS_RATE", "+12%")
+CIT_TTS_BASE_URL = os.getenv("CIT_TTS_BASE_URL", "http://127.0.0.1:8001").rstrip("/")
+CIT_TTS_VOICE = os.getenv("CIT_TTS_VOICE", "Hải Đăng")
+CIT_TTS_SPEED = float(os.getenv("CIT_TTS_SPEED", "1.08"))
+CIT_TTS_API_KEY = os.getenv("CIT_TTS_API_KEY", "").strip()
+CHANNEL_NAME = os.getenv("EMULATOR_BOT_CHANNEL_NAME", "EMULATOR NEWS")
+
+# Scorer Platform Weights (0-25 points)
+PLATFORM_HEAT_WEIGHTS: dict[str, int] = {
+    "peanuts_native": 25,
+    "nx2android": 24,
+    "nx2android_x": 20,
+    "eden": 24,
+    "eden_nightly": 19,
+    "nxnative": 24,
+    "banana_native": 23,
+    "apkvision_ports": 23,
+    "android_ports_news": 21,
+    "ios_ports_news": 23,
+    "toucharcade_ios_ports": 21,
+    "pocketgamer_ios_ports": 20,
+    "melonx": 22,
+    "banana_native_unofficial": 16,
+    "citron": 16,
+    "gta6_fallback": 25,
+    # Paused non-Switch/non-Port emulators (kept for backward compatibility)
+    "gamenative": 24,
+    "azahar": 24,
+    "winlator": 24,
+    "winlator_cmod": 20,
+    "delta_ios": 20,
+    "provenance_ios": 19,
+    "ppsspp": 19,
+    "dolphin": 19,
+    "folium_ios": 17,
+    "rpcsx_android": 18,
+    "vita3k_android": 16,
+}
+
+
+def find_ffmpeg() -> Path:
+    """Resolve ffmpeg binary path on Windows/Linux."""
+    env_bin = os.getenv("FFMPEG_BIN")
+    if env_bin and Path(env_bin).exists():
+        return Path(env_bin)
+    found = shutil.which("ffmpeg")
+    if found:
+        return Path(found)
+    if DEFAULT_FFMPEG.exists():
+        return DEFAULT_FFMPEG
+    raise RuntimeError("Không tìm thấy `ffmpeg` trong PATH hoặc D:\\App\\ffmpeg.")
+
+
+def find_ffprobe() -> Path:
+    """Resolve ffprobe binary path on Windows/Linux."""
+    env_bin = os.getenv("FFPROBE_BIN")
+    if env_bin and Path(env_bin).exists():
+        return Path(env_bin)
+    found = shutil.which("ffprobe")
+    if found:
+        return Path(found)
+    if DEFAULT_FFPROBE.exists():
+        return DEFAULT_FFPROBE
+    raise RuntimeError("Không tìm thấy `ffprobe` trong PATH hoặc D:\\App\\ffmpeg.")
+
+
+def find_publisher_python() -> Path:
+    """Resolve python executable inside publisher/.venv if available."""
+    venv_py = PUBLISHER_DIR / ".venv" / "Scripts" / "python.exe"
+    if venv_py.exists():
+        return venv_py
+    unix_py = PUBLISHER_DIR / ".venv" / "bin" / "python"
+    if unix_py.exists():
+        return unix_py
+    return Path(sys.executable)
+
+
+def find_remotion_chrome() -> Path | None:
+    """Locate Remotion's bundled chrome-headless-shell binary (never user Chrome)."""
+    base = REMOTION_DIR / "node_modules" / ".remotion" / "chrome-headless-shell"
+    if not base.exists():
+        return None
+    for candidate in base.rglob("chrome-headless-shell*"):
+        if candidate.is_file() and candidate.name in ("chrome-headless-shell.exe", "chrome-headless-shell"):
+            return candidate
+    return None
+
+
+def is_remotion_ready() -> bool:
+    """Return True if remotion_renderer/node_modules and package.json are installed."""
+    return (REMOTION_DIR / "package.json").exists() and (REMOTION_DIR / "node_modules" / "remotion").exists()

@@ -1,0 +1,475 @@
+{
+  "version": "1.2",
+  "updated_at": "2026-11-27",
+  "focus_profile": "nintendo_switch_and_mobile_ports_with_gta6_fallback",
+  "notes": "Verified live registry v1.2: Tập trung chủ yếu vào giả lập Nintendo Switch (AOT + Emulator), Android Port và iOS Port. Các giả lập hệ máy khác được giữ nguyên trong file với enabled=false để bảo toàn lịch sử (non-destructive). Nếu quét không có tin mới đủ điểm, pipeline tự động chuyển sang chủ đề fallback GTA 6 Easter Eggs & Tính năng hay từ nguồn YouTube + Facebook.",
+  "groups": {
+    "apkvision": [
+      {
+        "id": "apkvision_ports",
+        "name": "APKVision — Android Ports & New Releases",
+        "platform": "Android (Port)",
+        "type": "apkvision_ports",
+        "enabled": true,
+        "url": "https://apkvision.org/ports/",
+        "urls": [
+          "https://apkvision.org/ports/",
+          "https://apkvision.org/feed/",
+          "https://apkvision.org/games/"
+        ],
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T15:22:00+07:00",
+        "focus": "Android PC/Console ports, bản update lớn, game port mới nổi bật từ /ports/ & /feed/."
+      },
+      {
+        "id": "android_ports_news",
+        "name": "Android Game Ports News (Google News RSS)",
+        "platform": "Android (Port)",
+        "type": "rss_filtered",
+        "enabled": true,
+        "url": "https://news.google.com/rss/search?q=(%22Android+port%22+OR+%22unofficial+Android+port%22+OR+%22coming+to+Android%22)+game+when:14d&hl=en-US&gl=US&ceid=US:en",
+        "include_keywords": [
+          "android port",
+          "port to android",
+          "port for android",
+          "unofficial android",
+          "native android",
+          "pc port",
+          "console port",
+          "coming to android",
+          "launches on android"
+        ],
+        "exclude_keywords": [
+          "usb-c",
+          "charging port",
+          "headphone",
+          "hdmi",
+          "ethernet",
+          "sim slot",
+          "stock price",
+          "airport",
+          "seaport"
+        ],
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T15:22:00+07:00",
+        "focus": "Tin tức game PC/Console port sang Android chính thức & cộng đồng mới nhất trong 14 ngày."
+      }
+    ],
+    "ios_ports": [
+      {
+        "id": "ios_ports_news",
+        "name": "iOS / iPhone Game Ports News (Google News RSS)",
+        "platform": "iOS / iPadOS (Port)",
+        "type": "rss_filtered",
+        "enabled": true,
+        "url": "https://news.google.com/rss/search?q=(%22iOS+port%22+OR+%22iPhone+port%22+OR+%22iPad+port%22+OR+%22launches+on+iPhone%22)+game+when:21d&hl=en-US&gl=US&ceid=US:en",
+        "include_keywords": [
+          "ios port",
+          "iphone port",
+          "ipad port",
+          "port to ios",
+          "coming to ios",
+          "iphone launch",
+          "launches on iphone",
+          "launches on ios",
+          "console port",
+          "pc port",
+          "app store"
+        ],
+        "exclude_keywords": [
+          "usb-c",
+          "lightning port",
+          "charging port",
+          "thunderbolt",
+          "adapter",
+          "dongle",
+          "cable",
+          "case",
+          "airport",
+          "seaport"
+        ],
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T15:22:00+07:00",
+        "focus": "Tin game AAA/PC/Console port lên iOS/iPhone/iPad (chính thức & fan-made port)."
+      },
+      {
+        "id": "toucharcade_ios_ports",
+        "name": "TouchArcade — iOS Ports & Console Releases",
+        "platform": "iOS / iPadOS (Port)",
+        "type": "rss_filtered",
+        "enabled": true,
+        "url": "https://toucharcade.com/feed/",
+        "include_keywords": [
+          "port",
+          "console",
+          "pc ",
+          "switch",
+          "resident evil",
+          "assassin",
+          "death stranding",
+          "hitman",
+          "feral interactive",
+          "capcom",
+          "apple silicon",
+          "no man's sky",
+          "red dead",
+          "cyberpunk",
+          "gta"
+        ],
+        "exclude_keywords": [
+          "usb-c",
+          "charging port",
+          "podcast",
+          "out now"
+        ],
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T15:22:00+07:00",
+        "focus": "Lọc bài viết game port PC/Console lên iOS từ RSS chính thức TouchArcade."
+      },
+      {
+        "id": "pocketgamer_ios_ports",
+        "name": "PocketGamer — iOS & Android Ports",
+        "platform": "iOS / Android (Port)",
+        "type": "rss_filtered",
+        "enabled": true,
+        "url": "https://www.pocketgamer.com/rss/",
+        "include_keywords": [
+          "ios port",
+          "android port",
+          "mobile port",
+          "console port",
+          "pc port",
+          "ported to ios",
+          "ported to mobile",
+          "resident evil",
+          "hitman",
+          "feral",
+          "death stranding",
+          "assassin's creed"
+        ],
+        "exclude_keywords": [
+          "usb-c",
+          "charging port",
+          "codes",
+          "tier list"
+        ],
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T15:22:00+07:00",
+        "focus": "Lọc tin game port PC/Console lên iOS & Android từ PocketGamer RSS."
+      }
+    ],
+    "native_aot": [
+      {
+        "id": "peanuts_native",
+        "name": "Peanuts Native",
+        "platform": "Android (Switch AOT)",
+        "type": "github_releases",
+        "enabled": true,
+        "repo": "igawa6/peanuts-native",
+        "url": "https://github.com/igawa6/peanuts-native",
+        "atom_url": "https://github.com/igawa6/peanuts-native/releases.atom",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:42:00+07:00",
+        "focus": "Switch-to-Android AOT ARM64 native translation, Vulkan, handheld dual-screen"
+      },
+      {
+        "id": "nxnative",
+        "name": "nxnative",
+        "platform": "iOS / iPadOS / macOS (Switch AOT)",
+        "type": "github_commits",
+        "enabled": true,
+        "repo": "seedds/nxnative",
+        "url": "https://github.com/seedds/nxnative",
+        "atom_url": "https://github.com/seedds/nxnative/commits.atom",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:42:00+07:00",
+        "focus": "Switch/Switch 2 AOT static recompilation cho Apple Silicon Metal"
+      },
+      {
+        "id": "banana_native",
+        "name": "BananaNative (Official Forgejo)",
+        "platform": "Android (Switch / Switch 2 AOT)",
+        "type": "forgejo_releases",
+        "enabled": true,
+        "base_url": "https://git.eden-emu.dev",
+        "repo": "moceure/BananaNative",
+        "url": "https://git.eden-emu.dev/moceure/BananaNative",
+        "api_url": "https://git.eden-emu.dev/api/v1/repos/moceure/BananaNative/releases?limit=5",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:44:00+07:00",
+        "focus": "Switch / Switch 2 AOT native translation cho Android Snapdragon/Adreno"
+      },
+      {
+        "id": "banana_native_unofficial",
+        "name": "BananaNative (Raphix91 Unofficial Fork)",
+        "platform": "Android (Switch AOT)",
+        "type": "github_releases",
+        "enabled": true,
+        "repo": "Raphix91/BananaNative",
+        "url": "https://github.com/Raphix91/BananaNative",
+        "atom_url": "https://github.com/Raphix91/BananaNative/releases.atom",
+        "unofficial_fork": true,
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:42:00+07:00",
+        "focus": "Fork cộng đồng thử nghiệm PR chưa merge của BananaNative"
+      },
+      {
+        "id": "nx2android",
+        "name": "nx2android",
+        "platform": "Android (Switch AOT / Port)",
+        "type": "github_releases",
+        "enabled": true,
+        "repo": "shirai91/nx2android",
+        "url": "https://github.com/shirai91/nx2android",
+        "atom_url": "https://github.com/shirai91/nx2android/releases.atom",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T15:22:00+07:00",
+        "focus": "Chuyển đổi / port trực tiếp game Nintendo Switch thành ứng dụng chạy native trên Android (2,000+ stars GitHub)"
+      },
+      {
+        "id": "nx2android_x",
+        "name": "nx2androidX",
+        "platform": "Android (Switch AOT / Port Fork)",
+        "type": "github_releases",
+        "enabled": true,
+        "repo": "zFitness/nx2androidX",
+        "url": "https://github.com/zFitness/nx2androidX",
+        "atom_url": "https://github.com/zFitness/nx2androidX/releases.atom",
+        "unofficial_fork": true,
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T15:22:00+07:00",
+        "focus": "Nhánh mở rộng của nx2android tối ưu tương thích & bản cập nhật nhanh cho Android"
+      }
+    ],
+    "android_ios_emulators": [
+      {
+        "id": "eden",
+        "name": "Eden Emulator (Stable)",
+        "platform": "Android / PC (Switch)",
+        "type": "forgejo_releases",
+        "enabled": true,
+        "base_url": "https://git.eden-emu.dev",
+        "repo": "eden-emu/eden",
+        "url": "https://git.eden-emu.dev/eden-emu/eden",
+        "api_url": "https://git.eden-emu.dev/api/v1/repos/eden-emu/eden/releases?limit=5",
+        "mirror_url": "https://codeberg.org/eden-emu/eden",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:44:00+07:00",
+        "focus": "Fork kế thừa yuzu cho Nintendo Switch trên Android/PC (self-hosted Forgejo)"
+      },
+      {
+        "id": "eden_nightly",
+        "name": "Eden Emulator (Nightly CI)",
+        "platform": "Android / PC (Switch Nightly)",
+        "type": "forgejo_releases",
+        "enabled": true,
+        "base_url": "https://git.eden-emu.dev",
+        "repo": "eden-ci/nightly",
+        "url": "https://git.eden-emu.dev/eden-ci/nightly",
+        "api_url": "https://git.eden-emu.dev/api/v1/repos/eden-ci/nightly/releases?limit=5",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:44:00+07:00",
+        "focus": "Bản build nightly liên tục của Eden Nintendo Switch emulator"
+      },
+      {
+        "id": "melonx",
+        "name": "MeloNX",
+        "platform": "iOS / iPadOS (Switch)",
+        "type": "blocked_or_site_only",
+        "enabled": true,
+        "url": "https://melonx.org/",
+        "blocked_repo_url": "https://starforgejo.dev/projects/MeloNX",
+        "verified_status": "blocked_by_anubis_pow",
+        "verified_at": "2026-11-27T10:44:00+07:00",
+        "focus": "Giả lập Nintendo Switch trên iOS (Ryujinx-based). Upstream chặn bởi Anubis PoW nên KHÔNG vượt."
+      },
+      {
+        "id": "citron",
+        "name": "Citron NEO",
+        "platform": "Android / PC (Switch)",
+        "type": "web_portal_only",
+        "enabled": true,
+        "url": "https://www.citronneo.org/",
+        "deprecated_github_urls": [
+          "https://github.com/citron-neo/emulator",
+          "https://github.com/citron-neo/CI"
+        ],
+        "verified_status": "github_dmca_451_portal_only",
+        "verified_at": "2026-11-27T10:45:00+07:00",
+        "focus": "Repo GitHub citron-neo/CI bị HTTP 451 (DMCA); giữ theo dõi trạng thái."
+      },
+      {
+        "id": "winlator",
+        "name": "Winlator",
+        "platform": "Android (Windows/PC)",
+        "type": "github_releases",
+        "enabled": false,
+        "repo": "brunodev85/winlator",
+        "url": "https://github.com/brunodev85/winlator",
+        "atom_url": "https://github.com/brunodev85/winlator/releases.atom",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:42:00+07:00",
+        "focus": "[Tạm tắt theo cấu hình tập trung Switch / Android Port / iOS Port] Giả lập Windows/PC trên Android"
+      },
+      {
+        "id": "winlator_cmod",
+        "name": "Winlator Cmod",
+        "platform": "Android (Windows/PC Fork)",
+        "type": "github_releases",
+        "enabled": false,
+        "repo": "coffincolors/winlator",
+        "url": "https://github.com/coffincolors/winlator",
+        "atom_url": "https://github.com/coffincolors/winlator/releases.atom",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:43:00+07:00",
+        "focus": "[Tạm tắt theo cấu hình tập trung Switch / Android Port / iOS Port] Fork Winlator Cmod"
+      },
+      {
+        "id": "gamenative",
+        "name": "GameNative",
+        "platform": "Android (Windows/Steam/Epic/GOG)",
+        "type": "github_releases",
+        "enabled": false,
+        "repo": "utkarshdalal/GameNative",
+        "url": "https://github.com/utkarshdalal/GameNative",
+        "website": "https://gamenative.app/",
+        "atom_url": "https://github.com/utkarshdalal/GameNative/releases.atom",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:44:00+07:00",
+        "focus": "[Tạm tắt theo cấu hình tập trung Switch / Android Port / iOS Port] Chạy game Steam/Epic/GOG trên Android"
+      },
+      {
+        "id": "azahar",
+        "name": "Azahar",
+        "platform": "Android / iOS (libretro) / PC (3DS)",
+        "type": "github_releases",
+        "enabled": false,
+        "repo": "azahar-emu/azahar",
+        "url": "https://github.com/azahar-emu/azahar",
+        "atom_url": "https://github.com/azahar-emu/azahar/releases.atom",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:42:00+07:00",
+        "focus": "[Tạm tắt theo cấu hình tập trung Switch / Android Port / iOS Port] Giả lập Nintendo 3DS"
+      },
+      {
+        "id": "delta_ios",
+        "name": "Delta",
+        "platform": "iOS (Multi-system Retro)",
+        "type": "github_releases",
+        "enabled": false,
+        "repo": "rileytestut/Delta",
+        "url": "https://github.com/rileytestut/Delta",
+        "atom_url": "https://github.com/rileytestut/Delta/releases.atom",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:42:00+07:00",
+        "focus": "[Tạm tắt theo cấu hình tập trung Switch / Android Port / iOS Port] Giả lập Retro iOS"
+      },
+      {
+        "id": "folium_ios",
+        "name": "Folium",
+        "platform": "iOS (3DS / Multi-system)",
+        "type": "github_commits",
+        "enabled": false,
+        "repo": "folium-app/Folium",
+        "url": "https://github.com/folium-app/Folium",
+        "atom_url": "https://github.com/folium-app/Folium/commits.atom",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:44:00+07:00",
+        "focus": "[Tạm tắt theo cấu hình tập trung Switch / Android Port / iOS Port] Giả lập 3DS/DS iOS"
+      },
+      {
+        "id": "provenance_ios",
+        "name": "Provenance",
+        "platform": "iOS / tvOS / macOS (Multi-system)",
+        "type": "github_releases",
+        "enabled": false,
+        "repo": "Provenance-Emu/Provenance",
+        "url": "https://github.com/Provenance-Emu/Provenance",
+        "atom_url": "https://github.com/Provenance-Emu/Provenance/releases.atom",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:44:00+07:00",
+        "focus": "[Tạm tắt theo cấu hình tập trung Switch / Android Port / iOS Port] Giả lập đa hệ iOS"
+      },
+      {
+        "id": "ppsspp",
+        "name": "PPSSPP",
+        "platform": "Android / iOS (PSP)",
+        "type": "github_releases",
+        "enabled": false,
+        "repo": "hrydgard/ppsspp",
+        "url": "https://github.com/hrydgard/ppsspp",
+        "atom_url": "https://github.com/hrydgard/ppsspp/releases.atom",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:42:00+07:00",
+        "focus": "[Tạm tắt theo cấu hình tập trung Switch / Android Port / iOS Port] Giả lập PSP"
+      },
+      {
+        "id": "dolphin",
+        "name": "Dolphin Emulator",
+        "platform": "Android / PC (GameCube / Wii)",
+        "type": "github_tags",
+        "enabled": false,
+        "repo": "dolphin-emu/dolphin",
+        "url": "https://github.com/dolphin-emu/dolphin",
+        "atom_url": "https://github.com/dolphin-emu/dolphin/tags.atom",
+        "verified_status": "verified_github_only",
+        "verified_at": "2026-11-27T10:44:00+07:00",
+        "focus": "[Tạm tắt theo cấu hình tập trung Switch / Android Port / iOS Port] Giả lập GameCube/Wii"
+      },
+      {
+        "id": "rpcsx_android",
+        "name": "RPCSX Android",
+        "platform": "Android (PS3)",
+        "type": "github_releases",
+        "enabled": false,
+        "repo": "RPCSX/rpcsx-ui-android-build",
+        "source_repo": "RPCSX/rpcsx-ui-android",
+        "url": "https://github.com/RPCSX/rpcsx-ui-android-build",
+        "atom_url": "https://github.com/RPCSX/rpcsx-ui-android-build/releases.atom",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:44:00+07:00",
+        "focus": "[Tạm tắt theo cấu hình tập trung Switch / Android Port / iOS Port] Giả lập PS3 Android"
+      },
+      {
+        "id": "vita3k_android",
+        "name": "Vita3K Android",
+        "platform": "Android (PS Vita)",
+        "type": "github_releases",
+        "enabled": false,
+        "repo": "Vita3K/Vita3K-Android",
+        "url": "https://github.com/Vita3K/Vita3K-Android",
+        "atom_url": "https://github.com/Vita3K/Vita3K-Android/releases.atom",
+        "verified_status": "verified",
+        "verified_at": "2026-11-27T10:44:00+07:00",
+        "focus": "[Tạm tắt theo cấu hình tập trung Switch / Android Port / iOS Port] Giả lập PS Vita Android"
+      }
+    ]
+  },
+  "fallback_topics": {
+    "gta6_easter_eggs_and_features": {
+      "enabled": true,
+      "topics_bank_path": "training_data/emulator_news_bot/gta6_topics_bank.json",
+      "sources": {
+        "youtube": {
+          "method": "youtube_data_api_v3_readonly",
+          "queries": [
+            "GTA 6 easter eggs hidden details",
+            "GTA 6 hidden mechanics cool features",
+            "GTA 6 secrets you missed"
+          ]
+        },
+        "facebook": {
+          "method": "public_index_rss_and_optional_graph_api",
+          "note": "Tuyệt đối tôn trọng login wall / chống bot Facebook; chỉ phân tích bài công khai được lập chỉ mục (Google News RSS site:facebook.com + nguồn breakdown cộng đồng) hoặc Meta Graph API nếu người dùng cấu hình META_ACCESS_TOKEN."
+        }
+      }
+    }
+  },
+  "community_signals": [
+    "r/EmulationOnAndroid",
+    "r/EmulationOniOS",
+    "r/AndroidNativePorts",
+    "r/iosgaming",
+    "r/GTA6"
+  ]
+}

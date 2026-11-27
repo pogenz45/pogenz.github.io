@@ -1,0 +1,478 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-11-27",
+  "notes": "Ngân hàng chủ đề GTA 6 Easter Eggs & Tính năng ẩn đã kiểm chứng từ các video breakdown triệu view trên YouTube và bài thảo luận công khai trên Facebook/báo game quốc tế. Dùng kết hợp với bộ phân tích live YouTube Data API v3 + Facebook Public Index để tự tạo video gốc tiếng Việt khi nguồn Switch/Android Port/iOS Port không có tin mới.",
+  "topics": [
+    {
+      "slug": "vice_city_time_portal",
+      "category": "easter_egg",
+      "title": "Cổng dịch chuyển về GTA Vice City PS2 ẩn trong GTA 6",
+      "match_keywords": ["vice city", "portal", "time travel", "malibu club", "tommy vercetti", "radio tower", "easter egg", "secret"],
+      "hook_top": "EASTER EGG ĐỈNH NHẤT GTA 6",
+      "hook_bottom": "Mở cổng dịch chuyển về thẳng Vice City PS2!",
+      "card1_title": "BÍ MẬT CỔNG THỜI GIAN · KEY LENTO",
+      "callout_badge": "CỔNG VICE CITY PS2",
+      "card1_bullets": [
+        "• Kích hoạt chuỗi tín hiệu bí mật tại tháp radio Key Lento",
+        "• Mở cổng đưa người chơi quay về Malibu Club đồ họa PS2",
+        "• Mở khóa áo Hawaii & mô tô huyền thoại Tommy Vercetti",
+        "• Được cộng đồng YouTube & Facebook bầu là bí mật khó tìm nhất"
+      ],
+      "beat1_narration": "Bạn có tin GTA 6 giấu hẳn một cổng dịch chuyển quay ngược về GTA Vice City bản PS2 không? Đây đang là Easter Egg khiến cộng đồng YouTube và Facebook giải mã điên đảo nhất tuần này.",
+      "card2_title": "LEONIDA 2026  VS  VICE CITY PS2",
+      "card2_subtitle": "Từ bản đồ next-gen nhảy thẳng về năm 2002",
+      "card2_badge": "CÚ LỪA THỜI GIAN",
+      "card2_bullets": [
+        "Tháp radio Key Lento bình thường -> Kích hoạt chuỗi mã ẩn",
+        "Đồ họa Ray-Tracing 2026 -> Biến thành Malibu Club phong cách PS2",
+        "Trang phục mặc định -> Nhận ngay áo sơ mi hoa Tommy Vercetti",
+        "Nhạc nền hiện đại -> Chuyển sang không khí hoài niệm thập niên 80"
+      ],
+      "beat2_narration": "Khi giải xong chuỗi tín hiệu ở tháp radio khu Key Lento, một cánh cổng kỳ lạ sẽ mở ra. Bước qua là cả khung cảnh Malibu Club quay ngược về phong cách đa giác cổ điển của bản Vice City năm 2002, cực kỳ nổi da gà.",
+      "card3_title": "PHẦN THƯỞNG & CHI TIẾT CẦN SOI",
+      "card3_subtitle": "Tổng hợp từ các bản breakdown YouTube & Facebook",
+      "card3_badge": "PHẦN THƯỞNG ẨN",
+      "card3_bullets": [
+        "Vị trí kích hoạt|Khu vực tháp radio Key Lento",
+        "Không gian bí mật|Malibu Club tái hiện bản PS2",
+        "Trang phục mở khóa|Áo Hawaii Tommy Vercetti",
+        "Phương tiện ẩn|Mô tô huyền thoại bản gốc",
+        "Vercetti Estate|Dinh thự cũ vẫn tồn tại ở Vice City"
+      ],
+      "beat3_narration": "Chưa dừng lại ở đó, hoàn thành bí mật này bạn còn nhận luôn chiếc áo Hawaii huyền thoại và xe mô tô mang dấu ấn Tommy Vercetti. Ngay cả khu dinh thự Vercetti Estate nổi tiếng cũng được Rockstar đưa trở lại.",
+      "card4_title": "3 MẸO SĂN BÍ MẬT CỔNG VICE CITY",
+      "card4_subtitle": "Chuẩn bị trước khi tới Key Lento",
+      "card4_badge": "HƯỚNG DẪN NHANH",
+      "card4_bullets": [
+        "1. Lưu game thủ công trước khi tới tháp radio Key Lento",
+        "2. Bật âm thanh rõ để nghe chuỗi tín hiệu kích hoạt",
+        "3. Quan sát kỹ khu vực Malibu Club để nhặt đủ đồ kỷ niệm"
+      ],
+      "beat4_narration": "Mẹo nhỏ cho anh em đi săn: nhớ lưu game trước khi leo tháp radio ở Key Lento, mở loa lớn để bắt đúng tín hiệu và kiểm tra kỹ tủ đồ sau khi rời Malibu Club nhé.",
+      "cta_title": "BẠN TỪNG CHƠI VICE CITY BẢN 2002 CHƯA?",
+      "cta_subtitle": "Lưu video lại để vào game tự đi săn cổng thời gian",
+      "cta_badge": "BÌNH LUẬN VICE CITY",
+      "cta_bullets": [
+        "Bạn thích nhất Easter Egg nào trong GTA 6?",
+        "Gõ 'Vice City' nếu bạn từng phá đảo bản PS2!"
+      ],
+      "beat5_narration": "Anh em ở đây có ai từng phá đảo GTA Vice City bản PS2 chưa? Gõ Vice City bên dưới và nhắn tên bí mật GTA 6 bạn muốn mình soi tiếp nhé!",
+      "keyword": "Vice City",
+      "youtube_title": "GTA 6 giấu cổng dịch chuyển về Vice City PS2?! Bí mật cực đỉnh #shorts",
+      "tiktok_caption": "Lưu ngay vị trí cổng dịch chuyển về Vice City PS2 trong GTA 6 nhé!",
+      "hashtags": ["gta6", "gta6eastereggs", "vicecity", "rockstargames", "gametips"]
+    },
+    {
+      "slug": "cool_dog_jetski_island",
+      "category": "easter_egg",
+      "title": "Cool Dog — Chú chó lái mô tô nước cứu hộ & Đảo Chó giấu tiền trong GTA 6",
+      "match_keywords": ["cool dog", "jet ski", "dog", "gambit bay", "key lento", "island", "easter egg", "secret", "cash"],
+      "hook_top": "BÍ MẬT ĐÁNG YÊU NHẤT GTA 6",
+      "hook_bottom": "Bơi ra giữa biển sẽ có chú chó lái mô tô nước cứu!",
+      "card1_title": "COOL DOG · GAMBIT BAY / KEY LENTO",
+      "callout_badge": "CHÓ LÁI MÔ TÔ NƯỚC",
+      "card1_bullets": [
+        "• Bơi thật xa ngoài khơi Gambit Bay hoặc Key Lento đến lúc mắc kẹt",
+        "• Một chú chó đeo kính râm, mặc áo phao tự lái jet ski tới đón",
+        "• Đưa thẳng bạn tới Đảo Chó bí mật ngoài đại dương",
+        "• Chơi ném bóng cùng đàn chó và nhặt ví tiền ẩn ~1.200 USD"
+      ],
+      "beat1_narration": "Trong GTA 6, nếu bạn cố tình bơi ra thật xa ngoài biển để bị mắc kẹt, sẽ có một chú chó đeo kính râm mặc áo phao lái mô tô nước ra cứu bạn! Đây là Easter Egg đang viral khắp YouTube và Facebook.",
+      "card2_title": "MẮC KẸT NGOÀI BIỂN  VS  ĐƯỢC COOL DOG CỨU",
+      "card2_subtitle": "Không cần tự bơi vào bờ hay gọi cứu hộ",
+      "card2_badge": "COOL DOG RESCUE",
+      "card2_bullets": [
+        "Bơi xa khỏi đất liền -> Hệ thống kích hoạt sự kiện ngẫu nhiên",
+        "Thuyền chìm giữa Gambit Bay -> Cool Dog phóng jet ski tới cứu",
+        "Bám theo mô tô nước -> Dẫn tới hòn đảo bí mật đầy chó",
+        "Chơi đùa trên đảo -> Mở khóa ví tiền mặt khoảng 1.200 đô"
+      ],
+      "beat2_narration": "Khác hoàn toàn các bản GTA trước khi bơi xa là chỉ gặp cá mập, ở khu vực Gambit Bay gần Key Lento, Rockstar giấu hẳn nhân vật Cool Dog. Nó sẽ đón bạn lên đảo hoang toàn chó và dẫn tới một kho tiền mặt miễn phí.",
+      "card3_title": "CHECKLIST ĐI SĂN ĐẢO CHÓ",
+      "card3_subtitle": "Chi tiết xác nhận từ các video YouTube triệu view",
+      "card3_badge": "ĐẢO CHÓ BÍ MẬT",
+      "card3_bullets": [
+        "Khu vực kích hoạt|Vùng biển Gambit Bay / Key Lento",
+        "Điều kiện gặp|Bơi xa bờ hoặc để kẹt giữa biển",
+        "Nhân vật ẩn|Cool Dog đeo kính + áo phao lái jet ski",
+        "Hoạt động đặc biệt|Chơi ném nhặt cùng đàn chó trên đảo",
+        "Phần thưởng|Ví tiền mặt ẩn ~1.200 USD"
+      ],
+      "beat3_narration": "Cực kỳ dễ kích hoạt: chỉ cần ra khu Gambit Bay hoặc Key Lento, bỏ thuyền rồi bơi cách xa bờ một đoạn. Vài giây sau bạn sẽ nghe tiếng máy mô tô nước lao tới, và trên đảo còn có thể chơi ném bóng với cả đàn chó.",
+      "card4_title": "3 BƯỚC GẶP COOL DOG TRONG 2 PHÚT",
+      "card4_subtitle": "Không cần hoàn thành cốt truyện chính",
+      "card4_badge": "AI CŨNG THỬ ĐƯỢC",
+      "card4_bullets": [
+        "1. Di chuyển tới bờ biển Gambit Bay gần Key Lento",
+        "2. Lái thuyền ra vùng nước sâu rồi nhảy xuống để kẹt giữa biển",
+        "3. Chờ Cool Dog chạy jet ski tới đón và đi theo lên đảo lấy tiền"
+      ],
+      "beat4_narration": "Bí mật này làm được ngay từ đầu game luôn: lái thuyền ra vùng nước sâu ở Gambit Bay, nhảy xuống nước rồi chờ một chút là Cool Dog xuất hiện. Nhớ lục kỹ khu bãi cát trên đảo để nhặt sạch tiền nhé.",
+      "cta_title": "BẠN CHẤM EASTER EGG NÀY MẤY ĐIỂM?",
+      "cta_subtitle": "Lưu video để lát vào GTA 6 đi tìm Cool Dog ngay",
+      "cta_badge": "BÌNH LUẬN COOL DOG",
+      "cta_bullets": [
+        "Gặp cá mập hay gặp Cool Dog vui hơn?",
+        "Gõ 'Cool Dog' nếu bạn muốn xem thêm bí mật GTA 6!"
+      ],
+      "beat5_narration": "Từ 1 tới 10 bạn chấm pha cứu hộ của Cool Dog mấy điểm? Bình luận Cool Dog bên dưới nếu bạn muốn mình tổng hợp thêm những bí mật dị nhất GTA 6 nhé!",
+      "keyword": "Cool Dog",
+      "youtube_title": "GTA 6: Bơi ra giữa biển sẽ có chú chó lái mô tô nước ra cứu?! #shorts",
+      "tiktok_caption": "Thử ngay bí mật Cool Dog cứu hộ ngoài biển Gambit Bay trong GTA 6!",
+      "hashtags": ["gta6", "gta6eastereggs", "cooldog", "rockstargames", "gaming"]
+    },
+    {
+      "slug": "six_star_police_heat_profile",
+      "category": "cool_feature",
+      "title": "Hệ thống Truy nã 6 Sao mới của GTA 6: Cảnh sát nhớ mặt, áo & biển số xe",
+      "match_keywords": ["wanted", "6 star", "6-star", "police", "heat", "mechanics", "feature", "witness", "ai"],
+      "hook_top": "TÍNH NĂNG CỰC GẮT TRONG GTA 6",
+      "hook_bottom": "Truy nã 6 sao trở lại: Cảnh sát nhớ cả mặt lẫn quần áo!",
+      "card1_title": "HỆ THỐNG HEAT PROFILE & 6 SAO",
+      "callout_badge": "CẢNH SÁT NHỚ MẶT",
+      "card1_bullets": [
+        "• Mức truy nã 6 sao huyền thoại chính thức quay lại GTA 6",
+        "• Cảnh sát không còn tự biết tội phạm nếu không có nhân chứng",
+        "• Ghi nhớ 4 dấu nhận diện: Mặt, Quần áo, Xe và đi 1 hay 2 người",
+        "• Dù thoát sao, giữ nguyên xe cũ vẫn bị cảnh sát nhận ra ngay"
+      ],
+      "beat1_narration": "Quên cách trốn cảnh sát cũ ở GTA 5 đi! Trong GTA 6, mức truy nã 6 sao không chỉ quay lại mà cảnh sát còn ghi nhớ cả khuôn mặt, bộ quần áo và chiếc xe bạn vừa dùng gây án.",
+      "card2_title": "TRỐN CẢNH SÁT GTA 5  VS  GTA 6",
+      "card2_subtitle": "Nâng cấp AI thực tế bậc nhất của Rockstar",
+      "card2_badge": "NÂNG CẤP AI LỚN",
+      "card2_bullets": [
+        "Bắn giữa sa mạc vẫn lên sao -> Chỉ báo cảnh sát khi có nhân chứng/còi",
+        "Tối đa 5 sao truy nã -> Quay lại 6 sao siêu căng thẳng",
+        "Hết sao là an toàn tuyệt đối -> Cảnh sát vẫn nhớ mặt, áo và biển số",
+        "Đổi góc hẻm là thoát -> Phải đổi xe, đổi đồ mới xóa dấu vết"
+      ],
+      "beat2_narration": "Điểm cực hay là cảnh sát giờ không còn thần giao cách cảm nữa: gây án chỗ không có nhân chứng hay camera thì không tự lên sao. Nhưng một khi đã bị nhận diện, thoát sao xong mà vẫn mặc đồ cũ là bị tóm lại ngay.",
+      "card3_title": "4 THỨ CẢNH SÁT GTA 6 LƯU HỒ SƠ",
+      "card3_subtitle": "Tổng hợp cơ chế ẩn từ các breakdown YouTube & Facebook",
+      "card3_badge": "4 DẤU NHẬN DIỆN",
+      "card3_bullets": [
+        "1. Khuôn mặt nhân vật|Đeo khẩu trang/mặt nạ giảm nhận diện",
+        "2. Bộ quần áo đang mặc|Nên thay đồ ngay sau phi vụ lớn",
+        "3. Biển số & mẫu xe|Xe ăn trộm dễ bị báo động & theo dõi",
+        "4. Đi lẻ hay đi cặp|Cảnh sát ghi nhớ Jason & Lucia đi cùng nhau"
+      ],
+      "beat3_narration": "Nhìn kỹ 4 yếu tố cảnh sát lưu hồ sơ: khuôn mặt, quần áo, chiếc xe và việc Jason với Lucia có đi chung không. Thậm chí trộm siêu xe giờ còn có hệ thống báo động và định vị, không còn đập kính chạy dễ như trước.",
+      "card4_title": "3 MẸO CẮT ĐUÔI CẢNH SÁT CHUẨN PRO",
+      "card4_subtitle": "Áp dụng ngay để không bị truy nã lại",
+      "card4_badge": "MẸO THOÁT TRUY NÃ",
+      "card4_bullets": [
+        "1. Đeo mặt nạ trước khi gây án để che nhận diện khuôn mặt",
+        "2. Bỏ xe cũ trong hẻm và đổi sang phương tiện khác sau khi cắt đuôi",
+        "3. Thay nhanh áo khoác hoặc mũ để xóa trạng thái bị nhận dạng"
+      ],
+      "beat4_narration": "Vì vậy mẹo sống còn trong GTA 6 là đeo mặt nạ trước khi ra tay, thoát vòng vây xong nhớ vứt xe cũ và đổi nhanh áo khoác để xóa sạch hồ sơ nhận diện của cảnh sát Leonida.",
+      "cta_title": "BẠN THÍCH AI CẢNH SÁT THẬT NHƯ VẬY KHÔNG?",
+      "cta_subtitle": "Lưu video để nắm luật trốn truy nã 6 sao GTA 6",
+      "cta_badge": "BÌNH LUẬN 6 SAO",
+      "cta_bullets": [
+        "Thích kiểu siêu thật hay kiểu xả stress như GTA 5?",
+        "Gõ '6 Sao' nếu bạn từng trụ nổi mức truy nã cao nhất!"
+      ],
+      "beat5_narration": "Bạn thấy cơ chế cảnh sát nhớ mặt và quần áo này đã tay hơn hay hơi khó quá? Bình luận 6 Sao bên dưới để xem bao nhiêu anh em trụ nổi nhé!",
+      "keyword": "6 Sao",
+      "youtube_title": "GTA 6 hồi sinh truy nã 6 sao: Cảnh sát nhớ cả mặt lẫn quần áo! #shorts",
+      "tiktok_caption": "Lưu ngay 4 thứ cảnh sát GTA 6 ghi nhớ để không bị bắt lại nhé!",
+      "hashtags": ["gta6", "gta6features", "gta6tips", "rockstargames", "gaming"]
+    },
+    {
+      "slug": "sinking_boat_blood_autodrive_mechanics",
+      "category": "cool_feature",
+      "title": "3 cơ chế ẩn cực đỉnh trong GTA 6: Bắn chìm thuyền, vết máu lưu nhiều ngày & Auto-Drive",
+      "match_keywords": ["sinking boat", "blood", "auto-drive", "auto drive", "hidden mechanics", "physics", "details", "driving"],
+      "hook_top": "3 CƠ CHẾ ẨN CỰC ĐỈNH GTA 6",
+      "hook_bottom": "Bắn thủng đáy thuyền chìm thật & bật tự lái toàn bản đồ!",
+      "card1_title": "CHI TIẾT VẬT LÝ & CÀI ĐẶT BỊ BỎ LỠ",
+      "callout_badge": "3 TÍNH NĂNG ẨN",
+      "card1_bullets": [
+        "• Bắn thủng sàn thuyền nhỏ khiến nước tràn vào và chìm dần thật",
+        "• Vết máu & dấu vết giao tranh lưu lại nhiều ngày trong game",
+        "• Cài đặt ẩn Unrestricted Auto-Drive: tự lái tới mọi điểm đánh dấu",
+        "• Được nhắc nhiều nhất trong các video Hidden Mechanics triệu view"
+      ],
+      "beat1_narration": "Nhiều người chơi GTA 6 hàng chục tiếng vẫn bỏ lỡ 3 cơ chế ẩn cực điên này: bắn thủng đáy thuyền cho nước tràn vào chìm thật, vết máu tồn tại nhiều ngày và chế độ tự lái toàn bản đồ.",
+      "card2_title": "MẶC ĐỊNH  VS  KHI BIẾT CƠ CHẾ ẨN",
+      "card2_subtitle": "Rockstar đầu tư tiểu tiết tới mức khó tin",
+      "card2_badge": "VẬT LÝ SIÊU THẬT",
+      "card2_bullets": [
+        "Thuyền trúng đạn chỉ nổ -> Bắn sàn thuyền nước tràn vào chìm dần",
+        "Rời khu vực là sạch dấu vết -> Vết máu giữ nguyên cả sau khi ngủ",
+        "Auto-Drive bị giới hạn -> Đổi sang Unrestricted để tự lái mọi nơi",
+        "Đứng lái không cần giữ ga -> Bật góc nhìn điện ảnh ngắm Vice City"
+      ],
+      "beat2_narration": "Đầu tiên, nếu bạn bắn thủng đáy một chiếc xuồng nhỏ khi giao chiến trên biển, nước sẽ tràn vào khoang và đánh chìm thuyền theo vật lý thật. Thứ hai, dấu vết hỗn chiến hay vết máu vẫn còn y nguyên dù bạn đã về nhà ngủ qua ngày hôm sau.",
+      "card3_title": "CÁCH BẬT TỰ LÁI UNRESTRICTED AUTO-DRIVE",
+      "card3_subtitle": "Tính năng cực chill đang gây sốt trên YouTube & Facebook",
+      "card3_badge": "MẸO CÀI ĐẶT ẨN",
+      "card3_bullets": [
+        "Bắn thủng sàn thuyền|Nước tràn thực tế -> đánh chìm thuyền địch",
+        "Vết máu lưu dài ngày|Ngủ qua đêm quay lại hiện trường vẫn còn",
+        "Unrestricted Auto-Drive|Đổi trong Gameplay Settings để mở khóa",
+        "Cinematic Mode|Đặt waypoint rồi bấm D-pad để xe tự chạy",
+        "Vật lý lốp & xi-nhan|Bắn nổ lốp sập gầm, tự tắt xi-nhan sau khi rẽ"
+      ],
+      "beat3_narration": "Đỉnh nhất là mẹo tự lái bị giấu trong phần cài đặt: vào Gameplay Settings, đổi Auto-Drive từ Restricted sang Unrestricted. Sau đó chỉ cần cắm điểm trên bản đồ, bật góc nhìn điện ảnh là xe tự chạy và chỉnh tốc độ cực nhàn.",
+      "card4_title": "3 BƯỚC MỞ KHÓA AUTO-DRIVE TRONG 10 GIÂY",
+      "card4_subtitle": "Ai chơi GTA 6 cũng nên bật ngay",
+      "card4_badge": "BẬT NGAY HÔM NAY",
+      "card4_bullets": [
+        "1. Mở Settings -> Gameplay -> tìm mục Auto-Drive",
+        "2. Chuyển từ chế độ Restricted sang Unrestricted",
+        "3. Đặt Waypoint trên bản đồ rồi bấm D-pad vào Cinematic Mode"
+      ],
+      "beat4_narration": "Thử ngay trong 10 giây: mở Settings, vào Gameplay, đổi Auto-Drive sang Unrestricted. Từ giờ di chuyển đường dài xuyên bang Leonida vừa rảnh tay vừa tha hồ ngắm cảnh Vice City.",
+      "cta_title": "BẠN ĐÃ BIẾT MẤY TRONG 3 TÍNH NĂNG NÀY?",
+      "cta_subtitle": "Lưu video lại để vào game đổi cài đặt Auto-Drive ngay",
+      "cta_badge": "BÌNH LUẬN AUTO DRIVE",
+      "cta_bullets": [
+        "Thử bắn thủng thuyền hay bật Auto-Drive trước?",
+        "Gõ 'Auto Drive' để mình lên tiếp phần 2 cơ chế ẩn GTA 6!"
+      ],
+      "beat5_narration": "Trong 3 cơ chế ẩn này, bạn đã biết được mấy cái rồi? Bình luận Auto Drive bên dưới nếu muốn mình làm tiếp phần 2 về các mẹo ẩn trong GTA 6 nhé!",
+      "keyword": "Auto Drive",
+      "youtube_title": "3 cơ chế ẩn cực đỉnh trong GTA 6: Bắn chìm thuyền & bật Auto-Drive! #shorts",
+      "tiktok_caption": "Lưu lại cách bật Auto-Drive tự lái toàn bản đồ GTA 6 cực nhàn nhé!",
+      "hashtags": ["gta6", "gta6mechanics", "gta6tips", "rockstargames", "gametips"]
+    },
+    {
+      "slug": "arthur_hat_michael_boat_callbacks",
+      "category": "easter_egg",
+      "title": "Mũ cao bồi Arthur Morgan (RDR2) & Thuyền của Michael (GTA 5) xuất hiện trong GTA 6",
+      "match_keywords": ["arthur morgan", "hat", "michael", "boat", "rdr2", "gta v", "gta 5", "fabien", "callback", "easter egg"],
+      "hook_top": "ROCKSTAR KẾT NỐI VŨ TRỤ GAME",
+      "hook_bottom": "Tìm thấy mũ Arthur Morgan & thuyền của Michael trong GTA 6!",
+      "card1_title": "3 CHI TIẾT TRI ÂN RDR2 & GTA 5",
+      "callout_badge": "MŨ ARTHUR MORGAN",
+      "card1_bullets": [
+        "• Mũ cao bồi huyền thoại của Arthur Morgan bán ở khu Port Gellhorn",
+        "• Chiếc thuyền bị trộm của Michael (GTA 5) đậu ngay nhà Jason",
+        "• GPS trên thuyền vẫn hiện bản đồ trỏ ngược về Los Santos",
+        "• HLV yoga Fabien (GTA 5) lên bìa tạp chí phòng tập của Jason"
+      ],
+      "beat1_narration": "Fan lâu năm của Rockstar nhìn thấy 3 chi tiết ẩn này trong GTA 6 chắc chắn nổi da gà: chiếc mũ của Arthur Morgan từ Red Dead 2 và con thuyền bị mất cắp của Michael trong GTA 5 đều đang nằm ngay ở Leonida!",
+      "card2_title": "GAME CŨ  VS  XUẤT HIỆN TẠI GTA 6",
+      "card2_subtitle": "Chuỗi Easter Egg nối liền RDR2, GTA 5 và GTA 6",
+      "card2_badge": "VŨ TRỤ ROCKSTAR",
+      "card2_bullets": [
+        "Mũ Arthur Morgan (RDR2) -> Nằm trên hộp đàn ở chợ trời Port Gellhorn",
+        "Thuyền Michael bị cướp (GTA 5) -> Đậu cạnh nhà an toàn của Jason",
+        "Bản đồ GPS trên thuyền -> Vẫn lưu lộ trình cũ về Los Santos",
+        "HLV yoga Fabien (GTA 5) -> Xuất hiện trên bìa tạp chí chỗ Jason tập"
+      ],
+      "beat2_narration": "Nếu ghé một buổi bán đồ cũ trước ngôi nhà màu xanh ở phía nam Port Gellhorn, bạn sẽ thấy chiếc mũ cao bồi y hệt của Arthur Morgan đặt trên hộp đàn guitar và mua đội được luôn. Còn con thuyền cạnh nhà Jason chính là chiếc du thuyền Michael từng bị cướp ở GTA 5.",
+      "card3_title": "TỌA ĐỘ 3 EASTER EGG TRI ÂN",
+      "card3_subtitle": "Xác minh từ các video soi chi tiết YouTube & Facebook",
+      "card3_badge": "SOI KỸ KẺO LỠ",
+      "card3_bullets": [
+        "Mũ Arthur Morgan|Nhà màu xanh phía nam Port Gellhorn",
+        "Vật phẩm mua được|Genuine Cowboy Hat đặt trên hộp guitar",
+        "Thuyền của Michael|Bến đậu ngay sát safehouse của Jason",
+        "Chi tiết cực tinh tế|Soi màn hình GPS vẫn trỏ về Los Santos",
+        "Tạp chí Fabien LaRouche|Nằm trong khu tập thể dục nhà Jason"
+      ],
+      "beat3_narration": "Đỉnh cao tiểu tiết của Rockstar nằm ở chỗ: khi bạn bước lên cầm lái con thuyền của Michael rồi zoom sát vào màn hình GPS, tọa độ cũ vẫn còn lưu bản đồ thành phố Los Santos! Quá khâm phục độ tỉ mỉ.",
+      "card4_title": "3 ĐIỂM NÊN GHÉ NGAY KHI VÀO GAME",
+      "card4_subtitle": "Dễ tìm và không cần nhiệm vụ ẩn",
+      "card4_badge": "DỄ SĂN NHẤT",
+      "card4_bullets": [
+        "1. Chạy xuống phía nam Port Gellhorn tìm nhà xanh có yard sale",
+        "2. Kiểm tra chiếc thuyền đậu gần safehouse của Jason ở góc nhìn thứ nhất",
+        "3. Soi kỹ bìa tạp chí trong khu tập gym để thấy HLV yoga Fabien"
+      ],
+      "beat4_narration": "Cả 3 chi tiết này đều cực dễ check: chạy xuống nam Port Gellhorn mua mũ Arthur, rồi chuyển góc nhìn thứ nhất lên thuyền gần nhà Jason để tự mắt thấy màn hình GPS Los Santos nhé.",
+      "cta_title": "BẠN THÍCH RDR2 HAY GTA 5 HƠN?",
+      "cta_subtitle": "Lưu video để đi săn đủ bộ đồ kỷ niệm Rockstar trong GTA 6",
+      "cta_badge": "BÌNH LUẬN ARTHUR",
+      "cta_bullets": [
+        "Chi tiết mũ Arthur hay GPS thuyền Michael làm bạn bất ngờ hơn?",
+        "Gõ 'Arthur' nếu bạn từng cày nát Red Dead Redemption 2!"
+      ],
+      "beat5_narration": "Giữa mũ cao bồi Arthur Morgan và con thuyền của Michael, chi tiết nào làm bạn bất ngờ hơn? Bình luận Arthur bên dưới cho fan Rockstar nhận đồng đội nhé!",
+      "keyword": "Arthur",
+      "youtube_title": "Tìm thấy mũ Arthur Morgan (RDR2) & thuyền Michael (GTA 5) trong GTA 6! #shorts",
+      "tiktok_caption": "Lưu ngay vị trí mũ Arthur Morgan & thuyền Michael trong GTA 6 nhé!",
+      "hashtags": ["gta6", "arthurmorgan", "rdr2", "gta5", "rockstargames"]
+    },
+    {
+      "slug": "dexter_apartment_paul_walker_eclipse",
+      "category": "easter_egg",
+      "title": "Căn hộ sát nhân Dexter & Xe xanh Paul Walker (Fast & Furious) ẩn trong GTA 6",
+      "match_keywords": ["dexter", "paul walker", "eclipse", "fast and furious", "fast & furious", "vespucci", "washington island", "pop culture", "movie"],
+      "hook_top": "EASTER EGG PHIM ẢNH TRONG GTA 6",
+      "hook_bottom": "Tìm thấy căn hộ Dexter & siêu xe xanh của Paul Walker!",
+      "card1_title": "2 CHI TIẾT PHIM BOM TẤN TẠI VICE BEACH",
+      "callout_badge": "XE PAUL WALKER",
+      "card1_bullets": [
+        "• Mitsubishi Eclipse xanh lá 1995 từ Fast & Furious giấu trong biệt thự",
+        "• Có thể đột nhập garage đảo Vespucci để lấy chạy luôn",
+        "• Căn hộ của Dexter Morgan tái hiện y hệt tại Washington Island",
+        "• Quanh sân thượng & bến thuyền giấu dao, ống tiêm và thuyền Slice of Life"
+      ],
+      "beat1_narration": "Fan phim hành động vào GTA 6 chắc chắn phát sốt: Rockstar giấu hẳn chiếc Mitsubishi Eclipse xanh huyền thoại của Paul Walker trong Fast and Furious, cùng nguyên căn hộ của sát nhân Dexter Morgan ngay tại Vice Beach!",
+      "card2_title": "PHIM GỐC  VS  TÁI HIỆN TRONG GTA 6",
+      "card2_subtitle": "Cả 2 đều lấy bối cảnh Miami / Vice City cực hợp rơ",
+      "card2_badge": "CHUẨN TỪNG CHI TIẾT",
+      "card2_bullets": [
+        "Eclipse 1995 Fast & Furious 1 -> Giấu kín trong garage biệt thự Vespucci",
+        "Xe trưng bày ngắm chơi -> Lấy trộm chạy và cất vào garage được luôn",
+        "Chung cư Dexter ngoài Miami -> Tái hiện hồ bơi & hành lang ở Washington Island",
+        "Con thuyền Slice of Life -> Đậu gần bến kèm hộp đồ nghề, dao & ống tiêm"
+      ],
+      "beat2_narration": "Chiếc xe xanh lá biểu tượng phần đầu Fast and Furious được cất trong garage một căn biệt thự trên đảo Vespucci và bạn hoàn toàn lấy chạy được. Còn sang Washington Island ở Vice Beach là gặp ngay khu chung cư có bể bơi y hệt phim Dexter.",
+      "card3_title": "BẢN ĐỒ SĂN 2 EASTER EGG PHIM ẢNH",
+      "card3_subtitle": "Tổng hợp từ cộng đồng YouTube & Facebook GTA 6",
+      "card3_badge": "SĂN XE MIỄN PHÍ",
+      "card3_bullets": [
+        "Xe Paul Walker|Mitsubishi Eclipse xanh 1995 (Vespucci Island)",
+        "Tương tác|Đột nhập garage biệt thự để lấy & sở hữu",
+        "Căn hộ Dexter Morgan|Khu dân cư Washington Island (Vice Beach)",
+        "Chi tiết rùng rợn|Hộp đồ nghề, dao & ống tiêm trên sân thượng",
+        "Bến thuyền gần đó|Xuất hiện chiếc thuyền nhái Slice of Life"
+      ],
+      "beat3_narration": "Điều rùng rợn ở căn hộ Dexter là nếu chịu khó leo lên sân thượng và vòng ra bến thuyền sát bên, bạn sẽ thấy hộp dụng cụ, dao, ống tiêm và cả con thuyền mô phỏng chiếc Slice of Life trong phim.",
+      "card4_title": "3 BƯỚC ĐI SĂN TRONG 5 PHÚT",
+      "card4_subtitle": "Ghé Vice Beach trước rồi sang đảo Vespucci",
+      "card4_badge": "ĐỊA ĐIỂM CHUẨN",
+      "card4_bullets": [
+        "1. Qua đảo Vespucci kiểm tra garage các căn biệt thự để tìm xe xanh",
+        "2. Mang xe về cất vào garage cá nhân để giữ vĩnh viễn",
+        "3. Ghé khu chung cư có hồ bơi ở Washington Island soi căn hộ Dexter"
+      ],
+      "beat4_narration": "Anh em nhớ ghé đảo Vespucci lấy trước chiếc xe xanh mang về cất garage, rồi tiện đường vòng qua Washington Island ở Vice Beach để check-in căn hộ Dexter nhé.",
+      "cta_title": "BẠN NHẬN RA CHI TIẾT PHIM NÀO TRƯỚC?",
+      "cta_subtitle": "Lưu video lại để lấy ngay xe Paul Walker trong GTA 6",
+      "cta_badge": "BÌNH LUẬN PAUL WALKER",
+      "cta_bullets": [
+        "Fan Fast & Furious hay fan Dexter điểm danh!",
+        "Gõ 'Paul Walker' nếu chiếc Eclipse xanh là tuổi thơ của bạn!"
+      ],
+      "beat5_narration": "Chiếc Eclipse xanh của Paul Walker có phải tuổi thơ của bạn không? Bình luận Paul Walker bên dưới và lưu video lại để lát vào GTA 6 đi lấy xe nhé!",
+      "keyword": "Paul Walker",
+      "youtube_title": "GTA 6 giấu xe Paul Walker (Fast & Furious) & căn hộ Dexter cực đỉnh! #shorts",
+      "tiktok_caption": "Lưu ngay vị trí xe xanh Paul Walker & căn hộ Dexter trong GTA 6!",
+      "hashtags": ["gta6", "paulwalker", "gta6eastereggs", "rockstargames", "gaming"]
+    },
+    {
+      "slug": "micro_weather_600k_npc_ai",
+      "category": "cool_feature",
+      "title": "600.000 hoạt ảnh NPC & Thời tiết vi mô: Bên này nắng, góc phố bên kia mưa bão!",
+      "match_keywords": ["weather", "micro-weather", "npc", "600,000", "animations", "sweat", "sand", "digital foundry", "ai", "detail"],
+      "hook_top": "ĐỒ HỌA & AI ĐỈNH CAO GTA 6",
+      "hook_bottom": "600.000 hoạt ảnh NPC & bên này nắng, bên kia bão mưa!",
+      "card1_title": "CÔNG NGHỆ THẾ GIỚI SỐNG ĐỘNG NHẤT 2026",
+      "callout_badge": "600K HOẠT ẢNH NPC",
+      "card1_bullets": [
+        "• Tăng gấp 10 lần GTA 5: từ ~55.000 lên hơn 600.000 hoạt ảnh NPC",
+        "• Thời tiết vi mô: khu phố này nắng hoàng hôn, khu kế bên mưa bão",
+        "• Cát dính vào giày khi đi biển, chạy nhanh sẽ đổ mồ hôi thấy rõ",
+        "• NPC thấy mưa tự trùm áo chạy trú, thấy súng dài tự hoảng sợ"
+      ],
+      "beat1_narration": "Bạn có biết lý do thế giới GTA 6 nhìn sống động như phim ngoài đời thật không? Rockstar nhồi hơn 600 nghìn hoạt ảnh NPC — gấp 10 lần GTA 5 — kèm hệ thống thời tiết vi mô cực điên!",
+      "card2_title": "THẾ GIỚI GTA 5  VS  THẾ GIỚI GTA 6",
+      "card2_subtitle": "Bước nhảy vọt sau hơn một thập kỷ phát triển",
+      "card2_badge": "GẤP 10 LẦN GTA 5",
+      "card2_bullets": [
+        "~55.000 hoạt ảnh NPC -> Hơn 600.000 hoạt ảnh phản ứng tự nhiên",
+        "Mưa phủ toàn bản đồ -> Mưa cục bộ từng khu phố (Micro-Weather)",
+        "NPC đi lại lặp khuôn -> Phản ứng theo quần áo, vết thương & vũ khí",
+        "Cơ thể ít biến đổi -> Cát bám giày, áo ướt & đổ mồ hôi theo vận động"
+      ],
+      "beat2_narration": "Theo phân tích kỹ thuật, mưa bão trong GTA 6 không còn phủ đều cả bản đồ nữa. Bạn có thể đang đứng dưới nắng hoàng hôn khô ráo, nhưng nhìn sang con phố cách đó một đoạn lại thấy mây đen và mưa xối xả phản chiếu mặt đường.",
+      "card3_title": "5 TIỂU TIẾT LÀM GAME THẬT TỚI RÙNG MÌNH",
+      "card3_subtitle": "Phân tích từ Digital Foundry, YouTube & Facebook",
+      "card3_badge": "5 TIỂU TIẾT ĐỈNH",
+      "card3_bullets": [
+        "Thời tiết vi mô|Nắng khô ở đây, bão mưa ở block kế bên",
+        "600.000 hoạt ảnh NPC|Trùm áo chạy trú mưa khi trời đổ cơn",
+        "Hội thoại kiểu RDR2|Chào hỏi, trêu chọc, làm dịu hoặc khiêu khích",
+        "Vật lý cơ thể|Đi biển dính cát lên giày, chạy bộ đổ mồ hôi",
+        "Hai tay cầm 2 đồ|Một tay cầm burger, tay kia cầm nước & chuyền nhau"
+      ],
+      "beat3_narration": "Chưa hết, NPC giờ phản ứng như người thật: trời đổ mưa là vội trùm áo khoác chạy vào mái hiên, thấy bạn đeo súng dài trên vai là lo lắng né tránh. Thậm chí bạn còn cầm được burger một tay, nước một tay rồi chuyền cho đồng đội.",
+      "card4_title": "3 THỨ NÊN TỰ TEST KHI DẠO VICE CITY",
+      "card4_subtitle": "Trải nghiệm ngay độ chi tiết của Rockstar",
+      "card4_badge": "TEST NGAY KẺO PHÍ",
+      "card4_bullets": [
+        "1. Đi bộ dọc bãi biển rồi zoom sát xuống giày xem cát bám",
+        "2. Dùng menu tương tác RDR2 (Greet/Provoke) thử phản ứng NPC",
+        "3. Lái xe dọc bờ biển lúc chiều tối để săn cảnh giao mùa nắng-mưa"
+      ],
+      "beat4_narration": "Khi vào Vice City, đừng chỉ đua xe làm nhiệm vụ nhé: thử đi dạo bãi biển xem cát dính giày, trêu vài NPC bằng hệ thống hội thoại kiểu Red Dead 2 và đứng ngắm một cơn mưa cục bộ kéo qua phố.",
+      "cta_title": "MÁY BẠN ĐANG CHƠI GTA 6 Ở HỆ NÀO?",
+      "cta_subtitle": "Lưu video để test đủ 5 tiểu tiết cực đỉnh trong GTA 6",
+      "cta_badge": "BÌNH LUẬN GTA 6",
+      "cta_bullets": [
+        "Tiểu tiết thời tiết vi mô hay 600K hoạt ảnh NPC ấn tượng hơn?",
+        "Gõ 'GTA 6' và tên hệ máy bạn đang chơi bên dưới nhé!"
+      ],
+      "beat5_narration": "Trong 5 tiểu tiết này bạn mê nhất cái nào? Bình luận GTA 6 kèm tên hệ máy bạn đang chơi bên dưới để anh em giao lưu nhé!",
+      "keyword": "GTA 6",
+      "youtube_title": "GTA 6 có tới 600.000 hoạt ảnh NPC & thời tiết bên nắng bên mưa cực điên! #shorts",
+      "tiktok_caption": "5 tiểu tiết khiến thế giới GTA 6 chân thực gấp 10 lần GTA 5!",
+      "hashtags": ["gta6", "gta6details", "gta6physics", "rockstargames", "gaming"]
+    },
+    {
+      "slug": "skunk_ape_ufo_pennywise_cryptids",
+      "category": "easter_egg",
+      "title": "Bộ 3 bí ẩn kinh dị GTA 6: Quái vật Skunk Ape, Đĩa bay UFO & Chú hề 10h đêm!",
+      "match_keywords": ["skunk ape", "bigfoot", "ufo", "pennywise", "clown", "red hulk", "haymarket", "horror", "cryptid", "monster"],
+      "hook_top": "3 BÍ ẨN KINH DỊ NHẤT GTA 6",
+      "hook_bottom": "Quái vật đầm lầy, đĩa bay UFO & chú hề lúc 10h đêm!",
+      "card1_title": "SĂN QUÁI VẬT & HIỆN TƯỢNG LẠ Ở LEONIDA",
+      "callout_badge": "CHÚ HỀ 10H ĐÊM",
+      "card1_bullets": [
+        "• Chú hề cầm mã tấu & bóng bay đỏ (phim IT) ở Haymarket 22h-02h",
+        "• Skunk Ape — phiên bản Bigfoot đầm lầy của bang Leonida",
+        "• Sự kiện đĩa bay UFO bắt cóc thật gần khu Port Gellhorn",
+        "• Bonus: Nông dân đột biến Red Hulk ở nhiệm vụ dâu tây khổng lồ"
+      ],
+      "beat1_narration": "Đừng đi một mình vào thang máy tòa Haymarket lúc 10 giờ đêm trong GTA 6! Cộng đồng YouTube và Facebook vừa đào ra trọn bộ bí ẩn kinh dị nhất game: chú hề bóng bay đỏ, đĩa bay UFO và quái vật đầm lầy Skunk Ape.",
+      "card2_title": "BAN NGÀY BÌNH THƯỜNG  VS  ĐÊM KHUYA LEONIDA",
+      "card2_subtitle": "Rockstar tiếp tục truyền thống săn huyền thoại cực cuốn",
+      "card2_badge": "HÙ GIẬT MÌNH THẬT",
+      "card2_bullets": [
+        "Tòa Haymarket ban ngày -> 22h-02h đêm hiện bóng đỏ & chú hề cầm mã tấu",
+        "Đầm lầy Grassrivers -> Lộ dấu chân & tin Weazel News về Skunk Ape",
+        "Bầu trời đêm Port Gellhorn -> Xuất hiện đĩa bay UFO bắt cóc thật",
+        "Vườn dâu tây ven đô -> Nhiệm vụ phụ hóa quái vật Red Hulk đỏ rực"
+      ],
+      "beat2_narration": "Nếu bạn tới tòa nhà Haymarket ở West Ocean Beach từ 10 giờ tối đến 2 giờ sáng, cửa thang máy sẽ thả bóng bay đỏ rồi chú hề giống phim IT lao ra hù cực mạnh. Còn ra đầm lầy Grassrivers vào ban đêm là có thể lần dấu quái vật Skunk Ape.",
+      "card3_title": "BẢN ĐỒ 4 BÍ ẨN SIÊU NHIÊN GTA 6",
+      "card3_subtitle": "Tổng hợp các pha săn đêm viral nhất YouTube & Facebook",
+      "card3_badge": "SĂN ĐÊM LEONIDA",
+      "card3_bullets": [
+        "Chú hề Pennywise|Haymarket Building (West Ocean Beach · 22h-02h)",
+        "Quái vật Skunk Ape|Đầm lầy Grassrivers / Gullet Marsh (có tin TV)",
+        "Đĩa bay UFO|Khu vực bầu trời đêm gần Port Gellhorn",
+        "Nông dân Red Hulk|Nhiệm vụ phụ thử hóa chất trồng dâu khổng lồ",
+        "Quái vật cua khổng lồ|Bờ biển hoang vắng vùng duyên hải"
+      ],
+      "beat3_narration": "Rockstar còn chơi lớn hơn bản 5 khi đưa hẳn sự kiện đĩa bay UFO gần Port Gellhorn và một nhiệm vụ phụ siêu dị: ông nông dân dùng hóa chất trồng dâu tây khổng lồ rồi tự biến thành quái vật khổng lồ da đỏ y hệt Red Hulk.",
+      "card4_title": "3 MẸO ĐI SĂN BÍ ẨN BAN ĐÊM AN TOÀN",
+      "card4_subtitle": "Chuẩn bị kỹ trước khi đi săn sau 22 giờ",
+      "card4_badge": "CHUẨN BỊ SĂN ĐÊM",
+      "card4_bullets": [
+        "1. Mang sẵn đèn pin & vũ khí mạnh trước khi vào đầm lầy ban đêm",
+        "2. Canh đúng khung giờ 22:00 - 02:00 tại Haymarket Building",
+        "3. Xem kênh Weazel News trên TV để bắt manh mối Skunk Ape mới"
+      ],
+      "beat4_narration": "Muốn tự trải nghiệm cảm giác mạnh thì nhớ canh đúng 10 giờ tối tới tòa Haymarket, bật TV xem bản tin Weazel News để lấy manh mối Skunk Ape, và đừng quên trang bị sẵn vũ khí trước khi chui vào đầm lầy nhé.",
+      "cta_title": "BẠN DÁM ĐI SĂN BÍ ẨN NÀO ĐẦU TIÊN?",
+      "cta_subtitle": "Lưu video lại để rủ bạn bè cùng đi săn đêm trong GTA 6",
+      "cta_badge": "BÌNH LUẬN SKUNK APE",
+      "cta_bullets": [
+        "Sợ chú hề 10h đêm hay quái vật đầm lầy Skunk Ape hơn?",
+        "Gõ 'Skunk Ape' để mình lên tiếp bí mật UFO GTA 6!"
+      ],
+      "beat5_narration": "Giữa chú hề 10 giờ đêm, đĩa bay UFO và quái vật Skunk Ape, bạn dám đi săn cái nào trước? Bình luận Skunk Ape bên dưới nhé!",
+      "keyword": "Skunk Ape",
+      "youtube_title": "3 bí ẩn kinh dị nhất GTA 6: Chú hề 10h đêm, UFO & Quái vật Skunk Ape! #shorts",
+      "tiktok_caption": "Đừng vào thang máy Haymarket lúc 10h đêm trong GTA 6 nếu yếu tim!",
+      "hashtags": ["gta6", "gta6secrets", "gta6eastereggs", "skunkape", "rockstargames"]
+    }
+  ]
+}
