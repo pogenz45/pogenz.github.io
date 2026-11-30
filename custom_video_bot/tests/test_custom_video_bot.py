@@ -167,3 +167,22 @@ def test_cli_init_brief_and_audit_roundtrip(tmp_path: Path) -> None:
 
     rc_audit = cli_main(["audit", str(out_brief)])
     assert rc_audit == 0
+
+
+def test_editorial_template_f_demo_brief_passes_rubric_and_blocks_youtube_cta_bleed() -> None:
+    demo_path = Path("training_data/custom_video_bot/examples/demo_editorial_port_decomp_recomp.json")
+    brief = CustomVideoBrief.model_validate_json(demo_path.read_text(encoding="utf-8"))
+    script = build_video_script_from_brief(brief)
+
+    assert script.visual_theme == "editorial"
+    assert script.topic_pill == "Port vs Decomp vs Recomp"
+    assert script.cover_poster.get("ribbonText") == "PORT · DECOMP · RECOMP"
+    assert script.rubric.passed is True
+    assert script.rubric.total_score >= 95
+    assert script.rubric.fatal_errors == []
+
+    # Kiểm tra rule [R-14]: phát hiện rò rỉ CTA YouTube trong caption TikTok editorial
+    script.tiktok_caption = "Like and subscribe on my YouTube channel for more!"
+    res_bad = audit_custom_script_rubric(script)
+    assert res_bad.passed is False
+    assert any("[R-14]" in e for e in res_bad.fatal_errors)

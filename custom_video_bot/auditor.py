@@ -24,17 +24,23 @@ def audit_custom_script_rubric(script: VideoScript) -> RubricAudit:
     first_beat = script.beats[0]
     last_beat = script.beats[-1]
 
-    # 1. Sức mạnh Hook 0-3s (25 điểm) — [R-03]
+    # 1. Sức mạnh Hook 0-3s (25 điểm) — [R-03] & [R-11]
+    is_editorial = script.visual_theme == "editorial" or any(b.card_style.startswith("editorial_") for b in script.beats)
     hook_score = 0
     has_two_tier = bool(first_beat.show_banner and first_beat.banner_top.strip() and first_beat.banner_bottom.strip())
-    if has_two_tier:
+    has_editorial_hook = bool(
+        is_editorial
+        and (script.topic_pill.strip() or first_beat.banner_top.strip())
+        and (first_beat.editorial or first_beat.bullets)
+    )
+    if has_two_tier or has_editorial_hook:
         hook_score += 10
     elif first_beat.banner_top.strip():
         hook_score += 6
     else:
         fatal_errors.append("[R-03] Thiếu Text Hook / Banner 2 tầng ở 0–3 giây đầu.")
 
-    if first_beat.callout_badge.strip() and first_beat.bullets:
+    if (first_beat.callout_badge.strip() and first_beat.bullets) or (is_editorial and bool(first_beat.editorial)):
         hook_score += 8
     elif first_beat.bullets:
         hook_score += 5
@@ -57,13 +63,23 @@ def audit_custom_script_rubric(script: VideoScript) -> RubricAudit:
     else:
         fatal_errors.append("Kịch bản quá ít beat (< 3 nhịp), chưa đủ cấu trúc giá trị.")
 
-    non_empty_proofs = sum(1 for b in script.beats[:-1] if len(b.bullets) >= 2)
+    non_empty_proofs = sum(1 for b in script.beats[:-1] if len(b.bullets) >= 2 or bool(b.editorial))
     value_score += 8 if non_empty_proofs >= 2 else 4
 
-    # 3. Cấu trúc Kịch bản & Pattern Interrupt (20 điểm) — [R-04]
+    # 3. Cấu trúc Kịch bản & Pattern Interrupt (20 điểm) — [R-04] & [R-11]
     middle_beats = script.beats[1:-1] if len(script.beats) > 2 else script.beats[1:]
     has_interrupt = any(
-        b.red_flash or b.card_style in ("game_grid", "comparison")
+        b.red_flash
+        or b.card_style
+        in (
+            "game_grid",
+            "comparison",
+            "editorial_code_flow",
+            "editorial_split_vs",
+            "editorial_frame_chart",
+            "editorial_settings_ui",
+            "editorial_catch_stamp",
+        )
         for b in middle_beats
     )
     distinct_banners = {
@@ -106,15 +122,22 @@ def audit_custom_script_rubric(script: VideoScript) -> RubricAudit:
         fatal_errors.append("[R-07] Có beat bị trống lời thoại (cấm kịch câm không giọng dẫn).")
     safe_score = 15 if all_voiced else 6
 
-    # 5. Động cơ Comment/Save/Share & Caption/Hashtags (20 điểm) — [R-06], [R-08]
+    # 5. Động cơ Comment/Save/Share & Caption/Hashtags (20 điểm) — [R-06], [R-08], [R-14]
     cta_score = 0
-    has_cta = bool(last_beat.card_style == "comment_cta" and script.keyword_comment_prompt.strip())
+    has_cta = bool(
+        last_beat.card_style in ("comment_cta", "editorial_outro") and script.keyword_comment_prompt.strip()
+    )
     if has_cta:
         cta_score += 10
     elif script.keyword_comment_prompt.strip():
         cta_score += 6
     else:
         fatal_errors.append("[R-06] Thiếu động cơ Comment/Save/Share hoặc Keyword Comment Loop ở cuối video.")
+
+    if is_editorial:
+        tt_low = script.tiktok_caption.lower()
+        if "subscribe" in tt_low or "youtube" in tt_low:
+            fatal_errors.append("[R-14] Caption TikTok không được lọt CTA YouTube ('subscribe'/'youtube').")
 
     clean_tags = [h.lstrip("#").strip().lower() for h in script.hashtags if h.strip()]
     banned_hits = [h for h in clean_tags if h in BANNED_HASHTAGS]
@@ -167,8 +190,12 @@ def audit_custom_script_rubric(script: VideoScript) -> RubricAudit:
 
     anti_flop = {
         "q1_core_niche": bool(script.source_name.strip()),
-        "q2_zero_friction_3s_muted": bool(first_beat.banner_top.strip() and first_beat.banner_bottom.strip()),
-        "q3_no_ad_slide_or_dark_jargon": bool(first_beat.bullets and first_beat.callout_badge.strip()),
+        "q2_zero_friction_3s_muted": bool(
+            (first_beat.banner_top.strip() and first_beat.banner_bottom.strip()) or has_editorial_hook
+        ),
+        "q3_no_ad_slide_or_dark_jargon": bool(
+            (first_beat.bullets and first_beat.callout_badge.strip()) or (is_editorial and bool(first_beat.editorial))
+        ),
         "q4_funnel_duration_match": duration_ok,
         "q5_visual_proof_and_cta": bool(has_interrupt and has_cta),
     }

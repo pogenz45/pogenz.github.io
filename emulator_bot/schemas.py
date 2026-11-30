@@ -76,12 +76,28 @@ class CheckReport(BaseModel):
     updates: list[ScoredUpdate] = Field(default_factory=list)
 
 
+CardStyleLiteral = Literal[
+    "hook_release",
+    "comparison",
+    "game_grid",
+    "steps_guide",
+    "comment_cta",
+    "editorial_categories",
+    "editorial_code_flow",
+    "editorial_split_vs",
+    "editorial_frame_chart",
+    "editorial_settings_ui",
+    "editorial_catch_stamp",
+    "editorial_outro",
+]
+
+
 class StoryboardBeat(BaseModel):
     """Một nhịp kịch bản + hình ảnh + lời thoại đồng bộ theo thời gian."""
 
     beat_index: int
     label: str
-    card_style: Literal["hook_release", "comparison", "game_grid", "steps_guide", "comment_cta"]
+    card_style: CardStyleLiteral
     banner_top: str
     banner_bottom: str
     show_banner: bool = True
@@ -93,6 +109,7 @@ class StoryboardBeat(BaseModel):
     red_flash: bool = False
     narration: str
     sfx_cue: str = ""
+    editorial: dict[str, Any] = Field(default_factory=dict)
 
 
 class RubricCriterion(BaseModel):
@@ -133,6 +150,11 @@ class VideoScript(BaseModel):
     seeding_24h_plan: list[str] = Field(default_factory=list)
     beats: list[StoryboardBeat]
     rubric: RubricAudit
+    visual_theme: Literal["classic", "editorial"] = "classic"
+    accent_color: str = ""
+    topic_pill: str = ""
+    topic_icon: str = ""
+    cover_poster: dict[str, Any] = Field(default_factory=dict)
 
 
 class RenderResult(BaseModel):

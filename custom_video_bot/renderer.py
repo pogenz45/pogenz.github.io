@@ -161,28 +161,29 @@ def render_custom_remotion(
         dur_frames = speech_frames + BUFFER_FRAMES + (OUTRO_HOLD_FRAMES if is_last else 0)
         total_frames += dur_frames
 
-        scenes_props.append(
-            {
-                "beatIndex": beat.beat_index,
-                "label": beat.label,
-                "cardStyle": beat.card_style,
-                "bannerTop": beat.banner_top,
-                "bannerBottom": beat.banner_bottom,
-                "showBanner": beat.show_banner,
-                "cardTitle": beat.card_title,
-                "cardSubtitle": beat.card_subtitle,
-                "calloutBadge": beat.callout_badge,
-                "bullets": beat.bullets,
-                "highlightIndex": beat.highlight_index,
-                "redFlash": beat.red_flash,
-                "narration": beat.narration,
-                "audioFile": f"{job_rel_dir}/{dest_audio.name}",
-                "speechFrames": speech_frames,
-                "durationInFrames": dur_frames,
-                "cues": _build_scene_cues_frames(beat, ba, speech_frames),
-                "reveals": _build_scene_reveals(beat),
-            }
-        )
+        scene_item: dict[str, Any] = {
+            "beatIndex": beat.beat_index,
+            "label": beat.label,
+            "cardStyle": beat.card_style,
+            "bannerTop": beat.banner_top,
+            "bannerBottom": beat.banner_bottom,
+            "showBanner": beat.show_banner,
+            "cardTitle": beat.card_title,
+            "cardSubtitle": beat.card_subtitle,
+            "calloutBadge": beat.callout_badge,
+            "bullets": beat.bullets,
+            "highlightIndex": beat.highlight_index,
+            "redFlash": beat.red_flash,
+            "narration": beat.narration,
+            "audioFile": f"{job_rel_dir}/{dest_audio.name}",
+            "speechFrames": speech_frames,
+            "durationInFrames": dur_frames,
+            "cues": _build_scene_cues_frames(beat, ba, speech_frames),
+            "reveals": _build_scene_reveals(beat),
+        }
+        if beat.editorial:
+            scene_item["editorial"] = beat.editorial
+        scenes_props.append(scene_item)
 
     source_display = (
         brief.source_url.replace("https://", "").split("/tag/")[0]
@@ -198,8 +199,17 @@ def render_custom_remotion(
         "sourceDisplay": source_display,
         "fps": VIDEO_FPS,
         "totalDurationInFrames": total_frames,
+        "visualTheme": script.visual_theme,
         "scenes": scenes_props,
     }
+    if script.accent_color:
+        props_payload["accentColor"] = script.accent_color
+    if script.topic_pill:
+        props_payload["topicPill"] = script.topic_pill
+    if script.topic_icon:
+        props_payload["topicIcon"] = script.topic_icon
+    if script.cover_poster:
+        props_payload["coverPoster"] = script.cover_poster
     if owner_avatar_rel:
         props_payload["ownerAvatarFile"] = owner_avatar_rel
     if proof_shot_rel:
@@ -208,7 +218,7 @@ def render_custom_remotion(
     props_json = work_dir / "remotion_props.json"
     props_json.write_text(json.dumps(props_payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # 4. Render Remotion raw MP4
+    # 4. Render Remotion raw MP4 (+ optional 4-layer Cover Poster PNG [R-12])
     raw_mp4 = work_dir / f"{slug}_remotion_raw.mp4"
     npx_bin = shutil.which("npx.cmd") or shutil.which("npx") or "npx"
     render_cmd = [
@@ -226,12 +236,33 @@ def render_custom_remotion(
         "--audio-bitrate=128k",
         "--log=error",
     ]
+    cover_png_path: Path | None = None
     try:
         proc = subprocess.run(render_cmd, cwd=str(REMOTION_DIR), capture_output=True, text=True)
         if proc.returncode != 0:
             raise RuntimeError(
                 f"Remotion render thất bại (exit={proc.returncode}):\n{proc.stderr[-1800:]}\n{proc.stdout[-800:]}"
             )
+        if script.cover_poster:
+            cover_props = dict(script.cover_poster)
+            if proof_shot_rel and "releaseScreenshotFile" not in cover_props:
+                cover_props["releaseScreenshotFile"] = proof_shot_rel
+            cover_props_json = work_dir / "cover_poster_props.json"
+            cover_props_json.write_text(json.dumps(cover_props, ensure_ascii=False, indent=2), encoding="utf-8")
+            cover_png_path = out_dir / "cover_poster.png"
+            still_cmd = [
+                npx_bin,
+                "remotion",
+                "still",
+                "src/index.ts",
+                "EditorialCoverPoster",
+                str(cover_png_path.resolve()),
+                f"--props={cover_props_json.resolve()}",
+                "--log=error",
+            ]
+            proc_still = subprocess.run(still_cmd, cwd=str(REMOTION_DIR), capture_output=True, text=True)
+            if proc_still.returncode != 0:
+                cover_png_path = None
     finally:
         shutil.rmtree(job_pub_dir, ignore_errors=True)
 
@@ -269,24 +300,38 @@ def render_custom_remotion(
         scene_starts_sec.append(acc_f / VIDEO_FPS)
         acc_f += sp["durationInFrames"]
 
-    qa_targets = [
-        ("qa_frame_00_thumb.png", 0.04),
-        (
-            "qa_frame_01_hook.png",
-            min(total_dur - 1.0, (scenes_props[0]["speechFrames"] / VIDEO_FPS) * 0.55),
-        ),
-        (
-            "qa_frame_02_interrupt.png",
-            min(
-                total_dur - 1.0,
-                (scene_starts_sec[2] + (scenes_props[2]["speechFrames"] / VIDEO_FPS) * 0.65)
-                if len(scene_starts_sec) > 2
-                else total_dur * 0.48,
+    if script.visual_theme == "editorial":
+        qa_targets = [
+            (
+                f"qa_frame_beat_{idx + 1:02d}_{sp['cardStyle']}.png",
+                min(
+                    total_dur - 0.5,
+                    scene_starts_sec[idx] + (sp["speechFrames"] / VIDEO_FPS) * 0.65,
+                ),
+            )
+            for idx, sp in enumerate(scenes_props)
+        ]
+    else:
+        qa_targets = [
+            ("qa_frame_00_thumb.png", 0.04),
+            (
+                "qa_frame_01_hook.png",
+                min(total_dur - 1.0, (scenes_props[0]["speechFrames"] / VIDEO_FPS) * 0.55),
             ),
-        ),
-        ("qa_frame_03_cta.png", max(1.0, total_dur - 2.0)),
-    ]
+            (
+                "qa_frame_02_interrupt.png",
+                min(
+                    total_dur - 1.0,
+                    (scene_starts_sec[2] + (scenes_props[2]["speechFrames"] / VIDEO_FPS) * 0.65)
+                    if len(scene_starts_sec) > 2
+                    else total_dur * 0.48,
+                ),
+            ),
+            ("qa_frame_03_cta.png", max(1.0, total_dur - 2.0)),
+        ]
     qa_frames: list[str] = []
+    if cover_png_path and cover_png_path.exists():
+        qa_frames.append(str(cover_png_path))
     for fname, ts in qa_targets:
         qpath = work_dir / fname
         subprocess.run(

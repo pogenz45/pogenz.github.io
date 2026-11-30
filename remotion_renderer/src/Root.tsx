@@ -1,7 +1,8 @@
 import React from "react";
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { EmulatorNewsVideo } from "./EmulatorNewsVideo";
-import { EmulatorVideoProps, emulatorVideoSchema } from "./types";
+import { EditorialCoverPoster } from "./scenes/EditorialCoverPoster";
+import { CoverPosterProps, coverPosterSchema, EmulatorVideoProps, emulatorVideoSchema } from "./types";
 
 const defaultProps: EmulatorVideoProps = {
   uid: "demo:v1.0",
@@ -12,6 +13,7 @@ const defaultProps: EmulatorVideoProps = {
   sourceDisplay: "github.com/igawa6/peanuts-native/releases",
   fps: 30,
   totalDurationInFrames: 180,
+  visualTheme: "classic",
   scenes: [
     {
       beatIndex: 1,
@@ -39,23 +41,49 @@ const defaultProps: EmulatorVideoProps = {
   ],
 };
 
+const defaultCoverProps: CoverPosterProps = {
+  appBadge: "Port · Decomp · Recomp",
+  appIcon: "🎮",
+  headlineLine1: "KHÔNG CẦN GIẢ LẬP",
+  headlineLine2: "3 CÁCH CHƠI",
+  headlineLine3: "GAME CŨ CỰC MƯỢT",
+  headlineAccentLine: 2,
+  ribbonText: "PORT · DECOMP · RECOMP",
+  accentColor: "#8B5CF6",
+  proofTags: [
+    { tag: "PORT", title: "Mã nguồn gốc", color: "#38BDF8" },
+    { tag: "DECOMP", title: "Fan viết lại", color: "#FACC15" },
+    { tag: "RECOMP", title: "Tool tự dịch", color: "#EC4899" },
+  ],
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
-    <Composition
-      id="EmulatorNewsVideo"
-      component={EmulatorNewsVideo}
-      schema={emulatorVideoSchema}
-      width={1080}
-      height={1920}
-      fps={30}
-      durationInFrames={180}
-      defaultProps={defaultProps}
-      calculateMetadata={({ props }) => ({
-        durationInFrames: Math.max(30, props.totalDurationInFrames),
-        fps: props.fps || 30,
-        width: 1080,
-        height: 1920,
-      })}
-    />
+    <>
+      <Composition
+        id="EmulatorNewsVideo"
+        component={EmulatorNewsVideo}
+        schema={emulatorVideoSchema}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={180}
+        defaultProps={defaultProps}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: Math.max(30, props.totalDurationInFrames),
+          fps: props.fps || 30,
+          width: 1080,
+          height: 1920,
+        })}
+      />
+      <Still
+        id="EditorialCoverPoster"
+        component={EditorialCoverPoster}
+        schema={coverPosterSchema}
+        width={1080}
+        height={1920}
+        defaultProps={defaultCoverProps}
+      />
+    </>
   );
 };

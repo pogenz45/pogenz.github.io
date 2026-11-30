@@ -1,6 +1,16 @@
 import React from "react";
 import { AbsoluteFill, Series, useCurrentFrame } from "remotion";
+import { EditorialSceneShell } from "./components/EditorialSceneShell";
 import { SceneShell } from "./components/SceneShell";
+import {
+  EditorialCatchStampScene,
+  EditorialCategoriesScene,
+  EditorialCodeFlowScene,
+  EditorialFrameChartScene,
+  EditorialOutroScene,
+  EditorialSettingsUiScene,
+  EditorialSplitVsScene,
+} from "./scenes/EditorialDiagrams";
 import {
   CommentCtaScene,
   ComparisonScene,
@@ -14,7 +24,7 @@ import { useVietnameseFont, vietnameseFontFamily } from "./useVietnameseFont";
 
 const SCENE_SOUND_LEAD_FRAMES = 3;
 
-const renderSceneBody = (scene: SceneData, props: EmulatorVideoProps) => {
+const renderSceneBody = (scene: SceneData, props: EmulatorVideoProps, accentColor: string) => {
   switch (scene.cardStyle) {
     case "hook_release":
       return <HookReleaseScene scene={scene} ownerAvatarFile={props.ownerAvatarFile} />;
@@ -26,6 +36,20 @@ const renderSceneBody = (scene: SceneData, props: EmulatorVideoProps) => {
       return <StepsGuideScene scene={scene} releaseScreenshotFile={props.releaseScreenshotFile} />;
     case "comment_cta":
       return <CommentCtaScene scene={scene} />;
+    case "editorial_categories":
+      return <EditorialCategoriesScene scene={scene} />;
+    case "editorial_code_flow":
+      return <EditorialCodeFlowScene scene={scene} />;
+    case "editorial_split_vs":
+      return <EditorialSplitVsScene scene={scene} />;
+    case "editorial_frame_chart":
+      return <EditorialFrameChartScene scene={scene} />;
+    case "editorial_settings_ui":
+      return <EditorialSettingsUiScene scene={scene} releaseScreenshotFile={props.releaseScreenshotFile} />;
+    case "editorial_catch_stamp":
+      return <EditorialCatchStampScene scene={scene} />;
+    case "editorial_outro":
+      return <EditorialOutroScene scene={scene} accentColor={accentColor} />;
   }
 };
 
@@ -53,6 +77,69 @@ export const EmulatorNewsVideo: React.FC<EmulatorVideoProps> = (props) => {
   const driftY = Math.cos(frame / 55) * 35;
   const progressPct = Math.min(100, (frame / Math.max(1, props.totalDurationInFrames)) * 100);
 
+  const isEditorial =
+    props.visualTheme === "editorial" ||
+    props.scenes.some((s) => s.cardStyle.startsWith("editorial_"));
+  const accentColor = props.accentColor || "#8B5CF6";
+  const topicPill = props.topicPill || `${props.sourceName}${props.version && props.version !== "TOFU" ? ` ${props.version}` : ""}`;
+
+  // New @muaz_emulation 4-Zone Editorial Micro-Diagram Canvas [R-11]
+  if (isEditorial) {
+    return (
+      <AbsoluteFill
+        style={{
+          background: `radial-gradient(ellipse at 16% 14%, ${accentColor}38 0%, transparent 50%), radial-gradient(ellipse at 86% 76%, ${accentColor}26 0%, transparent 52%), #0A0D14`,
+          color: "#F8FAFC",
+          fontFamily: vietnameseFontFamily,
+        }}
+      >
+        {/* Subtle ambient glow orb */}
+        <div
+          style={{
+            position: "absolute",
+            left: 160 + driftX,
+            top: 420 + driftY,
+            width: 520,
+            height: 520,
+            borderRadius: "50%",
+            background: `radial-gradient(circle, ${accentColor}24 0%, transparent 70%)`,
+            pointerEvents: "none",
+          }}
+        />
+
+        {/* Ultra-faint dark tech grid */}
+        <AbsoluteFill
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(148, 163, 184, 0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(148, 163, 184, 0.04) 1px, transparent 1px)",
+            backgroundSize: "96px 96px",
+          }}
+        />
+
+        <SfxTrack cues={sfxCues} />
+
+        <Series>
+          {props.scenes.map((scene, idx) => (
+            <Series.Sequence key={`${scene.beatIndex}-${scene.cardStyle}`} durationInFrames={scene.durationInFrames}>
+              <EditorialSceneShell
+                scene={scene}
+                sceneIndex={idx}
+                totalScenes={props.scenes.length}
+                topicPill={topicPill}
+                topicIcon={props.topicIcon}
+                accentColor={accentColor}
+                globalProgressPct={progressPct}
+              >
+                {renderSceneBody(scene, props, scene.editorial?.accentColor || accentColor)}
+              </EditorialSceneShell>
+            </Series.Sequence>
+          ))}
+        </Series>
+      </AbsoluteFill>
+    );
+  }
+
+  // Classic EmulatorNewsVideo Canvas (100% preserved)
   return (
     <AbsoluteFill
       style={{
@@ -130,7 +217,7 @@ export const EmulatorNewsVideo: React.FC<EmulatorVideoProps> = (props) => {
               totalScenes={props.scenes.length}
               sourceDisplay={props.sourceDisplay}
             >
-              {renderSceneBody(scene, props)}
+              {renderSceneBody(scene, props, accentColor)}
             </SceneShell>
           </Series.Sequence>
         ))}

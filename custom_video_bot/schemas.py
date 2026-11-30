@@ -1,13 +1,26 @@
 from __future__ import annotations
 
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import BaseModel, Field
 
 
-CardStyle = Literal["hook_release", "comparison", "game_grid", "steps_guide", "comment_cta"]
+CardStyle = Literal[
+    "hook_release",
+    "comparison",
+    "game_grid",
+    "steps_guide",
+    "comment_cta",
+    "editorial_categories",
+    "editorial_code_flow",
+    "editorial_split_vs",
+    "editorial_frame_chart",
+    "editorial_settings_ui",
+    "editorial_catch_stamp",
+    "editorial_outro",
+]
 FunnelType = Literal["TOFU", "BOFU"]
-TemplateCode = Literal["A", "B", "C", "D", "E"]
+TemplateCode = Literal["A", "B", "C", "D", "E", "F"]
 
 
 class CustomBeatInput(BaseModel):
@@ -26,6 +39,7 @@ class CustomBeatInput(BaseModel):
     red_flash: bool = False
     narration: str = Field(..., min_length=5)
     sfx_cue: str = ""
+    editorial: dict[str, Any] = Field(default_factory=dict)
 
 
 class CustomVideoBrief(BaseModel):
@@ -72,5 +86,10 @@ class CustomVideoBrief(BaseModel):
     voice: str = "vi-VN-NamMinhNeural"
     rate: str = "+12%"
     renderer: Literal["auto", "remotion", "pillow"] = "auto"
+    visual_theme: Literal["classic", "editorial"] = "classic"
+    accent_color: str = ""
+    topic_pill: str = ""
+    topic_icon: str = ""
+    cover_poster: dict[str, Any] = Field(default_factory=dict)
     is_ai_generated: bool = True
     target_channels: list[str] = Field(default_factory=lambda: ["yt_main", "tiktok_1"])

@@ -22,4 +22,5 @@ TEMPLATE_LABELS: dict[str, str] = {
     "C": "Template C — Listicle / Phân chương Nhịp nhanh (45–115s)",
     "D": "Template D — Chuyên gia Khung Tư duy 2x2 / Ẩn dụ (BOFU 90–180s)",
     "E": "Template E — Giới thiệu Công cụ AI / SaaS & Phễu Từ khóa (BOFU 90–150s)",
+    "F": "Template F — Faceless 4-Zone Tech/Emulation Micro-Diagram Explainer (@muaz_emulation · 35–50s)",
 }

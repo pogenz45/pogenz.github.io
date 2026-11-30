@@ -176,6 +176,7 @@ def build_video_script_from_brief(brief: CustomVideoBrief) -> VideoScript:
                 red_flash=b.red_flash,
                 narration=b.narration.strip(),
                 sfx_cue=b.sfx_cue,
+                editorial=dict(b.editorial),
             )
         )
 
@@ -197,6 +198,14 @@ def build_video_script_from_brief(brief: CustomVideoBrief) -> VideoScript:
         "Thu hoạch top 3 bình luận nhiều tim nhất để làm kịch bản video phần kế tiếp theo [R-09].",
     ]
 
+    resolved_theme = (
+        "editorial"
+        if brief.visual_theme == "editorial"
+        or brief.template == "F"
+        or any(b.card_style.startswith("editorial_") for b in beats)
+        else "classic"
+    )
+
     draft = VideoScript(
         uid=f"custom:{brief.slug}",
         source_name=brief.topic,
@@ -214,6 +223,11 @@ def build_video_script_from_brief(brief: CustomVideoBrief) -> VideoScript:
         seeding_24h_plan=seeding,
         beats=beats,
         rubric=RubricAudit(criteria=[], total_score=0, passed=False),
+        visual_theme=resolved_theme,
+        accent_color=brief.accent_color,
+        topic_pill=brief.topic_pill or brief.hook_top_pill,
+        topic_icon=brief.topic_icon,
+        cover_poster=dict(brief.cover_poster),
     )
     draft.rubric = audit_custom_script_rubric(draft)
     return draft

@@ -138,6 +138,45 @@ def _build_scene_reveals(beat: StoryboardBeat) -> list[dict[str, Any]]:
             {"ratio": 0.38, "sound": "pop"},
             {"ratio": 0.64, "sound": "ding"},
         ]
+    if beat.card_style == "editorial_categories":
+        return [
+            {"ratio": 0.05, "sound": "pop"},
+            {"ratio": 0.25, "sound": "pop"},
+            {"ratio": 0.45, "sound": "ding"},
+        ]
+    if beat.card_style == "editorial_code_flow":
+        return [
+            {"ratio": 0.06, "sound": "tick"},
+            {"ratio": 0.34, "sound": "pop"},
+            {"ratio": 0.64, "sound": "ding"},
+        ]
+    if beat.card_style == "editorial_split_vs":
+        return [
+            {"ratio": 0.06, "sound": "pop"},
+            {"ratio": 0.26, "sound": "ding"},
+            {"ratio": 0.48, "sound": "pop"},
+        ]
+    if beat.card_style == "editorial_frame_chart":
+        return [
+            {"ratio": 0.10, "sound": "tick"},
+            {"ratio": 0.50, "sound": "ding"},
+        ]
+    if beat.card_style == "editorial_settings_ui":
+        return [
+            {"ratio": 0.12, "sound": "tick"},
+            {"ratio": 0.36, "sound": "pop"},
+            {"ratio": 0.60, "sound": "ding"},
+        ]
+    if beat.card_style == "editorial_catch_stamp":
+        return [
+            {"ratio": 0.16, "sound": "mallet"},
+            {"ratio": 0.50, "sound": "tick"},
+        ]
+    if beat.card_style == "editorial_outro":
+        return [
+            {"ratio": 0.08, "sound": "pop"},
+            {"ratio": 0.35, "sound": "chime"},
+        ]
     # comment_cta
     return [
         {"ratio": 0.08, "sound": "pop"},
@@ -290,28 +329,29 @@ def render_remotion_video(
         dur_frames = speech_frames + BUFFER_FRAMES + (OUTRO_HOLD_FRAMES if is_last else 0)
         total_frames += dur_frames
 
-        scenes_props.append(
-            {
-                "beatIndex": beat.beat_index,
-                "label": beat.label,
-                "cardStyle": beat.card_style,
-                "bannerTop": beat.banner_top,
-                "bannerBottom": beat.banner_bottom,
-                "showBanner": beat.show_banner,
-                "cardTitle": beat.card_title,
-                "cardSubtitle": beat.card_subtitle,
-                "calloutBadge": beat.callout_badge,
-                "bullets": beat.bullets,
-                "highlightIndex": beat.highlight_index,
-                "redFlash": beat.red_flash,
-                "narration": beat.narration,
-                "audioFile": f"{job_rel_dir}/{dest_audio.name}",
-                "speechFrames": speech_frames,
-                "durationInFrames": dur_frames,
-                "cues": _build_scene_cues_frames(beat, ba, speech_frames),
-                "reveals": _build_scene_reveals(beat),
-            }
-        )
+        scene_item: dict[str, Any] = {
+            "beatIndex": beat.beat_index,
+            "label": beat.label,
+            "cardStyle": beat.card_style,
+            "bannerTop": beat.banner_top,
+            "bannerBottom": beat.banner_bottom,
+            "showBanner": beat.show_banner,
+            "cardTitle": beat.card_title,
+            "cardSubtitle": beat.card_subtitle,
+            "calloutBadge": beat.callout_badge,
+            "bullets": beat.bullets,
+            "highlightIndex": beat.highlight_index,
+            "redFlash": beat.red_flash,
+            "narration": beat.narration,
+            "audioFile": f"{job_rel_dir}/{dest_audio.name}",
+            "speechFrames": speech_frames,
+            "durationInFrames": dur_frames,
+            "cues": _build_scene_cues_frames(beat, ba, speech_frames),
+            "reveals": _build_scene_reveals(beat),
+        }
+        if beat.editorial:
+            scene_item["editorial"] = beat.editorial
+        scenes_props.append(scene_item)
 
     source_display = script.source_url.replace("https://", "").split("/tag/")[0]
     props_payload: dict[str, Any] = {
@@ -323,8 +363,17 @@ def render_remotion_video(
         "sourceDisplay": source_display,
         "fps": VIDEO_FPS,
         "totalDurationInFrames": total_frames,
+        "visualTheme": script.visual_theme,
         "scenes": scenes_props,
     }
+    if script.accent_color:
+        props_payload["accentColor"] = script.accent_color
+    if script.topic_pill:
+        props_payload["topicPill"] = script.topic_pill
+    if script.topic_icon:
+        props_payload["topicIcon"] = script.topic_icon
+    if script.cover_poster:
+        props_payload["coverPoster"] = script.cover_poster
     if owner_avatar_rel:
         props_payload["ownerAvatarFile"] = owner_avatar_rel
     if release_shot_rel:
