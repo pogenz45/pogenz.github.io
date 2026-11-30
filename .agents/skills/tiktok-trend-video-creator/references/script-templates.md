@@ -1,7 +1,7 @@
 # Bộ 5 Khung Kịch bản Thực chiến & Case Study (`script-templates.md`)
 
-> **Nguồn kiểm chứng:** 19 video Đợt 1 của `@tam_thefox` (`median_views = 58,000`).  
-> **Cách dùng:** Chọn đúng 1 Template khớp với mục tiêu phễu (TOFU hay BOFU) và nguồn lực sản xuất (1 góc máy, demo màn hình, 2 vai, hay motion graphic), sau đó điền nội dung theo bảng mốc thời gian.
+> **Nguồn kiểm chứng:** 19 video Đợt 1 của `@tam_thefox` (`median_views = 58,000`) & 109 video lưới + 9 video mổ xẻ sâu của `@muaz_emulation` (`median_views = 863`).  
+> **Cách dùng:** Chọn đúng 1 Template (`A–F`) khớp với mục tiêu phễu (TOFU hay BOFU) và nguồn lực sản xuất (talking-head, 2 vai, motion graphic hay faceless tech explainer), sau đó điền nội dung theo bảng mốc thời gian.
 
 ---
 
@@ -91,3 +91,18 @@
 | **Mở đầu Native vs Slide đóng khung** | `#112` (`5.7M`, `42s` — Trong xe + Banner 2 tầng Trắng/Đỏ) | `#9` (`6.0K`, `37s` — Nền chấm bi khung tím + chữ `"vẫn chưa"`) | Cùng ~40s nhưng mở đầu tự nhiên + banner lợi ích rõ ăn đứt bố cục slide quảng cáo. |
 | **Đúng ngách có Hook vs Lệch ngách không chữ** | `#94` (`5.1M`, `76s` — Cài đặt tải lên + khoanh đỏ) | `#128` (`4.9K`, `70s` — Trồng cây không phụ đề) | Cùng ~70s nhưng 1 bên đúng nỗi đau + khoanh đỏ nút bấm, 1 bên lệch ngách + 0 chữ. |
 | **Listicle 97s vào ngay mục 1 vs Vlog 389s** | `#6` (`74.2K`, `97s` — 5 lý do <200 view, mục 1 ở 00:03) | `#37` (`5.0K`, `389s` — Nhật ký ra sân bay) | Người lạ trên FYP chỉ dừng lại vì vấn đề của **họ**, không phải lịch trình của chủ kênh. |
+| **Faceless Micro-Diagram 50s vs Cảnh báo Malware 40s (`@muaz_emulation`)** | `#42` (`20.5K`, `50s` — Port/Decomp/Recomp, Like `5.44%`, Save `2.47%`) | `#17` (`131`, `40s` — GTA 6 Scam alert, `0` likes) | Cùng khung dọc 40–50s nhưng giải thích cơ chế kỹ thuật evergreen bằng sơ đồ màu ăn đứt bài cảnh báo sợ hãi gấp **156 lần**. |
+| **Dọc 9:16 36s vs Ngang 16:9 YouTube 137s (`@muaz_emulation`)** | `#3` (`2,496`, `36s` — Peanuts Native dọc 9:16) & `#50` (`22.6K`, `36s`) | `#1` (`286`, `137s` — Silksong 16:9 + nút `SUBSCRIBED ✓`) | Đăng bản ngang 16:9 dài >2 phút từ YouTube làm chữ co nhỏ & hụt retention so với bản dọc 36s tới **8.7x–79x**. |
+
+---
+
+## Template F — Faceless 4-Zone Tech / Emulation Micro-Diagram Explainer (`35–50s` · `@muaz_emulation`)
+- **Mục tiêu:** Đạt tỷ lệ Like (`3.1%–5.4%`) & Bookmark/Save (`1.8%–3.1%`) cực cao mà **không cần lộ mặt**, tối ưu lập trình tự động bằng Remotion v4 (`emulator_bot/` & `custom_video_bot/`). *(Xem quy chuẩn pixel & 4 khung con `M1–M4` đầy đủ tại skill [faceless-tech-explainer-video](../../faceless-tech-explainer-video/SKILL.md)).*
+- **Case Study kiểm chứng (`@muaz_emulation`):** `#50` DroidDeck 0.7.0 (`22.6K`, `36s`, Save `2.16%`) · `#42` Port/Decomp/Recomp (`20.5K`, `50s`, Like `5.44%`, Save `2.47%`) · `#49` Dark Souls PS2 (`9.0K`, `37s`) · `#12` Lemon 1.6 (`5.5K`, `42s`, Save `3.08%`) · `#29` Hokkaido 0.7.0 (`5.4K`, `41s`, Save `2.59%`).
+
+| Mốc thời gian | Hình ảnh & Bố cục (4 Vùng Cố định `1080×1920`) | Text / Banner trên màn hình | Nhiệm vụ lời thoại |
+|---|---|---|---|
+| **00:00 – 00:04** | Nền tối sâu + 2 quầng glow 1 màu chủ đạo; **Vùng 1 (`y=11–16%`)** cố định Pill thương hiệu/chủ đề; **Vùng 3** bung ngay 3 thẻ màu (`PORT/DECOMP/RECOMP`), thẻ `Split VS` (`6 GB vs 32 MB`) hoặc ảnh tay cầm máy thật trên nền GitHub + con số vàng `60.2 FPS`. | Tiêu đề Vùng 2 cực ngắn (`1–4` từ) + Hộp đen Vùng 4 (`y=68–79%`) chốt 1 câu phá rào cản. | Đánh thẳng đòn bẩy đột phá (phá độc quyền chip, nghịch lý phần cứng, 3 khái niệm hay nhầm) trong ≤ 12 từ. |
+| **00:04 – 00:26** | Giữ nguyên Pill Vùng 1; đổi **Vùng 3** mỗi `7–10s` bằng **Micro-Diagram riêng cho từng ý**: sơ đồ luồng mã nguồn đối xứng (`Machine code → Icon → Code`), thẻ Settings bật/tắt nút gạt, bảng telemetry phóng to (`FPS / 1%L / Driver`), hoặc filmstrip `[0][1][2][3]`. | Vùng 2 đổi tiêu đề từng mục (`Decomp`, `Immediate GPU fences`); Vùng 4 ghi câu dịch đời thường **hoặc đường dẫn menu (`Graphics → Advanced → ...`) để kéo Save**. | Dịch toàn bộ thuật ngữ kỹ thuật thành kết quả nhìn thấy được; tách bạch số liệu dev đo vs kết quả tự test (`my test`). |
+| **00:26 – 00:38** | Vẽ **biểu đồ `Frame time 16 ms`** hoặc thanh RAM ngang giải phóng bộ nhớ; chèn beat trung thực **`The catch`** với con dấu đỏ nghiêng (`NOT PLAYABLE YET` / `NEEDS 12 GB RAM`) nếu là dự án thử nghiệm. | Tiêu đề `Faster textures` / `The catch` + hộp phụ đề giải thích hạn chế trung thực. | Tạo niềm tin chuyên gia bằng sự khách quan, không giật tít câu view ảo. |
+| **00:38 – 00:46** | **Seamless Visual Loop** (trượt về đúng thẻ `Split VS` giây 0) HOẶC **TikTok-Native Outro** (2 thẻ `LƯU LẠI 🔖` + `COMMENT CHIP MÁY 💬`, **tuyệt đối bỏ nút `SUBSCRIBED` của YouTube**). | 1 câu chốt 2 dòng + câu hỏi phần cứng ngắn (`Snapdragon / Dimensity / Exynos?`). | Kéo xem lặp (Loop) hoặc kéo bình luận tên chip/kèo so sánh để nuôi vòng lặp video tiếp theo (`[R-09]`). |

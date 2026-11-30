@@ -8,10 +8,11 @@ description: >-
 
 # Quy chuẩn Sản xuất Nội dung TikTok (`tiktok-content-rules`)
 
-> **Phiên bản:** `v1.0` (Cập nhật: `2026-11-26`)  
+> **Phiên bản:** `v1.1` (Cập nhật: `2026-11-30`)  
 > **Nguyên tắc bảo toàn (Additive Only):** Mọi phiên training kênh mới chỉ được **bổ sung quy tắc mới, nối thêm dẫn chứng hoặc mở rộng biến thể** — tuyệt đối KHÔNG tự ý xóa hoặc ghi đè các quy tắc cũ đang hoạt động.  
 > **Nguồn dữ liệu đã tích hợp:**
 > - `@tam_thefox` (*Tâm Thefox*, 495.7K followers, `median_views = 58,000` trên 248 video quét lưới, Đợt 1: 19 video mổ xẻ chi tiết tại `training_data/channels/tam_thefox/`).
+> - `@muaz_emulation` (*MEmulation*, 491 followers, `median_views = 863`, `mean_views = 2,573.3`, 9 Mega Outlier `8.7K–34.8K` trên **109/109 video quét lưới**, Đợt 1: 9 video mổ xẻ 10 trục tại `training_data/channels/muaz_emulation/`).
 
 ---
 
@@ -84,3 +85,28 @@ Trước khi chốt bất kỳ kịch bản hoặc bản dựng nào, bắt bu�
 3. Video có tránh mở đầu bằng slide đóng khung tĩnh / ánh sáng tối / thuật ngữ hàn lâm không? *(Chặn lỗi `#9`, `#245`)*
 4. Thời lượng đã khớp đúng mục tiêu phễu chưa (`40–76s` cho TOFU, hoặc có đổi banner mỗi 40s nếu `> 90s`)? *(Chặn lỗi dài lan man `#37` 389s)*
 5. Đã có ít nhất 1 bằng chứng trực quan (demo màn hình / khoanh đỏ / sơ đồ / 2 nhân vật) và 1 động cơ Comment/Save/Share cụ thể chưa?
+
+---
+
+## [R-11] Chuẩn Dựng Video Faceless Công nghệ / Giả lập 4 Vùng & Micro-Diagram (`35–50s`)
+- **Quy tắc bắt buộc (áp dụng riêng cho nhánh video công nghệ / phần mềm / giả lập không lộ mặt — giữ nguyên toàn bộ `[R-01]`–`[R-10]` cho video talking-head):**
+  - Dựng đúng khung dọc **`1080×1920`** trong thời lượng vàng **`35–50 giây`** (4–5 beat × `7–10 giây/beat`) với **bố cục 4 vùng cố định**: (1) Pill phiên bản/chủ đề giữ cố định trên cùng (`y=11–16%`), (2) Tiêu đề mục `1–4` từ chữ trắng đậm (`y=18–25%`), (3) Sân khấu trực quan trung tâm (`y=28–66%`), (4) Hộp phụ đề nền đen bo góc giải thích bằng ngôn ngữ đời thường hoặc đường dẫn menu (`y=68–79%`, chừa phải `>= 18%` & đáy `>= 21%`).
+  - **Không dùng slide gạch đầu dòng chữ thuần:** Mỗi beat kỹ thuật phải có **1 Micro-Diagram động hoặc bằng chứng thiết bị thật riêng** (Stacked Category Cards, Code-Flow Diagram, Split Contrast `VS` Card, biểu đồ `Frame time 16 ms`, thẻ nút gạt Settings UI, filmstrip Frame Skip, thanh RAM freed, hoặc ảnh cầm máy thật trên nền GitHub + telemetry phóng to).
+- **Lý do & Bằng chứng (`@muaz_emulation`):** Khi chuyển từ clip gameplay thô + CapCut (`#90`: Like `1.35%`, Save `0.33%`) sang hệ Editorial Micro-Diagram 4 vùng (`#42` 20.5K, `#50` 22.6K, `#12` 5.5K, `#29` 5.4K, `#3` 2.5K), tỷ lệ Like tăng lên **`3.13%–5.44%`** (gấp `2.3x–4x`) và tỷ lệ Save tăng vọt lên **`1.76%–3.08%`** (gấp `5.3x–9.3x`), đặc biệt khi ghi rõ đường dẫn cài đặt ở hộp phụ đề đáy (`#12`: `Graphics → Advanced → Synchronization · off by default` đạt **`3.08%` Save**).
+
+## [R-12] Ảnh Bìa Cover Poster 4 Lớp & Bộ lọc 5 Đòn bẩy Đột phá (Kênh Công nghệ / Giả lập)
+- **Quy tắc bắt buộc:**
+  - Dùng đồng bộ **Cover Poster 4 lớp** trên lưới profile: Icon + tên/phiên bản trên trái → Power Headline chữ in hoa nén 2–3 dòng phối Trắng + Vàng/Xanh neon → Ruy-băng phụ trắng chữ đen xoay nghiêng → Dải màu chéo nền cho ảnh nghiêng GitHub + máy thật.
+  - Ưu tiên tỷ trọng cao cho **Conceptual Tech Explainer / 1-Trick Pro-Tip** (median `8.79x`) và **Head-to-Head Benchmark** (`1.60x`); với tin Changelog, chỉ làm video lẻ khi bản cập nhật chạm tối thiểu **1 trong 5 Đòn bẩy Đột phá**: (1) Hỗ trợ chip phổ thông ngoài Snapdragon (`Mali`, `Exynos`, `MediaTek`, `PowerVR`), (2) Frame Gen / 2x FPS / giảm VRAM lớn, (3) Góc `"NO EMULATOR / NATIVE AOT"` hoặc hệ máy hype (`Switch 2`, `PS5`), (4) Nghịch lý phần cứng / dự án mã nguồn mở mới, (5) Mẹo tối ưu phản trực giác.
+- **Lý do & Bằng chứng (`@muaz_emulation` — 109 video):** Nhóm `Tech Explainer / Optimization Tip` đạt median **`7,582` views (`8.79x` trung vị `863`)**; nhóm `Switch 2 / AOT` đạt median **`1,887` (`2.19x`)**; đòn bẩy `Frame Generation` đạt mean **`5,136`** và `Non-Snapdragon Inclusion` đạt mean **`4,138`** (`#50` DroidDeck hỗ trợ Mali `22.6K`, `#12` Lemon Frame Gen Mali `5.5K`); ngược lại bản vá giao diện nhỏ (`#7` theme store `221` views) giữ mức rất thấp. Đồng thời nhóm **`4–5` hashtag sạch** đạt median **`910` views**, vượt xa nhóm spam `10+` hashtag (`718` views) — tái khẳng định độc lập `[R-08]`.
+
+## [R-13] Nguyên tắc Trung thực Phần cứng ("The Catch" & Phân định Số liệu Dev vs Tự Test)
+- **Quy tắc bắt buộc:** Khi đưa tin công nghệ, benchmark hoặc dự án thử nghiệm sớm, **bắt buộc phân định rõ số liệu nhà phát triển công bố vs kết quả tự test** (`my test` kèm tên chip/driver), và chèn **1 beat trung thực (`The catch`)** đóng dấu đỏ nghiêng chỉ rõ giới hạn thật (`NOT PLAYABLE YET`, `NEEDS 12 GB RAM`, `EXYNOS ONLY`) thay vì giật tít thổi phồng.
+- **Lý do & Bằng chứng (`@muaz_emulation`):** `#49` (*Dark Souls PS2*, `8,986` views, `10.41x`) đóng dấu đỏ nghiêng `NOT PLAYABLE YET` ở giây 28; `#48` (*Banana Native*, `8,729` views, `10.11x`) thẳng thắn cho thấy máy S23 Ultra 8 GB RAM của chính chủ kênh trượt bài kiểm tra 12 GB RAM; `#3` (*Peanuts Native*, `2,496` views) gắn nhãn rõ `Super Mario Bros. Wonder · my test` kèm `1%L 56 / Turnip T30` — tạo niềm tin chuyên gia mạnh mẽ ngay trên kênh mới 491 followers.
+
+## [R-14] Vệ sinh Bản địa TikTok: Cấm Repost Ngang 16:9, Cấm Lọt CTA YouTube & Tránh PSA Sợ hãi Lệch Ngách
+- **Quy tắc bắt buộc:**
+  - **TUYỆT ĐỐI KHÔNG** đăng nguyên bản video **ngang 16:9 dài > 2 phút** từ YouTube lên TikTok (nếu tái sử dụng đồ họa 3D/benchmark từ YouTube, bắt buộc cắt dựng lại khung dọc 9:16 trong `35–50s`).
+  - **KHÔNG để lọt CTA của YouTube** (`SUBSCRIBED 🔔`, `"Like and subscribe"`, `"Full breakdown on my YouTube"`) lên video/caption TikTok; thay bằng **Seamless Visual Loop** (quay về khung Hook giây 0) hoặc CTA bản địa TikTok (`Lưu lại đường dẫn cài đặt` / hỏi tên chip máy ở bình luận).
+  - **KHÔNG** xoay chủ đề hot (như `GTA 6`) sang bài cảnh báo mã độc/lừa đảo thuần túy (`Scam alert`, `#Malware`, lệnh `powershell`) lệch cảm xúc háo hức khám phá công nghệ của khán giả.
+- **Lý do & Bằng chứng (`@muaz_emulation` — 109 video):** Video `#1` (*Silksong 116 FPS*, ngang 16:9 dài `137s` có nút `SUBSCRIBED ✓`) tụt xuống **`286` views (`0.33x`, `0` comments)** dù có sơ đồ 3D rất đẹp; trên toàn bộ 109 video, nhóm caption nhắc `YouTube / Subscribe` (`n=16`) có median chỉ **`524.5` views (`0.61x`, giảm 39% so với trung vị kênh!)**; và video `#17` (`Scam alert / GTA 6 PC malware`, `40s`) là flop thấp nhất toàn giai đoạn Editorial (**`131` views, `0` likes, `0` comments**) — thấp hơn **10.5 lần** so với `#25` (*GTA 6 trên giả lập PS5?* — `1,376` views).

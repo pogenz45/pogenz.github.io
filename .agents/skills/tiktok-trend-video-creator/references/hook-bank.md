@@ -1,7 +1,7 @@
 # Ngân hàng Mẫu Hook 0–3s Thực chiến (`hook-bank.md`)
 
-> **Nguồn dữ liệu kiểm chứng:** `@tam_thefox` (Đợt 1 — 19/248 video, `median_views = 58,000`).  
-> **Nguyên tắc sử dụng:** Chọn đúng nhóm Hook khớp mục tiêu phễu (TOFU vs BOFU), luôn ghép đủ **3 lớp (Visual + Banner/Text + Lời thoại)** và kiểm tra phần **Cảnh báo Anti-Hooks** ở cuối file.
+> **Nguồn dữ liệu kiểm chứng:** `@tam_thefox` (Đợt 1 — 19/248 video, `median_views = 58,000`) & `@muaz_emulation` (109/109 video lưới + 9 video mổ xẻ 10 trục, `median_views = 863`).  
+> **Nguyên tắc sử dụng:** Chọn đúng nhóm Hook khớp mục tiêu phễu (TOFU vs BOFU) hoặc nhánh Faceless Công nghệ, luôn ghép đủ **3 lớp (Visual + Banner/Text + Lời thoại)** và kiểm tra phần **Cảnh báo Anti-Hooks** ở cuối file.
 
 ---
 
@@ -87,3 +87,17 @@
 | **Không có Text Hook / Không phụ đề + B-roll lệch ngách** | `#128` (`4,947` views, `OS 0.09x`) | Không có chữ hay lời dẫn giải thích lý do phải xem tiếp; trồng cây lệch ngách xây kênh. | Nếu quay hậu trường/decor, gắn ngay banner đúng ngách (`"3 món dưới 200K giúp góc quay đẹp gấp đôi"`). |
 | **Câu đố điền khuyết dài gây ma sát đọc** | `#77` (`6,585` views, `OS 0.11x`) | Bắt người lướt phải dừng đọc câu đố dài và đoán chữ `"M________"`, lại bỏ giọng nói. | Đổi thành câu khẳng định/phản biện trực diện bằng giọng nói trong ≤ 10 từ. |
 | **Nhật ký cá nhân / Lý thuyết học thuật tối màu** | `#37` (`5,010`, `"giờ mình ra sân bay"`), `#245` (`3,407`, `"thì gần như là không có"` / USP) | Tự quy chiếu bản thân hoặc quá hàn lâm, ánh sáng tối, không liên quan nỗi đau cấp bách của người lạ. | Đóng gói lại hậu trường/lý thuyết thành 1 bài học cụ thể cho người xem (`"1 lỗi 90% học viên gặp khi quay..."`). |
+| **Repost ngang 16:9 dài > 2 phút + nút `SUBSCRIBED ✓` của YouTube** | `@muaz_emulation #1` (`286` views, `OS 0.33x`, `137s`, `0` comments) | Khung ngang để 2 khoảng đen lớn khiến chữ siêu nhỏ trên màn hình dọc; thời lượng dài + CTA sai nền tảng làm tụt phân phối (`0.61x` median cho nhóm nhắc YouTube). | Cắt dựng lại chuẩn dọc `9:16` trong `35–50s`, giữ đồ họa 3D/FPS nhưng đổi sang Loop mượt hoặc CTA bản địa TikTok. |
+| **Cảnh báo sợ hãi / mã độc (`Scam alert`, `#Malware`) lệch cảm xúc cốt lõi** | `@muaz_emulation #17` (`131` views, `OS 0.15x`, `0` likes, `0` comments) | Lệch cảm xúc háo hức công nghệ của tệp gamer, hiển nhiên quá mức và chạm từ khóa nhạy cảm (`scam`, `malware`, `powershell`). | Xoay cùng từ khóa hot (`GTA 6`) về góc kỹ thuật thật (`#25` *GTA 6 trên giả lập PS5?* đạt `1,376` views — gấp `10.5x`). |
+
+---
+
+## Nhóm 6 — Faceless Editorial Tech: Nghịch lý Phần cứng, Phá Độc quyền & 3 Thẻ Khái niệm (`@muaz_emulation`)
+*Phù hợp cho kênh công nghệ, phần mềm, AI tool, giả lập không lộ mặt (`35–50s`), tối ưu Like `3.1%–5.4%` & Save `1.8%–3.1%`.*
+
+- **Mẫu điền khuyết đã kiểm chứng:**
+  1. **Nghịch lý định lượng 2 tầng (`Split Contrast VS Card`):** `"[Sản phẩm/Game A] đòi [CON SỐ LỚN]. [Thiết bị B] chỉ có [CON SỐ NHỎ GẤP 100 LẦN] — nhưng vẫn có người làm được."` *(kèm thẻ chia đôi `6 GB RAM` VS `32 MB RAM`)* — `#49` (`8,986`, `OS 10.41x`).
+  2. **3 Thẻ Phân biệt Khái niệm (`Stacked Category Cards`):** `"[A], [B], [C] — 3 cách làm [KẾT QUẢ LỚN] nhưng 90% đang gọi nhầm làm một."` *(3 thẻ màu riêng + bìa sản phẩm/game quen thuộc ngay giây 1)* — `#42` (`20.5K`, `OS 23.75x`, Like `5.44%`, Save `2.47%`).
+  3. **Phá Độc quyền Phần cứng / Mở rộng Tệp phổ thông:** `"[App + Ver] vừa ra mắt — và lần này KHÔNG CÒN chỉ dành cho [CHIP ĐẮT TIỀN] nữa (`Mali / máy tầm trung` chạy được rồi)!"` *(kèm ảnh cầm máy thật trước trang GitHub + số vàng `60.2 FPS`)* — `#50` (`22.6K`, `OS 26.19x`), `#12` (`5,526`, `OS 6.40x`, Save `3.08%`).
+  4. **Đảo ngược 1 Bước Tối ưu (Counter-Intuitive Pro-Tip):** `"[Tính năng AI] không phải phép màu — nhưng làm NGƯỢC LẠI 1 bước (`khóa FPS trước rồi mới bật`), [pin/chi phí] giảm còn 1/3!"` — `#86` (`13.9K`, `OS 16.11x`).
+  5. **Góc `"NO [CÔNG CỤ CŨ]"` + Con số Thực chiến:** `"Chơi [Game nặng] trên điện thoại mà KHÔNG CẦN giả lập — chạy trực tiếp `60 FPS` (mình tự test)."` — `#3` (`2,496`, `OS 2.89x`), `#48` (`8,729`, `OS 10.11x`).

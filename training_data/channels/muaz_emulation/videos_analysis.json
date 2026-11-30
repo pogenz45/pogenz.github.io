@@ -1,0 +1,3844 @@
+{
+  "channel": {
+    "handle": "@muaz_emulation",
+    "display_name": "MEmulation",
+    "profile_url": "https://www.tiktok.com/@muaz_emulation",
+    "followers": "491",
+    "total_likes": "6,011",
+    "following": 1,
+    "bio": "PC games on Android & Mac — tested so you don't have to guess.",
+    "bio_link": null,
+    "analysis_date": "2026-11-30",
+    "grid_videos_scanned": 109,
+    "median_views": 863,
+    "mean_views": 2573.3,
+    "batch_number": 1,
+    "deep_dissected_count": 9,
+    "remaining_for_deep_player_inspection": 100,
+    "data_integrity_note": "100% của 109 video trên lưới đã được quét đủ URL, views, outlier_score, caption, hashtags, âm thanh và phân loại 3 giai đoạn; 9 video đại diện cho mọi trụ cột, đỉnh Outlier và đáy Flop được mở phát trực tiếp qua trình duyệt để mổ xẻ khung hình 10 trục và bình luận."
+  },
+  "summary_statistics": {
+    "by_era": {
+      "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)": {
+        "count": 51,
+        "median_views": 887,
+        "mean_views": 2413.9,
+        "max_views": 22600,
+        "min_views": 131
+      },
+      "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)": {
+        "count": 18,
+        "median_views": 919.0,
+        "mean_views": 1441.4,
+        "max_views": 11600,
+        "min_views": 248
+      },
+      "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)": {
+        "count": 40,
+        "median_views": 853.5,
+        "mean_views": 3286.1,
+        "max_views": 34800,
+        "min_views": 8
+      }
+    },
+    "by_pillar": {
+      "Tech Explainer / Optimization Tip": {
+        "count": 4,
+        "median_views": 7582.0,
+        "mean_views": 9015,
+        "max_views": 20500,
+        "lift_vs_median": 8.79
+      },
+      "Viral Tech / Impossible Port / Industry News": {
+        "count": 10,
+        "median_views": 905.0,
+        "mean_views": 1719.7,
+        "max_views": 8986,
+        "lift_vs_median": 1.05
+      },
+      "Emulator / AOT Release & Changelog Breakdown": {
+        "count": 61,
+        "median_views": 865,
+        "mean_views": 2728.5,
+        "max_views": 34800,
+        "lift_vs_median": 1.0
+      },
+      "Real-Device Gameplay / Config Showcase": {
+        "count": 27,
+        "median_views": 855,
+        "mean_views": 1252.1,
+        "max_views": 8729,
+        "lift_vs_median": 0.99
+      },
+      "Head-to-Head Benchmark Comparison": {
+        "count": 7,
+        "median_views": 248,
+        "mean_views": 3856.4,
+        "max_views": 23700,
+        "lift_vs_median": 0.29
+      }
+    },
+    "by_platform": {
+      "Switch 2 / AOT (Android)": {
+        "count": 11,
+        "median_views": 1887,
+        "mean_views": 3297.9,
+        "max_views": 8729,
+        "lift_vs_median": 2.19
+      },
+      "General Emulation / Hardware / Multi-Platform": {
+        "count": 6,
+        "median_views": 1295.5,
+        "mean_views": 4371.2,
+        "max_views": 20500,
+        "lift_vs_median": 1.5
+      },
+      "Nintendo Switch / AOT (Android)": {
+        "count": 5,
+        "median_views": 1263,
+        "mean_views": 2192.8,
+        "max_views": 5526,
+        "lift_vs_median": 1.46
+      },
+      "PS5 / PS4 (Android/PC)": {
+        "count": 8,
+        "median_views": 1093.0,
+        "mean_views": 1010.8,
+        "max_views": 2255,
+        "lift_vs_median": 1.27
+      },
+      "Wii U / PS Vita (Android)": {
+        "count": 2,
+        "median_views": 919.0,
+        "mean_views": 919,
+        "max_views": 1261,
+        "lift_vs_median": 1.06
+      },
+      "PC / Windows on Android": {
+        "count": 44,
+        "median_views": 859.0,
+        "mean_views": 3691.8,
+        "max_views": 34800,
+        "lift_vs_median": 1.0
+      },
+      "PS2 (Android)": {
+        "count": 13,
+        "median_views": 840,
+        "mean_views": 1776.8,
+        "max_views": 8986,
+        "lift_vs_median": 0.97
+      },
+      "Xbox / Xbox 360 (Android)": {
+        "count": 10,
+        "median_views": 574.5,
+        "mean_views": 587.4,
+        "max_views": 910,
+        "lift_vs_median": 0.67
+      },
+      "Mac (Apple Silicon)": {
+        "count": 5,
+        "median_views": 520,
+        "mean_views": 527.4,
+        "max_views": 980,
+        "lift_vs_median": 0.6
+      },
+      "PS3 (Android)": {
+        "count": 5,
+        "median_views": 481,
+        "mean_views": 610.4,
+        "max_views": 1154,
+        "lift_vs_median": 0.56
+      }
+    },
+    "by_hashtag_bucket": {
+      "0–3": {
+        "count": 1,
+        "median_views": 502,
+        "mean_views": 502
+      },
+      "4–5 (Chuẩn sạch)": {
+        "count": 65,
+        "median_views": 910,
+        "mean_views": 2098.4
+      },
+      "6–9": {
+        "count": 10,
+        "median_views": 857.5,
+        "mean_views": 2020.2
+      },
+      "10+ (Dàn trải/spam)": {
+        "count": 33,
+        "median_views": 718,
+        "mean_views": 3739.3
+      }
+    },
+    "by_trigger": {
+      "SWITCH_2_HYPE": {
+        "count": 7,
+        "median_views": 1436,
+        "mean_views": 2305.4,
+        "lift_vs_median": 1.66
+      },
+      "FRAME_GENERATION": {
+        "count": 12,
+        "median_views": 1032.5,
+        "mean_views": 5136.2,
+        "lift_vs_median": 1.2
+      },
+      "NON_SNAPDRAGON_INCLUSION": {
+        "count": 9,
+        "median_views": 1017,
+        "mean_views": 4138.2,
+        "lift_vs_median": 1.18
+      },
+      "FREE_OR_OPEN_SOURCE": {
+        "count": 11,
+        "median_views": 915,
+        "mean_views": 3540.4,
+        "lift_vs_median": 1.06
+      },
+      "NO_EMULATOR_OR_NATIVE": {
+        "count": 34,
+        "median_views": 859.0,
+        "mean_views": 3368.6,
+        "lift_vs_median": 1.0
+      },
+      "S23_ULTRA_ANCHOR": {
+        "count": 53,
+        "median_views": 753,
+        "mean_views": 1663.9,
+        "lift_vs_median": 0.87
+      },
+      "YT_FUNNEL_OR_CTA": {
+        "count": 16,
+        "median_views": 524.5,
+        "mean_views": 979.1,
+        "lift_vs_median": 0.61
+      }
+    }
+  },
+  "deep_dissected_videos": [
+    {
+      "grid_index": 90,
+      "batch_group": "Top Outlier #1 Toàn kênh (40.32x) — Giai đoạn 1 (Early CapCut + Telemetry)",
+      "distribution_type": "organic_viral_breakthrough",
+      "metadata_and_metrics": {
+        "video_id": "7637426722262076692",
+        "url": "https://www.tiktok.com/@muaz_emulation/video/7637426722262076692",
+        "posted_date": "5-8",
+        "duration_sec": 27,
+        "duration_note": "Quan sát từ thanh tua: 0.9203 = 00:24, 0.75 = 00:20, 0.50 = 00:13 (~26–27s tổng).",
+        "caption": "GameHub just changed Android PC gaming forever 👀🔥 v6.0.1 Beta dropped AI Frame Interpolation for your ENTIRE library — not just select games. ALL of them. Tested on Samsung Galaxy S23 Ultra 📱 Snapdragon 8 Gen 2 | Adreno 740 What dropped in this update: 🤖 AI Frame Interpolation — every game 🎮 Gyroscope camera control ⚡ Hotkey virtual button switching 👆 New touchscreen input modes 🚀 Faster Steam launch times 🔧 Steam login & download fixes Android PC gaming is moving FAST. Follow for more 👇 #GameHub #AndroidGaming #SteamOnAndroid #PCGamingOnAndroid #GalaxyS23Ultra #Snapdragon8Gen2 #MobileGaming #AndroidPC #FrameGeneration #TechTok #GamingTok #GameHubBeta",
+        "hashtags": [
+          "#GameHub",
+          "#AndroidGaming",
+          "#SteamOnAndroid",
+          "#PCGamingOnAndroid",
+          "#GalaxyS23Ultra",
+          "#Snapdragon8Gen2",
+          "#MobileGaming",
+          "#AndroidPC",
+          "#FrameGeneration",
+          "#TechTok",
+          "#GamingTok",
+          "#GameHubBeta"
+        ],
+        "is_pinned": false,
+        "views_text": "34.8K",
+        "views": 34800,
+        "likes": 470,
+        "comments_count": 43,
+        "bookmarks": 114,
+        "shares": 46,
+        "outlier_score": 40.32,
+        "labels_or_anchors": "CapCut · Editing made easy",
+        "engagement_rates_pct": {
+          "like_rate": 1.35,
+          "comment_rate": 0.12,
+          "bookmark_rate": 0.33,
+          "share_rate": 0.13
+        }
+      },
+      "hook_0_3s": {
+        "visual_hook": "00:02 mở thẳng vào menu Performance của GameHub (`Frame Generation: Disabled`) đặt trên gameplay GTA IV ban đêm, kèm khung **DXVK telemetry phóng to ở góc trên trái** hiển thị `FPS 36` và logo GameHub góc trên phải.",
+        "text_hook": "Chữ trắng đậm viền đen `V6.0.1 Beta` đặt ở vùng dưới (~75% chiều cao).",
+        "audio_hook": "original sound - MEmulation (không quan sát thấy phụ đề cứng hoặc auto-caption track)."
+      },
+      "topic_and_angle": {
+        "topic_category": "Cập nhật đột phá Frame Generation toàn thư viện GameHub v6.0.1 Beta",
+        "angle": "Chứng minh trực tiếp bằng con số FPS nhảy gấp đôi (`36 → 72 FPS`) ngay trên điện thoại S23 Ultra cho TẤT CẢ game PC.",
+        "emotional_triggers": [
+          "Kinh ngạc kỹ thuật (2x FPS)",
+          "FOMO tính năng mới toàn thư viện",
+          "Tò mò liệu máy mình có chạy nổi không"
+        ]
+      },
+      "script_structure": {
+        "opening_0_3s": "Mở menu `Performance` của GameHub ở `36 FPS` + nhãn `V6.0.1 Beta`, chuẩn bị bật AI Frame Generation.",
+        "development": "Từ 00:06 đến 00:20: chuyển sang gameplay GTA IV ban đêm, khung DXVK phóng to góc trên trái chứng minh FPS tăng vọt lên `72 FPS` (`GPU ~79-81%`, `TMP ~83.9–84.3°C`).",
+        "climax_or_demo": "Hình ảnh thực tế lái xe & chạy bộ mượt ở 72 FPS trên nền khung HUD phóng to dễ đọc trên màn hình điện thoại nhỏ.",
+        "ending_cta": "Kết trực tiếp ở cảnh lái xe GTA IV tại `00:24` (~72 FPS), không có thẻ end-card CTA riêng; đẩy lời kêu gọi Follow và danh sách tính năng vào caption."
+      },
+      "visual_and_pacing": "Faceless 9:16 bọc khung gameplay ngang 16:9 với nền mờ tối trên/dưới (letterbox) + cắt phóng to bảng thông số DXVK lên góc trên trái để người xem trên điện thoại đọc được ngay bước nhảy `36 → 72 FPS`. Dựng bằng CapCut (`CapCut · Editing made easy`), thời lượng gọn ~27s, không phụ đề chạy chữ.",
+      "audio_analysis": {
+        "sound_name": "original sound - MEmulation",
+        "audio_role": "Âm thanh gốc của kênh (không có track phụ đề `<track>` hiển thị trong DOM)."
+      },
+      "comment_insights": {
+        "top_comments_observed": [
+          "Dawg (3 likes, Creator thả tim, 3 replies): 'why does mine lag if I on the frame gen (I have deminsity 6080)'",
+          "LamDuc (0 likes, 2 replies): 'bro how to download games in gamehub bro'",
+          "Driftvixions (0 likes, 1 reply): 'Can Samsung A15 With Mediatek Helio g99 launch steam games with gamehub?'",
+          "PABLO (1 like, 1 reply): 'where I download game hub or game native ?'",
+          "pleka | marf (0 likes, 2 replies): 'why is half of my screen black? Sometimes the whole screen'",
+          "abah yao lao (1 like, 3 replies): 'why do I always crash and freeze in any game after update v6'",
+          "Alessandro (0 likes): 'how to open frame generation menu I can\\'t seem to open it'"
+        ],
+        "comment_drivers": "43 bình luận (cao nhất trong các video đã mổ xẻ) đều xoay quanh: (1) Hỏi tương thích chip yếu/MediaTek (`Dimensity 6080`, `Helio G99`), (2) Hỏi nơi tải & cách cài game, (3) Hỏi sửa lỗi đen màn hình/crash sau khi lên v6. Chính nhu cầu hỏi chip non-Snapdragon và nhiệt/pin ở bình luận này tạo tiền đề cho các video hit sau (`#86` giảm pin 1/3, `#50` DroidDeck hỗ trợ Mali)."
+      },
+      "why_it_worked": "Đánh trúng bước nhảy hiệu năng dễ nhìn bằng mắt thường nhất trong giới giả lập (`36 FPS → 72 FPS` gấp đôi) cho **toàn bộ thư viện game** trên tựa game đại chúng `GTA IV`, thời lượng siêu gọn ~27s dễ xem lặp lại và phóng to khung telemetry HUD cho dễ đọc.",
+      "weaknesses_or_risks": "Tỷ lệ Like (`1.35%`) và Save (`0.33%`) thấp hơn hẳn giai đoạn Editorial sau này (`3.1%–5.4%` Like, `1.8%–3.1%` Save) do thiếu phụ đề/giải thích cơ chế trên màn hình và dùng tới 12 hashtag hơi dàn trải.",
+      "key_takeaway": "Khi chứng minh bước nhảy FPS bằng gameplay thật, **luôn phóng to (magnify) khung HUD telemetry** đặt ở góc an toàn trên trái để người xem trên màn hình nhỏ thấy ngay bước nhảy `Before → After` trong 3 giây đầu."
+    },
+    {
+      "grid_index": 50,
+      "batch_group": "Top Outlier #3 Toàn kênh & #1 Giai đoạn Editorial (26.19x)",
+      "distribution_type": "organic_viral_breakthrough",
+      "metadata_and_metrics": {
+        "video_id": "7705840518978080020",
+        "url": "https://www.tiktok.com/@muaz_emulation/video/7705840518978080020",
+        "posted_date": "11-8",
+        "duration_sec": 36,
+        "caption": "DroidDeck 0.7.0 just dropped, and it's not Snapdragon only anymore. Early support for Mali, PowerVR and Xclipse GPUs, plus a Game Jolt store, built-in Syncthing and a new Strip HUD. #DroidDeck #AndroidGaming #SteamOnAndroid #pc gaming",
+        "hashtags": [
+          "#DroidDeck",
+          "#AndroidGaming",
+          "#SteamOnAndroid",
+          "#pc"
+        ],
+        "is_pinned": false,
+        "views_text": "22.6K",
+        "views": 22600,
+        "likes": 708,
+        "comments_count": 35,
+        "bookmarks": 489,
+        "shares": null,
+        "outlier_score": 26.19,
+        "labels_or_anchors": "Không có nhãn CapCut / quảng cáo",
+        "engagement_rates_pct": {
+          "like_rate": 3.13,
+          "comment_rate": 0.15,
+          "bookmark_rate": 2.16,
+          "share_rate": null
+        }
+      },
+      "hook_0_3s": {
+        "visual_hook": "00:02 mở đầu bằng bố cục 4 vùng Editorial nền xanh tối: logo + pill xanh dương `DroidDeck 0.7.0`, tiêu đề trắng đậm `DroidDeck 0.7.0 / just dropped`, ngay bên dưới là cảnh tay cầm điện thoại thật đang mở giao diện *DREDGE* kiểu Steam Deck (`STEAM CLOUD: UP TO DATE`).",
+        "text_hook": "Hộp phụ đề nền đen đáy mở câu phá rào cản: `\"It's not [Snapdragon only anymore]\"`.",
+        "audio_hook": "original sound - MEmulation (dẫn dắt trực diện theo đúng từng thẻ tính năng)."
+      },
+      "topic_and_angle": {
+        "topic_category": "Cập nhật DroidDeck 0.7.0 — Phá độc quyền Snapdragon (hỗ trợ Mali, PowerVR, Xclipse)",
+        "angle": "Giải phóng cơn khát lớn nhất của đại đa số người dùng Android không dùng chip Snapdragon (`\"not Snapdragon only anymore\"`), kèm 3 nâng cấp tiện ích nhìn thấy ngay (`Game Jolt`, `Syncthing`, `Strip HUD`).",
+        "emotional_triggers": [
+          "Được giải cứu / đồng cảm (người dùng Mali/Exynos/MediaTek)",
+          "FOMO công cụ mới đa kho game",
+          "Hữu ích muốn lưu lại cài đặt"
+        ]
+      },
+      "script_structure": {
+        "opening_0_3s": "Công bố DroidDeck 0.7.0 + phá bỏ rào cản lớn nhất (`not Snapdragon only anymore`) trên cảnh máy thật chạy giao diện Steam Deck.",
+        "development": "Mục 1 (`00:04–00:16`): Hỗ trợ GPU Mali, PowerVR, Xclipse. Mục 2 (`00:18`): Tiêu đề `Game Jolt + Syncthing` kèm ghi hình hàng tab kho game (`GOG`, `Epic`, `Amazon`, `Xbox`, `itch.io`, `Game Jolt`) và phụ đề `\"There's a Game Jolt store now, and built-in Syncthing to sync your saves.\"`",
+        "climax_or_demo": "Mục 3 (`00:24–00:34`): Tiêu đề `Strip HUD` kèm ảnh màn hình game *DREDGE* có dải telemetry 1 dòng cực gọn ở mép trên (`DXVK 59.8fps | 1% 30.1 | GPU 52% | CPU 52% | 80°C`) + phụ đề `\"The new Strip HUD fits all your stats in one line across the top.\"`",
+        "ending_cta": "Khép gọn ở mốc 36s đúng thời lượng vàng, kéo câu hỏi về tên app, hỗ trợ chip (`Dimensity 7020`, `RedMagic 11`) và hướng dẫn cài đặt ở bình luận."
+      },
+      "visual_and_pacing": "Bố cục 4 vùng chuẩn Editorial nền xanh đậm tối giản: (1) Pill xanh `DroidDeck 0.7.0` cố định trên cùng (`y≈12–16%`), (2) Tiêu đề beat ngắn 2–3 từ (`Strip HUD`, `Game Jolt + Syncthing`), (3) Khung trung tâm đổi liên tục giữa cảnh cầm điện thoại thật và screen-recording UI/HUD sắc nét, (4) Hộp phụ đề nền đen bo góc chữ trắng đậm ở `y≈70–79%` hoàn toàn trong Safe Zone. Không dùng CapCut anchor.",
+      "audio_analysis": {
+        "sound_name": "original sound - MEmulation",
+        "audio_role": "Giọng đọc thuyết minh gọn gàng khớp chặt từng hộp phụ đề 1–2 dòng ở đáy."
+      },
+      "comment_insights": {
+        "top_comments_observed": [
+          "usman_gaming (1 like): 'anyone tell me what emulator is this' -> MEmulation · Creator trả lời: 'it\\'s DroidDeck you can find it on Github'",
+          "Jay-V: 'will it work with dimensity 7020?'",
+          "Kleinynz: 'u can play PC games but it makes ur phone on fire 😆' -> MEmulation · Creator trả lời: 'you can use a cooler depending on the game'",
+          "Lelouchv: 'I have red magic 11 , I want to play some of my steam games on my phone, do you have a tut how to set up droid deck ?' -> MEmulation · Creator trả lời: 'Yes check my youtube channel'",
+          "AR YaN: 'we need an advance emulator that work as file manager too manages the files with help with AI... we newbies cant get it to work'"
+        ],
+        "comment_drivers": "35 bình luận sôi nổi + 489 lượt lưu (`2.16%` Save rate — gấp 6.5 lần `#90`). Đặc biệt chủ kênh **chủ động trả lời trực tiếp** nhiều bình luận để chỉ nguồn GitHub, tư vấn quạt tản nhiệt và điều hướng tự nhiên sang YouTube hướng dẫn — giữ đà đề xuất rất tốt."
+      },
+      "why_it_worked": "Hội tụ đủ 3 siêu đòn bẩy: (1) **Non-Snapdragon Inclusion** mở rộng tệp khán giả Android thêm nhiều lần (Mali/Dimensity/Exynos), (2) **Format Editorial 4 vùng cực sạch 36s** với cảnh cầm máy thật tạo uy tín ngay 0–2s + demo Strip HUD 60 FPS trực quan, (3) **Seeding trả lời comment chủ động**.",
+      "weaknesses_or_risks": "Hashtag cuối `#pc gaming` bị tách khoảng trắng (chỉ ăn `#pc`), cần sửa thành `#PCGaming` theo `[R-08]`.",
+      "key_takeaway": "Bất kỳ bản cập nhật nào có cụm **\"hỗ trợ Mali / Exynos / MediaTek / máy không phải Snapdragon\"** là mỏ vàng kéo lượt lưu (`>2%`) và lượt xem gấp 20x trên kênh giả lập."
+    },
+    {
+      "grid_index": 42,
+      "batch_group": "Top Outlier #5 Toàn kênh & #1 Nhóm Conceptual Explainer (23.75x)",
+      "distribution_type": "organic_viral_explainer",
+      "metadata_and_metrics": {
+        "video_id": "7707142207676910869",
+        "url": "https://www.tiktok.com/@muaz_emulation/video/7707142207676910869",
+        "posted_date": "11-12",
+        "duration_sec": 50,
+        "caption": "Port, decomp, recomp: three ways to play old games with no emulator, and they're not the same 🎮 Ports start from source code, decomps rebuild it function by function (now with AI agents), recomps let a tool translate it. #Recomp #Decomp #Emulation #RetroGaming #N64",
+        "hashtags": [
+          "#Recomp",
+          "#Decomp",
+          "#Emulation",
+          "#RetroGaming",
+          "#N64"
+        ],
+        "is_pinned": false,
+        "views_text": "20.5K",
+        "views": 20500,
+        "likes": 1115,
+        "comments_count": 11,
+        "bookmarks": 507,
+        "shares": null,
+        "outlier_score": 23.75,
+        "labels_or_anchors": "Không có nhãn CapCut / quảng cáo",
+        "engagement_rates_pct": {
+          "like_rate": 5.44,
+          "comment_rate": 0.05,
+          "bookmark_rate": 2.47,
+          "share_rate": null
+        }
+      },
+      "hook_0_3s": {
+        "visual_hook": "00:01 xuất hiện ngay bảng 3 thẻ xếp chồng toàn chiều rộng cực bắt mắt trên nền tối tím nhẹ: pill tím `Port vs Decomp vs Recomp` → tiêu đề trắng `Old games, no emulator` → 3 thẻ màu phân biệt rõ có bìa game huyền thoại: thẻ xanh `PORT` (*GTA San Andreas*), thẻ vàng `DECOMP` (*Super Mario 64*), thẻ hồng `RECOMP` (*Zelda: Majora's Mask*).",
+        "text_hook": "3 từ khóa to nhất màn hình (`PORT` / `DECOMP` / `RECOMP`) kèm lời hứa `Old games, no emulator` — hiểu toàn bộ chủ đề trong chưa đầy 1 giây kể cả khi tắt tiếng.",
+        "audio_hook": "original sound - MEmulation (mở thẳng phân biệt 3 khái niệm hay bị nhầm lẫn nhất trong cộng đồng game cổ/giả lập)."
+      },
+      "topic_and_angle": {
+        "topic_category": "Giải thích khái niệm kỹ thuật (Conceptual Explainer): Port vs Decomp vs Recomp",
+        "angle": "Giải ngố 3 thuật ngữ mà 90% game thủ nghe suốt nhưng không phân biệt được, bằng sơ đồ luồng mã nguồn (`Machine code → [Bút chì Fans / Bánh răng Tool] → Readable / Generated code`) cực kỳ trực quan.",
+        "emotional_triggers": [
+          "Aha-moment (vỡ lẽ kiến thức)",
+          "Hoài niệm 3 game huyền thoại (GTA SA, Mario 64, Zelda MM)",
+          "Muốn Lưu (Save) làm tài liệu tham khảo & Tranh luận kỹ thuật"
+        ]
+      },
+      "script_structure": {
+        "opening_0_3s": "Lộ diện đồng thời cả 3 thẻ `PORT` (xanh), `DECOMP` (vàng), `RECOMP` (hồng) gắn liền bìa game nổi tiếng dưới dòng `Old games, no emulator`.",
+        "development": "Lần lượt mổ xẻ từng mục ~12–15 giây/mục. Mục `Decomp` (`00:17`): pill vàng `DECOMP` + bộ đếm `Match 0%`, hộp mã hex `Machine code (27BDFFE8 AFBF0014...)` → mũi tên qua vòng tròn bút chì vàng `By fans` → hộp `Readable code`, phụ đề đáy: `\"Fans rebuild the code until it compiles to the exact same bytes\"`.",
+        "climax_or_demo": "Mục `Recomp` (`00:33`): pill hồng `RECOMP`, cùng mẫu sơ đồ nhưng thay vòng tròn bút chì vàng thành bánh răng hồng `A tool` → đổ ra mã C dịch tự động (`ctx->r29 = ADD32(...)`), phụ đề: `\"A tool translates the machine code into native code automatically\"`.",
+        "ending_cta": "00:47 kết gọn bằng màn hình outro `Port · Decomp · Recomp / now you know` + 2 thẻ tương tác `LIKED` / `SUBSCRIBED` + pill vàng `See you in the next one 👋`."
+      },
+      "visual_and_pacing": "Đỉnh cao phong cách Motion-Graphics Explainer 4 vùng của kênh: dùng **hệ mã màu nhất quán (Color-Coding: Xanh = Port, Vàng = Decomp, Hồng = Recomp)**, giữ nguyên khung sơ đồ đầu vào/đầu ra giữa `Decomp` và `Recomp` để não người xem tự so sánh sự khác biệt chỉ qua biểu tượng giữa (`By fans` vs `A tool`) và `Match 0%` → `ctx->r29`. Thời lượng 50s cực chặt, 5 hashtag sạch đúng chuẩn.",
+      "audio_analysis": {
+        "sound_name": "original sound - MEmulation",
+        "audio_role": "Giọng thuyết minh nhịp đều kết hợp hộp phụ đề cố định phía dưới giải nghĩa bằng ngôn ngữ đời thường."
+      },
+      "comment_insights": {
+        "top_comments_observed": [
+          "Robert_dstr: 'so which is better by performance?' -> trả lời từ cộng đồng: 'port' (20 likes), 'depends'",
+          "pp: 'so deconp and recomp are exactly the same...' -> carc giải thích lại chi tiết (1 like) + thảo luận phần cứng",
+          "Bustdknckls (2 likes): 'What if you don’t have your own copies of the games 😏'",
+          "Kurama San: 'i have my own Zelda breath of the wild nsp / i want to convert it to roms or nmfs that run on recomp'",
+          "cannibalcandy: 'Most decomps I\\'ve downloaded are full apk rather than needing iso example is Barnyard'"
+        ],
+        "comment_drivers": "Đạt tỷ lệ **Like cao nhất toàn bộ mẫu mổ xẻ (`5.44%`, 1,115 likes)** và **`507` lượt Save (`2.47%`)**! Bình luận tự sinh ra tranh luận kiến thức giữa người xem (`so which is better?`, `decomp vs recomp`), kéo thời gian ở lại đọc comment tăng mạnh."
+      },
+      "why_it_worked": "Chủ đề **evergreen (không bao giờ lỗi thời theo số bản vá)**, đánh trúng khái niệm ai cũng nghe trong mảng emulation/AOT, trực quan hóa cực đỉnh bằng 3 thẻ game huyền thoại ở giây 1 và sơ đồ mã nguồn đối xứng (Symmetrical Code-Flow Diagram) giúp người không biết lập trình vẫn hiểu ngay.",
+      "weaknesses_or_risks": "Thẻ outro cuối vẫn mang chữ `SUBSCRIBED` của YouTube Shorts — nếu đổi sang chữ trung lập hoặc `SAVED / FOLLOWED` cho bản TikTok sẽ khớp nền tảng hơn nữa.",
+      "key_takeaway": "Nhóm **Conceptual Tech Explainer (phân biệt 2–3 khái niệm kỹ thuật bằng Color-Coded Diagram)** có median view cao nhất toàn kênh (`7,582` views, `8.79x`) và Like rate vượt `5.4%` — cần đưa thành trụ cột nội dung bắt buộc song song tin cập nhật!"
+    },
+    {
+      "grid_index": 49,
+      "batch_group": "Top Outlier #8 Toàn kênh (10.41x) — Impossible Hardware Contrast + Seamless Loop",
+      "distribution_type": "organic_viral_contrast_story",
+      "metadata_and_metrics": {
+        "video_id": "7706142205286862100",
+        "url": "https://www.tiktok.com/@muaz_emulation/video/7706142205286862100",
+        "posted_date": "11-9",
+        "duration_sec": 37,
+        "caption": "Dark Souls Remastered needs 6 GB of RAM. A PS2 has 32 MB. Someone's porting it anyway 🔥 Early prototype, running in an emulator. #DarkSouls #PS2 #Homebrew #PCSX2 #RetroGaming",
+        "hashtags": [
+          "#DarkSouls",
+          "#PS2",
+          "#Homebrew",
+          "#PCSX2",
+          "#RetroGaming"
+        ],
+        "is_pinned": false,
+        "views_text": "8986",
+        "views": 8986,
+        "likes": 282,
+        "comments_count": 9,
+        "bookmarks": 63,
+        "shares": null,
+        "outlier_score": 10.41,
+        "labels_or_anchors": "Không có nhãn CapCut / quảng cáo",
+        "engagement_rates_pct": {
+          "like_rate": 3.14,
+          "comment_rate": 0.1,
+          "bookmark_rate": 0.7,
+          "share_rate": null
+        }
+      },
+      "hook_0_3s": {
+        "visual_hook": "00:03 thẻ tương phản chia đôi cực mạnh: pill xanh `DARK SOULS PS2` → tiêu đề `Dark Souls on a PS2?` → Nửa trên `Dark Souls Remastered` gắn pill trắng lớn **`6 GB RAM`** ↔ vòng tròn **`VS`** ↔ Nửa dưới khung viền vàng `PlayStation 2` kèm ảnh máy PS2 + pill trắng lớn **`32 MB RAM`**.",
+        "text_hook": "Đối lập định lượng gây sốc ngay lập tức: **`6 GB RAM` VS `32 MB RAM`** (chênh lệch gần 200 lần!).",
+        "audio_hook": "original sound - MEmulation (mở thẳng nghịch lý phần cứng không tưởng)."
+      },
+      "topic_and_angle": {
+        "topic_category": "Tin công nghệ 'bất khả thi' / Homebrew Demake (Dark Souls trên PS2)",
+        "angle": "Đặt 2 con số tưởng như không thể gặp nhau (`6 GB` vs `32 MB`) cạnh nhau, cho xem bằng chứng thật chạy Firelink Shrine ở 30 FPS rồi chốt thẳng sự thật khách quan (`The catch — NOT PLAYABLE YET`).",
+        "emotional_triggers": [
+          "Kinh ngạc / Hoài nghi (`whatttt`)",
+          "Tò mò xem có thật không",
+          "Tôn trọng sự trung thực không câu view lố"
+        ]
+      },
+      "script_structure": {
+        "opening_0_3s": "Thẻ chia đôi `6 GB RAM` VS `32 MB RAM` dưới câu hỏi `Dark Souls on a PS2?`.",
+        "development": "00:06 chuyển sang bằng chứng chạy thật: `Firelink Shrine, on PS2` + cảnh game trong giả lập + phụ đề `\"This is Firelink Shrine on a homebrew PS2 engine, running in an emulator.\"` → 00:15 `Early build, same scene` + số vàng khổng lồ **`30 FPS`** + dòng nhấn **`HAND-WRITTEN CODE`**.",
+        "climax_or_demo": "00:28 chuyển hẳn sang mục **`The catch`** — thẻ bìa Dark Souls đóng **con dấu đỏ nghiêng `NOT PLAYABLE YET`**, giải thích rõ `\"It's still an early prototype, not a playable game, and real PS2s are untested.\"`",
+        "ending_cta": "00:37 **vòng lặp mượt (Seamless Visual Loop)** quay lại ngay khung `Dark Souls on a PS2?` (`6 GB RAM` vs `32 MB RAM`) kèm clip Ornstein & Smough — tối ưu thời gian xem lặp thay vì ép thẻ Subscribe!"
+      },
+      "visual_and_pacing": "37 giây siêu gọn, nhịp 4 beat rõ rệt (~9 giây/beat), kết hợp đỉnh cao giữa Split-VS Card, gameplay thực tế, con số `30 FPS` phóng đại, con dấu đỏ nghiêng `NOT PLAYABLE YET` và cơ chế **Loop quay về Hook** cuối clip.",
+      "audio_analysis": {
+        "sound_name": "original sound - MEmulation",
+        "audio_role": "Thuyết minh ngắn gọn, trung lập, giữ uy tín bằng mục `The catch` thay vì thổi phồng clickbait."
+      },
+      "comment_insights": {
+        "top_comments_observed": [
+          "KommanderMeat (4 likes): 'all commits by claude is crazy, seems like no actual effort went it this' -> braddieboyie (12 likes) tranh luận về AI code",
+          "hojit84726: 'I don\\'t think it will work on ps2 hardware since the bottle neck is gonna be streaming assets via the DVD...' -> Grant Kotze đáp: 'have to run it from a fat PS2 hdd'",
+          "Wassup: 'I hope that after some time this project will be finished and I will be able to play it on my PS2.'",
+          "Yolo6666: 'whatttt'"
+        ],
+        "comment_drivers": "Nghịch lý phần cứng (`6 GB vs 32 MB`) tự động kích hoạt 2 luồng tranh luận kỹ thuật sâu trong bình luận: (1) Tranh cãi dùng AI (Claude) viết commit, (2) Thảo luận băng thông DVD vs ổ cứng HDD của PS2 Fat."
+      },
+      "why_it_worked": "Công thức **Nghịch lý định lượng 0–3s (`6 GB` vs `32 MB`) + Bằng chứng hình ảnh (`Firelink Shrine 30 FPS`) + Đóng dấu trung thực (`The catch: NOT PLAYABLE YET`) + Kết Loop mượt 37s** vừa hút người lạ dừng lướt vừa tạo độ tin cậy cực cao.",
+      "weaknesses_or_risks": "Lượt Save (`0.70%`) thấp hơn nhóm hướng dẫn/explainer (`2.1%–3.1%`) do đây là tin giải trí/kỳ thú chứ chưa có app tải về dùng ngay — hoàn toàn hợp lý với vai trò TOFU kéo reach.",
+      "key_takeaway": "Nhồi **2 con số tương phản cực đại trong thẻ Split-VS ngay 0–3s** + chèn 1 beat **`The catch` (con dấu đỏ nghiêng trung thực)** + **Loop mượt ở giây 37** là công thức vàng cho tin công nghệ/port game gây sốc."
+    },
+    {
+      "grid_index": 12,
+      "batch_group": "Top Outlier #11 Toàn kênh (6.40x) — Tỷ lệ Save cao nhất mẫu (3.08%!)",
+      "distribution_type": "organic_high_save_update",
+      "metadata_and_metrics": {
+        "video_id": "7711616795102186804",
+        "url": "https://www.tiktok.com/@muaz_emulation/video/7711616795102186804",
+        "posted_date": "5d ago",
+        "duration_sec": 42,
+        "caption": "Lemon 1.6 is out 🍋 Frame gen finally works on Mali (the devs measured 45.8 → 88.7 FPS), a Nintendo button layout for Xbox-style controllers, GPU fences back for advanced users, and frontends now load your updates and DLC. #Lemon #SwitchEmulator #AndroidGaming #FrameGeneration #Mali",
+        "hashtags": [
+          "#Lemon",
+          "#SwitchEmulator",
+          "#AndroidGaming",
+          "#FrameGeneration",
+          "#Mali"
+        ],
+        "is_pinned": false,
+        "views_text": "5526",
+        "views": 5526,
+        "likes": 269,
+        "comments_count": 3,
+        "bookmarks": 170,
+        "shares": null,
+        "outlier_score": 6.4,
+        "labels_or_anchors": "Không có nhãn CapCut / quảng cáo",
+        "engagement_rates_pct": {
+          "like_rate": 4.87,
+          "comment_rate": 0.05,
+          "bookmark_rate": 3.08,
+          "share_rate": null
+        }
+      },
+      "hook_0_3s": {
+        "visual_hook": "00:01 nền gradient vàng-ô liu đậm cực sang: logo quả chanh + pill cam `Lemon 1.6` → tiêu đề trắng `Lemon 1.6` → con số vàng cực đại **`60.2 FPS`** → dòng trắng `Frame gen on Mali` → nửa dưới là **ảnh thật tay cầm điện thoại mở changelog Lemon 1.6 đặt ngay trước màn hình máy tính mở trang GitHub Lemon**!",
+        "text_hook": "Đập ngay con số **`60.2 FPS`** + cụm giải tỏa nỗi đau lớn nhất **`Frame gen on Mali`**.",
+        "audio_hook": "original sound - MEmulation (mở thẳng tin đột phá Mali không vòng vo)."
+      },
+      "topic_and_angle": {
+        "topic_category": "Cập nhật giả lập Switch Lemon 1.6 (Frame Gen cho Mali + GPU Fences + ASTC Faster Textures)",
+        "angle": "Biến từng dòng changelog kỹ thuật khó hiểu (`Immediate GPU fences`, `ASTC decoding`) thành đồ họa Settings + biểu đồ `Frame time 16 ms` ai xem cũng hiểu và muốn lưu lại để nhớ đường dẫn bật cài đặt.",
+        "emotional_triggers": [
+          "Hy vọng cho máy chip Mali",
+          "Thỏa mãn thẩm mỹ công nghệ sạch đẹp",
+          "Muốn Lưu (Save) đường dẫn menu cài đặt"
+        ]
+      },
+      "script_structure": {
+        "opening_0_3s": "Công bố `Lemon 1.6` / `60.2 FPS` / `Frame gen on Mali` kèm cảnh tay cầm điện thoại thật trên nền trang GitHub chính chủ.",
+        "development": "00:13 chuyển sang mục `Immediate GPU fences`: dựng **thẻ giao diện Settings mô phỏng sắc nét** có nút gạt (`Asynchronous presentation`, `Sync Memory Operations`, `Immediate GPU fences`) + pill đáy ghi chính xác đường dẫn **`Graphics → Advanced → Synchronization · off by default`**.",
+        "climax_or_demo": "00:27 chuyển sang mục `Faster textures`: vẽ **biểu đồ `Frame time`** có đường kẻ đứt `16 ms` và đường sóng cam phẳng mượt + phụ đề giải thích dễ hiểu: `\"ASTC decoding no longer waits for the GPU after every texture\"`.",
+        "ending_cta": "00:39 chốt an toàn cập nhật (`Updates in place / keeps your data`) + thẻ `LIKED` / `SUBSCRIBED` + pill vàng `See you in the next one 👋` + chân trang `Galaxy S23 Ultra · Snapdragon 8 Gen 2`."
+      },
+      "visual_and_pacing": "Mẫu mực hoàn hảo nhất cho **Changelog Breakdown Editorial (42s)**: mở bằng ảnh thực tế tay cầm điện thoại trên nền GitHub (xây uy tín người thật) → giữa dùng UI Settings Card + Biểu đồ `Frame time 16 ms` (trực quan hóa tính năng ngầm không quay được bằng gameplay) → cuối khẳng định không mất dữ liệu (`keeps your data`).",
+      "audio_analysis": {
+        "sound_name": "original sound - MEmulation",
+        "audio_role": "Giọng thuyết minh mạch lạc đi cùng từng biểu đồ/thẻ menu."
+      },
+      "comment_insights": {
+        "top_comments_observed": [
+          "Ghael: 'TY for the review!'",
+          "F|R: 'mali g71mp20?'",
+          "kN⚔️ HelpmeY: 'a07 😭😭'"
+        ],
+        "comment_drivers": "Dù chỉ 3 bình luận nhưng đạt **`170` lượt Bookmark (`3.08%` Save rate — cao nhất toàn bộ mẫu!)** và **`4.87%` Like rate** nhờ ghi rõ đường dẫn bật cài đặt (`Graphics → Advanced → Synchronization`) và giải thích ngắn gọn tính năng."
+      },
+      "why_it_worked": "Kết hợp 2 đòn bẩy mạnh nhất (`Frame Gen` + `Mali`), mở đầu có bằng chứng thiết bị thật trên nền GitHub, và **trực quan hóa các tính năng kiến trúc ngầm** (GPU Fences, ASTC texture decoding) bằng UI card & biểu đồ `16 ms` thay vì đọc chữ thuần.",
+      "weaknesses_or_risks": "Thẻ cuối vẫn để chữ `SUBSCRIBED` của YouTube và chưa cài 1 câu hỏi gợi bình luận cụ thể về tên GPU Mali của người xem (nếu thêm câu hỏi ngắn ở 3s cuối có thể đẩy comment tăng mạnh hơn mức 3 comment).",
+      "key_takeaway": "Ghi rõ **đường dẫn cài đặt (`Menu → Submenu → Toggle`) ở pill đáy** + **vẽ biểu đồ `Frame time 16 ms`** cho các cải tiến ngầm đẩy tỷ lệ Bookmark (Save) vọt lên trên **`3%`**!"
+    },
+    {
+      "grid_index": 29,
+      "batch_group": "Top Outlier #13 Toàn kênh (6.27x) — Kiến trúc 2 Engine + Micro-Diagram Mẫu mực",
+      "distribution_type": "organic_high_save_explainer_update",
+      "metadata_and_metrics": {
+        "video_id": "7709482122930752789",
+        "url": "https://www.tiktok.com/@muaz_emulation/video/7709482122930752789",
+        "posted_date": "11-18",
+        "duration_sec": 41,
+        "caption": "Hokkaido 0.7.0 builds Banana Native in as a second engine 🍌 Pick the engine per game, Auto chooses Banana Native for Mario Kart World, DK Bananza and Pokopia. Plus frame skip and memory freed when a game stops. #Hokkaido #BananaNative #Switch2 #Emulator #AndroidGaming",
+        "hashtags": [
+          "#Hokkaido",
+          "#BananaNative",
+          "#Switch2",
+          "#Emulator",
+          "#AndroidGaming"
+        ],
+        "is_pinned": false,
+        "views_text": "5411",
+        "views": 5411,
+        "likes": 260,
+        "comments_count": 9,
+        "bookmarks": 140,
+        "shares": 8,
+        "outlier_score": 6.27,
+        "labels_or_anchors": "Không có nhãn CapCut / quảng cáo",
+        "engagement_rates_pct": {
+          "like_rate": 4.81,
+          "comment_rate": 0.17,
+          "bookmark_rate": 2.59,
+          "share_rate": 0.15
+        }
+      },
+      "hook_0_3s": {
+        "visual_hook": "Bìa cover `Hokkaido 0.7.0 / 2 ENGINES IN 1 APP / SWITCH 2 EMULATOR` với 2 icon Hokkaido + Banana Native cộng nhau (`+`); mở vào video giữ pill cam cố định `Hokkaido 0.7.0` + sơ đồ `Banana Native` nằm lồng trong `Hokkaido`.",
+        "text_hook": "Con số cấu trúc cực gọn **`2 ENGINES IN 1 APP`** + từ khóa siêu hot **`SWITCH 2 EMULATOR`**.",
+        "audio_hook": "original sound - MEmulation (mở thẳng điểm nâng cấp lớn nhất: tích hợp sẵn Banana Native làm engine thứ 2)."
+      },
+      "topic_and_angle": {
+        "topic_category": "Cập nhật giả lập Switch 2 Hokkaido 0.7.0 (2 Engine trong 1 App + Frame Skip + Giải phóng RAM)",
+        "angle": "Biến 3 thay đổi trừu tượng (chọn engine theo game, cơ chế bỏ khung hình Frame Skip, giải phóng RAM sau khi thoát game) thành 3 sơ đồ tương tác dễ hiểu trong 41 giây.",
+        "emotional_triggers": [
+          "Hype Switch 2 trên Android",
+          "Tiện lợi 2-trong-1",
+          "Hiểu ngay cơ chế kỹ thuật (Aha-moment)"
+        ]
+      },
+      "script_structure": {
+        "opening_0_3s": "Mục 1 (`Inside Hokkaido...`): sơ đồ kiến trúc lồng pill xanh `Banana Native` vào bên trong Hokkaido.",
+        "development": "Mục 2 (`Pick the engine per game`): lưới thẻ game (*Pokopia*, *Mario Kart World*) gắn nhãn vàng `BANANA NATIVE` + nút `Auto` + hộp phụ đề: `\"You choose the engine for each game. Auto picks Banana Native for its playable games, like Mario Kart World and Donkey Kong Bananza.\"`",
+        "climax_or_demo": "Mục 3 (`Frame skip`): đồ họa thanh nút **`[0] [1] [2] [3]`** (số `2` sáng cam) kèm **dải filmstrip khung hình** (`slowing down` xanh/đỏ, `frames drawn`) + phụ đề giải thích dễ hiểu cách bỏ tối đa 3 khung để game hết chậm. Mục 4 (`Memory comes back`): thanh RAM ngang minh họa `[Game] stops -> RAM freed`.",
+        "ending_cta": "Kết gọn sau thanh RAM, không kéo dài lê thê (tổng ~41s)."
+      },
+      "visual_and_pacing": "Toàn bộ 4 mục changelog trong 41 giây (~10s/mục) đều được **đồ họa hóa 100% thành Micro-Diagram** riêng biệt mà không hề có 1 giây đọc chữ nhàm chán nào. Đạt `4.81%` Like rate và `2.59%` Save rate.",
+      "audio_analysis": {
+        "sound_name": "original sound - MEmulation",
+        "audio_role": "Giọng đọc thuyết minh gọn khớp hộp phụ đề đáy."
+      },
+      "comment_insights": {
+        "top_comments_observed": [
+          "kreg: 'how to fix? s25 ultra' [kèm ảnh lỗi SIGSEGV Pokemon Pokopia] -> MEmulation · Creator trả lời: 'What problem are you facing ?'; Noah.Von chia sẻ cũng gặp trên Odin 3 Ultra 24GB RAM và xác nhận update xong đã sửa được!",
+          "tronicars_lab: 'claves y firmware?'",
+          "ahmed: '@jaydvers have you tried this' (tag bạn bè)"
+        ],
+        "comment_drivers": "Khán giả bình luận để hỏi sửa lỗi trên máy thực tế (`S25 Ultra`, `Odin 3 Ultra`), hỏi keys/firmware và tag bạn bè vào xem — chủ kênh phản hồi sớm giúp chuỗi hội thoại tự nuôi nhau."
+      },
+      "why_it_worked": "Kết hợp chủ đề hot nhất kênh (`Switch 2` + `Banana Native` + `Hokkaido` — nhóm Switch 2 có median `1,887` views = `2.19x` trung vị kênh) với kỹ thuật **Micro-Diagram cho mọi mục changelog** (`[0][1][2][3]` filmstrip + thanh RAM).",
+      "weaknesses_or_risks": "Không có cảnh test gameplay trực tiếp bằng tay cầm trên máy thật trong clip (dù vẫn đạt 5.4K nhờ sức nóng Switch 2 + đồ họa đẹp).",
+      "key_takeaway": "**Quy tắc 1 Mục Changelog = 1 Micro-Diagram Động:** Đừng liệt kê gạch đầu dòng `Frame skip` hay `Free RAM` — hãy vẽ hẳn dải filmstrip `[0][1][2][3]` và thanh RAM tụt xuống để người xem hiểu bằng mắt trong 3 giây."
+    },
+    {
+      "grid_index": 3,
+      "batch_group": "Video Mới Nhất Top Hit (2.89x) — So sánh Trực tiếp với `emulator_bot` (Peanuts Native 0.1.9)",
+      "distribution_type": "organic_above_median_aot",
+      "metadata_and_metrics": {
+        "video_id": "7713319937368001798",
+        "url": "https://www.tiktok.com/@muaz_emulation/video/7713319937368001798",
+        "posted_date": "1d ago",
+        "duration_sec": 36,
+        "caption": "Switch games on Android with NO emulator 🥜 Peanuts Native rewrites the game's own code into an Android app. Version 0.1.9 lists 87 games, 11 new (Sea of Stars, Batman: Arkham Knight, FF XII), reworked in-game menus, and Mario Wonder holds 60 FPS on my S23 Ultra (my test). #PeanutsNative #NintendoSwitch #AndroidGaming #SwitchOnAndroid #GalaxyS23Ultra",
+        "hashtags": [
+          "#PeanutsNative",
+          "#NintendoSwitch",
+          "#AndroidGaming",
+          "#SwitchOnAndroid",
+          "#GalaxyS23Ultra"
+        ],
+        "is_pinned": false,
+        "views_text": "2496",
+        "views": 2496,
+        "likes": 91,
+        "comments_count": 1,
+        "bookmarks": 44,
+        "shares": null,
+        "outlier_score": 2.89,
+        "labels_or_anchors": "Không có nhãn CapCut / quảng cáo",
+        "engagement_rates_pct": {
+          "like_rate": 3.65,
+          "comment_rate": 0.04,
+          "bookmark_rate": 1.76,
+          "share_rate": null
+        }
+      },
+      "hook_0_3s": {
+        "visual_hook": "Bìa cover vàng-đen cực nổi `Peanuts Native / SWITCH GAMES NO EMULATOR / NATIVE ON ANDROID`; vào giây `00:01` hiện nền xanh-vàng đậm, pill vàng `Peanuts Native 0.1.9`, tiêu đề `Switch games on Android`, clip 16:9 *Super Mario Bros. Wonder* ở giữa, đáy nhấn chữ nghiêng vàng **`NATIVE`** (`Switch code runs NATIVE`).",
+        "text_hook": "Nghịch lý quen thuộc nhưng cực ăn khách: **`SWITCH GAMES / NO EMULATOR`** + **`Switch code runs NATIVE`**.",
+        "audio_hook": "original sound - MEmulation (giải thích cực ngắn AOT: viết lại mã game thành app Android, không qua giả lập)."
+      },
+      "topic_and_angle": {
+        "topic_category": "Bản cập nhật AOT Peanuts Native 0.1.9 (87 game, +11 game mới, test Mario Wonder 60 FPS)",
+        "angle": "Chứng minh thực chiến bằng bài test riêng trên máy thật (`Super Mario Bros. Wonder · my test`, `60 FPS`, `1%L 56`, `Turnip T30`) thay vì chỉ đọc lại changelog khô khan.",
+        "emotional_triggers": [
+          "Tò mò công nghệ AOT không cần giả lập",
+          "Tin tưởng bằng chứng tự test 60 FPS ổn định (`1%L 56`)",
+          "FOMO danh sách 87 game (Sea of Stars, Arkham Knight, FF XII)"
+        ]
+      },
+      "script_structure": {
+        "opening_0_3s": "Giới thiệu `Peanuts Native 0.1.9` + định vị ngay bản chất `Switch code runs NATIVE` trên gameplay Mario Wonder.",
+        "development": "00:11 chuyển sang bằng chứng hiệu năng: tiêu đề `60 FPS on my S23 Ultra`, phóng to cảnh chơi kèm bảng thông số đầy đủ bên phải (`FPS 60`, `1%L 56`, `FT 16.7 ms`, `GPU 2.9 ms`, `CPU 73%`, `TEMP 66°`, `DRV Turnip T30`) + pill đáy `Super Mario Bros. Wonder · my test`.",
+        "climax_or_demo": "00:23 chuyển sang mục `In-game menus`: cho xem tận mắt menu nhanh mới làm lại (`peanuts native 0.1.9` góc trên trái) + pill đáy `Game menu · quick menu`.",
+        "ending_cta": "00:34 kết gọn `Switch games / native on Android` + thẻ `LIKED` / `SUBSCRIBED` + pill vàng `See you in the next one 👋`."
+      },
+      "visual_and_pacing": "Đúng chuẩn **36 giây / 4 beat** cực gọn (so với video `peanuts_native_v0_1_9_1` dài `65.8s` của `emulator_bot/` hiện tại — ngắn hơn gần một nửa nhưng thông tin sắc nét, cô đọng và đạt `3.65%` Like + `1.76%` Save chỉ sau 1 ngày đăng!).",
+      "audio_analysis": {
+        "sound_name": "original sound - MEmulation",
+        "audio_role": "Giọng thuyết minh nhanh, gọn, gắn nhãn rõ phần nào là số liệu dev, phần nào là `my test`."
+      },
+      "comment_insights": {
+        "top_comments_observed": [
+          "GamingwithSeikou🎮 (21m ago): 'peanuts vs eden👁👁?'"
+        ],
+        "comment_drivers": "Bình luận mới nhất lập tức yêu cầu **so sánh đối đầu (`peanuts vs eden`)** — đúng mỏ vàng cho vòng lặp Comment-to-Content (`[R-09]`)!"
+      },
+      "why_it_worked": "Nhấn thẳng góc tiếp cận `NO EMULATOR / NATIVE` hấp dẫn hơn nhiều so với chỉ đọc số phiên bản `0.1.9`, kết hợp **bảng telemetry tự test siêu chi tiết (`1%L 56`, `Turnip T30`)** và độ dài sắc lẹm `36s`.",
+      "weaknesses_or_risks": "Mới đăng 1 ngày nên chỉ có 1 bình luận; thiếu câu hỏi mở ở 3 giây cuối để kéo bình luận chọn game/so sánh (`Bạn muốn mình test game nào trong 11 game mới?`).",
+      "key_takeaway": "Với cùng 1 tin `Peanuts Native 0.1.9`, góc **`Switch games with NO emulator`** + **thời lượng gọn 36s** + **nhãn `my test` minh bạch** hấp dẫn và có tỷ lệ giữ chân tốt hơn bản đọc changelog dài >60s."
+    },
+    {
+      "grid_index": 1,
+      "batch_group": "Video Mới Nhất (13h ago) — Đối chứng Cross-Post YouTube Ngang 16:9 Dài 2:17 (0.33x)",
+      "distribution_type": "underperformer_youtube_repost",
+      "metadata_and_metrics": {
+        "video_id": "7713582512378891572",
+        "url": "https://www.tiktok.com/@muaz_emulation/video/7713582512378891572",
+        "posted_date": "13h ago",
+        "duration_sec": 137,
+        "caption": "Hollow Knight: Silksong's PC version at 116 FPS on my Galaxy S23 Ultra 🎮 Winlator Ludashi 5.0, no frame gen. The Lace boss fight never drops below 65 FPS ⚔️ #silksong #hollowknightsilksong #winlator #androidgaming #s23ultra #emulation",
+        "hashtags": [
+          "#silksong",
+          "#hollowknightsilksong",
+          "#winlator",
+          "#androidgaming",
+          "#s23ultra",
+          "#emulation"
+        ],
+        "is_pinned": false,
+        "views_text": "286",
+        "views": 286,
+        "likes": 7,
+        "comments_count": 0,
+        "bookmarks": 5,
+        "shares": 1,
+        "outlier_score": 0.33,
+        "labels_or_anchors": "Không có nhãn CapCut / quảng cáo",
+        "engagement_rates_pct": {
+          "like_rate": 2.45,
+          "comment_rate": 0.0,
+          "bookmark_rate": 1.75,
+          "share_rate": 0.35
+        }
+      },
+      "hook_0_3s": {
+        "visual_hook": "00:01 khung hình **ngang 16:9** (đặt giữa màn hình dọc gây 2 khoảng đen lớn trên/dưới): bìa Silksong nghiêng bên trái, dòng đỏ `SILKSONG · GALAXY S23 ULTRA`, số đỏ lớn **`116`** + trắng `FPS avg` trên nền gameplay và thanh telemetry DXVK chạy suốt mép dưới.",
+        "text_hook": "Bìa grid dùng poster dọc đẹp (`SILKSONG ON ANDROID / THE REAL PC VERSION`), nhưng khi bấm xem lại là video **ngang 16:9** khiến chữ bị co nhỏ trên điện thoại.",
+        "audio_hook": "original sound - MEmulation (không có phụ đề chạy chữ)."
+      },
+      "topic_and_angle": {
+        "topic_category": "Benchmark gameplay thực tế 4 phân đoạn (Hollow Knight: Silksong 116 FPS trên Winlator Ludashi 5.0)",
+        "angle": "Chứng minh độ mượt qua 4 màn test từ dễ tới nặng (`PART 1 OF 4: Swift Step 126 FPS AVG` → `PART 4 OF 4: Lace boss fight 97 FPS AVG / 65 LOWEST`) kèm sơ đồ 3D 5 lớp giả lập.",
+        "emotional_triggers": [
+          "Hấp dẫn fan Silksong",
+          "Thỏa mãn đồ họa kỹ thuật đẹp (3D isometric stack)"
+        ]
+      },
+      "script_structure": {
+        "opening_0_3s": "Công bố `116 FPS avg` trên khung 16:9.",
+        "development": "00:35 hiện **sơ đồ kiến trúc xếp tầng 3D isometric** rất ấn tượng (`HOW IT RUNS / Five layers, live`: Game x86-64 DirectX → Wine/Proton 11 arm64ec → FEXCore + DXVK). 01:10 qua `PART 1 OF 4: Swift Step (126 FPS AVG)`.",
+        "climax_or_demo": "01:44 `PART 4 OF 4: Lace boss fight (The heaviest scene I tested — 97 FPS AVG / 65 LOWEST)`.",
+        "ending_cta": "02:15 kết bằng nút hoạt hình có con trỏ chuột bấm **`SUBSCRIBED ✓`** dưới dòng `More PC games, tested on this phone`."
+      },
+      "visual_and_pacing": "Chất lượng đồ họa thuộc hàng xuất sắc nhất kênh (sơ đồ 3D 5 lớp + thẻ phân chương + pill FPS), nhưng **sai nền tảng**: tỷ lệ ngang **16:9**, thời lượng dài **02:17 (`137s`)**, không có phụ đề lớn dọc và kết bằng nút **`SUBSCRIBED ✓`** đặc trưng của YouTube.",
+      "audio_analysis": {
+        "sound_name": "original sound - MEmulation",
+        "audio_role": "Âm thanh gameplay + dẫn kiểu video YouTube dài."
+      },
+      "comment_insights": {
+        "top_comments_observed": [],
+        "comment_drivers": "0 bình luận sau 13 giờ đăng (dù Like rate `2.45%` và Save `1.75%` vẫn khá ổn trên tệp nhỏ)."
+      },
+      "why_it_worked": "Sơ đồ 3D isometric `Five layers, live` và thẻ chia `PART 1 OF 4` / `97 FPS AVG · 65 LOWEST` là tài sản đồ họa tuyệt đẹp đáng học để **dựng lại theo khung dọc 9:16 trong 40–50 giây**.",
+      "weaknesses_or_risks": "**Tử huyệt phân phối TikTok:** Đăng nguyên bản video ngang **16:9 dài 2:17** từ YouTube kèm nút `SUBSCRIBED ✓` làm chữ quá nhỏ trên màn hình dọc và rớt mạnh tỷ lệ xem hết — tụt xuống chỉ `286` views (`0.33x`) trong khi `#3` đăng cùng đợt (dọc 36s) đạt `2,496` views (gấp 8.7 lần!).",
+      "key_takeaway": "**KHÔNG đăng lại nguyên bản video 16:9 dài >2 phút từ YouTube lên TikTok.** Nếu có đồ họa 3D Stack + 4 phân đoạn đẹp như `#1`, hãy cắt biên tập lại thành bản **9:16 dọc `38–45s`** và bỏ nút `SUBSCRIBED ✓`."
+    },
+    {
+      "grid_index": 17,
+      "batch_group": "Flop Thấp Nhất Giai đoạn Editorial (0.15x — 0 Likes, 0 Comments)",
+      "distribution_type": "flop_contrast_case",
+      "metadata_and_metrics": {
+        "video_id": "7710583944823000341",
+        "url": "https://www.tiktok.com/@muaz_emulation/video/7710583944823000341",
+        "posted_date": "11-21",
+        "duration_sec": 40,
+        "caption": "GTA 6 is only on PS5 and Xbox. That \"GTA 6 PC download\"? It's malware ⚠️ Fake demos, a 113 GB file full of zeros and a fake cloud client that steals your logins. If a site offers it for PC, close the tab. #GTA6 #GTAVI #Malware #CyberSecurity #Gaming",
+        "hashtags": [
+          "#GTA6",
+          "#GTAVI",
+          "#Malware",
+          "#CyberSecurity",
+          "#Gaming"
+        ],
+        "is_pinned": false,
+        "views_text": "131",
+        "views": 131,
+        "likes": 0,
+        "comments_count": 0,
+        "bookmarks": 2,
+        "shares": null,
+        "outlier_score": 0.15,
+        "labels_or_anchors": "Không có nhãn CapCut / quảng cáo",
+        "engagement_rates_pct": {
+          "like_rate": 0.0,
+          "comment_rate": 0.0,
+          "bookmark_rate": 1.53,
+          "share_rate": null
+        }
+      },
+      "hook_0_3s": {
+        "visual_hook": "00:02 pill hồng `Scam alert`, tiêu đề trắng `GTA 6 PC download` kèm ảnh máy Xbox Series X & bìa GTA VI.",
+        "text_hook": "Khung cảnh báo lừa đảo (`Scam alert`) — mang sắc thái cảnh báo an ninh mạng hơn là khám phá công nghệ giả lập.",
+        "audio_hook": "original sound - MEmulation (cảnh báo người xem đóng tab nếu thấy link tải GTA 6 PC)."
+      },
+      "topic_and_angle": {
+        "topic_category": "Cảnh báo mã độc / Lừa đảo mạng (`CyberSecurity / Malware PSA` mượn từ khóa GTA 6)",
+        "angle": "Cảnh báo chung về file giả 113 GB toàn số 0 và lệnh PowerShell ăn cắp mật khẩu.",
+        "emotional_triggers": [
+          "Sợ hãi / Phòng vệ (nhưng quá hiển nhiên với tệp khán giả am hiểu kỹ thuật của kênh)"
+        ]
+      },
+      "script_structure": {
+        "opening_0_3s": "00:02 `Scam alert` — khẳng định GTA 6 chỉ có trên PS5/Xbox.",
+        "development": "00:14 ảnh cảnh báo Malwarebytes với nút `Play Now` giả. 00:28 dòng lệnh Windows PowerShell (`powershell -ep bypas...`) kèm logo Bitdefender.",
+        "climax_or_demo": "Không có gameplay, không có công cụ mới, không có chỉ số FPS hay mẹo tối ưu để người xem áp dụng.",
+        "ending_cta": "00:39 kết chung chung `Stay safe out there` + `Like & subscribe`."
+      },
+      "visual_and_pacing": "Dùng đúng khung dọc 40s sạch đẹp của giai đoạn Editorial, nhưng nội dung thị giác toàn logo hãng diệt virus (`Malwarebytes`, `Bitdefender`) và dòng lệnh `powershell -ep bypass` — vừa lệch cảm xúc cốt lõi của tệp khán giả emulation, vừa nhạy cảm với bộ lọc kiểm duyệt từ khóa (`scam`, `malware`, `powershell -ep bypass`) của TikTok.",
+      "audio_analysis": {
+        "sound_name": "original sound - MEmulation",
+        "audio_role": "Giọng đọc cảnh báo an ninh mạng."
+      },
+      "comment_insights": {
+        "top_comments_observed": [],
+        "comment_drivers": "`0` likes và `0` comments trên `131` views — mức tương tác thấp nhất toàn bộ giai đoạn Editorial."
+      },
+      "why_it_worked": "Không hiệu quả (Flop đối chứng rõ ràng nhất của giai đoạn Editorial).",
+      "weaknesses_or_risks": "So trực tiếp với video `#25` (*GTA 6 on PS5 emulator?* — `1,376` views, gấp **10.5 lần**!) và `#13` (*GTA 6 Leonida Xbox Recomp* — `1,327` views, gấp **10.1 lần**!) cùng chủ đề GTA 6 của chính kênh: `#13` và `#25` đánh vào **tò mò kỹ thuật giả lập/recomp thật**, còn `#17` lại chỉ là bài cảnh báo mã độc hiển nhiên (`#Malware #CyberSecurity`), dính từ khóa nhạy cảm (`Scam alert`, `powershell -ep bypass`), không có giá trị giải trí/ứng dụng cho gamer giả lập.",
+      "key_takeaway": "Ngay cả khi bám từ khóa siêu hot (`GTA 6`) và giữ nguyên khung đồ họa 4 vùng 40s, video **lệch cảm xúc cốt lõi sang cảnh báo mã độc/PSA chung chung (`Scam alert`, `#Malware`)** vẫn sẽ flop nặng (`131` views, `0` likes). Luôn xoay tin hot về góc **cơ chế kỹ thuật thật / tiến độ giả lập / bài test thực chiến**."
+    }
+  ],
+  "full_grid_inventory_109": [
+    {
+      "grid_index": 1,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7713582512378891572",
+      "views_text": "286",
+      "views": 286,
+      "outlier_score": 0.33,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "FRAME_GENERATION",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 6,
+      "hashtags": [
+        "#silksong",
+        "#hollowknightsilksong",
+        "#winlator",
+        "#androidgaming",
+        "#s23ultra",
+        "#emulation"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Hollow Knight: Silksong's PC version at 116 FPS on my Galaxy S23 Ultra 🎮 Winlator Ludashi 5.0, no frame gen. The Lace boss fight never drops below 65 FPS ⚔️ #silksong #hollowknightsilksong #winlator #androidgaming #s23ultra #emulation",
+      "deep_dissected": true
+    },
+    {
+      "grid_index": 2,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7713513109041794325",
+      "views_text": "1017",
+      "views": 1017,
+      "outlier_score": 1.18,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Switch 2 / AOT (Android)",
+      "triggers": [
+        "NON_SNAPDRAGON_INCLUSION",
+        "NO_EMULATOR_OR_NATIVE",
+        "SWITCH_2_HYPE"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Hokkaido",
+        "#Switch2",
+        "#Emulator",
+        "#AndroidGaming",
+        "#BananaNative"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Hokkaido 0.8.0 is out: 40+ emulation fixes (closing a game no longer hangs), Banana Native's preview line with Fast Fusion, Orbitals and Kirby's Switch 2 Edition, a 15 MB smaller download, ASTC recompression for Xclipse GPUs, and GPU threads that sleep instead of spinning. Switch 2 emulator for Android, experimental. #Hokkaido #Switch2 #Emulator #AndroidGaming #BananaNative",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 3,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7713319937368001798",
+      "views_text": "2496",
+      "views": 2496,
+      "outlier_score": 2.89,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Nintendo Switch / AOT (Android)",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#PeanutsNative",
+        "#NintendoSwitch",
+        "#AndroidGaming",
+        "#SwitchOnAndroid",
+        "#GalaxyS23Ultra"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Switch games on Android with NO emulator 🥜 Peanuts Native rewrites the game's own code into an Android app. Version 0.1.9 lists 87 games, 11 new (Sea of Stars, Batman: Arkham Knight, FF XII), reworked in-game menus, and Mario Wonder holds 60 FPS on my S23 Ultra (my test). #PeanutsNative #NintendoSwitch #AndroidGaming #SwitchOnAndroid #GalaxyS23Ultra",
+      "deep_dissected": true
+    },
+    {
+      "grid_index": 4,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7713264070564056321",
+      "views_text": "754",
+      "views": 754,
+      "outlier_score": 0.87,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Xbox / Xbox 360 (Android)",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Xendroid",
+        "#Xbox360",
+        "#GTA4",
+        "#AndroidGaming",
+        "#Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Xendroid+ 0.4.0 is out 🎮 Up to 62% more FPS in GTA IV, up to 55% less VRAM, smoother pacing in Red Dead and Forza Horizon, a new stick dead zone, and Halo 3 and Naruto fixes. #Xendroid #Xbox360 #GTA4 #AndroidGaming #Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 5,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7713236001799294229",
+      "views_text": "518",
+      "views": 518,
+      "outlier_score": 0.6,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS5 / PS4 (Android/PC)",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#CapyPS5",
+        "#PS5Emulator",
+        "#PS4Emulator",
+        "#AndroidGaming",
+        "#Emulation"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "CapyPS5 0.2.0 is the PS5 emulator's biggest update 🎮 Unreal Engine games that crashed a minute into play no longer do: it now emulates x86 memory ordering. Plus recommended settings per game, FSR 1 and Snapdragon GSR upscaling, 19 post-processing effects with six presets, and Bramble support. #CapyPS5 #PS5Emulator #PS4Emulator #AndroidGaming #Emulation",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 6,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7712946271211867444",
+      "views_text": "539",
+      "views": 539,
+      "outlier_score": 0.62,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS3 (Android)",
+      "triggers": [
+        "NON_SNAPDRAGON_INCLUSION",
+        "YT_FUNNEL_OR_CTA"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#ARMSX3",
+        "#PS3",
+        "#Emulation",
+        "#AndroidGaming",
+        "#PS3Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "ARMSX3 1.7.3 lets you put the PS3 emulator's pause menu in your own order 🎮 Hold a row and drag it, tap the eye to peek at the paused game, swipe between tabs. Plus games now start on Mali-G52 phones and save states work in GTA San Andreas 🛠️ Like and subscribe for more 👍 #ARMSX3 #PS3 #Emulation #AndroidGaming #PS3Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 7,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7712825989864115476",
+      "views_text": "221",
+      "views": 221,
+      "outlier_score": 0.26,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS2 (Android)",
+      "triggers": [
+        "FREE_OR_OPEN_SOURCE",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#EmuCoreX",
+        "#PS2",
+        "#PS2Emulator",
+        "#AndroidGaming",
+        "#Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "EmuCoreX 0.6.3 adds a Store with nearly 1,200 themes, wallpapers, sound packs, controller skins and fonts 🎮 691 of them are free. Filmed on my S23 Ultra. #EmuCoreX #PS2 #PS2Emulator #AndroidGaming #Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 8,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7712533239683894534",
+      "views_text": "430",
+      "views": 430,
+      "outlier_score": 0.5,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS2 (Android)",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#ARMSX2",
+        "#PS2",
+        "#Emulation",
+        "#AndroidGaming",
+        "#PS2Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "ARMSX2 2.9.7 fixes PS2 games that refused to start after an update 🎮 Plus Ratchet & Clank fixed and ARMSX2's own Turnip for the Snapdragon 8 Elite. #ARMSX2 #PS2 #Emulation #AndroidGaming #PS2Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 9,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7712132705030327572",
+      "views_text": "543",
+      "views": 543,
+      "outlier_score": 0.63,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Viral Tech / Impossible Port / Industry News",
+      "platform": "General Emulation / Hardware / Multi-Platform",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6PC",
+        "#Emulation",
+        "#Gaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "GTA 6 already runs on PC in fan-made builds… at 5 FPS 😬 35 projects are racing, but 60 FPS is 12× away. My guess at the end 👀 (and no, every \"GTA 6 PC download\" is fake) #GTA6 #GTAVI #GTA6PC #Emulation #Gaming",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 10,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7712016653365579029",
+      "views_text": "432",
+      "views": 432,
+      "outlier_score": 0.5,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS3 (Android)",
+      "triggers": [
+        "FRAME_GENERATION",
+        "YT_FUNNEL_OR_CTA",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#ARMSX3",
+        "#PS3",
+        "#Emulation",
+        "#AndroidGaming",
+        "#FrameGeneration"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "ARMSX3 1.7.2 adds ZeroFG, built-in frame generation for PS3 games on Android 🎮 PixelJunk Monsters runs at 60 and my S23 Ultra shows 120. No file to import, just switch it on in the in-game menu. Plus DualShock 3 over USB with pressure buttons and rumble 🕹️ Like and subscribe for more 👍 #ARMSX3 #PS3 #Emulation #AndroidGaming #FrameGeneration",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 11,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7711677262126419221",
+      "views_text": "1101",
+      "views": 1101,
+      "outlier_score": 1.28,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS5 / PS4 (Android/PC)",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#CapyPS5",
+        "#PS5Emulator",
+        "#PS4Emulator",
+        "#AndroidGaming",
+        "#Emulation"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "CapyPS5 0.1.0 is the PS5 emulator's first beta 🎮 In the devs' test a heavy Unreal game ran about 70% faster: moving the GPU thread to the fastest cores made it a third faster, and fewer GPU stalls added 30% more. Plus no more Unreal memory crashes, controls you can drag and resize, and in-game settings. #CapyPS5 #PS5Emulator #PS4Emulator #AndroidGaming #Emulation",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 12,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7711616795102186804",
+      "views_text": "5526",
+      "views": 5526,
+      "outlier_score": 6.4,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Nintendo Switch / AOT (Android)",
+      "triggers": [
+        "NON_SNAPDRAGON_INCLUSION",
+        "FRAME_GENERATION"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Lemon",
+        "#SwitchEmulator",
+        "#AndroidGaming",
+        "#FrameGeneration",
+        "#Mali"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Lemon 1.6 is out 🍋 Frame gen finally works on Mali (the devs measured 45.8 → 88.7 FPS), a Nintendo button layout for Xbox-style controllers, GPU fences back for advanced users, and frontends now load your updates and DLC. #Lemon #SwitchEmulator #AndroidGaming #FrameGeneration #Mali",
+      "deep_dissected": true
+    },
+    {
+      "grid_index": 13,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7711346841006165269",
+      "views_text": "1327",
+      "views": 1327,
+      "outlier_score": 1.54,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Viral Tech / Impossible Port / Industry News",
+      "platform": "General Emulation / Hardware / Multi-Platform",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#PCGaming",
+        "#Recomp",
+        "#Xbox"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "GTA 6 skipped PC 🎮 Leonida wants to rebuild the Xbox version natively, and got 17K GitHub stars in 3 days ⭐ All 26,503 shaders already translate to Vulkan. The catch: it doesn't boot yet. #GTA6 #GTAVI #PCGaming #Recomp #Xbox",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 14,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7711283667552849204",
+      "views_text": "840",
+      "views": 840,
+      "outlier_score": 0.97,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS2 (Android)",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#EmuCoreX",
+        "#PS2",
+        "#PS2Emulator",
+        "#AndroidGaming",
+        "#Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "EmuCoreX 0.6.1 gives your PS2 games a BIOS-style menu 🎮 Plus a Drivers tab: switch GPU drivers mid-game, no restart. Filmed on my S23 Ultra. #EmuCoreX #PS2 #PS2Emulator #AndroidGaming #Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 15,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7710970700688788756",
+      "views_text": "3565",
+      "views": 3565,
+      "outlier_score": 4.13,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Switch 2 / AOT (Android)",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#BananaNative",
+        "#Switch2",
+        "#HyruleWarriors",
+        "#AndroidGaming",
+        "#Emulation"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Banana Native goes weekly 🍌 30 updates in 12 days become one a week, and you pick Stable, Hotfix or Preview. Saves are backed up before every update, games stop waiting for shaders they can play without, Fast Fusion gets support and Hyrule Warriors: Age of Imprisonment is enabled (experimental). Unofficial, no games included. #BananaNative #Switch2 #HyruleWarriors #AndroidGaming #Emulation",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 16,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7710717807532461333",
+      "views_text": "2255",
+      "views": 2255,
+      "outlier_score": 2.61,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS5 / PS4 (Android/PC)",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#BachataS4",
+        "#PS4Emulator",
+        "#GodOfWar",
+        "#AndroidGaming",
+        "#Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Bachata S4 0.2.6 is out 🎮 The PS4 emulator for Android gets 10 more games in-game, including God of War, Elden Ring and Sekiro, plus new Turnip and PanVK drivers. #BachataS4 #PS4Emulator #GodOfWar #AndroidGaming #Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 17,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7710583944823000341",
+      "views_text": "131",
+      "views": 131,
+      "outlier_score": 0.15,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Viral Tech / Impossible Port / Industry News",
+      "platform": "PS5 / PS4 (Android/PC)",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#Malware",
+        "#CyberSecurity",
+        "#Gaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "GTA 6 is only on PS5 and Xbox. That \"GTA 6 PC download\"? It's malware ⚠️ Fake demos, a 113 GB file full of zeros and a fake cloud client that steals your logins. If a site offers it for PC, close the tab. #GTA6 #GTAVI #Malware #CyberSecurity #Gaming",
+      "deep_dissected": true
+    },
+    {
+      "grid_index": 18,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7710480908406492436",
+      "views_text": "1264",
+      "views": 1264,
+      "outlier_score": 1.46,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Tech Explainer / Optimization Tip",
+      "platform": "General Emulation / Hardware / Multi-Platform",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Turnip",
+        "#AndroidGaming",
+        "#Emulation",
+        "#Vulkan",
+        "#Adreno"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Your emulator keeps offering a \"Turnip\" driver. It's an open-source Vulkan driver for Adreno GPUs, born from reverse engineering, and apps load it just for their games with no root 🥬 #Turnip #AndroidGaming #Emulation #Vulkan #Adreno",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 19,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7710337911685762325",
+      "views_text": "462",
+      "views": 462,
+      "outlier_score": 0.54,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Xbox / Xbox 360 (Android)",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#X360Mobile",
+        "#Xbox360",
+        "#Skate3",
+        "#AndroidGaming",
+        "#Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "X360 Mobile 0.6.6 is out 🎮 A newer Xenia Edge core, fewer shader pauses at the start of Fable II and an updated in-game menu, shown with Skate 3 on my S23 Ultra. #X360Mobile #Xbox360 #Skate3 #AndroidGaming #Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 20,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7709991884445191445",
+      "views_text": "446",
+      "views": 446,
+      "outlier_score": 0.52,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS3 (Android)",
+      "triggers": [
+        "FREE_OR_OPEN_SOURCE",
+        "YT_FUNNEL_OR_CTA"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#ARMSX3",
+        "#PS3",
+        "#Emulation",
+        "#AndroidGaming",
+        "#Uncharted"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "ARMSX3 1.7.1 fixes the shader error that stopped Uncharted 2, Journey and Super Street Fighter IV 🎮 Ratchet & Clank no longer freezes on Cobalia and Uncharted 3 gets The Last of Us freeze fix. Heads-up: old save states won't load, in-game saves are fine 💾 Like and subscribe for more 👍 #ARMSX3 #PS3 #Emulation #AndroidGaming #Uncharted",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 21,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7709984759522577685",
+      "views_text": "475",
+      "views": 475,
+      "outlier_score": 0.55,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Switch 2 / AOT (Android)",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "SWITCH_2_HYPE"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Hokkaido",
+        "#Switch2",
+        "#Emulator",
+        "#AndroidGaming",
+        "#BananaNative"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Hokkaido 0.7.1 is out: shaders that still work are kept after a Banana Native update, a new Build all shaders now button, Banana Native's options (RAM saver: Strong) right in Hokkaido, and Pokopia no longer judders on the Hokkaido engine. Switch 2 emulator for Android, experimental. #Hokkaido #Switch2 #Emulator #AndroidGaming #BananaNative",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 22,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7709975343842495765",
+      "views_text": "267",
+      "views": 267,
+      "outlier_score": 0.31,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Xbox / Xbox 360 (Android)",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Xendroid",
+        "#Xbox360",
+        "#HaloReach",
+        "#AndroidGaming",
+        "#Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Xendroid+ 0.3.0 is out 🎮 Halo Reach goes from 17 to 30 FPS, Gears of War 3 needs a third less GPU time, and there's a new 40 FPS mode for 120 Hz screens. #Xendroid #Xbox360 #HaloReach #AndroidGaming #Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 23,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7709945802868788500",
+      "views_text": "272",
+      "views": 272,
+      "outlier_score": 0.32,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 7,
+      "hashtags": [
+        "#GameNative",
+        "#AndroidGaming",
+        "#SteamOnAndroid",
+        "#SteamDeck",
+        "#PCGaming",
+        "#Emulation",
+        "#Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "GameNative 1.4.1 can tune each game for you 🎮 Optimize picks smoother frames or less heat, shader caches from other players warm up before launch, Steam Deck themes install in one tap, and GTA IV and Hogwarts Legacy are fixed. Tested on a Galaxy S23 Ultra. #GameNative #AndroidGaming #SteamOnAndroid #SteamDeck #PCGaming #Emulation #Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 24,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7709907666398727445",
+      "views_text": "396",
+      "views": 396,
+      "outlier_score": 0.46,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Tech Explainer / Optimization Tip",
+      "platform": "PS5 / PS4 (Android/PC)",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#x86",
+        "#ARM",
+        "#Emulation",
+        "#NintendoSwitch",
+        "#PS5"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "PC, PS5, Switch and your phone only speak two CPU languages 🧠 And that's why your phone emulates Switch games so much better than PC or PS5 games 👀 #x86 #ARM #Emulation #NintendoSwitch #PS5",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 25,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7709787774752197909",
+      "views_text": "1376",
+      "views": 1376,
+      "outlier_score": 1.59,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Viral Tech / Impossible Port / Industry News",
+      "platform": "PS5 / PS4 (Android/PC)",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#GTA6",
+        "#PS5Emulator",
+        "#GTAVI",
+        "#Emulation",
+        "#Gaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "GTA 6 is out today… can a PS5 emulator run it? 🎮 PS5 emulators already run GTA 5 at up to 60 FPS on PC, but GTA 6 hits a firmware wall first. My verdict at the end 👀 #GTA6 #PS5Emulator #GTAVI #Emulation #Gaming",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 26,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7709604497768582421",
+      "views_text": "1224",
+      "views": 1224,
+      "outlier_score": 1.42,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PS5 / PS4 (Android/PC)",
+      "triggers": [
+        "FRAME_GENERATION"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#CapyPS5",
+        "#PS5Emulator",
+        "#PS4Emulator",
+        "#AndroidGaming",
+        "#Emulation"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "CapyPS5 0.0.6 just got PS4 backward compatibility 🎮 PS4 games run on the same JIT, libraries and Vulkan renderer as PS5 games, just like a real PS5. 2D and Unity games run best for now, Unreal Engine 4 is slow. Plus Framegen from the pause menu. #CapyPS5 #PS5Emulator #PS4Emulator #AndroidGaming #Emulation",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 27,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7709599749921377537",
+      "views_text": "481",
+      "views": 481,
+      "outlier_score": 0.56,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS3 (Android)",
+      "triggers": [
+        "FREE_OR_OPEN_SOURCE",
+        "YT_FUNNEL_OR_CTA",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#ARMSX3",
+        "#PS3",
+        "#Emulation",
+        "#AndroidGaming",
+        "#RetroGaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "ARMSX3 1.7 compiles PS3 SPU code in the background, so games keep running instead of pausing ⚙️ Compiled code now survives updates, The Last of Us and Black Ops III stop freezing, and PixelJunk Monsters held 60 FPS on my S23 Ultra 🎮 Like and subscribe for more 👍 #ARMSX3 #PS3 #Emulation #AndroidGaming #RetroGaming",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 28,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7709577114957221141",
+      "views_text": "1263",
+      "views": 1263,
+      "outlier_score": 1.46,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Nintendo Switch / AOT (Android)",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Lemon",
+        "#SwitchEmulator",
+        "#AndroidGaming",
+        "#Silksong",
+        "#Adreno"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Lemon 1.5 is out 🍋 Lemon Lite is now just a mode: pick Speed, Normal or Quality in one tap, even mid-game. The GPU gets its own thread by default, and Absolum boots again. Switch emulation on my S23 Ultra. #Lemon #SwitchEmulator #AndroidGaming #Silksong #Adreno",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 29,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7709482122930752789",
+      "views_text": "5411",
+      "views": 5411,
+      "outlier_score": 6.27,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Switch 2 / AOT (Android)",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "FREE_OR_OPEN_SOURCE"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Hokkaido",
+        "#BananaNative",
+        "#Switch2",
+        "#Emulator",
+        "#AndroidGaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Hokkaido 0.7.0 builds Banana Native in as a second engine 🍌 Pick the engine per game, Auto chooses Banana Native for Mario Kart World, DK Bananza and Pokopia. Plus frame skip and memory freed when a game stops. #Hokkaido #BananaNative #Switch2 #Emulator #AndroidGaming",
+      "deep_dissected": true
+    },
+    {
+      "grid_index": 30,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7709235896524016917",
+      "views_text": "674",
+      "views": 674,
+      "outlier_score": 0.78,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS2 (Android)",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#ARMSX2",
+        "#PS2",
+        "#Emulation",
+        "#AndroidGaming",
+        "#PS2Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "ARMSX2 2.9.5 fixes PS2 saves that came back blank on folder memory cards 🎮 Plus Vulkan draw batching, shader caches that survive updates and a dev console RAM switch. #ARMSX2 #PS2 #Emulation #AndroidGaming #PS2Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 31,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7709224938237971732",
+      "views_text": "1887",
+      "views": 1887,
+      "outlier_score": 2.19,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Switch 2 / AOT (Android)",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "SWITCH_2_HYPE"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#BananaNative",
+        "#Switch2",
+        "#AndroidGaming",
+        "#Emulation",
+        "#Zelda"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Banana Native 0.3.42: Switch 2 games on Android now start in minutes, not hours 🍌 Shaders build while you play, there's a new Switch 2 style launcher, Ocarina of Time gets live sliders, and you can skip small fix updates. Unofficial, no games included. #BananaNative #Switch2 #AndroidGaming #Emulation #Zelda",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 32,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7709206120857980181",
+      "views_text": "557",
+      "views": 557,
+      "outlier_score": 0.65,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Xbox / Xbox 360 (Android)",
+      "triggers": [
+        "NON_SNAPDRAGON_INCLUSION",
+        "FREE_OR_OPEN_SOURCE"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#X360Mobile",
+        "#Xbox360",
+        "#Borderlands",
+        "#AndroidGaming",
+        "#Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "X360 Mobile 0.6.5 got 6 hotfixes in one week 🎮 Settings for Borderlands, Gundam and Sonic Free Riders, an experimental Exynos driver catalog, a settings reset button and per-game launcher picks. #X360Mobile #Xbox360 #Borderlands #AndroidGaming #Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 33,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7708519488777358613",
+      "views_text": "887",
+      "views": 887,
+      "outlier_score": 1.03,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Winlator",
+        "#GOG",
+        "#itchio",
+        "#AndroidGaming",
+        "#PCGaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "The Winlator Ludashi 5.0 hotfix puts GOG and itch.io next to Steam: sign in, browse your library and install PC games on Android 🎮 #Winlator #GOG #itchio #AndroidGaming #PCGaming",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 34,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7708451103209229589",
+      "views_text": "753",
+      "views": 753,
+      "outlier_score": 0.87,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Bannerlator",
+        "#Winlator",
+        "#AndroidGaming",
+        "#PCGaming",
+        "#SteamOnAndroid"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Bannerlator 3.2.0 gives Windows games on Android a brand new look, built for controllers 🎮 Lab dashboard with game art, a setup that builds your first container, one look for every store and Import game library. On my S23 Ultra. #Bannerlator #Winlator #AndroidGaming #PCGaming #SteamOnAndroid",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 35,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7707899127870393621",
+      "views_text": "803",
+      "views": 803,
+      "outlier_score": 0.93,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS2 (Android)",
+      "triggers": [
+        "NON_SNAPDRAGON_INCLUSION",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#EmuCoreX",
+        "#PS2",
+        "#PS2Emulator",
+        "#AndroidGaming",
+        "#Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "EmuCoreX 0.5.8 gives your PS2 library console-style menu music 🎵 Button and menu sounds too, plus Adreno fixes, faster Mali and better CPU use. Hit & Run at full speed on my S23 Ultra. #EmuCoreX #PS2 #PS2Emulator #AndroidGaming #Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 36,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7707765934420692244",
+      "views_text": "1261",
+      "views": 1261,
+      "outlier_score": 1.46,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Wii U / PS Vita (Android)",
+      "triggers": [
+        "FRAME_GENERATION",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#CemuPlus",
+        "#WiiU",
+        "#FrameGen",
+        "#AndroidGaming",
+        "#Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Cemu Plus is a Wii U emulator for Android with frame generation 🎮 Wind Waker HD on my S23 Ultra shows about 25 FPS without it and 60 with it. New in 0.4.1: turn a game's update off (ZombiU boots again without its broken one). #CemuPlus #WiiU #FrameGen #AndroidGaming #Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 37,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7707623242663546133",
+      "views_text": "546",
+      "views": 546,
+      "outlier_score": 0.63,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Viral Tech / Impossible Port / Industry News",
+      "platform": "General Emulation / Hardware / Multi-Platform",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Decomp",
+        "#AI",
+        "#N64",
+        "#RetroGaming",
+        "#GamePreservation"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "AI helped decompile a whole N64 game 🏂 Then decomp.dev pulled its leaderboard over AI misuse 📉 Hostile forks, rushed ports, and two projects that ban AI code. Even the admin says AI isn't the issue by itself. #Decomp #AI #N64 #RetroGaming #GamePreservation",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 38,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7707526261551222037",
+      "views_text": "725",
+      "views": 725,
+      "outlier_score": 0.84,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Viral Tech / Impossible Port / Industry News",
+      "platform": "Switch 2 / AOT (Android)",
+      "triggers": [
+        "SWITCH_2_HYPE",
+        "FREE_OR_OPEN_SOURCE"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Switch2",
+        "#Eglantine",
+        "#AndroidGaming",
+        "#Emulation",
+        "#TechTok"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Eglantine, a free Switch 2 emulator, just paused its Android APKs 🌸 Build 171 brought them, build 174 is the last with APKs (still downloadable), and it boots Mario Kart World 1.8.0. #Switch2 #Eglantine #AndroidGaming #Emulation #TechTok",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 39,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7707386268799700245",
+      "views_text": "6974",
+      "views": 6974,
+      "outlier_score": 8.08,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Switch 2 / AOT (Android)",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Switch2",
+        "#BananaNative",
+        "#Zelda",
+        "#AndroidGaming",
+        "#TechTok"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Banana Native 0.3.13: Zelda Ocarina of Time gets its full grass back on Snapdragon, and Link's house hits about 50 FPS (dev's numbers) 🍌 Plus Polish and Thai, a new game page and FSR 3.1. #Switch2 #BananaNative #Zelda #AndroidGaming #TechTok",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 40,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7707368874206874900",
+      "views_text": "4189",
+      "views": 4189,
+      "outlier_score": 4.85,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Switch 2 / AOT (Android)",
+      "triggers": [
+        "NON_SNAPDRAGON_INCLUSION",
+        "FREE_OR_OPEN_SOURCE"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Hokkaido",
+        "#Switch2",
+        "#Emulator",
+        "#AndroidGaming",
+        "#Zelda"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Hokkaido 0.6.3 gives every phone the Zelda fix only Exynos had 🗡️ Plus: no more guard house freeze, no ocarina crackle, less GPU work per frame and steadier memory. Still only tested on Exynos Galaxy phones by the developer. #Hokkaido #Switch2 #Emulator #AndroidGaming #Zelda",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 41,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7707189078034337045",
+      "views_text": "1267",
+      "views": 1267,
+      "outlier_score": 1.47,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Winlator",
+        "#SteamOnAndroid",
+        "#AndroidGaming",
+        "#PCGaming",
+        "#Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Winlator Ludashi 5.0 puts Steam inside the app: sign in, download your PC games and play them on Android 🎮 Here's DREDGE on my S23 Ultra. #Winlator #SteamOnAndroid #AndroidGaming #PCGaming #Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 42,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7707142207676910869",
+      "views_text": "20.5K",
+      "views": 20500,
+      "outlier_score": 23.75,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Tech Explainer / Optimization Tip",
+      "platform": "General Emulation / Hardware / Multi-Platform",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Recomp",
+        "#Decomp",
+        "#Emulation",
+        "#RetroGaming",
+        "#N64"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Port, decomp, recomp: three ways to play old games with no emulator, and they're not the same 🎮 Ports start from source code, decomps rebuild it function by function (now with AI agents), recomps let a tool translate it. #Recomp #Decomp #Emulation #RetroGaming #N64",
+      "deep_dissected": true
+    },
+    {
+      "grid_index": 43,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7706847546266029313",
+      "views_text": "570",
+      "views": 570,
+      "outlier_score": 0.66,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Xbox / Xbox 360 (Android)",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#X360Mobile",
+        "#Xbox360",
+        "#GTAIV",
+        "#AndroidGaming",
+        "#Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "TA IV at 15 to 20 FPS on my S23 Ultra 🎮 X360 Mobile 0.6.5 reworks its graphics scheduling, turns two optimizations on by default and makes profile and save imports safer. #X360Mobile #Xbox360 #GTAIV #AndroidGaming #Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 44,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7706748256952372500",
+      "views_text": "1436",
+      "views": 1436,
+      "outlier_score": 1.66,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Switch 2 / AOT (Android)",
+      "triggers": [
+        "NON_SNAPDRAGON_INCLUSION",
+        "SWITCH_2_HYPE"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Hokkaido",
+        "#Switch2",
+        "#Emulator",
+        "#AndroidGaming",
+        "#Zelda"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "A new Android emulator took Zelda on Switch 2 from 2 FPS to 20 🗡️ It's called Hokkaido: Pokopia at about 40 FPS, Fire Emblem playable, 7 releases in 5 days. Developer's numbers on a Galaxy S26, and only Exynos phones are tested so far. #Hokkaido #Switch2 #Emulator #AndroidGaming #Zelda",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 45,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7706651204260072725",
+      "views_text": "985",
+      "views": 985,
+      "outlier_score": 1.14,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS2 (Android)",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#ARMSX2",
+        "#PS2",
+        "#Emulation",
+        "#AndroidGaming",
+        "#VR"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "ARMSX2 2.9.3 adds VR mode, so your PS2 games play side by side in a phone VR headset 🎮 Plus drivers picked for your GPU, faster shadows and a stick travel slider. #ARMSX2 #PS2 #Emulation #AndroidGaming #VR",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 46,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7706438676292603156",
+      "views_text": "682",
+      "views": 682,
+      "outlier_score": 0.79,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Nintendo Switch / AOT (Android)",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Lemon",
+        "#SwitchEmulator",
+        "#AndroidGaming",
+        "#Subnautica",
+        "#Adreno"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Lemon 1.4.1 is out 🍋 quick saves get their own slots, on-screen buttons get toggle and turbo, and games use far less memory. Switch emulation on my S23 Ultra. #Lemon #SwitchEmulator #AndroidGaming #Subnautica #Adreno",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 47,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7706425322148728085",
+      "views_text": "910",
+      "views": 910,
+      "outlier_score": 1.05,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Xbox / Xbox 360 (Android)",
+      "triggers": [
+        "FRAME_GENERATION",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Xendroid",
+        "#Xbox360",
+        "#FrameGen",
+        "#AndroidGaming",
+        "#Emulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Xendroid+ just added frame generation to Xbox 360 emulation on Android 🎮 GTA IV on my S23 Ultra goes from about 16 to 32 frames on screen. #Xendroid #Xbox360 #FrameGen #AndroidGaming #Emulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 48,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7706280076005969173",
+      "views_text": "8729",
+      "views": 8729,
+      "outlier_score": 10.11,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "Switch 2 / AOT (Android)",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "SWITCH_2_HYPE",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Switch2",
+        "#BananaNative",
+        "#AndroidGaming",
+        "#Emulation",
+        "#TechTok"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Switch 2 games on Android, without an emulator? Banana Native runs the game's own code on the phone, like Wine 🍌 It needs 12 GB of RAM though, so my S23 Ultra fails the readiness check. #Switch2 #BananaNative #AndroidGaming #Emulation #TechTok",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 49,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7706142205286862100",
+      "views_text": "8986",
+      "views": 8986,
+      "outlier_score": 10.41,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Viral Tech / Impossible Port / Industry News",
+      "platform": "PS2 (Android)",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#DarkSouls",
+        "#PS2",
+        "#Homebrew",
+        "#PCSX2",
+        "#RetroGaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Dark Souls Remastered needs 6 GB of RAM. A PS2 has 32 MB. Someone's porting it anyway 🔥 Early prototype, running in an emulator. #DarkSouls #PS2 #Homebrew #PCSX2 #RetroGaming",
+      "deep_dissected": true
+    },
+    {
+      "grid_index": 50,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7705840518978080020",
+      "views_text": "22.6K",
+      "views": 22600,
+      "outlier_score": 26.19,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NON_SNAPDRAGON_INCLUSION"
+      ],
+      "hashtag_count": 4,
+      "hashtags": [
+        "#DroidDeck",
+        "#AndroidGaming",
+        "#SteamOnAndroid",
+        "#pc"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "DroidDeck 0.7.0 just dropped, and it's not Snapdragon only anymore.  Early support for Mali, PowerVR and Xclipse GPUs, plus a Game Jolt store, built-in Syncthing and a new Strip HUD. #DroidDeck #AndroidGaming #SteamOnAndroid #pc gaming",
+      "deep_dissected": true
+    },
+    {
+      "grid_index": 51,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7705493708623383829",
+      "views_text": "1869",
+      "views": 1869,
+      "outlier_score": 2.17,
+      "is_pinned": false,
+      "era": "Giai đoạn 3: Editorial Micro-Diagram (#1–#51)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Switch 2 / AOT (Android)",
+      "triggers": [
+        "SWITCH_2_HYPE",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Switch2",
+        "#Emulation",
+        "#AndroidGaming",
+        "#Eden",
+        "#TechTok"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Switch 2 games on an Android phone? This unofficial Switch 2 emulator just got its final update 🎮 Eglantine fixes, NUP files, and a readiness check that my S23 Ultra fails with 8 GB of RAM. #Switch2 #Emulation #AndroidGaming #Eden #TechTok",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 52,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7705339131706084628",
+      "views_text": "496",
+      "views": 496,
+      "outlier_score": 0.57,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS2 (Android)",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#ARMSX2",
+        "#PS2",
+        "#Emulation",
+        "#AndroidGaming",
+        "#RetroGaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Your PS2 game glitches and the developers can't see it. ARMSX2 2.9.2 lets you send them that exact scene, right from the pause menu 🎮 Plus every game's saves on one screen and microphone games. #ARMSX2 #PS2 #Emulation #AndroidGaming #RetroGaming",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 53,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7705170702206242100",
+      "views_text": "577",
+      "views": 577,
+      "outlier_score": 0.67,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Wii U / PS Vita (Android)",
+      "triggers": [
+        "NON_SNAPDRAGON_INCLUSION",
+        "YT_FUNNEL_OR_CTA"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Vita3K",
+        "#PSVita",
+        "#Emulation",
+        "#AndroidGaming",
+        "#RetroGaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Vita3K+ 1.4 fixes Killzone's fog and its 60 FPS hack on Android, and FIFA 13 no longer gets stuck on loading ✅ Plus more games on Mali phones 🎮 Like and subscribe for more 👍 #Vita3K #PSVita #Emulation #AndroidGaming #RetroGaming",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 54,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7704914175834803476",
+      "views_text": "533",
+      "views": 533,
+      "outlier_score": 0.62,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#FEX",
+        "#Emulation",
+        "#ARM64",
+        "#LinuxGaming",
+        "#PCGaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "FEX 2611 makes one slow x86 math step 5x faster, but don't expect 5x the FPS 😅 SHA256 runs almost twice as fast, and Split/Second, Necesse and Order of the Sinking Star get fixes 🎮 #FEX #Emulation #ARM64 #LinuxGaming #PCGaming",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 55,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7704796295680118037",
+      "views_text": "524",
+      "views": 524,
+      "outlier_score": 0.61,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "FRAME_GENERATION",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#GameNative",
+        "#AndroidGaming",
+        "#FrameGeneration",
+        "#LosslessScaling",
+        "#SteamOnAndroid"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "GameNative 1.4 brings frame generation to gamescope 🎮 a 30 FPS game shows at 60 on a phone with Lossless Scaling, FSR upscaling working on the final build, and a HUD that shows what's holding you back. Tested on a Galaxy S23 Ultra. #GameNative #AndroidGaming #FrameGeneration #LosslessScaling #SteamOnAndroid",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 56,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7704734533882596628",
+      "views_text": "1154",
+      "views": 1154,
+      "outlier_score": 1.34,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS3 (Android)",
+      "triggers": [
+        "FREE_OR_OPEN_SOURCE",
+        "YT_FUNNEL_OR_CTA"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#ARMSX3",
+        "#PS3",
+        "#Emulation",
+        "#AndroidGaming",
+        "#RetroGaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "ARMSX3 1.6.3 fixes three PS3 games on Android: Yakuza: Dead Souls, Journey and Naughty Bear no longer freeze or crash ✅ Plus XMB sparkles that follow your motion controller ✨ Like and subscribe for more 👍 #ARMSX3 #PS3 #Emulation #AndroidGaming #RetroGaming",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 57,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7704287693135514900",
+      "views_text": "2047",
+      "views": 2047,
+      "outlier_score": 2.37,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Viral Tech / Impossible Port / Industry News",
+      "platform": "General Emulation / Hardware / Multi-Platform",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#RedMagic12Pro",
+        "#GamingPhone",
+        "#AndroidGaming",
+        "#TechTok",
+        "#Snapdragon"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "The RedMagic 12 Pro cools itself with two glowing liquid loops and a fan 💧 185 Hz, 8,400 mAh, from $899. Would you buy a phone with a fan inside? #RedMagic12Pro #GamingPhone #AndroidGaming #TechTok #Snapdragon",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 58,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7703500002089471253",
+      "views_text": "248",
+      "views": 248,
+      "outlier_score": 0.29,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Head-to-Head Benchmark Comparison",
+      "platform": "Xbox / Xbox 360 (Android)",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#hakuX",
+        "#XboxEmulator",
+        "#AndroidGaming",
+        "#Emulation",
+        "#RetroGaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "4 original Xbox games on a Galaxy S23 Ultra with hakuX 1.3 🎮 🥋 Mortal Kombat: Shaolin Monks: a full 60 FPS 🏰 Morrowind: about 50 FPS 🧙 Fable: The Lost Chapters: 30 FPS 👻 Project Zero II: 30 in gameplay, 60 in cutscenes Which Xbox game should I test next? 👇 #hakuX #XboxEmulator #AndroidGaming #Emulation #RetroGaming",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 59,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7702938665428864277",
+      "views_text": "1011",
+      "views": 1011,
+      "outlier_score": 1.17,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [],
+      "hashtag_count": 4,
+      "hashtags": [
+        "#DroidDeck",
+        "#AndroidGaming",
+        "#PCGaming",
+        "#SteamOnAndroid"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Banking app wouldn't open with DroidDeck installed? 0.6.9 fixes it 🏦 Plus controller button shortcuts, Steam launch options and a HUD you can pinch and drag. Which game should I test next? 👇 #DroidDeck #AndroidGaming #PCGaming #SteamOnAndroid",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 60,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7702901785568038165",
+      "views_text": "579",
+      "views": 579,
+      "outlier_score": 0.67,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Xbox / Xbox 360 (Android)",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Xendroid",
+        "#Xbox360",
+        "#AndroidGaming",
+        "#Emulator",
+        "#Skate3"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Xbox 360 games on a phone 🎮 Xendroid+ 0.2 fixes Prototype, Dirt 3 and Naruto, and takes the first step toward XNA games like Bastion. Which game should I test next on my S23 Ultra? 👇 #Xendroid #Xbox360 #AndroidGaming #Emulator #Skate3",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 61,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7702205220599647508",
+      "views_text": "973",
+      "views": 973,
+      "outlier_score": 1.13,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [],
+      "hashtag_count": 4,
+      "hashtags": [
+        "#DroidDeck",
+        "#AndroidGaming",
+        "#PCGaming",
+        "#XboxCloudGaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "DroidDeck 0.6.7 puts every PC game you own in one library on Android 📚 Plus Xbox Cloud Gaming, Battle.net and a full Ubuntu desktop. Could your phone replace a Steam Deck now? 👇 #DroidDeck #AndroidGaming #PCGaming #XboxCloudGaming",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 62,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7702170700513168661",
+      "views_text": "1085",
+      "views": 1085,
+      "outlier_score": 1.26,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Viral Tech / Impossible Port / Industry News",
+      "platform": "PS5 / PS4 (Android/PC)",
+      "triggers": [
+        "FRAME_GENERATION"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#PS5Emulator",
+        "#CapyPS5",
+        "#AndroidGaming",
+        "#Emulation",
+        "#ConsoleFivePro"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "PS5 emulators were PC only… now Android has two 🎮 CapyPS5 runs 100+ games per testers and just added Framegen, and Console Five Pro is a rebranded build with its own CFP MAX mode. Would you play PS5 games on your phone? 👇 #PS5Emulator #CapyPS5 #AndroidGaming #Emulation #ConsoleFivePro",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 63,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7702114848888360213",
+      "views_text": "337",
+      "views": 337,
+      "outlier_score": 0.39,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#GameNative",
+        "#AndroidGaming",
+        "#Gamescope",
+        "#SteamOnAndroid",
+        "#Snapdragon"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "GameNative 1.4 brings gamescope to PC gaming on Android 🎮 upscaling, HDR in beta, ReShade filters, plus fixes for Battle.net, Epic and GOG. Would you keep gamescope on, or go back to X11? 👇 #GameNative #AndroidGaming #Gamescope #SteamOnAndroid #Snapdragon",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 64,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7701760743145803060",
+      "views_text": "997",
+      "views": 997,
+      "outlier_score": 1.16,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Nintendo Switch / AOT (Android)",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#Lemon",
+        "#SwitchEmulator",
+        "#AndroidGaming",
+        "#Silksong",
+        "#Adreno"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Lemon 1.3 is out 🍋 a Switch emulator built only for Android and Adreno, now with gamepad hotkeys, one-button cheat downloads and steadier quick saves. Which Switch game should I test next on my S23 Ultra? 👇 #Lemon #SwitchEmulator #AndroidGaming #Silksong #Adreno",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 65,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7701687280981019924",
+      "views_text": "502",
+      "views": 502,
+      "outlier_score": 0.58,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 0,
+      "hashtags": [],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Bannerlator 3.1.7 adds an Xbox store to Windows gaming on Android 🟩 plus cloud streaming, the full Deck style and new controller input. Which game should I test next on my S23 Ultra?",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 66,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7701417302603910420",
+      "views_text": "865",
+      "views": 865,
+      "outlier_score": 1.0,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Xbox / Xbox 360 (Android)",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#hakuX",
+        "#XboxEmulator",
+        "#Emulation",
+        "#AndroidGaming",
+        "#Halo2"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Original Xbox games on your phone 🎮 hakuX swapped its old engine for a brand-new core, adds save states, 60 fps mods and now system link. Which game should I test next on my S23 Ultra? #hakuX #XboxEmulator #Emulation #AndroidGaming #Halo2",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 67,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7701077680875162900",
+      "views_text": "1092",
+      "views": 1092,
+      "outlier_score": 1.27,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS2 (Android)",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#ARMSX2",
+        "#PS2",
+        "#Emulation",
+        "#AndroidGaming",
+        "#RetroGaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "ARMSX2 turns one 🎂 PS2 emulator 2.9 brings a new VU1 compiler, an IOP thread and automatic tuning for faster 3D games on Android. Which game should I test next on my S23 Ultra? #ARMSX2 #PS2 #Emulation #AndroidGaming #RetroGaming",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 68,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7699778692452551988",
+      "views_text": "1325",
+      "views": 1325,
+      "outlier_score": 1.54,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [],
+      "hashtag_count": 5,
+      "hashtags": [
+        "#DroidDeck",
+        "#XboxGamePass",
+        "#AndroidGaming",
+        "#PCGaming",
+        "#itchio"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "DroidDeck 0.6.0 brings Xbox & PC Game Pass to Android 🎮 Plus a new itch.io store, configurable touch gestures and hardware-encoded Steam Remote Play.  #DroidDeck #XboxGamePass #AndroidGaming #PCGaming #itchio",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 69,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7699388750337461524",
+      "views_text": "11.6K",
+      "views": 11600,
+      "outlier_score": 13.44,
+      "is_pinned": false,
+      "era": "Giai đoạn 2: 3-Zone Hardware Showcase (#52–#69)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [],
+      "hashtag_count": 9,
+      "hashtags": [
+        "#DroidDeck",
+        "#SteamVR",
+        "#AndroidGaming",
+        "#PCGamingOnAndroid",
+        "#MetaQuest",
+        "#XRGlasses",
+        "#Emulation",
+        "#GamingOnTikTok",
+        "#TechTok"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "DroidDeck 0.5.0 is out, and it's the biggest update yet 🚀 🥽 SteamVR on Meta Quest 3 / 3S, straight from the standard APK (Touch controllers + haptics) 🕶️ XR glasses support for VITURE, RayNeo & XREAL: play on the glasses, use your phone as the controller, even run SteamVR with head tracking 📦 Cardboard VR mode: split-screen, lens-corrected VR for games like Thumper 🎮 Epic Games Launcher for Linux, already signed in, with every Epic game launching through Steam 🧹 New Storage page, redesigned GPU drivers with auto rollback 🐧 Linux games run under FEX out of the box ⚡ Smoother frame pacing, 32 languages, and a mountain of fixes ⬇️ Get it on GitHub: search \"Droid-Deck DroidDeck\" → Releases → 0.5.0 💬 Discord: discord.gg/JRGAvawjsm Follow me for more emulation videos like this. #DroidDeck #SteamVR #AndroidGaming #PCGamingOnAndroid #MetaQuest #XRGlasses #Emulation #GamingOnTikTok #TechTok",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 70,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7682022600230341908",
+      "views_text": "65",
+      "views": 65,
+      "outlier_score": 0.08,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Head-to-Head Benchmark Comparison",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "YT_FUNNEL_OR_CTA",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 13,
+      "hashtags": [
+        "#DevilMayCry4",
+        "#DMC4",
+        "#AndroidGaming",
+        "#Winlator",
+        "#DisplayX",
+        "#PCGamesOnAndroid",
+        "#MobileGaming",
+        "#GamingTikTok",
+        "#Snapdragon8Gen2",
+        "#Capcom",
+        "#fyp",
+        "#foryou",
+        "#Steam"
+      ],
+      "sound": "Capcom Sound Team’s The Time Has Come (Nero's Combat)",
+      "caption": "Devil May Cry 4 SE benchmark on Android, run twice — Vulkan vs the new DisplayX renderer 👀⚔️ Winlator-Ludashi + Proton 11 on my S23 Ultra. Which one won? 🔥 Full breakdown on my YouTube!  #DevilMayCry4 #DMC4 #AndroidGaming #Winlator #DisplayX #PCGamesOnAndroid #MobileGaming #GamingTikTok #Snapdragon8Gen2 #Capcom #fyp #foryou #Steam",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 71,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7681029115822214420",
+      "views_text": "49",
+      "views": 49,
+      "outlier_score": 0.06,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Head-to-Head Benchmark Comparison",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 13,
+      "hashtags": [
+        "#DevilMayCry4",
+        "#DMC4",
+        "#AndroidGaming",
+        "#Winlator",
+        "#DisplayX",
+        "#PCGamesOnAndroid",
+        "#MobileGaming",
+        "#GamingTikTok",
+        "#Snapdragon8Gen2",
+        "#Capcom",
+        "#fyp",
+        "#foryou",
+        "#Steam"
+      ],
+      "sound": "Capcom Sound Team’s The Time Has Come (Nero's Combat)",
+      "caption": "Vulkan vs the new DisplayX renderer 👀⚔️ Winlator-Ludashi + Proton 11 | Devil May Cry 4 SE benchmark on Android, run twice on my S23 Ultra. Which one won?  #DevilMayCry4 #DMC4 #AndroidGaming #Winlator #DisplayX #PCGamesOnAndroid #MobileGaming #GamingTikTok #Snapdragon8Gen2 #Capcom #fyp #foryou #Steam",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 72,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7674302586664668436",
+      "views_text": "1901",
+      "views": 1901,
+      "outlier_score": 2.2,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 11,
+      "hashtags": [
+        "#NeedForSpeed",
+        "#NFSMostWanted",
+        "#AndroidGaming",
+        "#GameNative",
+        "#PCGamesOnAndroid",
+        "#MobileGaming",
+        "#GamingTikTok",
+        "#Snapdragon8Gen2",
+        "#RetroGaming",
+        "#fyp",
+        "#foryou"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "My settings to run Need for Speed Most Wanted (2005) on Android 🚔🏎️ The PC classic that was NEVER sold digitally, now running on my S23 Ultra with GameNative. Like & follow, and drop the next game you want me to test! #NeedForSpeed #NFSMostWanted #AndroidGaming #GameNative #PCGamesOnAndroid #MobileGaming #GamingTikTok #Snapdragon8Gen2 #RetroGaming #fyp #foryou",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 73,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7663869828096216341",
+      "views_text": "1518",
+      "views": 1518,
+      "outlier_score": 1.76,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 11,
+      "hashtags": [
+        "#DaveTheDiver",
+        "#AndroidGaming",
+        "#GameHub",
+        "#PCGamesOnAndroid",
+        "#MobileGaming",
+        "#GamingTikTok",
+        "#Snapdragon8Gen2",
+        "#CozyGames",
+        "#fyp",
+        "#foryou",
+        "#Steam"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "My config to run Dave the Diver on Android 🎮 GameHub + Proton 11 + latest Turnip drivers, running smooth on my S23 Ultra 🐟🍣 Like & follow, and drop the next game you want me to test! #DaveTheDiver #AndroidGaming #GameHub #PCGamesOnAndroid #MobileGaming #GamingTikTok #Snapdragon8Gen2 #CozyGames #fyp #foryou #Steam",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 74,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7660785229619105045",
+      "views_text": "852",
+      "views": 852,
+      "outlier_score": 0.99,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PS2 (Android)",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 7,
+      "hashtags": [
+        "#nfsmostwanted",
+        "#needforspeed",
+        "#ps2",
+        "#emulator",
+        "#androidgaming",
+        "#s23ultra",
+        "#gaming"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "The best Need for Speed ever… on a PHONE 🏁 NFS Most Wanted 2005 running at 2x resolution on the Galaxy S23 Ultra with NetherSX2-Turnip 🔥 Would you play PS2 games like this?  #nfsmostwanted #needforspeed #ps2 #emulator #androidgaming #s23ultra #gaming",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 75,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7653951450854198535",
+      "views_text": "662",
+      "views": 662,
+      "outlier_score": 0.77,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "Xbox / Xbox 360 (Android)",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 12,
+      "hashtags": [
+        "#xbox360",
+        "#emulator",
+        "#android",
+        "#androidgaming",
+        "#retrogaming",
+        "#mobilegaming",
+        "#xbox",
+        "#s23ultra",
+        "#emulation",
+        "#fyp",
+        "#tech",
+        "#gamingontiktok"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Xbox 360 games on your PHONE?! 🤯 X360 Mobile actually runs them. Testing on the S23 Ultra 🎮 #xbox360 #emulator #android #androidgaming #retrogaming #mobilegaming #xbox #s23ultra #emulation #fyp #tech #gamingontiktok",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 76,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7653413658172689672",
+      "views_text": "1509",
+      "views": 1509,
+      "outlier_score": 1.75,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Head-to-Head Benchmark Comparison",
+      "platform": "PS2 (Android)",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 14,
+      "hashtags": [
+        "#GTA",
+        "#GTASanAndreas",
+        "#PS2",
+        "#Xbox360",
+        "#AndroidGaming",
+        "#Emulation",
+        "#PS2Emulator",
+        "#Xbox360Emulator",
+        "#SamsungS23Ultra",
+        "#Snapdragon",
+        "#GamingOnPhone",
+        "#MobileGaming",
+        "#NetherSX2",
+        "#X360Mobile"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "PS2 vs Xbox 360 — GTA San Andreas on ONE phone 🤯 Snapdragon 8 Gen 2 doing work 📱 Which version looked better to you? 👇 #GTA #GTASanAndreas #PS2 #Xbox360 #AndroidGaming #Emulation #PS2Emulator #Xbox360Emulator #SamsungS23Ultra #Snapdragon #GamingOnPhone #MobileGaming #NetherSX2 #X360Mobile",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 77,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7651247351146745108",
+      "views_text": "5493",
+      "views": 5493,
+      "outlier_score": 6.37,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PS2 (Android)",
+      "triggers": [
+        "YT_FUNNEL_OR_CTA"
+      ],
+      "hashtag_count": 12,
+      "hashtags": [
+        "#ps2emulator",
+        "#nethersx2",
+        "#aethersx2",
+        "#androidemulation",
+        "#snapdragon",
+        "#androidgaming",
+        "#emulation",
+        "#retrogaming",
+        "#ps2",
+        "#turnipdriver",
+        "#fyp",
+        "#foryou"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "The PS2 emulator mod every Snapdragon user should know about 👀 NetherSX2-Turnip has Mesa Turnip drivers built in — better Vulkan performance, higher resolutions, and it installs right next to your existing NetherSX2. Link's on my YouTube (MuazEmulation) 🔗 #ps2emulator #nethersx2 #aethersx2 #androidemulation #snapdragon #androidgaming #emulation #retrogaming #ps2 #turnipdriver #fyp #foryou",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 78,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7650339541731118357",
+      "views_text": "718",
+      "views": 718,
+      "outlier_score": 0.83,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PS2 (Android)",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 12,
+      "hashtags": [
+        "#ps2emulator",
+        "#nethersx2",
+        "#simpsonshitandrun",
+        "#s23ultra",
+        "#androidgaming",
+        "#emulation",
+        "#retrogaming",
+        "#snapdragon8gen2",
+        "#mobilegaming",
+        "#fyp",
+        "#gamingtiktok",
+        "#ps2"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "The Simpsons: Hit & Run running on my Galaxy S23 Ultra 🤯 PS2 emulation with NetherSX2-Turnip (Vulkan) — Snapdragon 8 Gen 2 + Adreno 740.  #ps2emulator #nethersx2 #simpsonshitandrun #s23ultra #androidgaming #emulation #retrogaming #snapdragon8gen2 #mobilegaming #fyp #gamingtiktok #ps2",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 79,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7648555806069165333",
+      "views_text": "980",
+      "views": 980,
+      "outlier_score": 1.14,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "Mac (Apple Silicon)",
+      "triggers": [
+        "FRAME_GENERATION"
+      ],
+      "hashtag_count": 7,
+      "hashtags": [
+        "#LEGOBatman",
+        "#LegacyOfTheDarkKnight",
+        "#MacGaming",
+        "#CrossOver",
+        "#D3DMetal",
+        "#AppleSilicon",
+        "#M1Mac"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "LEGO Batman: Legacy of the Dark Knight running on a MacBook M1 Pro via CrossOver 26.1 + D3DMetal  with AMD FSR Frame Generation enabled. Open-world Gotham on Apple Silicon. 🖥 Device: MacBook Pro — M1 Pro, 16 GB RAM 🖥 OS: macOS Sonoma 14.6.1 🛠 Tool: CrossOver 26.1 (CodeWeavers) + D3DMetal #LEGOBatman #LegacyOfTheDarkKnight #MacGaming #CrossOver #D3DMetal #AppleSilicon #M1Mac",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 80,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7648224811730095381",
+      "views_text": "2290",
+      "views": 2290,
+      "outlier_score": 2.65,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [],
+      "hashtag_count": 9,
+      "hashtags": [
+        "#GameHub",
+        "#AndroidGaming",
+        "#PCGamesOnAndroid",
+        "#SteamOnAndroid",
+        "#AndroidEmulation",
+        "#MobileGaming",
+        "#GameHubUpdate",
+        "#EAGames",
+        "#GamingNews"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "GameHub 6.0.7 just dropped and it's MASSIVE 🔥 Steam friends chat, EA game support, app size cut in HALF, revamped controls and so much more 🎮📱 This is the update Android gamers have been waiting for!  #GameHub #AndroidGaming #PCGamesOnAndroid #SteamOnAndroid #AndroidEmulation #MobileGaming #GameHubUpdate #EAGames #GamingNews",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 81,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7646149751213198612",
+      "views_text": "431",
+      "views": 431,
+      "outlier_score": 0.5,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Viral Tech / Impossible Port / Industry News",
+      "platform": "PC / Windows on Android",
+      "triggers": [],
+      "hashtag_count": 10,
+      "hashtags": [
+        "#SteamDeck",
+        "#Valve",
+        "#GamingNews",
+        "#SteamMachine",
+        "#PCGaming",
+        "#GamingTok",
+        "#TechTok",
+        "#GamingHardware",
+        "#SteamDeckOLED",
+        "#Fyp"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Steam Deck 1TB just jumped to $949 😭 A $300 increase overnight. #SteamDeck #Valve #GamingNews #SteamMachine #PCGaming #GamingTok #TechTok #GamingHardware #SteamDeckOLED #Fyp",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 82,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7646136217817353492",
+      "views_text": "706",
+      "views": 706,
+      "outlier_score": 0.82,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "FRAME_GENERATION"
+      ],
+      "hashtag_count": 9,
+      "hashtags": [
+        "#GameNative",
+        "#AndroidGaming",
+        "#PCGamesOnAndroid",
+        "#AndroidEmulation",
+        "#MobileGaming",
+        "#GameNativeUpdate",
+        "#SamsungGalaxyS23Ultra",
+        "#GamingNews",
+        "#EmulationAndroid"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "GameNative v1.0.0 prerelease just dropped and it's HUGE 🔥 Vulkan renderer, better AI frame gen, Steam online mode, controller fixes AND a battery drain fix 🔋 Two builds available — grab yours now! 🎮  #GameNative #AndroidGaming #PCGamesOnAndroid #AndroidEmulation #MobileGaming #GameNativeUpdate #SamsungGalaxyS23Ultra #GamingNews #EmulationAndroid",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 83,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7646115430381243668",
+      "views_text": "1384",
+      "views": 1384,
+      "outlier_score": 1.6,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Head-to-Head Benchmark Comparison",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 10,
+      "hashtags": [
+        "#GTAIV",
+        "#AndroidGaming",
+        "#WindowsOnAndroid",
+        "#GamingOnPhone",
+        "#WinNative",
+        "#SnapdragonGaming",
+        "#TechTok",
+        "#MobileGaming",
+        "#DriverBenchmark",
+        "#GTA4"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Turnip v26.2.0 R5 vs Patched Driver | GTA IV Benchmark on WinNative | S23 Ultra (Snapdragon 8 Gen 2)  Watch till the end for the results 👇   #GTAIV #AndroidGaming #WindowsOnAndroid #GamingOnPhone #WinNative #SnapdragonGaming #TechTok #MobileGaming #DriverBenchmark #GTA4",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 84,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7645612762130992404",
+      "views_text": "2345",
+      "views": 2345,
+      "outlier_score": 2.72,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "FREE_OR_OPEN_SOURCE",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 6,
+      "hashtags": [
+        "#CarMechanicSimulator2018",
+        "#AndroidGaming",
+        "#Snapdragon8Gen2",
+        "#GameHub",
+        "#S23Ultra",
+        "#WindowsGamesOnAndroid"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Running Car Mechanic Simulator 2018 on Samsung Galaxy S23 Ultra (Snapdragon 8 Gen 2) using GameHub + Proton 10 🔧📱 Game was free on Steam recently – now playable on Android. #CarMechanicSimulator2018 #AndroidGaming #Snapdragon8Gen2 #GameHub #S23Ultra #WindowsGamesOnAndroid",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 85,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7645396315396066580",
+      "views_text": "863",
+      "views": 863,
+      "outlier_score": 1.0,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 9,
+      "hashtags": [
+        "#Silksong",
+        "#HollowKnight",
+        "#FourthChorus",
+        "#WinNative",
+        "#AndroidGaming",
+        "#PCGamesOnAndroid",
+        "#MobileGaming",
+        "#GamingTikTok",
+        "#GalaxyS23Ultra"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "I dropped a giant boulder on a towering robot in Hollow Knight: Silksong… on ANDROID 🤖💥😭 4-phase giant automaton boss fight running in your pocket 🔥 📱 Galaxy S23 Ultra | Snapdragon 8 Gen 2 | Adreno 740 ⚙️ WinNative | Proton 10.0-4 | Turnip V26.2.0 R4 | DXVK 2.7.1 Drop a ⚙️ if you want more Silksong boss fights on Android! #Silksong #HollowKnight #FourthChorus #WinNative #AndroidGaming #PCGamesOnAndroid #MobileGaming #GamingTikTok #GalaxyS23Ultra",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 86,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7642078816998935829",
+      "views_text": "13.9K",
+      "views": 13900,
+      "outlier_score": 16.11,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Tech Explainer / Optimization Tip",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "FRAME_GENERATION"
+      ],
+      "hashtag_count": 10,
+      "hashtags": [
+        "#GameHub",
+        "#AndroidGaming",
+        "#MobileGaming",
+        "#GamingTips",
+        "#AIGaming",
+        "#BatterySaver",
+        "#GameHubApp",
+        "#MobileGamer",
+        "#s23ultra",
+        "#Emulation"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "GameHub AI Frame Generation isn't magic — but use it RIGHT and your battery drops to 1/3 🔋⚡ Cap FPS first, THEN enable AI. Same smooth gameplay, way less heat. #GameHub #AndroidGaming #MobileGaming #GamingTips #AIGaming #BatterySaver #GameHubApp #MobileGamer#s23ultra#Emulation",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 87,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7641580988019100949",
+      "views_text": "575",
+      "views": 575,
+      "outlier_score": 0.67,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 11,
+      "hashtags": [
+        "#Silksong",
+        "#HollowKnight",
+        "#Lace",
+        "#DeepDocks",
+        "#WinNative",
+        "#AndroidGaming",
+        "#PCGamesOnAndroid",
+        "#MobileGaming",
+        "#GamingTikTok",
+        "#GalaxyS23Ultra",
+        "#Snapdragon8Gen2"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Defeated Lace in Hollow Knight: Silksong… on ANDROID 🗡️😭 She parries. She lunges. She sings. And I beat her on a phone 💀🔥 📱 Galaxy S23 Ultra | Snapdragon 8 Gen 2 | Adreno 740 ⚙️ WinNative | Proton 10.0-4 | Turnip V26.2.0 R4 | DXVK 2.7.1 Drop a 🗡️ if you want more Silksong boss fights on Android! #Silksong #HollowKnight #Lace #DeepDocks #WinNative #AndroidGaming #PCGamesOnAndroid #MobileGaming #GamingTikTok #GalaxyS23Ultra #Snapdragon8Gen2",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 88,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7641470995093622037",
+      "views_text": "1943",
+      "views": 1943,
+      "outlier_score": 2.25,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "YT_FUNNEL_OR_CTA",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 14,
+      "hashtags": [
+        "#Hades",
+        "#HadesGame",
+        "#AndroidGaming",
+        "#WinNative",
+        "#PCGamesOnAndroid",
+        "#MobileGaming",
+        "#GamingTikTok",
+        "#Snapdragon8Gen2",
+        "#Roguelike",
+        "#Roguelite",
+        "#fyp",
+        "#foryou",
+        "#Steam",
+        "#SupergiantGames"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Hades on Android and it actually runs 😭⚔️ S23 Ultra + WinNative doing things it shouldn't. 98% positive on Steam and now it's in your pocket 🔥 Full config on my YouTube! #Hades #HadesGame #AndroidGaming #WinNative #PCGamesOnAndroid #MobileGaming #GamingTikTok #Snapdragon8Gen2 #Roguelike #Roguelite #fyp #foryou #Steam #SupergiantGames",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 89,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7639439011701902600",
+      "views_text": "22.5K",
+      "views": 22500,
+      "outlier_score": 26.07,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "FREE_OR_OPEN_SOURCE"
+      ],
+      "hashtag_count": 10,
+      "hashtags": [
+        "#WinNative",
+        "#Winlator",
+        "#AndroidGaming",
+        "#PCGaming",
+        "#OpenSource",
+        "#SteamOnAndroid",
+        "#MobileGaming",
+        "#GamersOfTikTok",
+        "#TechTok",
+        "#AndroidEmulator"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "A NEW Android PC emulator just dropped and it's OPEN SOURCE 🔥 Meet WinNative — a Winlator fork with a full modern UI 👀 Download from WinNative github page. #WinNative #Winlator #AndroidGaming #PCGaming #OpenSource #SteamOnAndroid #MobileGaming #GamersOfTikTok #TechTok #AndroidEmulator",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 90,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7637426722262076692",
+      "views_text": "34.8K",
+      "views": 34800,
+      "outlier_score": 40.32,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "FRAME_GENERATION",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 12,
+      "hashtags": [
+        "#GameHub",
+        "#AndroidGaming",
+        "#SteamOnAndroid",
+        "#PCGamingOnAndroid",
+        "#GalaxyS23Ultra",
+        "#Snapdragon8Gen2",
+        "#MobileGaming",
+        "#AndroidPC",
+        "#FrameGeneration",
+        "#TechTok",
+        "#GamingTok",
+        "#GameHubBeta"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "GameHub just changed Android PC gaming forever 👀🔥 v6.0.1 Beta dropped AI Frame Interpolation for your ENTIRE library — not just select games. ALL of them. Tested on Samsung Galaxy S23 Ultra 📱 Snapdragon 8 Gen 2 | Adreno 740 What dropped in this update: 🤖 AI Frame Interpolation — every game 🎮 Gyroscope camera control ⚡ Hotkey virtual button switching 👆 New touchscreen input modes 🚀 Faster Steam launch times 🔧 Steam login & download fixes Android PC gaming is moving FAST. Follow for more 👇 #GameHub #AndroidGaming #SteamOnAndroid #PCGamingOnAndroid #GalaxyS23Ultra #Snapdragon8Gen2 #MobileGaming #AndroidPC #FrameGeneration #TechTok #GamingTok #GameHubBeta",
+      "deep_dissected": true
+    },
+    {
+      "grid_index": 91,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7637029391872052481",
+      "views_text": "866",
+      "views": 866,
+      "outlier_score": 1.0,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 13,
+      "hashtags": [
+        "#Subnautica",
+        "#CuddleFish",
+        "#AndroidGaming",
+        "#PCGamesOnAndroid",
+        "#GameHub",
+        "#SamsungGalaxy",
+        "#S23Ultra",
+        "#MobileGaming",
+        "#SurvivalGame",
+        "#UnderwaterGame",
+        "#fyp",
+        "#gaming",
+        "#foryoupage"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Playing with my Cuddlefish in Subnautica on Samsung Galaxy S23 Ultra 🌊 Real Windows PC game running on Android with GameHub 🔥 📱 S23 Ultra | Snapdragon 8 Gen 2 🍷 Proton 10.0-arm64x-2 🎮 Turnip V26.2.0 R3 + DXVK 2.3.1 🧠 FEXCore 2604 Extreme #Subnautica #CuddleFish #AndroidGaming #PCGamesOnAndroid #GameHub #SamsungGalaxy #S23Ultra #MobileGaming #SurvivalGame #UnderwaterGame #fyp #gaming #foryoupage",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 92,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7636858814523870481",
+      "views_text": "405",
+      "views": 405,
+      "outlier_score": 0.47,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 16,
+      "hashtags": [
+        "#GTA4",
+        "#TLAD",
+        "#TheLostAndDamned",
+        "#GrandTheftAuto",
+        "#AndroidGaming",
+        "#GamingOnAndroid",
+        "#PCGamesOnAndroid",
+        "#GameHub",
+        "#SamsungGalaxy",
+        "#S23Ultra",
+        "#MobileGaming",
+        "#GTA",
+        "#GrandTheftAutoIV",
+        "#fyp",
+        "#gaming",
+        "#foryoupage"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Throwing hands in GTA IV: The Lost and Damned on my Samsung Galaxy S23 Ultra 🔥 No PC. No cloud. Just GameHub + Proton 10 doing the work 👇 📱 S23 Ultra | Snapdragon 8 Gen 2 🍷 Proton 10.0-arm64x-2 🎮 Turnip V26.2.0 + DXVK 2.7.1 🧠 FEXCore 2604 Extreme #GTA4 #TLAD #TheLostAndDamned #GrandTheftAuto #AndroidGaming #GamingOnAndroid #PCGamesOnAndroid #GameHub #SamsungGalaxy #S23Ultra #MobileGaming #GTA #GrandTheftAutoIV #fyp #gaming #foryoupage",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 93,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7635759583394401552",
+      "views_text": "2106",
+      "views": 2106,
+      "outlier_score": 2.44,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 15,
+      "hashtags": [
+        "#GTA4",
+        "#TBOGT",
+        "#GrandTheftAuto",
+        "#AndroidGaming",
+        "#GamingOnAndroid",
+        "#PCGamesOnAndroid",
+        "#GameHub",
+        "#SamsungGalaxy",
+        "#S23Ultra",
+        "#MobileGaming",
+        "#GTA",
+        "#GrandTheftAutoIV",
+        "#fyp",
+        "#gaming",
+        "#foryoupage"
+      ],
+      "sound": "MEmulation’s original sound - MEmulation",
+      "caption": "Driving the Bullet GT in GTA IV: The Ballad of Gay Tony on my Samsung Galaxy S23 Ultra 🔥 No PC. No cloud. Just GameHub + Proton 10 doing the work 👇 📱 S23 Ultra | Snapdragon 8 Gen 2 🍷 Proton 10.0-arm64x-2 🎮 Turnip V26.2.0 + DXVK 2.7.1 🧠 FEXCore 2604 Extreme #GTA4 #TBOGT #GrandTheftAuto #AndroidGaming #GamingOnAndroid #PCGamesOnAndroid #GameHub #SamsungGalaxy #S23Ultra #MobileGaming #GTA #GrandTheftAutoIV #fyp #gaming #foryoupage",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 94,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7633022177872317697",
+      "views_text": "391",
+      "views": 391,
+      "outlier_score": 0.45,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 10,
+      "hashtags": [
+        "#Silksong",
+        "#HollowKnight",
+        "#BellBeast",
+        "#WinNative",
+        "#AndroidGaming",
+        "#PCGamesOnAndroid",
+        "#MobileGaming",
+        "#GamingTikTok",
+        "#Snapdragon8Gen2",
+        "#GalaxyS23Ultra"
+      ],
+      "sound": "MEmulation’s original sound - Muaz Emulation",
+      "caption": "Defeated the Bell Beast in Hollow Knight: Silksong… on ANDROID 😭🔥 Galaxy S23 Ultra + WinNative = Steam GOTY running in your pocket 📱 Snapdragon 8 Gen 2 | Proton 10.0-4 | Turnip V26.2.0 R1 | DXVK 2.7.1 Drop a 🕷️ if you want more boss fights on Android! #Silksong #HollowKnight #BellBeast #WinNative #AndroidGaming #PCGamesOnAndroid #MobileGaming #GamingTikTok #Snapdragon8Gen2 #GalaxyS23Ultra",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 95,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7632961754208767248",
+      "views_text": "356",
+      "views": 356,
+      "outlier_score": 0.41,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "YT_FUNNEL_OR_CTA",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 12,
+      "hashtags": [
+        "#SubnauticaBelowZero",
+        "#Subnautica",
+        "#AndroidGaming",
+        "#GameNative",
+        "#PCGamesOnAndroid",
+        "#MobileGaming",
+        "#GamingTikTok",
+        "#Snapdragon8Gen2",
+        "#SurvivalGames",
+        "#fyp",
+        "#foryou",
+        "#Steam"
+      ],
+      "sound": "MEmulation’s original sound - Muaz Emulation",
+      "caption": "Not the mobile port — the actual Steam PC version of Subnautica Below Zero running on Android 😭❄️ Galaxy S23 Ultra + GameNative goes crazy. Full config on my YouTube! #SubnauticaBelowZero #Subnautica #AndroidGaming #GameNative #PCGamesOnAndroid #MobileGaming #GamingTikTok #Snapdragon8Gen2 #SurvivalGames #fyp #foryou #Steam",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 96,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7632931754642394385",
+      "views_text": "395",
+      "views": 395,
+      "outlier_score": 0.46,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "YT_FUNNEL_OR_CTA",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 12,
+      "hashtags": [
+        "#PEAK",
+        "#PEAKgame",
+        "#AndroidGaming",
+        "#GameNative",
+        "#PCGamesOnAndroid",
+        "#MobileGaming",
+        "#GamingTikTok",
+        "#Snapdragon8Gen2",
+        "#CoopGames",
+        "#fyp",
+        "#foryou",
+        "#Steam"
+      ],
+      "sound": "MEmulation’s original sound - Muaz Emulation",
+      "caption": "PEAK running on Android and it actually works 😭🔥 Galaxy S23 Ultra + GameNative on the mountain grind. Full config on my YouTube! ⛰️ #PEAK #PEAKgame #AndroidGaming #GameNative #PCGamesOnAndroid #MobileGaming #GamingTikTok #Snapdragon8Gen2 #CoopGames #fyp #foryou #Steam",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 97,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7632719275232398609",
+      "views_text": "40",
+      "views": 40,
+      "outlier_score": 0.05,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Head-to-Head Benchmark Comparison",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "YT_FUNNEL_OR_CTA",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 15,
+      "hashtags": [
+        "#WinNative",
+        "#DMC4",
+        "#DevilMayCry4",
+        "#ProtonAndroid",
+        "#AndroidGaming",
+        "#SteamOnAndroid",
+        "#FPSTest",
+        "#MobileGaming",
+        "#WindowsGamesOnAndroid",
+        "#TurnipDriver",
+        "#DXVK",
+        "#FEXCore",
+        "#GamingOnAndroid",
+        "#SamsungS23Ultra",
+        "#Snapdragon8Gen2"
+      ],
+      "sound": "Capcom Sound Team’s The Time Has Come (Nero's Combat)",
+      "caption": "Proton 11 vs 10 vs 9 running Devil May Cry 4 on Android 😤 Same drivers. Same DXVK. Same FEXCore preset. Very different results. Samsung S23 Ultra | Snapdragon 8 Gen 2 💪 WinNative | Turnip 26.2.0 R1 | DXVK 1.10.3 | FEXCore 2604 Full benchmark breakdown on YouTube 👇 #WinNative #DMC4 #DevilMayCry4 #ProtonAndroid #AndroidGaming #SteamOnAndroid #FPSTest #MobileGaming #WindowsGamesOnAndroid #TurnipDriver #DXVK #FEXCore #GamingOnAndroid #SamsungS23Ultra #Snapdragon8Gen2",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 98,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7632406904609852688",
+      "views_text": "510",
+      "views": 510,
+      "outlier_score": 0.59,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "YT_FUNNEL_OR_CTA",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 12,
+      "hashtags": [
+        "#VampireCrawlers",
+        "#VampireSurvivors",
+        "#AndroidGaming",
+        "#GameNative",
+        "#PCGamesOnAndroid",
+        "#MobileGaming",
+        "#GamingTikTok",
+        "#Snapdragon8Gen2",
+        "#Roguelite",
+        "#fyp",
+        "#foryou",
+        "#Steam"
+      ],
+      "sound": "MEmulation’s original sound - Muaz Emulation",
+      "caption": "Vampire Crawlers just dropped and it's already running on Android 😭🔥 Galaxy S23 Ultra + GameNative is incredible. Full config on my YouTube!  #VampireCrawlers #VampireSurvivors #AndroidGaming #GameNative #PCGamesOnAndroid #MobileGaming #GamingTikTok #Snapdragon8Gen2 #Roguelite #fyp #foryou #Steam",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 99,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7632035643148799233",
+      "views_text": "915",
+      "views": 915,
+      "outlier_score": 1.06,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "Mac (Apple Silicon)",
+      "triggers": [
+        "FREE_OR_OPEN_SOURCE"
+      ],
+      "hashtag_count": 13,
+      "hashtags": [
+        "#Doomblade",
+        "#FreeGame",
+        "#EpicGames",
+        "#MacGaming",
+        "#GameOnMac",
+        "#M1Mac",
+        "#PCGamesOnMac",
+        "#Metroidvania",
+        "#TechTok",
+        "#GamersOfTikTok",
+        "#Sikarugir",
+        "#FreeEpicGame",
+        "#IndieGame"
+      ],
+      "sound": "MEmulation’s original sound - Muaz Emulation",
+      "caption": "This game is FREE on Epic right now — and I ran it on Mac 🗡️👀 Doomblade = sentient weapon + Gloom Girl + 2D Metroidvania chaos. No Mac port. Grabbed the free Windows version and threw Wine at it 😤 Here's how it actually runs on M1 Pro 👆 💻 MacBook Pro M1 Pro / 16GB / Sonoma 14.6.1 ⚙️ Sikarugir Wine 10.0 + D3DMetal FREE until April 30 on Epic #Doomblade #FreeGame #EpicGames #MacGaming #GameOnMac #M1Mac #PCGamesOnMac #Metroidvania #TechTok #GamersOfTikTok #Sikarugir #FreeEpicGame #IndieGame",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 100,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7631639220821462273",
+      "views_text": "212",
+      "views": 212,
+      "outlier_score": 0.25,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Emulator / AOT Release & Changelog Breakdown",
+      "platform": "Mac (Apple Silicon)",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE"
+      ],
+      "hashtag_count": 12,
+      "hashtags": [
+        "#MOUSEGame",
+        "#MacGaming",
+        "#GameOnMac",
+        "#M1Mac",
+        "#PCGamesOnMac",
+        "#BoomerShooter",
+        "#IndieGame",
+        "#TechTok",
+        "#GamersOfTikTok",
+        "#SteamGames",
+        "#Sikarugir",
+        "#NewGame2026"
+      ],
+      "sound": "MEmulation’s original sound - Muaz Emulation",
+      "caption": "1930s cartoon FPS on a MacBook?? No native port. Just Wine. 🐭🎷🔫 MOUSE: P.I. For Hire just dropped on Steam — Windows only. Running it on M1 Pro via Sikarugir + D3DMetal and it GOES 👀 💻 MacBook Pro M1 Pro / 16GB / Sonoma 14.6.1 ⚙️ Sikarugir Wine 10.0 + D3DMetal 🎮 1512x945 | SMAA | Medium preset #MOUSEGame #MacGaming #GameOnMac #M1Mac #PCGamesOnMac #BoomerShooter #IndieGame #TechTok #GamersOfTikTok #SteamGames #Sikarugir #NewGame2026",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 101,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7630512369399074049",
+      "views_text": "855",
+      "views": 855,
+      "outlier_score": 0.99,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "YT_FUNNEL_OR_CTA",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 11,
+      "hashtags": [
+        "#BioShockInfinite",
+        "#AndroidGaming",
+        "#GameNative",
+        "#PCGamesOnAndroid",
+        "#MobileGaming",
+        "#GamingTikTok",
+        "#Snapdragon8Gen2",
+        "#Proton",
+        "#fyp",
+        "#foryou",
+        "#Steam"
+      ],
+      "sound": "MEmulation’s original sound - Muaz Emulation",
+      "caption": "BioShock Infinite actually running on an Android phone 😭🔥 Galaxy S23 Ultra + GameNative is something else. Full config on my YouTube!  #BioShockInfinite #AndroidGaming #GameNative #PCGamesOnAndroid #MobileGaming #GamingTikTok #Snapdragon8Gen2 #Proton #fyp #foryou #Steam",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 102,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7629845161232616721",
+      "views_text": "1779",
+      "views": 1779,
+      "outlier_score": 2.06,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "YT_FUNNEL_OR_CTA",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 13,
+      "hashtags": [
+        "#Borderlands2",
+        "#AndroidGaming",
+        "#GameNative",
+        "#PCGamesOnAndroid",
+        "#SteamOnAndroid",
+        "#MobileGaming",
+        "#GamingTikTok",
+        "#Snapdragon",
+        "#Samsung",
+        "#Borderlands",
+        "#fyp",
+        "#foryou",
+        "#gaming"
+      ],
+      "sound": "MEmulation’s original sound - Muaz Emulation",
+      "caption": "POV: You're playing Borderlands 2 (FULL Steam PC game) on your Android phone 🤯🔫 Samsung Galaxy S23 Ultra + GameNative making it happen – full config guide on YouTube! #Borderlands2 #AndroidGaming #GameNative #PCGamesOnAndroid #SteamOnAndroid #MobileGaming #GamingTikTok #Snapdragon #Samsung #Borderlands #fyp #foryou #gaming",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 103,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7629577029670767873",
+      "views_text": "601",
+      "views": 601,
+      "outlier_score": 0.7,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "YT_FUNNEL_OR_CTA",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 10,
+      "hashtags": [
+        "#BioShockInfinite",
+        "#AndroidGaming",
+        "#GameNative",
+        "#PCGamesOnAndroid",
+        "#MobileGaming",
+        "#GamingTikTok",
+        "#Snapdragon8Gen2",
+        "#Proton",
+        "#fyp",
+        "#foryou"
+      ],
+      "sound": "MEmulation’s original sound - Muaz Emulation",
+      "caption": "BioShock Infinite running on an Android phone?? 😭🔥 Samsung Galaxy S23 Ultra + GameNative doing work | Full config in my YouTube video!  #BioShockInfinite #AndroidGaming #GameNative #PCGamesOnAndroid #MobileGaming #GamingTikTok #Snapdragon8Gen2 #Proton #fyp #foryou",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 104,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7627615200803310868",
+      "views_text": "23.7K",
+      "views": 23700,
+      "outlier_score": 27.46,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Head-to-Head Benchmark Comparison",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE"
+      ],
+      "hashtag_count": 15,
+      "hashtags": [
+        "#GameNative",
+        "#GameHub",
+        "#DevilMayCry4",
+        "#DMC4",
+        "#AndroidGaming",
+        "#SteamOnAndroid",
+        "#FPSTest",
+        "#MobileGaming",
+        "#WindowsGamesOnAndroid",
+        "#TurnipDriver",
+        "#DXVK",
+        "#GamingOnAndroid",
+        "#PCGamingMobile",
+        "#AndroidGamers",
+        "#GameTest"
+      ],
+      "sound": "Capcom Sound Team’s The Time Has Come (Nero's Combat)",
+      "caption": "GameNative vs GameHub running Devil May Cry 4 on Android 😤 Same drivers. Same settings. Very different results. Full benchmark breakdown 👇 #GameNative #GameHub #DevilMayCry4 #DMC4 #AndroidGaming #SteamOnAndroid #FPSTest #MobileGaming #WindowsGamesOnAndroid #TurnipDriver #DXVK #GamingOnAndroid #PCGamingMobile #AndroidGamers #GameTest",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 105,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7627484371921947925",
+      "views_text": "520",
+      "views": 520,
+      "outlier_score": 0.6,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "Mac (Apple Silicon)",
+      "triggers": [],
+      "hashtag_count": 15,
+      "hashtags": [
+        "#PlateUp",
+        "#MacGaming",
+        "#GameOnMac",
+        "#M1Mac",
+        "#MacBook",
+        "#PCGamesOnMac",
+        "#CoOpGaming",
+        "#CookingGame",
+        "#GamingOnMac",
+        "#TechTok",
+        "#GamersOfTikTok",
+        "#IndieGames",
+        "#MacTok",
+        "#Sikarugir",
+        "#WindowsOnMac"
+      ],
+      "sound": "MEmulation’s original sound - Muaz Emulation",
+      "caption": "PlateUp! has NO Mac version… so I forced it to run on my M1 MacBook 🍳💀 Windows-only Steam game. Apple Silicon Mac. Zero official support. And it actually KIND OF works?! 👀 Here's what I used: ⚙️ Sikarugir (Wine wrapper for macOS) 🎨 D3DMetal (DirectX via Apple Metal) 💻 MacBook Pro M1 Pro / 16GB / Sonoma 14.6.1 Full test + setup in the video 👆 #PlateUp #MacGaming #GameOnMac #M1Mac #MacBook #PCGamesOnMac #CoOpGaming #CookingGame #GamingOnMac #TechTok #GamersOfTikTok #IndieGames #MacTok #Sikarugir #WindowsOnMac",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 106,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7626503633500179733",
+      "views_text": "8",
+      "views": 8,
+      "outlier_score": 0.01,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 8,
+      "hashtags": [
+        "#Silksong",
+        "#HollowKnight",
+        "#GameNative",
+        "#AndroidGaming",
+        "#MobileGaming",
+        "#GalaxyS23Ultra",
+        "#PCGamesOnAndroid",
+        "#GamingTikTok"
+      ],
+      "sound": "MEmulation’s original sound - Muaz Emulation",
+      "caption": "Hollow Knight: Silksong on Android?? Yes, really 😭🎮 Galaxy S23 Ultra + GameNative = actual PC games on your phone 📱 Snapdragon 8 Gen 2 ⚙️ GameNative 0.8.1 | Proton 9.0 | Turnip 26 | DXVK 2.7.1 Drop a 🔥 if you want more GameNative tests! #Silksong #HollowKnight #GameNative #AndroidGaming #MobileGaming #GalaxyS23Ultra #PCGamesOnAndroid #GamingTikTok",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 107,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7626472903801965844",
+      "views_text": "10",
+      "views": 10,
+      "outlier_score": 0.01,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "Mac (Apple Silicon)",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE"
+      ],
+      "hashtag_count": 12,
+      "hashtags": [
+        "#PEAK",
+        "#PEAKGame",
+        "#MacGaming",
+        "#M1Mac",
+        "#MacBook",
+        "#GamingOnMac",
+        "#CoOpGames",
+        "#PCGamesOnMac",
+        "#Sikarugir",
+        "#IndieGames",
+        "#GamersOfTikTok",
+        "#TechTok"
+      ],
+      "sound": "MEmulation’s original sound - Muaz Emulation",
+      "caption": "Playing PEAK on Mac with NO native port 😤🏔️  Windows-only Steam game running on M1 Pro MacBook via Sikarugir + D3DMetal and the results are actually wild 👀 Setup: 📱 MacBook Pro M1 Pro / 16GB / Sonoma 14.6.1 🎮 PEAK (Steam Windows version) ⚙️ Sikarugir + D3DMetal #PEAK #PEAKGame #MacGaming #M1Mac #MacBook #GamingOnMac #CoOpGames #PCGamesOnMac #Sikarugir #IndieGames #GamersOfTikTok #TechTok",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 108,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7626312420784344341",
+      "views_text": "2276",
+      "views": 2276,
+      "outlier_score": 2.64,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 10,
+      "hashtags": [
+        "#AndroidGaming",
+        "#GameNative",
+        "#Subnautica",
+        "#MobileGaming",
+        "#PCGames",
+        "#GamingTikTok",
+        "#Snapdragon",
+        "#GameplayTest",
+        "#AndroidTech",
+        "#GalaxyS23Ultra"
+      ],
+      "sound": "MEmulation’s original sound - Muaz Emulation",
+      "caption": "Subnautica on Android — Galaxy S23 Ultra + GameNative 🎮 | PC Version Running Subnautica on Android with GameNative 😳 Snapdragon 8 Gen 2 is no joke. Would you try this? 👇 #AndroidGaming #GameNative #Subnautica #MobileGaming #PCGames #GamingTikTok #Snapdragon #GameplayTest #AndroidTech #GalaxyS23Ultra",
+      "deep_dissected": false
+    },
+    {
+      "grid_index": 109,
+      "url": "https://www.tiktok.com/@muaz_emulation/video/7626061746838752533",
+      "views_text": "13",
+      "views": 13,
+      "outlier_score": 0.02,
+      "is_pinned": false,
+      "era": "Giai đoạn 1: Raw Gameplay & Benchmark (#70–#109)",
+      "pillar": "Real-Device Gameplay / Config Showcase",
+      "platform": "PC / Windows on Android",
+      "triggers": [
+        "NO_EMULATOR_OR_NATIVE",
+        "S23_ULTRA_ANCHOR"
+      ],
+      "hashtag_count": 10,
+      "hashtags": [
+        "#AndroidGaming",
+        "#PCGaming",
+        "#GameNative",
+        "#MobileGaming",
+        "#GalaxyS23Ultra",
+        "#Snapdragon8Gen2",
+        "#CloneDrone",
+        "#Emulation",
+        "#GamingTok",
+        "#PhoneGaming"
+      ],
+      "sound": "MEmulation’s original sound - Muaz Emulation",
+      "caption": "POV: You're playing a PC game… on your phone 😳🔥 Clone Drone in the Danger Zone running on Android via GameNative — no cap, this actually works. 📱 Galaxy S23 Ultra (Snapdragon 8 Gen 2) ⚡ Smooth. Real gameplay. No cuts. 🛠️ Stack: GameNative 0.8.1 • Wine proton-10 arm64ec • Turnip v26.1 • DXVK 2.6.1 • FEXCore 2512 ⚠️ Screen recording slightly affects perf — raw is even smoother Would YOU play PC games on your phone? 👇 #AndroidGaming #PCGaming #GameNative #MobileGaming #GalaxyS23Ultra #Snapdragon8Gen2 #CloneDrone #Emulation #GamingTok #PhoneGaming",
+      "deep_dissected": false
+    }
+  ]
+}

@@ -8,12 +8,13 @@ description: >-
 
 # TikTok Trend Video Creator (`tiktok-trend-video-creator`)
 
-Quy trình thực chiến 6 bước để sản xuất kịch bản & kế hoạch dựng video TikTok xu hướng dựa trên dữ liệu đã kiểm chứng (nguồn hiện tại: `@tam_thefox` — v1.0, tích lũy liên tục theo cơ chế additive).
+Quy trình thực chiến 6 bước để sản xuất kịch bản & kế hoạch dựng video TikTok xu hướng dựa trên dữ liệu đã kiểm chứng (nguồn hiện tại: `@tam_thefox` — v1.0 & `@muaz_emulation` — v1.1, tích lũy liên tục theo cơ chế additive).
 
 > **Tài liệu tham chiếu (Progressive Disclosure — chỉ mở đọc khi tới bước tương ứng):**
 > - Ngân hàng mẫu Hook 0–3s thực chiến: [hook-bank.md](./references/hook-bank.md)
-> - 5 Khung kịch bản theo mốc thời gian & Case Study đối chiếu: [script-templates.md](./references/script-templates.md)
-> - Bộ quy tắc bắt buộc toàn dự án: [tiktok-content-rules.md](../../rules/tiktok-content-rules.md)
+> - 6 Khung kịch bản theo mốc thời gian (`Template A–F`) & Case Study đối chiếu: [script-templates.md](./references/script-templates.md)
+> - Skill chuyên sâu cho video Faceless Công nghệ / Giả lập dạng Micro-Diagram (`@muaz_emulation`): [faceless-tech-explainer-video](../faceless-tech-explainer-video/SKILL.md)
+> - Bộ quy tắc bắt buộc toàn dự án (`[R-01]`–`[R-14]`): [tiktok-content-rules.md](../../rules/tiktok-content-rules.md)
 
 ---
 
