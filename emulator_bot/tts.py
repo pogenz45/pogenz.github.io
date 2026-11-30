@@ -20,9 +20,15 @@ from emulator_bot.config import (
     DEFAULT_TTS_PROVIDER,
     DEFAULT_TTS_RATE,
     DEFAULT_TTS_VOICE,
+    LOCKED_SOUTHERN_MALE_VOICE,
     find_ffprobe,
 )
 from emulator_bot.schemas import StoryboardBeat
+
+
+def enforce_southern_male_voice(voice: str | None) -> str:
+    """Khóa cứng duy nhất giọng Nam miền Nam (vi-VN-NamMinhNeural), cấm tuyệt đối giọng nữ."""
+    return LOCKED_SOUTHERN_MALE_VOICE
 
 
 @dataclass
@@ -97,7 +103,6 @@ def _synth_cit_once(
         "format": "wav",
         "use_pronunciation_dict": True,
     }
-    # Prefer /api/tts/generate-with-subtitles for exact sentence cues
     r = requests.post(
         f"{base_url.rstrip('/')}/api/tts/generate-with-subtitles",
         headers=_cit_headers(),
@@ -120,7 +125,6 @@ def _synth_cit_once(
                 )
             return cues
 
-    # Fallback to /api/tts/generate binary WAV endpoint
     r2 = requests.post(
         f"{base_url.rstrip('/')}/api/tts/generate",
         headers=_cit_headers(),
@@ -139,14 +143,17 @@ async def _synth_edge_tts_once(
     out_path: Path,
     voice: str,
     rate: str,
+    *,
+    boundary: str = "WordBoundary",
 ) -> list[WordTiming]:
+    locked_voice = enforce_southern_male_voice(voice)
     comm = edge_tts.Communicate(
         text,
-        voice,
+        locked_voice,
         rate=rate,
-        boundary="WordBoundary",
-        connect_timeout=8,
-        receive_timeout=15,
+        boundary=boundary,
+        connect_timeout=10,
+        receive_timeout=25,
     )
     audio_chunks: list[bytes] = []
     timings: list[WordTiming] = []
@@ -154,7 +161,7 @@ async def _synth_edge_tts_once(
         ctype = chunk.get("type")
         if ctype == "audio":
             audio_chunks.append(chunk["data"])
-        elif ctype == "WordBoundary":
+        elif ctype in ("WordBoundary", "SentenceBoundary"):
             offset_s = float(chunk.get("offset", 0)) / 10_000_000.0
             dur_s = float(chunk.get("duration", 0)) / 10_000_000.0
             timings.append(
@@ -168,13 +175,6 @@ async def _synth_edge_tts_once(
         raise RuntimeError("edge-tts returned 0 audio bytes.")
     out_path.write_bytes(b"".join(audio_chunks))
     return timings
-
-
-def _synth_gtts_fallback(text: str, out_path: Path) -> None:
-    from gtts import gTTS
-
-    tts = gTTS(text=text, lang="vi", slow=False)
-    tts.save(str(out_path))
 
 
 def _cache_fingerprint(text: str, provider: str, voice: str, rate_or_speed: str) -> str:
@@ -191,27 +191,38 @@ def synthesize_beat_audio(
     rate: str = DEFAULT_TTS_RATE,
     cit_voice: str = CIT_TTS_VOICE,
     cit_speed: float = CIT_TTS_SPEED,
-    retries: int = 2,
+    retries: int = 12,
 ) -> BeatAudio:
-    """Generate beat voiceover via CIT Voice Studio (48kHz WAV) or Edge TTS (MP3) with gTTS fallback & cache."""
+    """
+    Generate beat voiceover locked strictly to ONE Southern Vietnamese Male voice
+    (`vi-VN-NamMinhNeural` on Edge TTS). NEVER falls back to slow female `gTTS`.
+    """
     out_base_no_ext.parent.mkdir(parents=True, exist_ok=True)
+    locked_voice = enforce_southern_male_voice(voice)
     ext = ".wav" if provider == "cit" else ".mp3"
     out_path = out_base_no_ext.with_suffix(ext)
     meta_path = out_base_no_ext.with_suffix(".meta.json")
-    active_voice = cit_voice if provider == "cit" else voice
+    active_voice = cit_voice if provider == "cit" else locked_voice
     speed_key = str(cit_speed) if provider == "cit" else rate
+    expected_engine = f"CIT Voice Studio ({cit_voice})" if provider == "cit" else f"edge-tts ({locked_voice})"
     fp = _cache_fingerprint(beat.narration, provider, active_voice, speed_key)
 
-    # Reuse cached audio & timings if text + voice + provider match cleanly
+    # Reuse cached audio ONLY if fingerprint AND exact locked engine match (rejects any old gTTS female cache!)
     if out_path.exists() and out_path.stat().st_size > 1000 and meta_path.exists():
         try:
             meta = json.loads(meta_path.read_text(encoding="utf-8"))
-            if meta.get("fingerprint") == fp:
+            cached_engine = str(meta.get("engine", ""))
+            if (
+                meta.get("fingerprint") == fp
+                and cached_engine == expected_engine
+                and "gtts" not in cached_engine.lower()
+                and "hoaimy" not in cached_engine.lower()
+            ):
                 return BeatAudio(
                     beat_index=beat.beat_index,
                     audio_path=out_path,
                     duration_sec=float(meta["duration_sec"]),
-                    engine=str(meta["engine"]),
+                    engine=cached_engine,
                     word_timings=[WordTiming(**w) for w in meta.get("word_timings", [])],
                     sentence_cues=[WordTiming(**c) for c in meta.get("sentence_cues", [])],
                 )
@@ -220,7 +231,7 @@ def synthesize_beat_audio(
 
     word_timings: list[WordTiming] = []
     sentence_cues: list[WordTiming] = []
-    engine = f"edge-tts ({voice})"
+    engine = f"edge-tts ({locked_voice})"
     last_err: Exception | None = None
 
     if provider == "cit":
@@ -229,26 +240,40 @@ def synthesize_beat_audio(
             engine = f"CIT Voice Studio ({cit_voice})"
         except Exception as exc:
             last_err = exc
-            # Seamless fallback to Edge TTS (.mp3) if CIT errors mid-run
             out_path = out_base_no_ext.with_suffix(".mp3")
             provider = "edge"
+            fp = _cache_fingerprint(beat.narration, "edge", locked_voice, rate)
 
     if provider != "cit":
-        for attempt in range(1, retries + 1):
+        succeeded = False
+        for attempt in range(1, max(1, retries) + 1):
+            boundary = "WordBoundary" if attempt <= max(1, (retries * 2) // 3) else "SentenceBoundary"
             try:
                 word_timings = asyncio.run(
-                    asyncio.wait_for(_synth_edge_tts_once(beat.narration, out_path, voice, rate), timeout=20.0)
+                    asyncio.wait_for(
+                        _synth_edge_tts_once(
+                            beat.narration,
+                            out_path,
+                            locked_voice,
+                            rate,
+                            boundary=boundary,
+                        ),
+                        timeout=35.0,
+                    )
                 )
-                engine = f"edge-tts ({voice})"
+                engine = f"edge-tts ({locked_voice})"
+                succeeded = True
                 break
             except Exception as exc:
                 last_err = exc
                 if attempt < retries:
-                    time.sleep(float(attempt))
-        else:
-            engine = f"gTTS-fallback (after {type(last_err).__name__})"
-            _synth_gtts_fallback(beat.narration, out_path)
-            word_timings = []
+                    time.sleep(min(3.5, 0.7 + attempt * 0.35))
+        if not succeeded:
+            raise RuntimeError(
+                f"Edge TTS ({locked_voice}) thất bại ở Beat {beat.beat_index} sau {retries} lần thử "
+                f"({type(last_err).__name__}: {last_err}). "
+                "Đã khóa cứng chỉ dùng 1 giọng nam miền Nam (không fallback sang gTTS giọng nữ)."
+            ) from last_err
 
     duration = probe_audio_duration(out_path)
     meta_payload = {
@@ -277,14 +302,10 @@ def resolve_tts_provider(requested: str = DEFAULT_TTS_PROVIDER) -> tuple[str, di
         if health is None:
             raise RuntimeError(
                 f"Không kết nối được CIT Voice Studio tại {CIT_TTS_BASE_URL}/health. "
-                "Hãy mở ứng dụng CIT Voice Studio hoặc dùng --tts-provider auto."
+                "Hãy mở ứng dụng CIT Voice Studio hoặc dùng --tts-provider edge."
             )
         return "cit", health
-    if req == "auto":
-        health = check_cit_voice_studio()
-        if health is not None:
-            return "cit", health
-        return "edge", None
+    # Default & 'auto': lock strictly to Edge TTS Southern Male (vi-VN-NamMinhNeural)
     return "edge", None
 
 
@@ -298,20 +319,21 @@ def synthesize_all_beats(
     cit_voice: str = CIT_TTS_VOICE,
     cit_speed: float = CIT_TTS_SPEED,
 ) -> list[BeatAudio]:
-    """Synthesize audio sequentially for every beat in a script (auto CIT Voice Studio -> Edge TTS -> gTTS)."""
+    """Synthesize audio sequentially for every beat strictly in ONE Southern Male voice (vi-VN-NamMinhNeural)."""
     resolved_provider, _ = resolve_tts_provider(provider)
+    locked_voice = enforce_southern_male_voice(voice)
     audio_dir = work_dir / "audio_beats"
     audio_dir.mkdir(parents=True, exist_ok=True)
     results: list[BeatAudio] = []
     for idx, beat in enumerate(beats):
         if idx > 0 and resolved_provider == "edge":
-            time.sleep(0.35)
+            time.sleep(0.9)
         results.append(
             synthesize_beat_audio(
                 beat,
                 audio_dir / f"beat_{beat.beat_index:02d}",
                 provider=resolved_provider,
-                voice=voice,
+                voice=locked_voice,
                 rate=rate,
                 cit_voice=cit_voice,
                 cit_speed=cit_speed,

@@ -212,3 +212,50 @@ def test_gta6_fallback_selects_unseen_topic_and_passes_rubric() -> None:
     )
     assert cand2 is not None
     assert cand2.item.uid != cand1.item.uid
+
+
+def test_tts_locks_southern_male_voice_and_never_uses_female_or_gtts_cache(tmp_path: Path, monkeypatch) -> None:
+    import json
+    from emulator_bot.schemas import StoryboardBeat
+    from emulator_bot import tts
+
+    assert tts.enforce_southern_male_voice("vi-VN-HoaiMyNeural") == "vi-VN-NamMinhNeural"
+    assert tts.enforce_southern_male_voice("") == "vi-VN-NamMinhNeural"
+
+    beat = StoryboardBeat(
+        beat_index=2,
+        label="Decomp",
+        card_style="editorial_code_flow",
+        banner_top="DECOMP",
+        banner_bottom="Sub",
+        card_title="Decomp",
+        narration="Test khóa cứng giọng nam miền Nam.",
+    )
+    out_base = tmp_path / "beat_02"
+    mp3_path = out_base.with_suffix(".mp3")
+    meta_path = out_base.with_suffix(".meta.json")
+    mp3_path.write_bytes(b"0" * 2048)
+
+    # Giả lập file cache cũ bị nhiễm gTTS giọng nữ với cùng fingerprint
+    fp = tts._cache_fingerprint(beat.narration, "edge", "vi-VN-NamMinhNeural", "+14%")
+    meta_path.write_text(
+        json.dumps({"fingerprint": fp, "engine": "gTTS-fallback (after NoAudioReceived)", "duration_sec": 9.9}),
+        encoding="utf-8",
+    )
+
+    calls: list[str] = []
+
+    async def fake_edge_fail(text: str, out_path: Path, voice: str, rate: str, *, boundary: str = "WordBoundary"):
+        calls.append(f"{voice}:{boundary}")
+        raise RuntimeError("simulated NoAudioReceived")
+
+    monkeypatch.setattr(tts, "_synth_edge_tts_once", fake_edge_fail)
+    monkeypatch.setattr(tts.time, "sleep", lambda _s: None)
+
+    try:
+        tts.synthesize_beat_audio(beat, out_base, provider="edge", voice="vi-VN-HoaiMyNeural", rate="+14%", retries=3)
+        assert False, "Phải báo lỗi RuntimeError thay vì rơi sang gTTS giọng nữ hoặc dùng cache gTTS cũ!"
+    except RuntimeError as exc:
+        assert "không fallback sang gTTS giọng nữ" in str(exc)
+        assert len(calls) == 3
+        assert all(c.startswith("vi-VN-NamMinhNeural:") for c in calls)

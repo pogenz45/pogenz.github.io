@@ -33,10 +33,11 @@ PROGRESS_TOP_PCT = 0.640        # ~1229px
 RIGHT_SAFE_MARGIN_PX = 200      # ~18.5% right clearance for TikTok icon bar
 BOTTOM_SAFE_TOP_PX = 1440       # 75% height -> bottom 25% kept clean
 
-# TTS & Renderer Defaults
-DEFAULT_TTS_PROVIDER = os.getenv("EMULATOR_BOT_TTS_PROVIDER", "auto")  # auto | cit | edge
-DEFAULT_TTS_VOICE = os.getenv("EMULATOR_BOT_TTS_VOICE", "vi-VN-NamMinhNeural")
-DEFAULT_TTS_RATE = os.getenv("EMULATOR_BOT_TTS_RATE", "+12%")
+# TTS & Renderer Defaults — Khóa cứng 1 giọng duy nhất: Giọng Nam Miền Nam (vi-VN-NamMinhNeural)
+LOCKED_SOUTHERN_MALE_VOICE = "vi-VN-NamMinhNeural"
+DEFAULT_TTS_PROVIDER = os.getenv("EMULATOR_BOT_TTS_PROVIDER", "edge")  # edge (locked single voice) | auto | cit
+DEFAULT_TTS_VOICE = LOCKED_SOUTHERN_MALE_VOICE
+DEFAULT_TTS_RATE = os.getenv("EMULATOR_BOT_TTS_RATE", "+14%")
 CIT_TTS_BASE_URL = os.getenv("CIT_TTS_BASE_URL", "http://127.0.0.1:8001").rstrip("/")
 CIT_TTS_VOICE = os.getenv("CIT_TTS_VOICE", "Hải Đăng")
 CIT_TTS_SPEED = float(os.getenv("CIT_TTS_SPEED", "1.08"))

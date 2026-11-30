@@ -24,7 +24,7 @@
     "androidgaming"
   ],
   "keyword_comment_prompt": "Port, Decomp hay Recomp",
-  "tts_provider": "auto",
+  "tts_provider": "edge",
   "voice": "vi-VN-NamMinhNeural",
   "rate": "+14%",
   "renderer": "remotion",

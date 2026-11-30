@@ -10,9 +10,9 @@ PUBLISHER_DIR = PROJECT_ROOT / "publisher"
 REMOTION_DIR = PROJECT_ROOT / "remotion_renderer"
 
 DEFAULT_CHANNEL_NAME = os.getenv("CUSTOM_BOT_CHANNEL_NAME", "CREATOR STUDIO")
-DEFAULT_TTS_PROVIDER = os.getenv("CUSTOM_BOT_TTS_PROVIDER", os.getenv("EMULATOR_BOT_TTS_PROVIDER", "auto"))
-DEFAULT_TTS_VOICE = os.getenv("CUSTOM_BOT_TTS_VOICE", "vi-VN-NamMinhNeural")
-DEFAULT_TTS_RATE = os.getenv("CUSTOM_BOT_TTS_RATE", "+12%")
+DEFAULT_TTS_PROVIDER = os.getenv("CUSTOM_BOT_TTS_PROVIDER", os.getenv("EMULATOR_BOT_TTS_PROVIDER", "edge"))
+DEFAULT_TTS_VOICE = "vi-VN-NamMinhNeural"
+DEFAULT_TTS_RATE = os.getenv("CUSTOM_BOT_TTS_RATE", "+14%")
 
 BANNED_HASHTAGS = {"xuhuong", "viral", "hot", "fyp", "trending"}
 

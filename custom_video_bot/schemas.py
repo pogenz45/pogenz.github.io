@@ -82,9 +82,9 @@ class CustomVideoBrief(BaseModel):
     # Tùy chọn media & giọng đọc
     avatar_image: str | None = Field(default=None, description="Đường dẫn ảnh avatar/logo local (tùy chọn)")
     proof_image: str | None = Field(default=None, description="Đường dẫn ảnh minh họa/screenshot local (tùy chọn)")
-    tts_provider: Literal["auto", "cit", "edge"] = "auto"
+    tts_provider: Literal["auto", "cit", "edge"] = "edge"
     voice: str = "vi-VN-NamMinhNeural"
-    rate: str = "+12%"
+    rate: str = "+14%"
     renderer: Literal["auto", "remotion", "pillow"] = "auto"
     visual_theme: Literal["classic", "editorial"] = "classic"
     accent_color: str = ""
