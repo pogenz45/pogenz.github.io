@@ -18,12 +18,22 @@ from emulator_bot.checker import (
     load_registry,
 )
 from emulator_bot.config import (
+    DEFAULT_EDITORIAL_DAILY_LIMIT,
+    DEFAULT_NEWS_DAILY_LIMIT,
     DEFAULT_TTS_PROVIDER,
+    DEFAULT_TTS_RATE,
+    DEFAULT_TTS_VOICE,
     OUTPUT_ROOT,
     PROJECT_ROOT,
     PUBLISHER_DIR,
     find_publisher_python,
     is_remotion_ready,
+)
+from emulator_bot.editorial_bank import (
+    build_editorial_video_script,
+    count_today_slots,
+    decide_daily_slot,
+    select_editorial_topic_candidate,
 )
 from emulator_bot.gta6_fallback import select_gta6_fallback_candidate
 from emulator_bot.remotion_bridge import render_remotion_video
@@ -185,8 +195,17 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("gta6-scan", help="Phân tích trực tiếp nguồn YouTube & Facebook về GTA 6 Easter Eggs / Tính năng hay")
 
-    p_run = sub.add_parser("run-once", help="Quét nguồn -> chọn tin nóng nhất (hoặc fallback GTA 6) -> gen video -> upload")
-    p_run.add_argument("--uid", type=str, default=None, help="Chọn cụ thể 1 uid thay vì lấy top 1")
+    p_slot = sub.add_parser("slot-status", help="Xem hạn mức ngày (1 tin mới + 3 chủ đề kiểu @muaz_emulation) & slot tiếp theo")
+    p_slot.add_argument("--news-daily-limit", type=int, default=DEFAULT_NEWS_DAILY_LIMIT)
+    p_slot.add_argument("--editorial-daily-limit", type=int, default=DEFAULT_EDITORIAL_DAILY_LIMIT)
+
+    p_run = sub.add_parser("run-once", help="Chạy 1 lượt theo luật 1 tin mới + 3 chủ đề Editorial kiểu @muaz_emulation / ngày")
+    p_run.add_argument("--uid", type=str, default=None, help="Chọn cụ thể 1 uid thay vì lấy theo lịch ngày")
+    p_run.add_argument("--daily-policy", choices=["1news_3editorial", "legacy_news_only"], default="1news_3editorial", help="Chính sách phân bổ trong ngày (mặc định: 1 tin mới + 3 chủ đề kiểu @muaz_emulation)")
+    p_run.add_argument("--slot-mode", choices=["auto", "news", "editorial"], default="auto", help="Chọn chế độ slot: auto (theo luật ngày) | news (ép săn tin mới) | editorial (ép chủ đề @muaz_emulation)")
+    p_run.add_argument("--news-daily-limit", type=int, default=DEFAULT_NEWS_DAILY_LIMIT, help="Số video tin mới tối đa/ngày (mặc định: 1)")
+    p_run.add_argument("--editorial-daily-limit", type=int, default=DEFAULT_EDITORIAL_DAILY_LIMIT, help="Số video chủ đề kiểu @muaz_emulation/ngày (mặc định: 3)")
+    p_run.add_argument("--ignore-daily-quota", action="store_true", help="Bỏ qua trần 4 video/ngày (chỉ dùng khi test thủ công)")
     p_run.add_argument("--max-per-source", type=int, default=1, help="Số bản phát hành mới nhất đọc mỗi nguồn")
     p_run.add_argument("--min-score", type=int, default=0, help="Ngưỡng điểm tối thiểu để dựng video (vd: 75 cho cron)")
     p_run.add_argument("--unseen-only", action="store_true", help="Chỉ dựng video nếu có tin mới chưa từng xử lý")
@@ -199,9 +218,9 @@ def main(argv: list[str] | None = None) -> int:
     p_run.add_argument("--upload-schedule", choices=["smart", "manifest", "now"], default="smart", help="Chế độ lịch đăng cho uploader_bot (mặc định smart khung giờ vàng VN)")
     p_run.add_argument("--upload-privacy", choices=["public", "private", "unlisted"], default=None, help="Ghi đè quyền riêng tư khi gọi uploader_bot")
     p_run.add_argument("--renderer", choices=["auto", "remotion", "pillow"], default="auto", help="Engine dựng hình (auto ưu tiên Remotion v4)")
-    p_run.add_argument("--tts-provider", choices=["auto", "cit", "edge"], default=DEFAULT_TTS_PROVIDER, help="Bộ máy giọng nói (auto: CIT Voice Studio -> Edge TTS)")
-    p_run.add_argument("--voice", type=str, default="vi-VN-NamMinhNeural")
-    p_run.add_argument("--rate", type=str, default="+12%")
+    p_run.add_argument("--tts-provider", choices=["auto", "cit", "edge"], default=DEFAULT_TTS_PROVIDER, help="Bộ máy giọng nói (mặc định edge khóa cứng giọng Nam miền Nam)")
+    p_run.add_argument("--voice", type=str, default=DEFAULT_TTS_VOICE)
+    p_run.add_argument("--rate", type=str, default=DEFAULT_TTS_RATE)
 
     args = parser.parse_args(argv)
 
@@ -243,11 +262,39 @@ def main(argv: list[str] | None = None) -> int:
             )
         return 0
 
+    if args.command == "slot-status":
+        store = SeenUpdatesStore()
+        decision = decide_daily_slot(
+            store,
+            news_daily_limit=args.news_daily_limit,
+            editorial_daily_limit=args.editorial_daily_limit,
+            slot_mode="auto",
+        )
+        c = decision.counts
+        print(
+            f"Daily Policy (1 News + 3 Editorial) | Date (VN): {c.local_date}\n"
+            f"  - News today     : {c.news_count}/{args.news_daily_limit} {c.news_uids_today}\n"
+            f"  - Editorial today: {c.editorial_count}/{args.editorial_daily_limit} {c.editorial_uids_today}\n"
+            f"  - Pillars done   : {c.editorial_pillars_today}\n"
+            f"  - Next slot      : {decision.slot_type.upper()} (preferred_pillar={decision.preferred_pillar})\n"
+            f"  - Reason         : {decision.reason}",
+            flush=True,
+        )
+        seen_keys = set(store.data.get("seen", {}).keys())
+        next_ed = select_editorial_topic_candidate(seen_uids=seen_keys, preferred_pillar=decision.preferred_pillar)
+        if next_ed:
+            print(f"  - Next editorial : {next_ed.item.uid} — {next_ed.item.title}", flush=True)
+        return 0
+
     if args.command == "run-once":
+        store = SeenUpdatesStore()
+        chosen: ScoredUpdate | None = None
+        selected_slot_type = "news"
+
         if args.force_gta6_fallback:
-            store = SeenUpdatesStore()
             seen_keys = set(store.data.get("seen", {}).keys())
             chosen = select_gta6_fallback_candidate(seen_uids=seen_keys, save_snapshot=True)
+            selected_slot_type = "gta6_fallback"
             if chosen is None:
                 print("No unseen GTA 6 fallback topic available. Skipping video render.", flush=True)
                 return 0
@@ -256,6 +303,74 @@ def main(argv: list[str] | None = None) -> int:
                 f"{chosen.item.uid} — {chosen.item.title}",
                 flush=True,
             )
+        elif args.uid is None and args.daily_policy == "1news_3editorial":
+            decision = decide_daily_slot(
+                store,
+                news_daily_limit=args.news_daily_limit,
+                editorial_daily_limit=args.editorial_daily_limit,
+                slot_mode=args.slot_mode,
+                ignore_daily_quota=args.ignore_daily_quota,
+            )
+            print(f"[DAILY-POLICY] {decision.reason}", flush=True)
+            if decision.slot_type == "quota_reached":
+                print("Daily quota reached. Skipping video render.", flush=True)
+                return 0
+
+            seen_keys = set(store.data.get("seen", {}).keys())
+            if decision.slot_type == "editorial":
+                chosen = select_editorial_topic_candidate(
+                    seen_uids=seen_keys,
+                    preferred_pillar=decision.preferred_pillar,
+                )
+                selected_slot_type = "editorial"
+                if chosen is None and not args.no_gta6_fallback:
+                    print("[EDITORIAL] Hết chủ đề chưa đăng trong bank -> chuyển sang GTA 6 fallback...", flush=True)
+                    chosen = select_gta6_fallback_candidate(seen_uids=seen_keys, save_snapshot=True)
+                    selected_slot_type = "gta6_fallback"
+                if chosen is None:
+                    print("No unseen editorial topic available. Skipping video render.", flush=True)
+                    return 0
+                print(
+                    f"[MUAZ-EDITORIAL] Selected [{chosen.score.total}/100] pillar={chosen.item.extra.get('pillar')}: "
+                    f"{chosen.item.uid} — {chosen.item.title}",
+                    flush=True,
+                )
+            else:
+                # Single daily News slot (max 1/day)
+                report, store = run_scan(max_per_source=args.max_per_source, commit_seen=False)
+                OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
+                scan_snapshot = OUTPUT_ROOT / "latest_scan_report.json"
+                scan_snapshot.write_text(report.model_dump_json(indent=2), encoding="utf-8")
+
+                chosen = pick_best_candidate(
+                    report.updates,
+                    target_uid=None,
+                    min_score=args.min_score,
+                    unseen_only=args.unseen_only,
+                )
+                selected_slot_type = "news"
+                if chosen is None:
+                    print(
+                        f"No new Switch/Port update >= {args.min_score} for today's 1 news slot -> "
+                        f"switching to @muaz_emulation Editorial topic ({decision.preferred_pillar})...",
+                        flush=True,
+                    )
+                    seen_keys = set(store.data.get("seen", {}).keys())
+                    chosen = select_editorial_topic_candidate(
+                        seen_uids=seen_keys,
+                        preferred_pillar=decision.preferred_pillar,
+                    )
+                    selected_slot_type = "editorial"
+                if chosen is None and not args.no_gta6_fallback:
+                    chosen = select_gta6_fallback_candidate(seen_uids=seen_keys, save_snapshot=True)
+                    selected_slot_type = "gta6_fallback"
+                if chosen is None:
+                    print(
+                        f"No eligible unseen update or editorial topic found (min_score={args.min_score}). Skipping.",
+                        flush=True,
+                    )
+                    return 0
+                print(f"Selected [{chosen.score.total}/100] ({selected_slot_type}): {chosen.item.uid} — {chosen.item.title}", flush=True)
         else:
             report, store = run_scan(max_per_source=args.max_per_source, commit_seen=False)
             OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
@@ -276,6 +391,7 @@ def main(argv: list[str] | None = None) -> int:
                 )
                 seen_keys = set(store.data.get("seen", {}).keys())
                 chosen = select_gta6_fallback_candidate(seen_uids=seen_keys, save_snapshot=True)
+                selected_slot_type = "gta6_fallback"
                 if chosen is not None:
                     print(
                         f"[GTA6-FALLBACK] Analyzed YouTube={chosen.item.extra.get('youtube_analyzed_count', 0)}, "
@@ -290,7 +406,10 @@ def main(argv: list[str] | None = None) -> int:
                 return 0
             print(f"Selected [{chosen.score.total}/100]: {chosen.item.uid} — {chosen.item.title}", flush=True)
 
-        script = build_video_script(chosen)
+        if chosen.item.source_id == "muaz_editorial":
+            script = build_editorial_video_script(chosen)
+        else:
+            script = build_video_script(chosen)
         print(f"Script Rubric: {script.rubric.total_score}/100 (passed={script.rubric.passed})", flush=True)
 
         use_remotion = args.renderer == "remotion" or (args.renderer == "auto" and is_remotion_ready())
@@ -309,16 +428,17 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(render_res.model_dump(), ensure_ascii=False, indent=2), flush=True)
 
         if args.commit_seen:
-            store.mark_seen(
-                chosen.item,
-                extra={
-                    "score": chosen.score.total,
-                    "video_path": render_res.video_path,
-                    "rubric_score": script.rubric.total_score,
-                },
-            )
+            extra_meta = {
+                "score": chosen.score.total,
+                "video_path": render_res.video_path,
+                "rubric_score": script.rubric.total_score,
+                "slot_type": selected_slot_type,
+            }
+            if chosen.item.extra.get("pillar"):
+                extra_meta["pillar"] = chosen.item.extra["pillar"]
+            store.mark_seen(chosen.item, extra=extra_meta)
             store.save()
-            print(f"Updated seen_updates.json with {chosen.item.uid}", flush=True)
+            print(f"Updated seen_updates.json with {chosen.item.uid} (slot_type={selected_slot_type})", flush=True)
 
         if args.auto_upload or args.upload_live:
             slug_name = Path(render_res.output_dir).name

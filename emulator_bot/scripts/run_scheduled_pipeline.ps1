@@ -120,10 +120,16 @@ try {
             "-u",
             (Join-Path $ProjectRoot "emulator_bot\pipeline.py"),
             "run-once",
+            "--daily-policy", "1news_3editorial",
+            "--news-daily-limit", "1",
+            "--editorial-daily-limit", "3",
             "--max-per-source", "1",
             "--min-score", "$MinScore",
             "--unseen-only",
             "--commit-seen",
+            "--tts-provider", "edge",
+            "--voice", "vi-VN-NamMinhNeural",
+            "--rate", "+14%",
             "--auto-upload",
             "--upload-schedule", $UploadSchedule
         )

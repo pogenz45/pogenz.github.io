@@ -1,0 +1,3799 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-11-30",
+  "reference_channel": "@muaz_emulation",
+  "daily_policy": {
+    "news_daily_limit": 1,
+    "editorial_daily_limit": 3,
+    "pillar_rotation": [
+      "explainer_tip",
+      "head_to_head",
+      "impossible_story"
+    ]
+  },
+  "topics": [
+    {
+      "topic_id": "port_vs_decomp_vs_recomp",
+      "pillar": "explainer_tip",
+      "platform": "Android Emulation & AOT",
+      "title": "Port vs Decomp vs Recomp: 3 cách chơi game cũ không cần giả lập",
+      "accent_color": "#8B5CF6",
+      "topic_pill": "Port vs Decomp vs Recomp",
+      "topic_icon": "🎮",
+      "hook_top_pill": "KHÔNG CẦN GIẢ LẬP",
+      "hook_bottom_pill": "3 cách chơi game cũ nhưng 90% gọi nhầm làm một",
+      "youtube_title": "Port vs Decomp vs Recomp: 3 cách chơi game cũ KHÔNG CẦN GIẢ LẬP #shorts",
+      "tiktok_caption": "Port, Decomp và Recomp khác nhau thế nào? Lưu lại bảng này và comment cách bạn thích nhất nhé!",
+      "hashtags": [
+        "recomp",
+        "decomp",
+        "emulation",
+        "retrogaming",
+        "androidgaming"
+      ],
+      "keyword_comment_prompt": "Port, Decomp hay Recomp",
+      "cover_poster": {
+        "appBadge": "Port · Decomp · Recomp",
+        "appIcon": "🎮",
+        "headlineLine1": "KHÔNG CẦN GIẢ LẬP",
+        "headlineLine2": "3 CÁCH CHƠI",
+        "headlineLine3": "GAME CŨ CỰC MƯỢT",
+        "headlineAccentLine": 2,
+        "ribbonText": "PORT · DECOMP · RECOMP",
+        "accentColor": "#8B5CF6",
+        "proofTags": [
+          {
+            "tag": "PORT",
+            "title": "Từ mã nguồn gốc",
+            "color": "#38BDF8"
+          },
+          {
+            "tag": "DECOMP",
+            "title": "Fan viết lại tay",
+            "color": "#FACC15"
+          },
+          {
+            "tag": "RECOMP",
+            "title": "Tool tự dịch mã",
+            "color": "#EC4899"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook 3 Thẻ Khái Niệm",
+          "card_style": "editorial_categories",
+          "banner_top": "KHÔNG CẦN GIẢ LẬP",
+          "banner_bottom": "3 cách chơi game cũ nhưng 90% gọi nhầm làm một",
+          "show_banner": true,
+          "card_title": "Game cũ, không giả lập",
+          "callout_badge": "3 CÁCH KHÁC NHAU",
+          "bullets": [
+            "PORT | Mã nguồn gốc",
+            "DECOMP | Fan viết lại",
+            "RECOMP | Tool tự dịch"
+          ],
+          "narration": "Port, Decomp và Recomp: ba cách chơi game cũ không cần giả lập. Nhưng chín mươi phần trăm đang gọi nhầm làm một.",
+          "editorial": {
+            "headline": "Game cũ, không giả lập",
+            "categories": [
+              {
+                "tag": "PORT",
+                "title": "GTA San Andreas",
+                "subtitle": "Bắt đầu từ mã nguồn gốc của hãng",
+                "color": "#38BDF8",
+                "badge": "01"
+              },
+              {
+                "tag": "DECOMP",
+                "title": "Super Mario 64",
+                "subtitle": "Fan viết lại từng hàm khớp byte gốc",
+                "color": "#FACC15",
+                "badge": "02"
+              },
+              {
+                "tag": "RECOMP",
+                "title": "Zelda Majora's Mask",
+                "subtitle": "Công cụ tự dịch thẳng sang mã gốc",
+                "color": "#EC4899",
+                "badge": "03"
+              }
+            ]
+          }
+        },
+        {
+          "label": "Decomp Code Flow",
+          "card_style": "editorial_code_flow",
+          "show_banner": false,
+          "card_title": "Decomp",
+          "callout_badge": "DECOMP",
+          "bullets": [
+            "Machine code -> Fan viết tay -> Readable C"
+          ],
+          "narration": "Decomp là khi cộng đồng fan dịch ngược mã máy rồi viết lại từng hàm bằng tay, cho tới khi biên dịch khớp một trăm phần trăm byte gốc.",
+          "editorial": {
+            "headline": "Decomp",
+            "accentColor": "#FACC15",
+            "bottomCaption": "Fan viết lại từng hàm cho đến khi khớp 100% byte gốc",
+            "codeFlow": {
+              "modeBadge": "DECOMP",
+              "modeColor": "#FACC15",
+              "metricBadge": "Match",
+              "metricStart": 0,
+              "metricEnd": 100,
+              "metricSuffix": "%",
+              "inputLabel": "Machine code (Hex gốc)",
+              "inputCode": [
+                "27BDFFE8  AFBF0014  0C001420",
+                "8FBF0014  03E00008  27BD0018"
+              ],
+              "actorIcon": "pencil",
+              "actorLabel": "Cộng đồng fan viết tay",
+              "outputLabel": "Readable source code",
+              "outputCode": [
+                "void update_player(Player *p) {",
+                "  p->vel_y -= GRAVITY_STEP;",
+                "  apply_physics(p);",
+                "}"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Recomp Code Flow",
+          "card_style": "editorial_code_flow",
+          "show_banner": false,
+          "card_title": "Recomp",
+          "callout_badge": "RECOMP",
+          "bullets": [
+            "Machine code -> Tool tự dịch -> Native C"
+          ],
+          "red_flash": true,
+          "narration": "Còn Recomp thì nhanh hơn hẳn: một công cụ tự dịch thẳng mã máy cũ sang mã chạy gốc mà không cần ai viết tay từng dòng.",
+          "editorial": {
+            "headline": "Recomp",
+            "accentColor": "#EC4899",
+            "bottomCaption": "Công cụ tự động dịch thẳng sang mã native",
+            "codeFlow": {
+              "modeBadge": "RECOMP",
+              "modeColor": "#EC4899",
+              "metricBadge": "AUTO TRANSLATE",
+              "inputLabel": "Machine code (Hex gốc)",
+              "inputCode": [
+                "27BDFFE8  AFBF0014  0C001420",
+                "8FBF0014  03E00008  27BD0018"
+              ],
+              "actorIcon": "gear",
+              "actorLabel": "Công cụ dịch tự động",
+              "outputLabel": "Generated native code",
+              "outputCode": [
+                "ctx->r29 = ADD32(ctx->r29, -24);",
+                "MEM_W(ctx->r29 + 20) = ctx->r31;",
+                "recomp_call_0x80005080(rdram, ctx);"
+              ]
+            }
+          }
+        },
+        {
+          "label": "The Catch Trung Thực",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Điểm cần lưu ý",
+          "callout_badge": "CẦN FILE GAME GỐC",
+          "bullets": [
+            "Không đi kèm ROM bản quyền",
+            "Tự dùng bản sao game hợp pháp của bạn"
+          ],
+          "narration": "Điểm chung cần lưu ý là cả Decomp lẫn Recomp đều không kèm file game sẵn, bạn vẫn phải dùng bản sao hợp pháp của chính mình.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Bản dựng cộng đồng",
+              "cardSubtitle": "N64 Recomp · Mario 64 Decomp · AOT",
+              "stampText": "CẦN FILE GAME GỐC",
+              "caveats": [
+                "Không kèm ROM bản quyền — tự cung cấp file gốc",
+                "Chạy thẳng trên CPU nên nhẹ hơn giả lập rõ rệt"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro Bản Địa TikTok",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Port · Decomp · Recomp",
+          "card_subtitle": "giờ bạn đã rõ!",
+          "callout_badge": "LƯU & COMMENT",
+          "bullets": [
+            "Cách nào chạy mượt nhất?"
+          ],
+          "narration": "Theo bạn cách nào tối ưu nhất: Port, Decomp hay Recomp? Lưu video lại và bình luận bên dưới nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Port · Decomp · Recomp",
+              "line2": "giờ bạn đã rõ!",
+              "ctaPill1": "LƯU LẠI 🔖",
+              "ctaPill2": "COMMENT Ý KIẾN 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Faceless Tech Explainer · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "ai_frame_gen_battery_trick",
+      "pillar": "explainer_tip",
+      "platform": "Android Emulation & AOT",
+      "title": "Mẹo bật AI Frame Gen giảm hao pin còn 1/3 khi chơi giả lập",
+      "accent_color": "#22C55E",
+      "topic_pill": "Mẹo AI Frame Gen",
+      "topic_icon": "🔋",
+      "hook_top_pill": "GIẢM PIN CÒN 1/3",
+      "hook_bottom_pill": "Đổi đúng 1 thứ tự bật Frame Gen: mát máy, mượt 60 FPS!",
+      "youtube_title": "Mẹo bật AI Frame Gen giảm hao pin còn 1/3 khi chơi game PC trên Android #shorts",
+      "tiktok_caption": "Đừng bật Frame Gen khi để FPS thả ga! Khóa 30 FPS trước rồi mới bật AI — lưu lại thử ngay nhé!",
+      "hashtags": [
+        "framegen",
+        "gialapandroid",
+        "tietkiempin",
+        "gamepcandroid",
+        "androidgaming"
+      ],
+      "keyword_comment_prompt": "Frame Gen",
+      "cover_poster": {
+        "appBadge": "Mẹo Tối Ưu Frame Gen",
+        "appIcon": "🔋",
+        "headlineLine1": "GIẢM HAO PIN",
+        "headlineLine2": "XUỐNG CÒN 1/3",
+        "headlineLine3": "VẪN MƯỢT 60 FPS",
+        "headlineAccentLine": 2,
+        "ribbonText": "KHÓA FPS TRƯỚC · BẬT AI SAU",
+        "accentColor": "#22C55E",
+        "proofTitle": "Quy trình 2 bước ngược trực giác",
+        "proofLines": [
+          "Bước 1: Enable FPS Limit = 30 FPS",
+          "Bước 2: Bật AI Frame Generation -> 60 FPS",
+          "Kết quả: Giảm mạnh nhiệt độ & tụt xung"
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook Nghịch Lý Pin",
+          "card_style": "editorial_split_vs",
+          "banner_top": "GIẢM PIN CÒN 1/3",
+          "banner_bottom": "Đổi đúng 1 thứ tự bật Frame Gen: mát máy, mượt 60 FPS!",
+          "show_banner": true,
+          "card_title": "Bật Frame Gen đúng cách",
+          "callout_badge": "TIẾT KIỆM PIN",
+          "bullets": [
+            "Thả ga FPS -> Nóng máy 85°C",
+            "Khóa 30 + AI -> 60 FPS mát rượi"
+          ],
+          "narration": "AI Frame Gen không phải phép màu. Nhưng đổi đúng một thứ tự cài đặt này, điện thoại đỡ hao pin gấp ba lần.",
+          "editorial": {
+            "headline": "Sai thứ tự là tụt pin",
+            "splitVs": {
+              "topTitle": "Bật AI khi thả ga FPS",
+              "topSubtitle": "GPU CHẠY 99% LIÊN TỤC",
+              "topMetric": "85°C · HAO PIN",
+              "topAccent": "#EF4444",
+              "bottomTitle": "Khóa 30 FPS trước -> Bật AI",
+              "bottomSubtitle": "CÙNG ĐỘ MƯỢT 60 FPS",
+              "bottomMetric": "1/3 CÔNG SUẤT",
+              "bottomAccent": "#4ADE80",
+              "vsLabel": "VS",
+              "bottomNote": "Giảm nóng máy · Chống tụt xung"
+            }
+          }
+        },
+        {
+          "label": "Cài Đặt 2 Bước",
+          "card_style": "editorial_settings_ui",
+          "show_banner": false,
+          "card_title": "Performance Settings",
+          "callout_badge": "LƯU ĐƯỜNG DẪN",
+          "bullets": [
+            "Enable FPS limit: 30 FPS",
+            "AI Frame Generation: Enabled"
+          ],
+          "narration": "Bước một, mở mục Performance và khóa cứng giới hạn ba mươi khung hình. Bước hai, lúc này mới gạt bật AI Frame Generation lên sáu mươi.",
+          "editorial": {
+            "headline": "Làm đúng 2 bước này",
+            "settingsUi": {
+              "panelTitle": "Performance → Frame Pacing",
+              "menuPath": "Performance → Enable FPS Limit (30) → Frame Gen ON",
+              "stripHud": [
+                "BASE 30 FPS",
+                "AI OUT 60 FPS",
+                "GPU 48%",
+                "BAT MÁT HƠN"
+              ],
+              "rows": [
+                {
+                  "label": "Enable FPS Limit (30 FPS)",
+                  "description": "Khóa khung hình gốc để GPU nghỉ bớt",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "AI Frame Generation",
+                  "description": "Nội suy mượt lên 60 FPS từ nền 30 FPS",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Uncapped Turbo Mode",
+                  "description": "Tắt để tránh ép xung gây quá nhiệt",
+                  "enabled": false,
+                  "animateToggle": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "label": "Biểu Đồ Frame Time",
+          "card_style": "editorial_frame_chart",
+          "show_banner": false,
+          "card_title": "Khung hình ổn định",
+          "callout_badge": "16.6 MS",
+          "bullets": [
+            "Giảm trồi sụt nhiệt độ",
+            "Khung hình đều 16.6 ms"
+          ],
+          "red_flash": true,
+          "narration": "Khi GPU không bị ép chạy tối đa công suất, nhiệt độ hạ hẳn và đường frame time giữ phẳng đều thay vì giật khựng vì quá nhiệt.",
+          "editorial": {
+            "headline": "Hết tụt xung vì nóng",
+            "frameChart": {
+              "chartTitle": "Frame time khi chơi 20 phút",
+              "targetLabel": "16.6 ms",
+              "beforeLabel": "Thả ga FPS: quá nhiệt tụt xung giật khựng",
+              "afterLabel": "Khóa 30 + AI: đều 60 FPS & mát máy",
+              "beforePoints": [
+                18,
+                22,
+                29,
+                36,
+                25,
+                41,
+                33,
+                44,
+                38,
+                42
+              ],
+              "afterPoints": [
+                16.8,
+                16.6,
+                16.7,
+                16.5,
+                16.6,
+                16.7,
+                16.5,
+                16.6,
+                16.6,
+                16.5
+              ],
+              "mode": "ram_bar",
+              "ramBeforeLabel": "Tải nhiệt GPU",
+              "ramAfterLabel": "Giảm tải rõ rệt",
+              "ramFreedPct": 62
+            }
+          }
+        },
+        {
+          "label": "The Catch Độ Trễ",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Lưu ý độ trễ bấm",
+          "callout_badge": "CHỈ HỢP GAME ĐƠN",
+          "bullets": [
+            "Tăng nhẹ input lag",
+            "Không nên bật cho game bắn súng đối kháng"
+          ],
+          "narration": "Lưu ý nhỏ là Frame Gen từ ba mươi khung sẽ tăng nhẹ độ trễ nút bấm, nên hợp game cốt truyện hơn là game đối kháng tốc độ cao.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Giới hạn của nội suy khung hình",
+              "cardSubtitle": "GameHub · GameNative · Lemon · Cemu Plus",
+              "stampText": "TĂNG NHẸ INPUT LAG",
+              "caveats": [
+                "Rất hợp game phiêu lưu, RPG, thế giới mở",
+                "Nên tắt với game nhịp điệu hoặc bắn súng PvP"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Khóa FPS trước · Bật AI sau",
+          "card_subtitle": "mát máy, mượt 60 FPS!",
+          "callout_badge": "LƯU & THỬ NGAY",
+          "bullets": [
+            "Máy bạn chạy game gì?"
+          ],
+          "narration": "Lưu video này lại để tối ưu máy ngay hôm nay, và bình luận tên chip máy bạn đang dùng bên dưới nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Khóa 30 FPS · Bật AI sau",
+              "line2": "mát máy & mượt gấp đôi!",
+              "ctaPill1": "LƯU MẸO NÀY 🔖",
+              "ctaPill2": "COMMENT CHIP 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Áp dụng cho GameHub · GameNative · Lemon"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "what_is_turnip_driver",
+      "pillar": "explainer_tip",
+      "platform": "Android Emulation & AOT",
+      "title": "Driver Turnip là gì? Vì sao giả lập Android lúc nào cũng khuyên cài?",
+      "accent_color": "#10B981",
+      "topic_pill": "Turnip Driver là gì?",
+      "topic_icon": "🥬",
+      "hook_top_pill": "TURNIP DRIVER LÀ GÌ?",
+      "hook_bottom_pill": "Bí mật tăng FPS trên Snapdragon mà không cần Root máy!",
+      "youtube_title": "Turnip Driver là gì? Tại sao giả lập Android nào cũng khuyên cài (Không cần Root) #shorts",
+      "tiktok_caption": "Giả lập lúc nào cũng hiện mục cài Turnip Driver — xem 45 giây là hiểu ngay vì sao máy Snapdragon cần nó!",
+      "hashtags": [
+        "turnipdriver",
+        "snapdragon",
+        "adreno",
+        "gialapandroid",
+        "vulkan"
+      ],
+      "keyword_comment_prompt": "Turnip",
+      "cover_poster": {
+        "appBadge": "Giải thích Kỹ thuật",
+        "appIcon": "🥬",
+        "headlineLine1": "TURNIP DRIVER",
+        "headlineLine2": "TẠI SAO AI CŨNG",
+        "headlineLine3": "KHUYÊN CÀI?",
+        "headlineAccentLine": 1,
+        "ribbonText": "KHÔNG CẦN ROOT · TĂNG FPS",
+        "accentColor": "#10B981",
+        "proofTitle": "Mesa Turnip · Open-Source Vulkan",
+        "proofLines": [
+          "Thay driver gốc lỗi thời của hãng máy",
+          "Nạp trực tiếp trong app — 0 cần Root",
+          "Chỉ hỗ trợ GPU Adreno (Snapdragon)"
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook Turnip Driver",
+          "card_style": "editorial_categories",
+          "banner_top": "TURNIP DRIVER LÀ GÌ?",
+          "banner_bottom": "Bí mật tăng FPS trên Snapdragon mà không cần Root máy!",
+          "show_banner": true,
+          "card_title": "Vì sao phải cài Turnip?",
+          "callout_badge": "OPEN SOURCE VULKAN",
+          "bullets": [
+            "MÃ NGUỒN MỞ | Mesa Freedreno",
+            "KHÔNG CẦN ROOT | Nạp riêng trong app"
+          ],
+          "narration": "Giả lập trên điện thoại lúc nào cũng gợi ý cài driver Turnip. Đây thực chất là driver đồ họa Vulkan mã nguồn mở dành riêng cho chip Snapdragon.",
+          "editorial": {
+            "headline": "Turnip làm được gì?",
+            "categories": [
+              {
+                "tag": "VULKAN",
+                "title": "Mesa Turnip",
+                "subtitle": "Viết lại từ dịch ngược cho GPU Adreno",
+                "color": "#10B981",
+                "badge": "01"
+              },
+              {
+                "tag": "NO ROOT",
+                "title": "Nạp trong App",
+                "subtitle": "Chỉ chạy riêng cho game, không chạm hệ thống",
+                "color": "#38BDF8",
+                "badge": "02"
+              },
+              {
+                "tag": "FIX LỖI",
+                "title": "Hết mất hình",
+                "subtitle": "Sửa lỗi vỡ texture, đen màn hình và crash",
+                "color": "#FACC15",
+                "badge": "03"
+              }
+            ]
+          }
+        },
+        {
+          "label": "Cơ Chế Nạp Driver",
+          "card_style": "editorial_code_flow",
+          "show_banner": false,
+          "card_title": "Cách Turnip hoạt động",
+          "callout_badge": "KHÔNG CẦN ROOT",
+          "bullets": [
+            "Game Vulkan -> Turnip .so -> GPU Adreno"
+          ],
+          "red_flash": true,
+          "narration": "Driver mặc định của hãng điện thoại thường ít cập nhật tính năng giả lập. App sẽ nạp file Turnip riêng để nói chuyện trực tiếp với GPU Adreno mà không cần root.",
+          "editorial": {
+            "headline": "Nạp thẳng không cần Root",
+            "accentColor": "#10B981",
+            "bottomCaption": "App tự nạp libvulkan_freedreno.so cục bộ, an toàn 100%",
+            "codeFlow": {
+              "modeBadge": "ADRENO GPU",
+              "modeColor": "#10B981",
+              "metricBadge": "NO ROOT",
+              "inputLabel": "Lệnh đồ họa từ Game / DXVK",
+              "inputCode": [
+                "vkCmdDrawIndexed(cmdBuf, count);",
+                "vkCreateGraphicsPipelines(dev, ...);"
+              ],
+              "actorIcon": "cpu",
+              "actorLabel": "Mesa Turnip (Vulkan Mở)",
+              "outputLabel": "GPU Adreno xử lý chuẩn xác",
+              "outputCode": [
+                "✓ Đủ mở rộng Vulkan mới nhất",
+                "✓ Hết lỗi mất cỏ / mất bóng / crash"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Cài Đặt Chọn Driver",
+          "card_style": "editorial_settings_ui",
+          "show_banner": false,
+          "card_title": "Chọn Driver trong App",
+          "callout_badge": "ĐƯỜNG DẪN CÀI",
+          "bullets": [
+            "GPU Driver Manager -> Install Turnip",
+            "Đổi bản mới nhất khớp dòng Adreno"
+          ],
+          "narration": "Bạn chỉ cần tải file zip Turnip từ GitHub chính chủ rồi chọn cài ngay trong mục GPU Driver của giả lập, đổi qua lại chỉ mất vài giây.",
+          "editorial": {
+            "headline": "Cài trong 10 giây",
+            "settingsUi": {
+              "panelTitle": "Settings → GPU Driver Manager",
+              "menuPath": "Settings → GPU Driver → Install (.zip) → Chọn Turnip mới nhất",
+              "stripHud": [
+                "ADRENO 740",
+                "TURNIP R5",
+                "VULKAN 1.3",
+                "NO ROOT"
+              ],
+              "rows": [
+                {
+                  "label": "System Default Driver",
+                  "description": "Driver gốc của máy (hay lỗi đồ họa)",
+                  "enabled": false,
+                  "animateToggle": false
+                },
+                {
+                  "label": "Mesa Turnip v26 (Adreno)",
+                  "description": "Tối ưu cho Switch, PS2 & Windows",
+                  "enabled": true,
+                  "animateToggle": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "label": "The Catch Mali/Exynos",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Ai KHÔNG dùng được?",
+          "callout_badge": "CHỈ CHO SNAPDRAGON",
+          "bullets": [
+            "MediaTek / Mali không chạy được Turnip",
+            "Máy Mali dùng System Driver hoặc PanVK"
+          ],
+          "narration": "Điểm quan trọng cần nhớ là Turnip chỉ dành cho GPU Adreno trên chip Snapdragon. Nếu bạn dùng MediaTek hay Exynos chạy Mali, cài Turnip sẽ bị văng app ngay.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Giới hạn phần cứng GPU",
+              "cardSubtitle": "Adreno vs Mali / Xclipse / PowerVR",
+              "stampText": "CHỈ CHO SNAPDRAGON",
+              "caveats": [
+                "Chip Dimensity / Helio (Mali) không tương thích Turnip",
+                "Máy Mali hãy dùng System Driver hoặc bản hỗ trợ PanVK"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Turnip = Vũ khí của Adreno",
+          "card_subtitle": "cài 1 chạm, không cần Root!",
+          "callout_badge": "LƯU & COMMENT",
+          "bullets": [
+            "Máy bạn dùng chip gì?"
+          ],
+          "narration": "Lưu video này lại để đỡ cài nhầm driver, và comment tên chip máy bạn bên dưới để mình gợi ý bản phù hợp nhất nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Turnip · Vũ khí Snapdragon",
+              "line2": "cài 1 chạm, không cần Root!",
+              "ctaPill1": "LƯU LẠI 🔖",
+              "ctaPill2": "COMMENT TÊN CHIP 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Hỗ trợ Adreno 6xx / 7xx (Snapdragon)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "arm_vs_x86_why_switch_runs_better",
+      "pillar": "explainer_tip",
+      "platform": "Android Emulation & AOT",
+      "title": "Vì sao điện thoại giả lập Switch mượt hơn hẳn PC và PS5? (ARM vs x86)",
+      "accent_color": "#3B82F6",
+      "topic_pill": "ARM vs x86 Explained",
+      "topic_icon": "🧠",
+      "hook_top_pill": "ARM VS X86",
+      "hook_bottom_pill": "Lý do điện thoại chạy game Switch mượt gấp nhiều lần game PC!",
+      "youtube_title": "Tại sao điện thoại giả lập Switch mượt hơn PC và PS5? Bí mật 2 ngôn ngữ CPU #shorts",
+      "tiktok_caption": "Cùng là giả lập trên điện thoại nhưng sao Switch chạy nhẹ hơn PC/PS5 nhiều vậy? Xem sơ đồ 45 giây hiểu ngay!",
+      "hashtags": [
+        "armvsx86",
+        "gialapswitch",
+        "androidgaming",
+        "emulation",
+        "congnghe"
+      ],
+      "keyword_comment_prompt": "Switch hay PC",
+      "cover_poster": {
+        "appBadge": "Kiến trúc CPU · Giải thích",
+        "appIcon": "🧠",
+        "headlineLine1": "TẠI SAO SWITCH",
+        "headlineLine2": "MƯỢT HƠN PC",
+        "headlineLine3": "TRÊN ĐIỆN THOẠI?",
+        "headlineAccentLine": 2,
+        "ribbonText": "CÙNG NGÔN NGỮ CPU ARM",
+        "accentColor": "#3B82F6",
+        "proofTags": [
+          {
+            "tag": "ARM64",
+            "title": "Switch & Điện thoại",
+            "color": "#4ADE80"
+          },
+          {
+            "tag": "X86-64",
+            "title": "PC & PS5 (Phải dịch)",
+            "color": "#FACC15"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook 2 Ngôn Ngữ CPU",
+          "card_style": "editorial_split_vs",
+          "banner_top": "ARM VS X86",
+          "banner_bottom": "Lý do điện thoại chạy game Switch mượt gấp nhiều lần game PC!",
+          "show_banner": true,
+          "card_title": "2 ngôn ngữ CPU chính",
+          "callout_badge": "ARM VS X86",
+          "bullets": [
+            "Switch + Phone -> Cùng ARM64",
+            "PC + PS5 -> Khác x86-64"
+          ],
+          "narration": "PC, PS5, Switch và điện thoại của bạn thực ra chỉ nói hai ngôn ngữ CPU. Và đó là lý do máy bạn chạy game Switch nhẹ hơn hẳn game PC.",
+          "editorial": {
+            "headline": "Chỉ có 2 ngôn ngữ CPU",
+            "splitVs": {
+              "topTitle": "PC & PlayStation 5",
+              "topSubtitle": "KIẾN TRÚC X86-64",
+              "topMetric": "PHẢI DỊCH MÃ",
+              "topAccent": "#FACC15",
+              "bottomTitle": "Switch & Điện thoại",
+              "bottomSubtitle": "CÙNG KIẾN TRÚC ARM64",
+              "bottomMetric": "CHẠY TRỰC TIẾP",
+              "bottomAccent": "#4ADE80",
+              "vsLabel": "VS",
+              "bottomNote": "Không mất sức phiên dịch CPU"
+            }
+          }
+        },
+        {
+          "label": "Sơ Đồ Dịch x86 Sang ARM",
+          "card_style": "editorial_code_flow",
+          "show_banner": false,
+          "card_title": "Game PC tốn 3 lớp dịch",
+          "callout_badge": "X86 -> ARM",
+          "bullets": [
+            "Game x86 -> Box64/FEX -> CPU ARM"
+          ],
+          "red_flash": true,
+          "narration": "Khi bạn chạy game PC bằng Winlator hay GameNative, điện thoại phải gánh thêm lớp phiên dịch Box64 hoặc FEXCore để đổi từng lệnh x86 sang ARM theo thời gian thực.",
+          "editorial": {
+            "headline": "Game PC phải qua phiên dịch",
+            "accentColor": "#F59E0B",
+            "bottomCaption": "Mỗi lệnh x86 phải dịch sang ARM bằng Box64/FEX trước khi chạy",
+            "codeFlow": {
+              "modeBadge": "PC / PS5 (X86)",
+              "modeColor": "#F59E0B",
+              "metricBadge": "TỐN CPU",
+              "inputLabel": "Lệnh máy tính x86-64",
+              "inputCode": [
+                "MOV RAX, [RBP-0x10]",
+                "VFMADD231PS YMM0, YMM1"
+              ],
+              "actorIcon": "gear",
+              "actorLabel": "Box64 / FEXCore + DXVK",
+              "outputLabel": "Chuyển thành lệnh ARM64 + Vulkan",
+              "outputCode": [
+                "LDR X0, [X29, #-16]",
+                "FMLA V0.4S, V1.4S, V2.4S"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Biểu Đồ Chi Phí CPU",
+          "card_style": "editorial_frame_chart",
+          "show_banner": false,
+          "card_title": "Lợi thế cùng kiến trúc",
+          "callout_badge": "NHẸ MÁY HƠN",
+          "bullets": [
+            "Switch dùng chip ARM giống điện thoại",
+            "Càng ít lớp dịch, frame time càng đều"
+          ],
+          "narration": "Ngược lại, Nintendo Switch dùng sẵn chip ARM giống điện thoại, nên mã CPU có thể chạy gần như trực tiếp, giữ khung hình ổn định và mát máy hơn rõ rệt.",
+          "editorial": {
+            "headline": "Ít lớp dịch = Ít giật hơn",
+            "frameChart": {
+              "chartTitle": "Độ ổn định Frame time",
+              "targetLabel": "16.6 ms",
+              "beforeLabel": "Dịch x86 → ARM (tốn thêm tải CPU)",
+              "afterLabel": "ARM → ARM (Switch / AOT chạy thẳng)",
+              "beforePoints": [
+                24,
+                38,
+                22,
+                35,
+                28,
+                40,
+                26,
+                34,
+                29,
+                36
+              ],
+              "afterPoints": [
+                16.8,
+                16.5,
+                16.6,
+                16.7,
+                16.5,
+                16.6,
+                16.6,
+                16.5,
+                16.7,
+                16.6
+              ],
+              "mode": "frame_time"
+            }
+          }
+        },
+        {
+          "label": "The Catch GPU & RAM",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Nhưng GPU vẫn khác biệt",
+          "callout_badge": "VẪN CẦN DỊCH GPU",
+          "bullets": [
+            "Switch dùng GPU Nvidia Tegra",
+            "Điện thoại dùng Adreno / Mali nên vẫn phải dịch shader"
+          ],
+          "narration": "Tuy cùng ngôn ngữ CPU, nhưng Switch dùng đồ họa Nvidia còn điện thoại dùng Adreno hoặc Mali, nên app vẫn phải biên dịch shader lúc mới vào game.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Không phải cùng ARM là auto 60 FPS",
+              "cardSubtitle": "Nvidia Tegra GPU vs Adreno / Mali",
+              "stampText": "VẪN PHẢI DỊCH SHADER",
+              "caveats": [
+                "Đồ họa vẫn phải chuyển sang Vulkan cho GPU điện thoại",
+                "Đây là lý do driver Turnip & Shader Cache cực quan trọng"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Cùng ARM = Chạy thẳng cực nhẹ",
+          "card_subtitle": "giờ bạn đã hiểu gốc rễ!",
+          "callout_badge": "LƯU & COMMENT",
+          "bullets": [
+            "Bạn thích giả lập Switch hay PC hơn?"
+          ],
+          "narration": "Giờ bạn đã hiểu vì sao Switch chạy mượt trên điện thoại rồi đúng không? Lưu lại và bình luận xem bạn thích chơi game Switch hay PC trên máy nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Switch & Phone · Cùng ARM64",
+              "line2": "bỏ qua lớp phiên dịch CPU!",
+              "ctaPill1": "LƯU KIẾN THỨC 🔖",
+              "ctaPill2": "SWITCH HAY PC? 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Giải mã Kiến trúc Giả lập · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "shader_cache_and_frame_skip_explained",
+      "pillar": "explainer_tip",
+      "platform": "Android Emulation & AOT",
+      "title": "Shader Cache & Frame Skip là gì? Cách trị dứt điểm giật khựng khi mới vào game",
+      "accent_color": "#F59E0B",
+      "topic_pill": "Shader Cache & Frame Skip",
+      "topic_icon": "⚡",
+      "hook_top_pill": "HẾT GIẬT KHỰNG GAME",
+      "hook_bottom_pill": "Hiểu đúng Shader Cache & Frame Skip trong 40 giây!",
+      "youtube_title": "Shader Cache và Frame Skip là gì? Cách trị giật khựng trên giả lập Android #shorts",
+      "tiktok_caption": "Chơi game giả lập FPS cao mà cứ chém chiêu là đứng hình nửa giây? Đây là cách Shader Cache & Frame Skip xử lý nó!",
+      "hashtags": [
+        "shadercache",
+        "frameskip",
+        "gialapandroid",
+        "androidgaming",
+        "meotoiuu"
+      ],
+      "keyword_comment_prompt": "Shader Cache",
+      "cover_poster": {
+        "appBadge": "Tối Ưu Giả Lập",
+        "appIcon": "⚡",
+        "headlineLine1": "FPS CAO MÀ VẪN",
+        "headlineLine2": "GIẬT KHỰNG?",
+        "headlineLine3": "DO SHADER CACHE",
+        "headlineAccentLine": 2,
+        "ribbonText": "SHADER CACHE + FRAME SKIP",
+        "accentColor": "#F59E0B",
+        "proofTitle": "2 cơ chế trị đứng hình tức thì",
+        "proofLines": [
+          "Async Shader: build ngầm không đứng hình",
+          "Frame Skip [0][1][2][3]: giữ đúng tốc độ",
+          "Lưu cache sau update đỡ build lại"
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook Đứng Hình",
+          "card_style": "editorial_split_vs",
+          "banner_top": "HẾT GIẬT KHỰNG GAME",
+          "banner_bottom": "Hiểu đúng Shader Cache & Frame Skip trong 40 giây!",
+          "show_banner": true,
+          "card_title": "FPS 60 sao vẫn khựng?",
+          "callout_badge": "SHADER STUTTER",
+          "bullets": [
+            "Chưa có cache -> Đứng hình biên dịch",
+            "Có cache sẵn -> Mượt 16 ms"
+          ],
+          "narration": "Máy chạy sáu mươi khung hình nhưng cứ tung chiêu mới là khựng đứng nửa giây? Thủ phạm chín mươi phần trăm chính là biên dịch Shader.",
+          "editorial": {
+            "headline": "FPS 60 sao vẫn khựng?",
+            "splitVs": {
+              "topTitle": "Chưa có Shader Cache",
+              "topSubtitle": "GẶP HIỆU ỨNG MỚI LÀ DỪNG",
+              "topMetric": "KHỰNG 45 MS",
+              "topAccent": "#EF4444",
+              "bottomTitle": "Đã có Shader Cache + Async",
+              "bottomSubtitle": "BIÊN DỊCH NGẦM / NẠP SẴN",
+              "bottomMetric": "PHẲNG 16 MS",
+              "bottomAccent": "#FACC15",
+              "vsLabel": "VS",
+              "bottomNote": "Chơi mượt ngay từ màn đầu"
+            }
+          }
+        },
+        {
+          "label": "Frame Skip [0][1][2][3]",
+          "card_style": "editorial_frame_chart",
+          "show_banner": false,
+          "card_title": "Cơ chế Frame Skip",
+          "callout_badge": "FRAME SKIP",
+          "bullets": [
+            "Bỏ vẽ 1–2 khung lúc nặng",
+            "Game không bị chạy chậm như quay chậm"
+          ],
+          "red_flash": true,
+          "narration": "Còn Frame Skip là nút cứu cánh cho máy tầm trung: bỏ qua một đến hai khung hình không cần vẽ lúc cảnh nặng, giúp game chạy đúng tốc độ thay vì bị quay chậm.",
+          "editorial": {
+            "headline": "Frame skip hoạt động ra sao?",
+            "frameChart": {
+              "chartTitle": "Frame time + Nút chọn Frame skip",
+              "targetLabel": "16 ms",
+              "beforeLabel": "Không bật: game bị chậm rì như slow-motion",
+              "afterLabel": "Bật mức 1–2: giữ đúng tốc độ thực tế",
+              "beforePoints": [
+                28,
+                42,
+                34,
+                46,
+                30,
+                44,
+                36,
+                40,
+                32,
+                38
+              ],
+              "afterPoints": [
+                17,
+                16.6,
+                16.5,
+                16.7,
+                16.6,
+                16.5,
+                16.6,
+                16.6,
+                16.5,
+                16.6
+              ],
+              "mode": "frame_skip",
+              "skipLevels": [
+                "0",
+                "1",
+                "2",
+                "3"
+              ],
+              "activeSkipIndex": 2
+            }
+          }
+        },
+        {
+          "label": "Cài Đặt Khuyên Bật",
+          "card_style": "editorial_settings_ui",
+          "show_banner": false,
+          "card_title": "Graphics Settings",
+          "callout_badge": "LƯU ĐƯỜNG DẪN",
+          "bullets": [
+            "Asynchronous Shaders: ON",
+            "Disk Shader Cache: ON",
+            "Immediate GPU Fences: Tùy game"
+          ],
+          "narration": "Bạn nên bật sẵn hai mục Disk Shader Cache và Asynchronous Shaders trong phần Graphics, còn sau khi cập nhật giả lập nhớ bấm Rebuild Shader nếu bị lỗi hình.",
+          "editorial": {
+            "headline": "2 công tắc nên bật sẵn",
+            "settingsUi": {
+              "panelTitle": "Graphics → Advanced → Shaders",
+              "menuPath": "Graphics → Advanced → Bật Disk Cache & Async Shaders",
+              "stripHud": [
+                "DISK CACHE ON",
+                "ASYNC ON",
+                "FT 16.6 MS",
+                "ZERO STUTTER"
+              ],
+              "rows": [
+                {
+                  "label": "Use Disk Shader Cache",
+                  "description": "Lưu shader lại để lần sau mở không khựng",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Asynchronous Shaders",
+                  "description": "Biên dịch ngầm không dừng khung hình",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Rebuild Shader sau Update",
+                  "description": "Dọn cache cũ nếu nâng cấp bản mới bị lỗi",
+                  "enabled": false,
+                  "animateToggle": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "label": "The Catch",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Lưu ý khi bật Async",
+          "callout_badge": "NHÁY HÌNH NHẸ LẦN ĐẦU",
+          "bullets": [
+            "Hiệu ứng có thể chớp nhẹ lần gặp đầu tiên",
+            "Chơi qua 1 lần là hết hẳn"
+          ],
+          "narration": "Điểm nhỏ cần biết là bật Async Shaders có thể làm hiệu ứng chớp nhẹ ở lần đầu tiên, nhưng sau khi lưu vào bộ nhớ đệm thì những lần sau mượt hoàn toàn.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Đánh đổi nhỏ để hết đứng hình",
+              "cardSubtitle": "Async Shaders + Frame Skip",
+              "stampText": "CHỚP NHẸ LẦN ĐẦU",
+              "caveats": [
+                "Chỉ xảy ra duy nhất lần đầu gặp chiêu thức mới",
+                "Không bật Frame Skip quá mức 2 để tránh giật mắt"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Cache + Async = Hết khựng",
+          "card_subtitle": "lưu lại bật ngay cho máy!",
+          "callout_badge": "LƯU & COMMENT",
+          "bullets": [
+            "Máy bạn có hay bị khựng shader không?"
+          ],
+          "narration": "Lưu video này lại để chỉnh ngay trong mục Graphics, và comment xem game nào trên máy bạn đang bị khựng shader nặng nhất nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Disk Cache + Async Shaders",
+              "line2": "hết khựng trên mọi giả lập!",
+              "ctaPill1": "LƯU ĐƯỜNG DẪN 🔖",
+              "ctaPill2": "COMMENT GAME 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Áp dụng Eden · Lemon · Hokkaido · Peanuts"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "jit_vs_aot_native_explained",
+      "pillar": "explainer_tip",
+      "platform": "Android Emulation & AOT",
+      "title": "JIT vs AOT Native: Vì sao Peanuts Native & Banana Native không cần giả lập?",
+      "accent_color": "#FACC15",
+      "topic_pill": "JIT vs AOT Native",
+      "topic_icon": "🥜",
+      "hook_top_pill": "JIT VS AOT NATIVE",
+      "hook_bottom_pill": "Bí mật biến game Switch thành app Android chạy trực tiếp!",
+      "youtube_title": "JIT vs AOT Native khác nhau gì? Cách Peanuts Native biến game Switch thành app Android #shorts",
+      "tiktok_caption": "Nghe mãi cụm AOT Native trên Peanuts Native & Banana Native — 45 giây hiểu luôn vì sao nó nhẹ hơn giả lập JIT!",
+      "hashtags": [
+        "peanutsnative",
+        "banananative",
+        "aot",
+        "switchandroid",
+        "gialapandroid"
+      ],
+      "keyword_comment_prompt": "JIT hay AOT",
+      "cover_poster": {
+        "appBadge": "Peanuts & Banana Native",
+        "appIcon": "🥜",
+        "headlineLine1": "JIT VS AOT",
+        "headlineLine2": "BIẾN GAME SWITCH",
+        "headlineLine3": "THÀNH APP ANDROID",
+        "headlineAccentLine": 2,
+        "ribbonText": "DỊCH 1 LẦN · CHẠY MÃI MÃI",
+        "accentColor": "#EAB308",
+        "proofTags": [
+          {
+            "tag": "JIT",
+            "title": "Dịch lúc đang chơi",
+            "color": "#38BDF8"
+          },
+          {
+            "tag": "AOT",
+            "title": "Dịch trước thành App",
+            "color": "#FACC15"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook JIT vs AOT",
+          "card_style": "editorial_split_vs",
+          "banner_top": "JIT VS AOT NATIVE",
+          "banner_bottom": "Bí mật biến game Switch thành app Android chạy trực tiếp!",
+          "show_banner": true,
+          "card_title": "Khác biệt ở thời điểm dịch",
+          "callout_badge": "DỊCH 1 LẦN",
+          "bullets": [
+            "JIT -> Dịch ngay khi chơi",
+            "AOT -> Dịch sẵn trước khi vào game"
+          ],
+          "narration": "Peanuts Native và Banana Native đều dùng công nghệ AOT thay cho giả lập JIT truyền thống. Khác biệt nằm ở đúng một chữ: thời điểm dịch mã.",
+          "editorial": {
+            "headline": "Khác nhau đúng thời điểm dịch",
+            "splitVs": {
+              "topTitle": "Giả lập JIT (Eden / Yuzu)",
+              "topSubtitle": "JUST-IN-TIME",
+              "topMetric": "DỊCH KHI CHƠI",
+              "topAccent": "#38BDF8",
+              "bottomTitle": "Native AOT (Peanuts / Banana)",
+              "bottomSubtitle": "AHEAD-OF-TIME",
+              "bottomMetric": "DỊCH SẴN 1 LẦN",
+              "bottomAccent": "#FACC15",
+              "vsLabel": "VS",
+              "bottomNote": "Vào game chạy thẳng như app Android"
+            }
+          }
+        },
+        {
+          "label": "Sơ Đồ AOT Compiler",
+          "card_style": "editorial_code_flow",
+          "show_banner": false,
+          "card_title": "Biên dịch thành App Android",
+          "callout_badge": "AOT NATIVE",
+          "bullets": [
+            "Code Switch -> AOT Compiler -> Thư viện Android ARM64"
+          ],
+          "red_flash": true,
+          "narration": "Thay vì vừa chơi vừa dịch khiến CPU nóng ran, AOT biên dịch trước toàn bộ mã game Switch thành mã gốc Android. Khi bấm chơi, máy chỉ việc chạy thẳng.",
+          "editorial": {
+            "headline": "Cơ chế AOT Native",
+            "accentColor": "#F59E0B",
+            "bottomCaption": "Dịch trước một lần rồi chạy trực tiếp ở các lần mở sau",
+            "codeFlow": {
+              "modeBadge": "AOT NATIVE",
+              "modeColor": "#FACC15",
+              "metricBadge": "BUILD 1 LẦN",
+              "inputLabel": "File thực thi game Switch gốc",
+              "inputCode": [
+                "main.nso  ·  Switch ARM64 Binary",
+                "sdk.nso   ·  Switch System Calls"
+              ],
+              "actorIcon": "cpu",
+              "actorLabel": "AOT Recompiler + Vulkan Wrapper",
+              "outputLabel": "Mã gốc chạy thẳng trên Android",
+              "outputCode": [
+                "libgame_aot.so (Native ARM64)",
+                "✓ Mở game chạy thẳng · Không cần JIT"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Biểu Đồ RAM & 60 FPS",
+          "card_style": "editorial_frame_chart",
+          "show_banner": false,
+          "card_title": "Hiệu quả thực tế",
+          "callout_badge": "60 FPS ỔN ĐỊNH",
+          "bullets": [
+            "Giảm tải biên dịch thời gian thực",
+            "Giữ 1% Low ổn định hơn"
+          ],
+          "narration": "Nhờ bỏ qua gánh nặng dịch JIT trong lúc chơi, các game tương thích như Mario Wonder dễ giữ mức sáu mươi khung hình với độ tụt khung rất thấp.",
+          "editorial": {
+            "headline": "Giảm tải CPU rõ rệt",
+            "frameChart": {
+              "chartTitle": "Độ ổn định Frame time (my benchmark)",
+              "targetLabel": "16.7 ms",
+              "beforeLabel": "JIT vừa chơi vừa dịch (hay tụt 1% Low)",
+              "afterLabel": "AOT chạy thẳng (1% Low sát 56–60 FPS)",
+              "beforePoints": [
+                22,
+                34,
+                19,
+                31,
+                25,
+                36,
+                20,
+                29,
+                24,
+                33
+              ],
+              "afterPoints": [
+                16.9,
+                16.7,
+                16.6,
+                16.7,
+                16.6,
+                16.7,
+                16.6,
+                16.7,
+                16.6,
+                16.6
+              ],
+              "mode": "frame_time"
+            }
+          }
+        },
+        {
+          "label": "The Catch Hỗ Trợ Từng Game",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Nhược điểm của AOT",
+          "callout_badge": "CHƯA CHẠY MỌI GAME",
+          "bullets": [
+            "Phải hỗ trợ từng tựa game cụ thể",
+            "Lần đầu build mất thời gian & dung lượng bộ nhớ"
+          ],
+          "narration": "Nhưng điểm yếu của AOT là phải tinh chỉnh riêng theo danh sách game và tốn thời gian build ở lần đầu, chứ không nhét bất kỳ game nào vào cũng mở được như giả lập JIT.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "AOT không thay thế hoàn toàn JIT",
+              "cardSubtitle": "Peanuts Native (87 games) vs Eden (Hàng trăm games)",
+              "stampText": "HỖ TRỢ THEO DANH SÁCH",
+              "caveats": [
+                "Cần thời gian build lần đầu trước khi chơi",
+                "Game mới ra chưa có trong list vẫn phải dùng giả lập JIT"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "JIT đa năng · AOT siêu mượt",
+          "card_subtitle": "bạn chọn phe nào?",
+          "callout_badge": "LƯU & COMMENT",
+          "bullets": [
+            "Bạn đang dùng Peanuts, Banana hay Eden?"
+          ],
+          "narration": "Bạn chọn sự đa năng của giả lập JIT hay độ mượt chạy thẳng của AOT? Lưu video và bình luận bên dưới nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "JIT Đa Năng · AOT Siêu Mượt",
+              "line2": "bạn đang dùng bên nào?",
+              "ctaPill1": "LƯU SO SÁNH 🔖",
+              "ctaPill2": "JIT HAY AOT? 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Peanuts Native · Banana Native · Eden"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "ram_saver_8gb_android_guide",
+      "pillar": "explainer_tip",
+      "platform": "Android Emulation & AOT",
+      "title": "Máy Android 8 GB RAM chơi giả lập hay văng? 3 cài đặt giải phóng RAM ngay lập tức",
+      "accent_color": "#06B6D4",
+      "topic_pill": "Tối ưu máy 8 GB RAM",
+      "topic_icon": "💾",
+      "hook_top_pill": "MÁY 8 GB RAM HAY VĂNG?",
+      "hook_bottom_pill": "3 nút gạt giải phóng RAM giúp giả lập hết crash giữa chừng!",
+      "youtube_title": "Máy Android 8 GB RAM chơi giả lập hay văng? 3 cài đặt giảm RAM hiệu quả nhất #shorts",
+      "tiktok_caption": "Đang chơi game Switch hay PC trên máy 8 GB RAM mà tự văng ra màn hình chính? Lưu ngay 3 nút gạt này nhé!",
+      "hashtags": [
+        "ram8gb",
+        "gialapandroid",
+        "androidgaming",
+        "fixcrash",
+        "meohay"
+      ],
+      "keyword_comment_prompt": "8GB RAM",
+      "cover_poster": {
+        "appBadge": "Cứu Máy 8 GB RAM",
+        "appIcon": "💾",
+        "headlineLine1": "MÁY 8 GB RAM",
+        "headlineLine2": "HẾT VĂNG GAME",
+        "headlineLine3": "VỚI 3 NÚT GẠT",
+        "headlineAccentLine": 2,
+        "ribbonText": "GIẢM 40–55% VRAM & RAM",
+        "accentColor": "#06B6D4",
+        "proofTitle": "Chống lỗi tràn bộ nhớ OOM Kill",
+        "proofLines": [
+          "Bật RAM Saver / Texture Recompression",
+          "Hạ độ phân giải về 0.75x thay vì 1x",
+          "Tắt RAM ảo mở rộng gây nghẽn ổ cứng"
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook Tràn RAM 8GB",
+          "card_style": "editorial_split_vs",
+          "banner_top": "MÁY 8 GB RAM HAY VĂNG?",
+          "banner_bottom": "3 nút gạt giải phóng RAM giúp giả lập hết crash giữa chừng!",
+          "show_banner": true,
+          "card_title": "Tại sao máy 8 GB hay văng?",
+          "callout_badge": "CHỐNG OOM CRASH",
+          "bullets": [
+            "Android chiếm 3.5 GB",
+            "Game nặng đòi 6–8 GB -> Bị ép đóng"
+          ],
+          "narration": "Máy tám ghi RAM chơi giả lập cứ mười phút lại văng ra màn hình chính? Không phải chip yếu đâu, mà là Android vừa tự đóng app vì tràn bộ nhớ.",
+          "editorial": {
+            "headline": "Thủ phạm là tràn bộ nhớ",
+            "splitVs": {
+              "topTitle": "Mặc định không nén Texture",
+              "topSubtitle": "ANDROID + GAME CHIẾM ĐẦY",
+              "topMetric": "7.9 / 8 GB → VĂNG",
+              "topAccent": "#EF4444",
+              "bottomTitle": "Bật nén ASTC + RAM Saver",
+              "bottomSubtitle": "DƯ ĐỆM AN TOÀN",
+              "bottomMetric": "5.2 / 8 GB → MƯỢT",
+              "bottomAccent": "#06B6D4",
+              "vsLabel": "VS",
+              "bottomNote": "Chơi lâu không bị hệ điều hành đóng app"
+            }
+          }
+        },
+        {
+          "label": "3 Nút Gạt Cứu RAM",
+          "card_style": "editorial_settings_ui",
+          "show_banner": false,
+          "card_title": "Memory & Graphics",
+          "callout_badge": "LƯU ĐƯỜNG DẪN",
+          "bullets": [
+            "ASTC Recompression: BC1 / BC3",
+            "RAM Saver Mode: Strong",
+            "Resolution Scale: 0.75x"
+          ],
+          "red_flash": true,
+          "narration": "Mở phần Graphics và bật nén texture ASTC sang BC3, bật chế độ RAM Saver mức mạnh nếu app có sẵn, và hạ độ phân giải xuống không phẩy bảy lăm lần.",
+          "editorial": {
+            "headline": "Bật ngay 3 mục này",
+            "settingsUi": {
+              "panelTitle": "Graphics → Memory & Resolution",
+              "menuPath": "Graphics → ASTC Recompression (BC3) + Resolution 0.75x",
+              "stripHud": [
+                "RAM 5.2/8G",
+                "VRAM -48%",
+                "0 CRASH",
+                "60 FPS"
+              ],
+              "rows": [
+                {
+                  "label": "ASTC Recompression (BC3)",
+                  "description": "Cắt giảm gần một nửa dung lượng texture trong RAM",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "RAM Saver: Strong",
+                  "description": "Tự dọn tài nguyên thừa khi chuyển màn",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Resolution Scale: 0.75x",
+                  "description": "Nhẹ RAM & GPU hơn nhưng vẫn nét trên màn điện thoại",
+                  "enabled": true,
+                  "animateToggle": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "label": "Thanh Giải Phóng RAM",
+          "card_style": "editorial_frame_chart",
+          "show_banner": false,
+          "card_title": "Bộ nhớ được giải phóng",
+          "callout_badge": "-48% RAM",
+          "bullets": [
+            "Giảm đỉnh RAM đột biến khi tải map lớn",
+            "Giữ frame time đều hơn"
+          ],
+          "narration": "Chỉ riêng việc nén texture đã cắt gần một nửa bộ nhớ đồ họa, giúp điện thoại tám ghi RAM tải bản đồ thế giới mở mà không bị văng đột ngột.",
+          "editorial": {
+            "headline": "Giảm gần nửa VRAM",
+            "frameChart": {
+              "chartTitle": "Mức ngốn RAM & Frame time",
+              "targetLabel": "Ổn định",
+              "beforeLabel": "Không nén: chạm trần 8 GB rồi crash",
+              "afterLabel": "Nén BC3 + 0.75x: dư bộ nhớ đệm an toàn",
+              "beforePoints": [
+                25,
+                32,
+                39,
+                44,
+                47,
+                48,
+                46,
+                48,
+                47,
+                48
+              ],
+              "afterPoints": [
+                18,
+                17.2,
+                16.9,
+                16.8,
+                16.7,
+                16.8,
+                16.6,
+                16.7,
+                16.6,
+                16.6
+              ],
+              "mode": "ram_bar",
+              "ramBeforeLabel": "RAM đang dùng",
+              "ramAfterLabel": "Giải phóng -48% VRAM",
+              "ramFreedPct": 48
+            }
+          }
+        },
+        {
+          "label": "The Catch RAM Ảo",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Đừng tin RAM ảo mở rộng",
+          "callout_badge": "RAM ẢO RẤT CHẬM",
+          "bullets": [
+            "RAM Plus / RAM ảo đọc từ bộ nhớ trong nên chậm hơn RAM thật nhiều lần",
+            "Một số game Switch 2 vẫn cứng mốc 12 GB RAM thật"
+          ],
+          "narration": "Lưu ý là đừng kỳ vọng bật RAM ảo sẽ gánh được game nặng vì tốc độ bộ nhớ trong chậm hơn RAM thật rất nhiều, và một số dự án Switch 2 vẫn đòi cứng mười hai ghi RAM.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Giới hạn vật lý của 8 GB RAM",
+              "cardSubtitle": "RAM thật LPDDR5 vs RAM ảo UFS",
+              "stampText": "RAM ẢO KHÔNG CỨU ĐƯỢC",
+              "caveats": [
+                "RAM ảo chậm hơn RAM vật lý hàng chục lần, dễ gây khựng",
+                "Game quá nặng (Switch 2 AOT) vẫn yêu cầu 12 GB RAM thật"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "ASTC BC3 + 0.75x Scale",
+          "card_subtitle": "cứu cánh cho máy 8 GB RAM!",
+          "callout_badge": "LƯU & COMMENT",
+          "bullets": [
+            "Máy bạn mấy GB RAM?"
+          ],
+          "narration": "Lưu video này để chỉnh lại ngay trước khi vào game, và comment xem máy bạn đang mấy ghi RAM và chơi tựa game nào bị văng nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "ASTC BC3 · RAM Saver · 0.75x",
+              "line2": "hết văng trên máy 8 GB RAM!",
+              "ctaPill1": "LƯU CÀI ĐẶT 🔖",
+              "ctaPill2": "MÁY BẠN MẤY GB? 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Mẹo tối ưu giả lập Android · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "peanuts_native_vs_eden",
+      "pillar": "head_to_head",
+      "platform": "Android Emulation & AOT",
+      "title": "Peanuts Native vs Eden: Nên dùng AOT chạy thẳng hay Giả lập Switch trên Android?",
+      "accent_color": "#F59E0B",
+      "topic_pill": "Peanuts Native vs Eden",
+      "topic_icon": "⚔️",
+      "hook_top_pill": "PEANUTS VS EDEN",
+      "hook_bottom_pill": "Đọ sức AOT chạy thẳng với giả lập Switch mạnh nhất Android!",
+      "youtube_title": "Peanuts Native vs Eden: Chọn AOT chạy thẳng hay Giả lập Switch trên Android? #shorts",
+      "tiktok_caption": "Kèo anh em hỏi nhiều nhất: Peanuts Native đối đầu Eden! Lưu lại bảng chọn đúng app theo máy của bạn nhé!",
+      "hashtags": [
+        "peanutsnative",
+        "edenemulator",
+        "gialapswitch",
+        "androidgaming",
+        "switchandroid"
+      ],
+      "keyword_comment_prompt": "Peanuts hay Eden",
+      "cover_poster": {
+        "appBadge": "So Sánh Đối Đầu",
+        "appIcon": "⚔️",
+        "headlineLine1": "PEANUTS NATIVE",
+        "headlineLine2": "VS EDEN",
+        "headlineLine3": "CHỌN APP NÀO?",
+        "headlineAccentLine": 2,
+        "ribbonText": "AOT CHẠY THẲNG VS GIẢ LẬP",
+        "accentColor": "#F59E0B",
+        "proofTags": [
+          {
+            "tag": "PEANUTS",
+            "title": "87 game · Chạy thẳng AOT",
+            "color": "#FACC15"
+          },
+          {
+            "tag": "EDEN",
+            "title": "Đa game · Cài phát chơi ngay",
+            "color": "#38BDF8"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook Kèo Đối Đầu",
+          "card_style": "editorial_split_vs",
+          "banner_top": "PEANUTS VS EDEN",
+          "banner_bottom": "Đọ sức AOT chạy thẳng với giả lập Switch mạnh nhất Android!",
+          "show_banner": true,
+          "card_title": "Kèo đọ sức 2 trường phái",
+          "callout_badge": "AOT VS GIẢ LẬP",
+          "bullets": [
+            "Peanuts Native -> 87 game AOT",
+            "Eden -> Hàng trăm game JIT"
+          ],
+          "narration": "Rất nhiều bạn hỏi kèo Peanuts Native đấu với Eden thì chọn bên nào. Hai app này thực chất đại diện cho hai trường phái hoàn toàn khác nhau.",
+          "editorial": {
+            "headline": "2 trường phái khác hẳn",
+            "splitVs": {
+              "topTitle": "Eden Emulator",
+              "topSubtitle": "GIẢ LẬP TRUYỀN THỐNG (JIT)",
+              "topMetric": "ĐA GAME NHẤT",
+              "topAccent": "#38BDF8",
+              "bottomTitle": "Peanuts Native",
+              "bottomSubtitle": "BIÊN DỊCH SẴN (AOT NATIVE)",
+              "bottomMetric": "87 GAME · SIÊU MƯỢT",
+              "bottomAccent": "#FACC15",
+              "vsLabel": "VS",
+              "bottomNote": "Không cần giả lập CPU lúc chơi"
+            }
+          }
+        },
+        {
+          "label": "So Sánh Cơ Chế",
+          "card_style": "editorial_categories",
+          "show_banner": false,
+          "card_title": "Điểm mạnh từng bên",
+          "callout_badge": "SO SÁNH NHANH",
+          "bullets": [
+            "HIỆU NĂNG | Peanuts thắng nhẹ máy",
+            "THƯ VIỆN | Eden thắng số lượng game",
+            "TỐC ĐỘ VÀO | Eden khỏi đợi build lần đầu"
+          ],
+          "red_flash": true,
+          "narration": "Peanuts Native thắng áp đảo về độ mượt ổn định ở những tựa game được hỗ trợ, còn Eden thắng lớn về kho game khổng lồ và cứ thêm file là bấm chơi ngay.",
+          "editorial": {
+            "headline": "Ai thắng tiêu chí nào?",
+            "categories": [
+              {
+                "tag": "PEANUTS",
+                "title": "Độ mượt & Nhiệt",
+                "subtitle": "Mario Wonder giữ 60 FPS, 1% Low sát 56 FPS",
+                "color": "#FACC15",
+                "badge": "FPS"
+              },
+              {
+                "tag": "EDEN",
+                "title": "Kho game khủng",
+                "subtitle": "Chơi được hàng trăm game không đợi danh sách",
+                "color": "#38BDF8",
+                "badge": "LIB"
+              },
+              {
+                "tag": "CẢ HAI",
+                "title": "Hỗ trợ Turnip",
+                "subtitle": "Đều tối ưu cực tốt cho GPU Adreno Snapdragon",
+                "color": "#4ADE80",
+                "badge": "GPU"
+              }
+            ]
+          }
+        },
+        {
+          "label": "Biểu Đồ 1% Low",
+          "card_style": "editorial_frame_chart",
+          "show_banner": false,
+          "card_title": "Độ đều khung hình",
+          "callout_badge": "16.7 MS",
+          "bullets": [
+            "Peanuts giữ frame time phẳng hơn sau khi build xong"
+          ],
+          "narration": "Nếu game bạn thích đã nằm trong danh sách tám mươi bảy tựa của Peanuts Native, đường frame time sau khi build xong sẽ êm và ít tụt xung hơn rõ rệt.",
+          "editorial": {
+            "headline": "Độ mượt khi chơi lâu",
+            "frameChart": {
+              "chartTitle": "Frame time (Game có trong list hỗ trợ)",
+              "targetLabel": "16.7 ms",
+              "beforeLabel": "Giả lập JIT: thỉnh thoảng nhấp nhô biên dịch",
+              "afterLabel": "Peanuts AOT: phẳng đều sát 60 FPS",
+              "beforePoints": [
+                18,
+                28,
+                17,
+                25,
+                21,
+                30,
+                18,
+                24,
+                19,
+                26
+              ],
+              "afterPoints": [
+                16.8,
+                16.6,
+                16.7,
+                16.6,
+                16.7,
+                16.6,
+                16.6,
+                16.7,
+                16.6,
+                16.6
+              ],
+              "mode": "frame_time"
+            }
+          }
+        },
+        {
+          "label": "The Catch",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Cách chọn thông minh nhất",
+          "callout_badge": "CÀI SONG SONG CẢ 2",
+          "bullets": [
+            "Không cần xóa bên nào",
+            "Game có trong list -> Peanuts, game khác -> Eden"
+          ],
+          "narration": "Thật ra bạn không cần chọn một bỏ một đâu: cứ cài song song cả hai, tựa nào có trong danh sách Peanuts thì chạy AOT cho mát, tựa còn lại mở bằng Eden.",
+          "editorial": {
+            "headline": "Lời khuyên thực tế",
+            "accentColor": "#22C55E",
+            "catchStamp": {
+              "cardTitle": "Chiến lược cho máy Android",
+              "cardSubtitle": "Peanuts Native 0.1.9 + Eden",
+              "stampText": "CÀI SONG SONG CẢ 2",
+              "caveats": [
+                "Peanuts Native cần chờ build lần đầu nhưng chơi lâu mát hơn",
+                "Eden mở ngay mọi game chưa vào danh sách AOT"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Peanuts Native vs Eden",
+          "card_subtitle": "bạn nghiêng về bên nào?",
+          "callout_badge": "COMMENT KÈO",
+          "bullets": [
+            "Bình luận Peanuts hay Eden nhé!"
+          ],
+          "narration": "Bạn đang chấm điểm cao hơn cho Peanuts Native hay Eden? Comment lựa chọn của bạn và kèo so sánh tiếp theo bên dưới nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Peanuts Native vs Eden",
+              "line2": "bạn chọn phe nào?",
+              "ctaPill1": "LƯU BẢNG CHỌN 🔖",
+              "ctaPill2": "PEANUTS HAY EDEN? 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "So sánh Switch Android · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "gamenative_vs_gamehub_vs_winlator",
+      "pillar": "head_to_head",
+      "platform": "Android Emulation & AOT",
+      "title": "GameNative vs GameHub vs Winlator: Chọn app nào chơi game PC trên Android?",
+      "accent_color": "#2563EB",
+      "topic_pill": "PC trên Android · Top 3",
+      "topic_icon": "💻",
+      "hook_top_pill": "CHƠI GAME PC ANDROID",
+      "hook_bottom_pill": "GameNative, GameHub hay Winlator — chọn đúng app cho máy bạn!",
+      "youtube_title": "GameNative vs GameHub vs Winlator: Đâu là app chơi game PC trên Android ngon nhất? #shorts",
+      "tiktok_caption": "Muốn chơi game Steam/PC trên điện thoại Android nhưng rối giữa GameNative, GameHub và Winlator? Xem ngay bảng này!",
+      "hashtags": [
+        "gamenative",
+        "gamehub",
+        "winlator",
+        "gamepcandroid",
+        "androidgaming"
+      ],
+      "keyword_comment_prompt": "GameNative, GameHub hay Winlator",
+      "cover_poster": {
+        "appBadge": "Game PC Trên Android",
+        "appIcon": "💻",
+        "headlineLine1": "CHƠI GAME PC",
+        "headlineLine2": "CHỌN APP NÀO",
+        "headlineLine3": "MƯỢT NHẤT?",
+        "headlineAccentLine": 2,
+        "ribbonText": "GAMENATIVE · GAMEHUB · WINLATOR",
+        "accentColor": "#2563EB",
+        "proofTags": [
+          {
+            "tag": "GAMENATIVE",
+            "title": "Mở Steam 1 chạm · Mã mở",
+            "color": "#38BDF8"
+          },
+          {
+            "tag": "GAMEHUB",
+            "title": "Có AI Frame Gen toàn kho",
+            "color": "#FACC15"
+          },
+          {
+            "tag": "WINLATOR",
+            "title": "Tùy chỉnh sâu · FPS đỉnh",
+            "color": "#EC4899"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook 3 App PC",
+          "card_style": "editorial_categories",
+          "banner_top": "CHƠI GAME PC ANDROID",
+          "banner_bottom": "GameNative, GameHub hay Winlator — chọn đúng app cho máy bạn!",
+          "show_banner": true,
+          "card_title": "3 ông lớn PC-on-Android",
+          "callout_badge": "TOP 3 APP",
+          "bullets": [
+            "GAMENATIVE | Open-source Steam",
+            "GAMEHUB | AI Frame Gen dễ dùng",
+            "WINLATOR | Tùy chỉnh sâu"
+          ],
+          "narration": "Muốn chơi game PC ngay trên điện thoại Android nhưng phân vân giữa GameNative, GameHub và Winlator? Mỗi app thắng ở một điểm rất rõ.",
+          "editorial": {
+            "headline": "3 ông lớn chơi game PC",
+            "categories": [
+              {
+                "tag": "GAMENATIVE",
+                "title": "Mã nguồn mở",
+                "subtitle": "Đăng nhập Steam, tự tối ưu cấu hình từng game",
+                "color": "#38BDF8",
+                "badge": "01"
+              },
+              {
+                "tag": "GAMEHUB",
+                "title": "Dễ dùng nhất",
+                "subtitle": "Tích hợp sẵn AI Frame Gen cho cả thư viện",
+                "color": "#FACC15",
+                "badge": "02"
+              },
+              {
+                "tag": "WINLATOR",
+                "title": "Tùy biến sâu",
+                "subtitle": "Các bản fork như Ludashi vắt kiệt FPS tối đa",
+                "color": "#EC4899",
+                "badge": "03"
+              }
+            ]
+          }
+        },
+        {
+          "label": "So Sánh Trải Nghiệm",
+          "card_style": "editorial_split_vs",
+          "show_banner": false,
+          "card_title": "Người mới vs Dân vọc",
+          "callout_badge": "CHỌN ĐÚNG TỆP",
+          "bullets": [
+            "Người mới -> GameNative / GameHub",
+            "Dân tinh chỉnh -> Winlator Ludashi"
+          ],
+          "red_flash": true,
+          "narration": "Nếu bạn thích đăng nhập Steam tải game rồi bấm chơi luôn, GameNative và GameHub cực kỳ thân thiện. Còn thích tự chọn Proton, DXVK để vắt tối đa FPS thì Winlator đứng đầu.",
+          "editorial": {
+            "headline": "Chọn theo gu sử dụng",
+            "splitVs": {
+              "topTitle": "GameNative & GameHub",
+              "topSubtitle": "CÀI LÀ CHƠI · CÓ STEAM",
+              "topMetric": "1 CHẠM TIỆN LỢI",
+              "topAccent": "#38BDF8",
+              "bottomTitle": "Winlator / Ludashi",
+              "bottomSubtitle": "CHỈNH SÂU PROTON + BOX64",
+              "bottomMetric": "FPS TỐI ĐA",
+              "bottomAccent": "#FACC15",
+              "vsLabel": "VS",
+              "bottomNote": "Phù hợp người thích tinh chỉnh kỹ"
+            }
+          }
+        },
+        {
+          "label": "Strip HUD & Thiết Lập",
+          "card_style": "editorial_settings_ui",
+          "show_banner": false,
+          "card_title": "Yếu tố quyết định FPS",
+          "callout_badge": "CHUẨN BENCHMARK",
+          "bullets": [
+            "Proton 10/11 + DXVK 2.x",
+            "Driver Turnip mới nhất cho Adreno"
+          ],
+          "narration": "Dù chọn app nào, ba thông số quyết định độ mượt vẫn là bản Proton phù hợp, phiên bản DXVK và driver GPU Turnip khớp với chip máy bạn.",
+          "editorial": {
+            "headline": "3 thứ quyết định độ mượt",
+            "settingsUi": {
+              "panelTitle": "Container → Core Components",
+              "menuPath": "Container → Chọn Proton 10/11 + DXVK 2.x + Turnip Driver",
+              "stripHud": [
+                "PROTON 11",
+                "DXVK 2.7",
+                "FEX / BOX64",
+                "TURNIP"
+              ],
+              "rows": [
+                {
+                  "label": "Proton 10 / 11 (arm64ec)",
+                  "description": "Lớp tương thích Windows mới và nhẹ hơn",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "DXVK 2.x (DirectX → Vulkan)",
+                  "description": "Tối ưu dựng hình mượt hơn cho game 3D",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Shader Cache Pre-warm",
+                  "description": "Giảm giật lúc mới vào màn chơi",
+                  "enabled": true,
+                  "animateToggle": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "label": "The Catch",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Lưu ý về phần mềm đóng",
+          "callout_badge": "KIỂM TRA NGUỒN TẢI",
+          "bullets": [
+            "GameNative & Winlator là mã nguồn mở trên GitHub",
+            "Một số app thương mại yêu cầu đăng nhập tài khoản"
+          ],
+          "narration": "Lưu ý là GameNative và Winlator mở mã nguồn minh bạch trên GitHub, nên nếu bạn ưu tiên quyền riêng tư hãy ưu tiên tải trực tiếp từ trang phát hành chính chủ.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Tải đúng nguồn chính chủ",
+              "cardSubtitle": "GitHub Releases · Tránh APK chỉnh sửa",
+              "stampText": "ƯU TIÊN MÃ NGUỒN MỞ",
+              "caveats": [
+                "Chỉ tải từ GitHub/trang chính thức của tác giả",
+                "Kiểm tra nhiệt độ máy khi chạy game PC nặng kéo dài"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "GameNative · GameHub · Winlator",
+          "card_subtitle": "app nào hợp máy bạn nhất?",
+          "callout_badge": "LƯU & COMMENT",
+          "bullets": [
+            "Bạn đang dùng app nào chạy game PC?"
+          ],
+          "narration": "Lưu bảng phân loại này lại để khỏi chọn nhầm, và comment xem máy bạn đang chiến game PC bằng app nào mượt nhất nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "GameNative · GameHub · Winlator",
+              "line2": "bạn đang dùng app nào?",
+              "ctaPill1": "LƯU BẢNG NÀY 🔖",
+              "ctaPill2": "COMMENT APP 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "PC Gaming trên Android · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "snapdragon_vs_mediatek_mali_emulation",
+      "pillar": "head_to_head",
+      "platform": "Android Emulation & AOT",
+      "title": "Snapdragon (Adreno) vs MediaTek (Mali) khi chơi giả lập: Khoảng cách đang thu hẹp ra sao?",
+      "accent_color": "#EC4899",
+      "topic_pill": "Snapdragon vs Mali",
+      "topic_icon": "📱",
+      "hook_top_pill": "SNAPDRAGON VS MALI",
+      "hook_bottom_pill": "Chip Dimensity & Exynos giờ đã chạy được những giả lập nào?",
+      "youtube_title": "Snapdragon vs MediaTek Mali khi chơi giả lập Android: Tin vui cho máy không dùng Snapdragon! #shorts",
+      "tiktok_caption": "Dùng Dimensity, Helio hay Exynos chip Mali có chơi giả lập được không? Xem ngay tin vui mới nhất cho anh em Mali!",
+      "hashtags": [
+        "mali",
+        "snapdragon",
+        "dimensity",
+        "gialapandroid",
+        "androidgaming"
+      ],
+      "keyword_comment_prompt": "Snapdragon hay Dimensity",
+      "cover_poster": {
+        "appBadge": "So Sánh Chip Android",
+        "appIcon": "📱",
+        "headlineLine1": "SNAPDRAGON",
+        "headlineLine2": "VS CHIP MALI",
+        "headlineLine3": "KHÔNG CÒN BỊ BỎ RƠI",
+        "headlineAccentLine": 2,
+        "ribbonText": "TIN VUI CHO DIMENSITY & EXYNOS",
+        "accentColor": "#EC4899",
+        "proofTags": [
+          {
+            "tag": "ADRENO",
+            "title": "Có Turnip · Ổn định nhất",
+            "color": "#38BDF8"
+          },
+          {
+            "tag": "MALI",
+            "title": "Lemon & DroidDeck đã hỗ trợ!",
+            "color": "#FACC15"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook Snapdragon vs Mali",
+          "card_style": "editorial_split_vs",
+          "banner_top": "SNAPDRAGON VS MALI",
+          "banner_bottom": "Chip Dimensity & Exynos giờ đã chạy được những giả lập nào?",
+          "show_banner": true,
+          "card_title": "Khoảng cách đang thu hẹp",
+          "callout_badge": "TIN VUI CHO MALI",
+          "bullets": [
+            "Trước: Độc quyền Snapdragon",
+            "Nay: Lemon, DroidDeck, Vita3K+ mở hỗ trợ Mali"
+          ],
+          "narration": "Trước đây nói tới giả lập game nặng trên Android là gần như độc quyền Snapdragon. Nhưng hiện tại, hàng loạt bản cập nhật mới đã bắt đầu mở cửa cho chip Mali.",
+          "editorial": {
+            "headline": "Không còn độc quyền Snapdragon",
+            "splitVs": {
+              "topTitle": "Snapdragon (Adreno GPU)",
+              "topSubtitle": "CÓ DRIVER TURNIP MÃ MỞ",
+              "topMetric": "TƯƠNG THÍCH #1",
+              "topAccent": "#38BDF8",
+              "bottomTitle": "Dimensity / Exynos (Mali · Xclipse)",
+              "bottomSubtitle": "ĐANG ĐƯỢC MỞ RỘNG MẠNH",
+              "bottomMetric": "ĐÃ CÓ FRAME GEN",
+              "bottomAccent": "#FACC15",
+              "vsLabel": "VS",
+              "bottomNote": "DroidDeck · Lemon 1.6 · Hokkaido · PanVK"
+            }
+          }
+        },
+        {
+          "label": "3 Dự Án Hỗ Trợ Mali",
+          "card_style": "editorial_categories",
+          "show_banner": false,
+          "card_title": "Các app vừa mở khóa Mali",
+          "callout_badge": "MALI READY",
+          "bullets": [
+            "DROIDDECK | Hỗ trợ Mali & Xclipse",
+            "LEMON 1.6 | Frame Gen chạy trên Mali",
+            "PANVK | Driver mở mới cho Mali"
+          ],
+          "red_flash": true,
+          "narration": "Nổi bật nhất có DroidDeck đã mở hỗ trợ sớm cho Mali, PowerVR và Xclipse; Lemon đã bật được Frame Gen gấp đôi khung hình trên Mali; và driver mở PanVK đang phát triển rất nhanh.",
+          "editorial": {
+            "headline": "3 bước tiến lớn cho Mali",
+            "categories": [
+              {
+                "tag": "DROIDDECK",
+                "title": "Game PC Android",
+                "subtitle": "Mở hỗ trợ sớm cho Mali, PowerVR & Xclipse",
+                "color": "#38BDF8",
+                "badge": "PC"
+              },
+              {
+                "tag": "LEMON 1.6",
+                "title": "Switch Emulator",
+                "subtitle": "Bật được Frame Gen tăng gần gấp đôi FPS trên Mali",
+                "color": "#FACC15",
+                "badge": "2X"
+              },
+              {
+                "tag": "PANVK",
+                "title": "Driver Vulkan mở",
+                "subtitle": "Tương lai thay thế driver gốc cho GPU Mali",
+                "color": "#EC4899",
+                "badge": "DRV"
+              }
+            ]
+          }
+        },
+        {
+          "label": "Biểu Đồ Bước Nhảy Mali",
+          "card_style": "editorial_frame_chart",
+          "show_banner": false,
+          "card_title": "Hiệu quả Frame Gen trên Mali",
+          "callout_badge": "45 → 88 FPS",
+          "bullets": [
+            "Số liệu dev Lemon 1.6: 45.8 lên 88.7 FPS"
+          ],
+          "narration": "Theo số liệu nhà phát triển Lemon công bố trên chip Mali, bật Frame Gen giúp khung hình vọt từ bốn mươi lăm lên gần tám mươi chín khung hình mỗi giây.",
+          "editorial": {
+            "headline": "Bước nhảy trên chip Mali",
+            "frameChart": {
+              "chartTitle": "Frame time trên Mali (Số liệu dev Lemon)",
+              "targetLabel": "16 ms",
+              "beforeLabel": "Chưa bật Frame Gen: ~45.8 FPS",
+              "afterLabel": "Bật Frame Gen trên Mali: ~88.7 FPS",
+              "beforePoints": [
+                23,
+                25,
+                22,
+                27,
+                24,
+                26,
+                23,
+                25,
+                22,
+                24
+              ],
+              "afterPoints": [
+                12.5,
+                11.8,
+                11.5,
+                11.4,
+                11.3,
+                11.6,
+                11.4,
+                11.3,
+                11.5,
+                11.4
+              ],
+              "mode": "frame_time"
+            }
+          }
+        },
+        {
+          "label": "The Catch Trung Thực",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Thực tế vẫn cần kiên nhẫn",
+          "callout_badge": "VẪN THUA ADRENO",
+          "bullets": [
+            "Hỗ trợ Mali ở nhiều app vẫn là giai đoạn sớm",
+            "Nếu mua máy chuyên giả lập, Snapdragon vẫn dễ chơi nhất"
+          ],
+          "narration": "Nhưng nói thật lòng, hỗ trợ Mali vẫn đang ở giai đoạn sớm và hay gặp lỗi hình ở game nặng. Nếu mua máy mới chỉ để giả lập, Snapdragon vẫn là lựa chọn nhàn nhất.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Góc nhìn trung thực cho người mua máy",
+              "cardSubtitle": "Adreno (Turnip) vs Mali (Early Support)",
+              "stampText": "HỖ TRỢ CÒN SỚM",
+              "caveats": [
+                "Một số game 3D nặng vẫn còn lỗi đồ họa trên Mali",
+                "Nếu chọn máy chuyên giả lập: ưu tiên Snapdragon 8 Gen"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Mali đang đuổi kịp dần!",
+          "card_subtitle": "máy bạn đang dùng chip gì?",
+          "callout_badge": "COMMENT CHIP",
+          "bullets": [
+            "Comment tên chip để mình lọc app phù hợp!"
+          ],
+          "narration": "Máy bạn đang dùng Snapdragon, Dimensity hay Exynos? Lưu video và bình luận tên chip bên dưới để mình làm danh sách giả lập hợp máy bạn nhất nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Snapdragon · Dimensity · Exynos",
+              "line2": "máy bạn đang dùng chip gì?",
+              "ctaPill1": "LƯU BẢNG NÀY 🔖",
+              "ctaPill2": "COMMENT TÊN CHIP 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Cập nhật tương thích GPU Android · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "banana_native_vs_hokkaido_switch2",
+      "pillar": "head_to_head",
+      "platform": "Android Emulation & AOT",
+      "title": "Banana Native vs Hokkaido: Cuộc đua chạy game Switch 2 trên điện thoại Android",
+      "accent_color": "#EAB308",
+      "topic_pill": "Switch 2 trên Android",
+      "topic_icon": "🍌",
+      "hook_top_pill": "SWITCH 2 TRÊN ANDROID",
+      "hook_bottom_pill": "Banana Native và Hokkaido khác nhau gì mà giờ lại gộp làm một?",
+      "youtube_title": "Banana Native vs Hokkaido: Cuộc đua chạy game Switch 2 trên Android có gì hot? #shorts",
+      "tiktok_caption": "Hokkaido tích hợp luôn Banana Native thành 2 engine trong 1 app — xem 45 giây để hiểu rõ cả hai dự án Switch 2 này!",
+      "hashtags": [
+        "banananative",
+        "hokkaido",
+        "switch2",
+        "androidgaming",
+        "emulation"
+      ],
+      "keyword_comment_prompt": "Switch 2",
+      "cover_poster": {
+        "appBadge": "Switch 2 · Android",
+        "appIcon": "🍌",
+        "headlineLine1": "2 ENGINE SWITCH 2",
+        "headlineLine2": "TRONG 1 APP",
+        "headlineLine3": "CHỌN BÊN NÀO?",
+        "headlineAccentLine": 1,
+        "ribbonText": "BANANA NATIVE + HOKKAIDO",
+        "accentColor": "#EAB308",
+        "proofTags": [
+          {
+            "tag": "BANANA",
+            "title": "Chạy mã game kiểu Wine/AOT",
+            "color": "#FACC15"
+          },
+          {
+            "tag": "HOKKAIDO",
+            "title": "Tích hợp 2 Engine tự chọn",
+            "color": "#F97316"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook 2 Dự Án Switch 2",
+          "card_style": "editorial_split_vs",
+          "banner_top": "SWITCH 2 TRÊN ANDROID",
+          "banner_bottom": "Banana Native và Hokkaido khác nhau gì mà giờ lại gộp làm một?",
+          "show_banner": true,
+          "card_title": "2 cái tên nóng nhất Switch 2",
+          "callout_badge": "2 ENGINE / 1 APP",
+          "bullets": [
+            "Banana Native -> Dịch chạy native",
+            "Hokkaido -> Kết hợp cả 2 engine"
+          ],
+          "narration": "Nhắc tới chạy thử nghiệm game Switch 2 trên Android, hai cái tên nóng nhất là Banana Native và Hokkaido. Điểm thú vị là Hokkaido giờ tích hợp sẵn cả hai engine.",
+          "editorial": {
+            "headline": "2 engine trong 1 ứng dụng",
+            "splitVs": {
+              "topTitle": "Banana Native",
+              "topSubtitle": "CHẠY MÃ GỐC KIỂU WINE / AOT",
+              "topMetric": "TỐC ĐỘ NHANH",
+              "topAccent": "#FACC15",
+              "bottomTitle": "Hokkaido (Chế độ Auto)",
+              "bottomSubtitle": "CHỌN ENGINE THEO TỪNG GAME",
+              "bottomMetric": "2 TRONG 1",
+              "bottomAccent": "#F97316",
+              "vsLabel": "+",
+              "bottomNote": "Tự chọn Banana cho game đã tối ưu"
+            }
+          }
+        },
+        {
+          "label": "Tùy Chọn Engine Theo Game",
+          "card_style": "editorial_settings_ui",
+          "show_banner": false,
+          "card_title": "Per-Game Engine Picker",
+          "callout_badge": "AUTO ENGINE",
+          "bullets": [
+            "Chế độ Auto chọn Banana cho game hỗ trợ",
+            "Lưu shader cũ sau khi cập nhật",
+            "Bật RAM Saver: Strong"
+          ],
+          "red_flash": true,
+          "narration": "Trong Hokkaido, bạn có thể để chế độ Auto để app tự chọn Banana Native cho các tựa đã chạy tốt, kèm sẵn nút build toàn bộ shader và chế độ tiết kiệm RAM.",
+          "editorial": {
+            "headline": "Tự động chọn engine tối ưu",
+            "settingsUi": {
+              "panelTitle": "Hokkaido → Per-Game Settings",
+              "menuPath": "Game Options → Engine: Auto (Banana / Hokkaido) + RAM Saver",
+              "stripHud": [
+                "ENGINE AUTO",
+                "SHADER KEEP",
+                "RAM SAVER",
+                "EXPERIMENTAL"
+              ],
+              "rows": [
+                {
+                  "label": "Engine Selection: Auto",
+                  "description": "Tự chuyển sang Banana Native ở tựa tương thích",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Keep Working Shaders",
+                  "description": "Giữ shader còn dùng được sau mỗi bản cập nhật",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "RAM Saver: Strong",
+                  "description": "Giải phóng bộ nhớ ngay khi đóng game",
+                  "enabled": true,
+                  "animateToggle": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "label": "Biểu Đồ RAM Freed",
+          "card_style": "editorial_frame_chart",
+          "show_banner": false,
+          "card_title": "Cải tiến quản lý bộ nhớ",
+          "callout_badge": "GIẢI PHÓNG RAM",
+          "bullets": [
+            "Đóng game trả sạch RAM ngay",
+            "Thêm Frame Skip mượt tốc độ"
+          ],
+          "narration": "Các bản cập nhật liên tục gần đây còn cho phép build shader trong lúc chơi để vào game chỉ sau vài phút, đồng thời trả sạch RAM ngay khi thoát game.",
+          "editorial": {
+            "headline": "Vào game nhanh hơn, sạch RAM hơn",
+            "frameChart": {
+              "chartTitle": "Giải phóng RAM sau khi thoát game",
+              "targetLabel": "RAM Freed",
+              "beforeLabel": "Bản cũ: thoát game vẫn kẹt bộ nhớ",
+              "afterLabel": "Bản mới: trả sạch RAM cho game tiếp theo",
+              "beforePoints": [
+                34,
+                38,
+                41,
+                43,
+                44,
+                45,
+                44,
+                45,
+                46,
+                45
+              ],
+              "afterPoints": [
+                18,
+                17,
+                16.8,
+                16.7,
+                16.6,
+                16.7,
+                16.5,
+                16.6,
+                16.6,
+                16.5
+              ],
+              "mode": "ram_bar",
+              "ramBeforeLabel": "RAM chiếm dụng",
+              "ramAfterLabel": "Trả sạch RAM khi dừng game",
+              "ramFreedPct": 58
+            }
+          }
+        },
+        {
+          "label": "The Catch 12 GB RAM",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Rào cản phần cứng rất lớn",
+          "callout_badge": "CẦN 12 GB RAM",
+          "bullets": [
+            "Máy 8 GB RAM (kể cả S23 Ultra bản 8 GB) trượt bài kiểm tra",
+            "Cả hai vẫn là bản thử nghiệm sớm, chưa ổn định mọi máy"
+          ],
+          "narration": "Nhưng điểm cần nói thẳng là cả hai vẫn đang ở giai đoạn thử nghiệm rất sớm, và bài kiểm tra phần cứng đòi tối thiểu mười hai ghi RAM — máy tám ghi RAM sẽ trượt ngay từ đầu.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Yêu cầu thực tế rất khắt khe",
+              "cardSubtitle": "Experimental · Unofficial · No games included",
+              "stampText": "CẦN TỐI THIỂU 12 GB RAM",
+              "caveats": [
+                "Máy 8 GB RAM không vượt qua bài kiểm tra sẵn sàng",
+                "Vẫn là bản thử nghiệm sớm, nhiều game còn lỗi đồ họa"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Banana Native + Hokkaido",
+          "card_subtitle": "tiến độ cực nhanh nhưng còn sớm!",
+          "callout_badge": "LƯU & COMMENT",
+          "bullets": [
+            "Máy bạn đủ 12 GB RAM chưa?"
+          ],
+          "narration": "Máy bạn có đủ mười hai ghi RAM để hóng các bản cập nhật Switch 2 tới không? Lưu video và bình luận cấu hình máy bạn bên dưới nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Switch 2 trên Android",
+              "line2": "máy bạn đủ 12 GB RAM chưa?",
+              "ctaPill1": "LƯU THEO DÕI 🔖",
+              "ctaPill2": "COMMENT CẤU HÌNH 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Theo dõi tiến độ Switch 2 AOT · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "nethersx2_vs_armsx2_vs_emucorex_ps2",
+      "pillar": "head_to_head",
+      "platform": "Android Emulation & AOT",
+      "title": "NetherSX2-Turnip vs ARMSX2 vs EmuCoreX: Giả lập PS2 nào đáng dùng nhất trên Android?",
+      "accent_color": "#3B82F6",
+      "topic_pill": "Top 3 Giả lập PS2",
+      "topic_icon": "🕹️",
+      "hook_top_pill": "GIẢ LẬP PS2 ANDROID",
+      "hook_bottom_pill": "NetherSX2-Turnip, ARMSX2 hay EmuCoreX — chọn bản nào mượt nhất?",
+      "youtube_title": "NetherSX2-Turnip vs ARMSX2 vs EmuCoreX: Giả lập PS2 Android nào ngon nhất 2026? #shorts",
+      "tiktok_caption": "Muốn chiến lại huyền thoại PS2 trên điện thoại ở độ phân giải 2x–3x? Lưu ngay bảng phân biệt 3 app PS2 hot nhất!",
+      "hashtags": [
+        "ps2emulator",
+        "nethersx2",
+        "armsx2",
+        "emucorex",
+        "androidgaming"
+      ],
+      "keyword_comment_prompt": "PS2",
+      "cover_poster": {
+        "appBadge": "Giả Lập PS2 Android",
+        "appIcon": "🕹️",
+        "headlineLine1": "TOP 3 GIẢ LẬP",
+        "headlineLine2": "PS2 ANDROID",
+        "headlineLine3": "CHỌN BẢN NÀO?",
+        "headlineAccentLine": 2,
+        "ribbonText": "NETHERSX2 · ARMSX2 · EMUCOREX",
+        "accentColor": "#3B82F6",
+        "proofTags": [
+          {
+            "tag": "NETHERSX2",
+            "title": "Tích hợp sẵn Turnip",
+            "color": "#38BDF8"
+          },
+          {
+            "tag": "ARMSX2",
+            "title": "Update liên tục · Có VR",
+            "color": "#FACC15"
+          },
+          {
+            "tag": "EMUCOREX",
+            "title": "Menu BIOS đẹp · Đổi driver nóng",
+            "color": "#A78BFA"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook 3 App PS2",
+          "card_style": "editorial_categories",
+          "banner_top": "GIẢ LẬP PS2 ANDROID",
+          "banner_bottom": "NetherSX2-Turnip, ARMSX2 hay EmuCoreX — chọn bản nào mượt nhất?",
+          "show_banner": true,
+          "card_title": "3 lựa chọn PS2 hàng đầu",
+          "callout_badge": "PS2 2026",
+          "bullets": [
+            "NETHERSX2-TURNIP | Ổn định cho Snapdragon",
+            "ARMSX2 | Tối ưu lõi VU1 & VR",
+            "EMUCOREX | Giao diện console & Drivers tab"
+          ],
+          "narration": "AetherSX2 đã dừng phát triển lâu rồi, vậy năm nay chơi game PS2 trên Android chọn app nào? Đây là ba cái tên đáng cài nhất hiện tại.",
+          "editorial": {
+            "headline": "3 giả lập PS2 đáng cài nhất",
+            "categories": [
+              {
+                "tag": "NETHERSX2",
+                "title": "Bản mod Turnip",
+                "subtitle": "Tích hợp sẵn driver Mesa Turnip, Vulkan cực mượt",
+                "color": "#38BDF8",
+                "badge": "01"
+              },
+              {
+                "tag": "ARMSX2",
+                "title": "Cập nhật dày đặc",
+                "subtitle": "Tối ưu VU1, Vulkan batching, lưu shader qua update",
+                "color": "#FACC15",
+                "badge": "02"
+              },
+              {
+                "tag": "EMUCOREX",
+                "title": "Giao diện đẹp nhất",
+                "subtitle": "Menu kiểu BIOS có nhạc, đổi driver GPU ngay trong game",
+                "color": "#A78BFA",
+                "badge": "03"
+              }
+            ]
+          }
+        },
+        {
+          "label": "So Sánh Tính Năng",
+          "card_style": "editorial_split_vs",
+          "show_banner": false,
+          "card_title": "Độ ổn định vs Tính năng mới",
+          "callout_badge": "CHỌN ĐÚNG GU",
+          "bullets": [
+            "NetherSX2 -> Ổn định lâu đời",
+            "ARMSX2 & EmuCoreX -> Nhiều tính năng mới"
+          ],
+          "red_flash": true,
+          "narration": "NetherSX2 bản Turnip mạnh ở độ ổn định và chạy thẳng Vulkan độ phân giải cao trên Snapdragon. Trong khi ARMSX2 và EmuCoreX liên tục thêm tính năng hiện đại.",
+          "editorial": {
+            "headline": "Ổn định vs Hiện đại",
+            "splitVs": {
+              "topTitle": "NetherSX2-Turnip",
+              "topSubtitle": "CÀI SONG SONG ĐƯỢC",
+              "topMetric": "ỔN ĐỊNH NHẤT",
+              "topAccent": "#38BDF8",
+              "bottomTitle": "ARMSX2 & EmuCoreX",
+              "bottomSubtitle": "CẬP NHẬT MỖI TUẦN",
+              "bottomMetric": "NHIỀU TÍNH NĂNG",
+              "bottomAccent": "#FACC15",
+              "vsLabel": "VS",
+              "bottomNote": "Đổi GPU driver nóng · Chế độ VR · Hỗ trợ 8 Elite"
+            }
+          }
+        },
+        {
+          "label": "Cài Đặt Khuyên Dùng",
+          "card_style": "editorial_settings_ui",
+          "show_banner": false,
+          "card_title": "PS2 Graphics Setup",
+          "callout_badge": "2X RESOLUTION",
+          "bullets": [
+            "Renderer: Vulkan",
+            "Upscale: 2x Native",
+            "Vulkan Draw Batching: ON"
+          ],
+          "narration": "Để game PS2 vừa sắc nét vừa giữ đủ sáu mươi khung hình, bạn chỉ cần chuyển Renderer sang Vulkan, nâng độ phân giải lên hai lần và bật Draw Batching.",
+          "editorial": {
+            "headline": "Thiết lập PS2 nét & mượt",
+            "settingsUi": {
+              "panelTitle": "Graphics → Renderer & Resolution",
+              "menuPath": "Graphics → Vulkan + 2x Native + Vulkan Draw Batching",
+              "stripHud": [
+                "VULKAN",
+                "2X NATIVE",
+                "60 FPS",
+                "FULL SPEED"
+              ],
+              "rows": [
+                {
+                  "label": "GPU Renderer: Vulkan",
+                  "description": "Nhẹ và ổn định hơn OpenGL trên máy đời mới",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Upscale Multiplier: 2x",
+                  "description": "Xóa răng cưa rõ rệt mà ít tốn pin",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Vulkan Draw Batching",
+                  "description": "Giảm nghẽn CPU ở cảnh 3D đông vật thể",
+                  "enabled": true,
+                  "animateToggle": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "label": "The Catch Save & BIOS",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Lưu ý trước khi nâng cấp",
+          "callout_badge": "SAO LƯU MEMORY CARD",
+          "bullets": [
+            "Luôn tự sao lưu file save thẻ nhớ trước khi đổi app",
+            "Không tải bản APK giả mạo có quảng cáo trên mạng"
+          ],
+          "narration": "Lưu ý là mỗi khi đổi giả lập hoặc nâng cấp phiên bản lớn, hãy luôn dùng file save trong game thay vì chỉ trông chờ vào save state để tránh mất tiến trình chơi.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Bảo vệ file save PS2 của bạn",
+              "cardSubtitle": "In-game Memory Card vs Save States",
+              "stampText": "LUÔN LƯU IN-GAME SAVE",
+              "caveats": [
+                "Save state có thể không đọc được sau bản cập nhật lớn",
+                "File thẻ nhớ (Memory Card) dùng chung dễ dàng giữa các bản"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Ký ức PS2 ngay trong túi",
+          "card_subtitle": "bạn đang chơi lại game nào?",
+          "callout_badge": "COMMENT GAME",
+          "bullets": [
+            "Tựa game PS2 tuổi thơ của bạn là gì?"
+          ],
+          "narration": "Lưu video này lại để chọn đúng app PS2 cho máy bạn, và bình luận tựa game PS2 tuổi thơ bạn muốn chơi lại nhất bên dưới nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "NetherSX2 · ARMSX2 · EmuCoreX",
+              "line2": "game PS2 tuổi thơ của bạn là gì?",
+              "ctaPill1": "LƯU TOP 3 🔖",
+              "ctaPill2": "COMMENT TÊN GAME 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "PS2 trên Android · 1080×1920 Safe Zone"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "capyps5_vs_bachata_ps4_ps5_android",
+      "pillar": "head_to_head",
+      "platform": "Android Emulation & AOT",
+      "title": "Giả lập PS4 & PS5 trên Android đã đi tới đâu? (CapyPS5 vs Bachata S4)",
+      "accent_color": "#6366F1",
+      "topic_pill": "PS4 / PS5 trên Android",
+      "topic_icon": "🎯",
+      "hook_top_pill": "PS4 & PS5 TRÊN ANDROID",
+      "hook_bottom_pill": "Thực tế 2 dự án CapyPS5 và Bachata S4 đã chạy được gì?",
+      "youtube_title": "Giả lập PS4 & PS5 trên Android đã đi tới đâu? CapyPS5 vs Bachata S4 thực tế ra sao? #shorts",
+      "tiktok_caption": "PS4 và PS5 đã có giả lập thử nghiệm trên Android — xem nhanh thực tế CapyPS5 & Bachata S4 chạy được game nào!",
+      "hashtags": [
+        "capyps5",
+        "bachatas4",
+        "ps5emulator",
+        "ps4emulator",
+        "androidgaming"
+      ],
+      "keyword_comment_prompt": "PS4 hay PS5",
+      "cover_poster": {
+        "appBadge": "PS4 & PS5 · Android",
+        "appIcon": "🎯",
+        "headlineLine1": "GIẢ LẬP PS4 & PS5",
+        "headlineLine2": "TRÊN ANDROID",
+        "headlineLine3": "ĐÃ CHẠY ĐƯỢC GÌ?",
+        "headlineAccentLine": 2,
+        "ribbonText": "CAPYPS5 VS BACHATA S4",
+        "accentColor": "#6366F1",
+        "proofTags": [
+          {
+            "tag": "CAPYPS5",
+            "title": "Tương thích ngược PS4 + FSR",
+            "color": "#38BDF8"
+          },
+          {
+            "tag": "BACHATA S4",
+            "title": "Vào game GoW, Elden Ring",
+            "color": "#FACC15"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook 2 Dự Án PS4/PS5",
+          "card_style": "editorial_split_vs",
+          "banner_top": "PS4 & PS5 TRÊN ANDROID",
+          "banner_bottom": "Thực tế 2 dự án CapyPS5 và Bachata S4 đã chạy được gì?",
+          "show_banner": true,
+          "card_title": "PS4 & PS5 trên điện thoại",
+          "callout_badge": "TIẾN ĐỘ THỰC TẾ",
+          "bullets": [
+            "CapyPS5 -> Tương thích PS4/PS5 + FSR",
+            "Bachata S4 -> Boot nhiều game lớn"
+          ],
+          "narration": "Nghe giả lập PS4 và PS5 trên điện thoại tưởng như đùa, nhưng hiện tại đã có hai dự án thử nghiệm tiến triển cực nhanh là CapyPS5 và Bachata S4.",
+          "editorial": {
+            "headline": "2 dự án PS4 & PS5 trên Android",
+            "splitVs": {
+              "topTitle": "CapyPS5 (Beta)",
+              "topSubtitle": "CHẠY CHUNG LÕI PS5 & PS4",
+              "topMetric": "CÓ FSR + FRAMEGEN",
+              "topAccent": "#38BDF8",
+              "bottomTitle": "Bachata S4",
+              "bottomSubtitle": "CHUYÊN PS4 · TURNIP + PANVK",
+              "bottomMetric": "VÀO GAME AAA",
+              "bottomAccent": "#FACC15",
+              "vsLabel": "VS",
+              "bottomNote": "God of War · Elden Ring · Sekiro (thử nghiệm)"
+            }
+          }
+        },
+        {
+          "label": "Cải Tiến Nổi Bật",
+          "card_style": "editorial_categories",
+          "show_banner": false,
+          "card_title": "Những bước tiến mới nhất",
+          "callout_badge": "CÔNG NGHỆ MỚI",
+          "bullets": [
+            "X86 MEMORY | Giảm mạnh crash Unreal Engine",
+            "UPSCALING | Hỗ trợ FSR 1 & Snapdragon GSR",
+            "DRIVERS | Bổ sung Turnip & PanVK"
+          ],
+          "red_flash": true,
+          "narration": "CapyPS5 vừa bổ sung mô phỏng bộ nhớ x86 giúp game Unreal bớt văng, thêm nâng độ phân giải FSR và Snapdragon GSR. Còn Bachata S4 đã mở thêm hàng chục game vào tới trong màn chơi.",
+          "editorial": {
+            "headline": "Bước nhảy kỹ thuật gần đây",
+            "categories": [
+              {
+                "tag": "UNREAL FIX",
+                "title": "CapyPS5 0.2.0",
+                "subtitle": "Mô phỏng x86 memory ordering, sửa crash game Unreal",
+                "color": "#38BDF8",
+                "badge": "01"
+              },
+              {
+                "tag": "FSR + GSR",
+                "title": "Upscaling tích hợp",
+                "subtitle": "Kèm 19 bộ lọc hình ảnh & thiết lập gợi ý theo game",
+                "color": "#FACC15",
+                "badge": "02"
+              },
+              {
+                "tag": "PANVK",
+                "title": "Bachata S4",
+                "subtitle": "Thêm driver mới cho cả Adreno lẫn Mali",
+                "color": "#EC4899",
+                "badge": "03"
+              }
+            ]
+          }
+        },
+        {
+          "label": "The Catch Rất Quan Trọng",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Đừng kỳ vọng chơi mượt AAA ngay",
+          "callout_badge": "CHƯA CHƠI MƯỢT AAA",
+          "bullets": [
+            "Game 2D và Unity chạy tốt nhất hiện tại",
+            "Game 3D nặng / Unreal 4 còn rất chậm và tốn RAM"
+          ],
+          "narration": "Nhưng điểm trung thực bắt buộc phải nói rõ: hiện chỉ game 2D và Unity chạy ổn, còn game 3D bom tấn mới ở mức vào được màn chơi để thử nghiệm chứ chưa thể phá đảo mượt mà.",
+          "editorial": {
+            "headline": "Thực tế hiện tại",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Giai đoạn thử nghiệm sớm (Early Beta)",
+              "cardSubtitle": "Game 2D/Unity chạy tốt · AAA còn rất chậm",
+              "stampText": "AAA CHƯA CHƠI MƯỢT",
+              "caveats": [
+                "Game 2D & Indie chạy tốt hơn hẳn game 3D nặng",
+                "Cần chip đầu bảng + RAM lớn để tránh văng ứng dụng"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "PS4 & PS5 trên Android",
+          "card_subtitle": "tiến nhanh nhưng cần thêm thời gian!",
+          "callout_badge": "LƯU & COMMENT",
+          "bullets": [
+            "Bạn muốn chơi game PS4/PS5 nào nhất?"
+          ],
+          "narration": "Bạn mong chờ tựa game PS4 hay PS5 nào chạy mượt trên điện thoại nhất? Lưu video để theo dõi tiến độ và comment bên dưới nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "CapyPS5 & Bachata S4",
+              "line2": "bạn hóng game nào nhất?",
+              "ctaPill1": "LƯU THEO DÕI 🔖",
+              "ctaPill2": "COMMENT GAME PS4/5 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Bản tin kỹ thuật trung thực · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "cloud_gaming_vs_local_emulation_android",
+      "pillar": "head_to_head",
+      "platform": "Android Emulation & AOT",
+      "title": "Chơi Game PC trên Android: Tự chạy giả lập offline hay dùng Cloud Gaming?",
+      "accent_color": "#0EA5E9",
+      "topic_pill": "Local vs Cloud Gaming",
+      "topic_icon": "☁️",
+      "hook_top_pill": "GIẢ LẬP HAY CLOUD?",
+      "hook_bottom_pill": "Chơi game PC trên điện thoại: chọn cách nào đỡ tốn tiền & mượt hơn?",
+      "youtube_title": "Giả lập PC trên Android vs Cloud Gaming: Cách nào đáng chơi hơn năm 2026? #shorts",
+      "tiktok_caption": "Tự cài Winlator/GameNative chạy offline hay thuê Cloud Gaming cho nhẹ máy? Xem bảng so sánh 40 giây chốt ngay!",
+      "hashtags": [
+        "gamepcandroid",
+        "cloudgaming",
+        "winlator",
+        "gamenative",
+        "androidgaming"
+      ],
+      "keyword_comment_prompt": "Offline hay Cloud",
+      "cover_poster": {
+        "appBadge": "So Sánh Cách Chơi",
+        "appIcon": "☁️",
+        "headlineLine1": "GIẢ LẬP OFFLINE",
+        "headlineLine2": "VS CLOUD GAMING",
+        "headlineLine3": "CÁCH NÀO NGON HƠN?",
+        "headlineAccentLine": 2,
+        "ribbonText": "0 PHÍ THÁNG VS 0 NÓNG MÁY",
+        "accentColor": "#0EA5E9",
+        "proofTags": [
+          {
+            "tag": "OFFLINE",
+            "title": "Miễn phí · Không cần mạng",
+            "color": "#4ADE80"
+          },
+          {
+            "tag": "CLOUD",
+            "title": "Máy yếu vẫn max setting",
+            "color": "#38BDF8"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook Offline vs Cloud",
+          "card_style": "editorial_split_vs",
+          "banner_top": "GIẢ LẬP HAY CLOUD?",
+          "banner_bottom": "Chơi game PC trên điện thoại: chọn cách nào đỡ tốn tiền & mượt hơn?",
+          "show_banner": true,
+          "card_title": "2 cách chơi game PC trên máy",
+          "callout_badge": "SO SÁNH THỰC TẾ",
+          "bullets": [
+            "Giả lập -> 0đ thuê bao, chơi offline",
+            "Cloud -> Mát máy, máy yếu vẫn cân AAA"
+          ],
+          "narration": "Muốn chơi game PC trên điện thoại có hai đường: tự chạy giả lập offline hay chơi qua Cloud Gaming. Chọn sai cách là vừa tốn tiền vừa ức chế.",
+          "editorial": {
+            "headline": "Offline vs Cloud Gaming",
+            "splitVs": {
+              "topTitle": "Cloud Gaming (GeForce / Xbox)",
+              "topSubtitle": "STREAM TỪ MÁY CHỦ TỪ XA",
+              "topMetric": "MÁY YẾU VẪN MƯỢT",
+              "topAccent": "#38BDF8",
+              "bottomTitle": "Giả lập Local (Winlator / GameNative)",
+              "bottomSubtitle": "CHẠY THẲNG TRÊN CHIP MÁY",
+              "bottomMetric": "0Đ · CHƠI OFFLINE",
+              "bottomAccent": "#4ADE80",
+              "vsLabel": "VS",
+              "bottomNote": "Không xếp hàng · Không phụ thuộc Wi-Fi"
+            }
+          }
+        },
+        {
+          "label": "3 Tiêu Chí Quyết Định",
+          "card_style": "editorial_categories",
+          "show_banner": false,
+          "card_title": "Chấm điểm theo 3 tiêu chí",
+          "callout_badge": "CHẤM ĐIỂM",
+          "bullets": [
+            "CHI PHÍ | Offline 0đ vs Cloud trả phí tháng",
+            "MẠNG & ĐỘ TRỄ | Offline 0 ping vs Cloud cần 5G/Wi-Fi mạnh",
+            "NHIỆT & PIN | Cloud mát rượi vs Offline cần máy mạnh"
+          ],
+          "red_flash": true,
+          "narration": "Giả lập offline thắng tuyệt đối ở khoản miễn phí và lên máy bay vẫn chơi được. Còn Cloud thắng ở độ mát máy, ít tốn dung lượng và máy giá rẻ vẫn kéo được game nặng.",
+          "editorial": {
+            "headline": "Mỗi bên thắng 1 nửa",
+            "categories": [
+              {
+                "tag": "CHI PHÍ",
+                "title": "Offline thắng",
+                "subtitle": "Chơi miễn phí mãi mãi, không tốn tiền thuê giờ",
+                "color": "#4ADE80",
+                "badge": "0Đ"
+              },
+              {
+                "tag": "MẠNG",
+                "title": "Offline thắng",
+                "subtitle": "Không xếp hàng chờ phòng, không giật khi Wi-Fi yếu",
+                "color": "#FACC15",
+                "badge": "0MS"
+              },
+              {
+                "tag": "PHẦN CỨNG",
+                "title": "Cloud thắng",
+                "subtitle": "Máy tầm trung vẫn chạy Max Setting mát rượi",
+                "color": "#38BDF8",
+                "badge": "COOL"
+              }
+            ]
+          }
+        },
+        {
+          "label": "The Catch Công Thức Chọn",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Đừng ép máy yếu chạy AAA offline",
+          "callout_badge": "CHỌN THEO CHIP MÁY",
+          "bullets": [
+            "Chip yếu / RAM 6 GB -> Chơi Indie offline hoặc dùng Cloud cho AAA",
+            "Snapdragon 8 Gen + 12 GB RAM -> Chiến thẳng offline cực đã"
+          ],
+          "narration": "Chốt gọn: máy bạn chip tầm trung thì dùng giả lập cho game Indie, PS2, Switch nhẹ và để Cloud gánh game AAA mới ra; còn flagship Snapdragon thì tự chiến offline cực sướng.",
+          "editorial": {
+            "headline": "Công thức chọn đỡ phí tiền",
+            "accentColor": "#22C55E",
+            "catchStamp": {
+              "cardTitle": "Dùng đúng công cụ cho đúng game",
+              "cardSubtitle": "Kết hợp thông minh thay vì cố ép máy",
+              "stampText": "INDIE OFFLINE · AAA CLOUD",
+              "caveats": [
+                "Giả lập offline cần dung lượng trống lớn để chứa bộ cài PC",
+                "Cloud cần đường truyền ổn định để không bị mờ hình"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Offline tự do · Cloud nhẹ máy",
+          "card_subtitle": "bạn đang thuộc phe nào?",
+          "callout_badge": "COMMENT NGAY",
+          "bullets": [
+            "Chọn Offline hay Cloud?"
+          ],
+          "narration": "Bạn chọn tự cài giả lập offline hay chơi Cloud Gaming cho nhàn? Lưu video và bình luận lựa chọn của bạn bên dưới nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Giả lập Offline vs Cloud",
+              "line2": "bạn thuộc phe nào?",
+              "ctaPill1": "LƯU SO SÁNH 🔖",
+              "ctaPill2": "OFFLINE HAY CLOUD? 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Góc nhìn thực chiến · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "dark_souls_6gb_on_ps2_32mb",
+      "pillar": "impossible_story",
+      "platform": "Android Emulation & AOT",
+      "title": "Dark Souls đòi 6 GB RAM nhưng có người đang port xuống PS2 chỉ 32 MB RAM!",
+      "accent_color": "#2563EB",
+      "topic_pill": "DARK SOULS PS2",
+      "topic_icon": "🔥",
+      "hook_top_pill": "6 GB RAM VS 32 MB RAM",
+      "hook_bottom_pill": "Chênh nhau gần 200 lần nhưng có người vẫn port Dark Souls lên PS2!",
+      "youtube_title": "Dark Souls đòi 6 GB RAM nhưng có người port lên PS2 32 MB RAM?! Thực hư ra sao? #shorts",
+      "tiktok_caption": "Dark Souls Remastered cần 6 GB RAM, còn máy PS2 chỉ có 32 MB RAM — nhưng dự án homebrew này vẫn dựng được Firelink Shrine!",
+      "hashtags": [
+        "darksouls",
+        "ps2",
+        "homebrew",
+        "retrogaming",
+        "emulation"
+      ],
+      "keyword_comment_prompt": "Dark Souls PS2",
+      "cover_poster": {
+        "appBadge": "Homebrew Không Tưởng",
+        "appIcon": "🔥",
+        "headlineLine1": "DARK SOULS",
+        "headlineLine2": "TRÊN PS2 32 MB",
+        "headlineLine3": "CHẠY ĐƯỢC THẬT?",
+        "headlineAccentLine": 2,
+        "ribbonText": "6 GB RAM VS 32 MB RAM",
+        "accentColor": "#2563EB",
+        "proofTitle": "Dự án Demake Homebrew PS2",
+        "proofLines": [
+          "Chênh lệch RAM gần 200 lần",
+          "Dựng được Firelink Shrine ở 30 FPS",
+          "The catch: Vẫn chỉ là bản thử nghiệm sớm"
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook 6GB vs 32MB",
+          "card_style": "editorial_split_vs",
+          "banner_top": "6 GB RAM VS 32 MB RAM",
+          "banner_bottom": "Chênh nhau gần 200 lần nhưng có người vẫn port Dark Souls lên PS2!",
+          "show_banner": true,
+          "card_title": "Dark Souls trên PS2?",
+          "callout_badge": "CHÊNH 192 LẦN",
+          "bullets": [
+            "Dark Souls Remastered -> 6 GB RAM",
+            "PlayStation 2 -> 32 MB RAM"
+          ],
+          "narration": "Dark Souls Remastered đòi tới sáu ghi RAM. Một chiếc PlayStation 2 chỉ có đúng ba mươi hai mê RAM. Vậy mà vẫn có người đang port nó xuống PS2.",
+          "editorial": {
+            "headline": "Dark Souls trên máy PS2?",
+            "splitVs": {
+              "topTitle": "Dark Souls Remastered",
+              "topSubtitle": "YÊU CẦU TỐI THIỂU TRÊN PC",
+              "topMetric": "6 GB RAM",
+              "topAccent": "#38BDF8",
+              "bottomTitle": "PlayStation 2 (Năm 2000)",
+              "bottomSubtitle": "CHÊNH LỆCH GẦN 200 LẦN",
+              "bottomMetric": "32 MB RAM",
+              "bottomAccent": "#FACC15",
+              "vsLabel": "VS",
+              "bottomNote": "Dự án homebrew viết lại engine riêng"
+            }
+          }
+        },
+        {
+          "label": "Cơ Chế Nén Vào 32 MB",
+          "card_style": "editorial_code_flow",
+          "show_banner": false,
+          "card_title": "Làm sao nhét vừa 32 MB?",
+          "callout_badge": "HAND-WRITTEN ENGINE",
+          "bullets": [
+            "Cắt giảm mạnh độ phân giải texture & đa giác",
+            "Viết lại engine PS2 dựng cảnh Firelink Shrine ở 30 FPS"
+          ],
+          "red_flash": true,
+          "narration": "Thay vì nhét nguyên bản game gốc, tác giả viết lại một engine homebrew riêng cho PS2, nén mạnh texture và tối ưu luồng tải để dựng được khu Firelink Shrine ở mức ba mươi khung hình.",
+          "editorial": {
+            "headline": "Cách nhét vừa 32 MB RAM",
+            "accentColor": "#38BDF8",
+            "bottomCaption": "Dựng cảnh Firelink Shrine trên engine homebrew PS2 ở 30 FPS",
+            "codeFlow": {
+              "modeBadge": "PS2 HOMEBREW",
+              "modeColor": "#38BDF8",
+              "metricBadge": "30 FPS DEMO",
+              "inputLabel": "Tài nguyên Dark Souls bản PC",
+              "inputCode": [
+                "Firelink Shrine · High-Res Mesh",
+                "PC Textures · 6,144 MB Budget"
+              ],
+              "actorIcon": "pencil",
+              "actorLabel": "Engine PS2 + Nén tài nguyên",
+              "outputLabel": "Chạy trên giả lập PCSX2",
+              "outputCode": [
+                "✓ Dựng được cảnh Firelink Shrine",
+                "✓ Tốc độ mục tiêu 30 FPS trong demo"
+              ]
+            }
+          }
+        },
+        {
+          "label": "The Catch NOT PLAYABLE YET",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Sự thật cần nói rõ",
+          "callout_badge": "NOT PLAYABLE YET",
+          "bullets": [
+            "Mới là nguyên mẫu rất sớm, chưa chơi phá đảo được",
+            "Chưa kiểm chứng chạy mượt từ ổ đĩa DVD PS2 thật"
+          ],
+          "narration": "Nhưng điểm quan trọng cần nói thẳng: đây mới chỉ là bản nguyên mẫu rất sớm, chưa phải game chơi trọn vẹn được và tốc độ đĩa DVD trên máy PS2 thật vẫn là bài toán cực khó.",
+          "editorial": {
+            "headline": "The catch",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Dark Souls PS2 Prototype",
+              "cardSubtitle": "Cần bản game PC gốc · Chưa test trên PS2 thật",
+              "stampText": "NOT PLAYABLE YET",
+              "caveats": [
+                "Chỉ là bản demo kỹ thuật sớm, chưa chơi hoàn chỉnh",
+                "Băng thông đĩa DVD PS2 thật chậm — có thể phải chạy từ HDD"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "6 GB RAM xuống 32 MB RAM",
+          "card_subtitle": "bạn tin dự án này đi tới đâu?",
+          "callout_badge": "COMMENT Ý KIẾN",
+          "bullets": [
+            "Theo bạn PS2 thật có gánh nổi không?"
+          ],
+          "narration": "Theo bạn chiếc PS2 hơn hai mươi năm tuổi có chạy nổi bản hoàn chỉnh qua ổ cứng HDD không? Bình luận góc nhìn của bạn bên dưới nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Dark Souls 6 GB → PS2 32 MB",
+              "line2": "PS2 thật liệu có gánh nổi?",
+              "ctaPill1": "LƯU THEO DÕI 🔖",
+              "ctaPill2": "COMMENT DỰ ĐOÁN 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Chuyện công nghệ Homebrew · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "gta6_ps5_emulator_and_leonida_recomp",
+      "pillar": "impossible_story",
+      "platform": "Android Emulation & AOT",
+      "title": "GTA 6 có chạy được trên giả lập PS5 hay công cụ Recomp PC không? Sự thật kỹ thuật!",
+      "accent_color": "#EC4899",
+      "topic_pill": "GTA 6 & Giả lập",
+      "topic_icon": "🌴",
+      "hook_top_pill": "GTA 6 TRÊN GIẢ LẬP?",
+      "hook_bottom_pill": "Bức tường firmware & dự án Recomp đang đi tới đâu?",
+      "youtube_title": "GTA 6 trên giả lập PS5 & dự án Leonida Recomp: Bao giờ PC mới chạy được? #shorts",
+      "tiktok_caption": "Rất nhiều bạn hỏi giả lập PS5 có gánh nổi GTA 6 hay dự án Leonida Recomp đã chạy được chưa — xem ngay sự thật kỹ thuật!",
+      "hashtags": [
+        "gta6",
+        "ps5emulator",
+        "recomp",
+        "emulation",
+        "gaming"
+      ],
+      "keyword_comment_prompt": "GTA 6",
+      "cover_poster": {
+        "appBadge": "Góc Nhìn Kỹ Thuật",
+        "appIcon": "🌴",
+        "headlineLine1": "GTA 6 CHẠY TRÊN",
+        "headlineLine2": "GIẢ LẬP PS5?",
+        "headlineLine3": "SỰ THẬT KỸ THUẬT",
+        "headlineAccentLine": 2,
+        "ribbonText": "FIRMWARE WALL + LEONIDA RECOMP",
+        "accentColor": "#EC4899",
+        "proofTitle": "3 rào cản kỹ thuật thật sự",
+        "proofLines": [
+          "Rào cản 1: Chưa giải mã được Firmware PS5 mới",
+          "Rào cản 2: Bản dựng fan PC mới ở ~5 FPS",
+          "Leonida Recomp: Dịch shader nhưng CHƯA boot"
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook GTA 6 Giả Lập",
+          "card_style": "editorial_split_vs",
+          "banner_top": "GTA 6 TRÊN GIẢ LẬP?",
+          "banner_bottom": "Bức tường firmware & dự án Recomp đang đi tới đâu?",
+          "show_banner": true,
+          "card_title": "Giả lập PS5 đã chạy GTA 5?",
+          "callout_badge": "THỰC TẾ KỸ THUẬT",
+          "bullets": [
+            "GTA 5 trên giả lập PS5 PC -> Lên tới 60 FPS",
+            "GTA 6 -> Vướng tường Firmware & chưa boot"
+          ],
+          "narration": "Giả lập PS5 trên máy tính đã chạy được GTA 5 tới sáu mươi khung hình. Vậy liệu nó có chạy nổi GTA 6 không? Câu trả lời đụng ngay ba bức tường kỹ thuật.",
+          "editorial": {
+            "headline": "Từ GTA 5 tới GTA 6 còn bao xa?",
+            "splitVs": {
+              "topTitle": "GTA 5 trên giả lập PS5 PC",
+              "topSubtitle": "FIRMWARE CŨ ĐÃ MỞ ĐƯỢC",
+              "topMetric": "60 FPS",
+              "topAccent": "#4ADE80",
+              "bottomTitle": "GTA 6 (Bản fan / Thử nghiệm)",
+              "bottomSubtitle": "VƯỚNG FIRMWARE & HIỆU NĂNG",
+              "bottomMetric": "CHƯA CHƠI ĐƯỢC",
+              "bottomAccent": "#EC4899",
+              "vsLabel": "VS",
+              "bottomNote": "Còn xa mốc 60 FPS ổn định"
+            }
+          }
+        },
+        {
+          "label": "Dự Án Leonida Recomp",
+          "card_style": "editorial_code_flow",
+          "show_banner": false,
+          "card_title": "Dự án Leonida Xbox Recomp",
+          "callout_badge": "17K GITHUB STARS",
+          "bullets": [
+            "Dịch thử 26,503 shader sang Vulkan",
+            "Thu hút 17K sao GitHub nhưng vẫn chưa boot"
+          ],
+          "red_flash": true,
+          "narration": "Một dự án mã nguồn mở tên Leonida muốn dịch thẳng bản Xbox sang PC và hút tới mười bảy nghìn sao GitHub chỉ trong ba ngày, dịch được hàng chục nghìn shader sang Vulkan.",
+          "editorial": {
+            "headline": "Hướng Recomp từ bản Xbox",
+            "accentColor": "#EC4899",
+            "bottomCaption": "Dịch shader sang Vulkan nhưng vẫn còn chặng đường rất dài",
+            "codeFlow": {
+              "modeBadge": "LEONIDA RECOMP",
+              "modeColor": "#EC4899",
+              "metricBadge": "26,503 SHADERS",
+              "inputLabel": "Shader & Mã nhị phân Console",
+              "inputCode": [
+                "Xbox Console Shaders (26,503)",
+                "Native Engine Graphics Calls"
+              ],
+              "actorIcon": "gear",
+              "actorLabel": "Shader Translator → Vulkan",
+              "outputLabel": "Trạng thái hiện tại",
+              "outputCode": [
+                "✓ Shaders đã dịch thử sang Vulkan",
+                "✗ Trò chơi vẫn chưa khởi động (No Boot)"
+              ]
+            }
+          }
+        },
+        {
+          "label": "The Catch Thực Tế",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Kết luận thẳng thắn",
+          "callout_badge": "CHƯA CÓ BẢN CHƠI PC",
+          "bullets": [
+            "Mọi trang cho tải 'GTA 6 PC Full' hiện tại đều là giả mạo",
+            "Bản fan-made mạnh nhất mới ở mức ~5 FPS, cách 60 FPS gấp 12 lần"
+          ],
+          "narration": "Kết luận rõ ràng: mọi đường link tải GTA 6 PC trôi nổi hiện tại đều là giả mạo. Cộng đồng kỹ thuật đang đua tiến độ rất nhanh nhưng để chơi mượt trên giả lập vẫn cần chờ khá lâu.",
+          "editorial": {
+            "headline": "The catch",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Thực tế tiến độ cộng đồng",
+              "cardSubtitle": "PS5 Emulator · Xbox Recomp",
+              "stampText": "CHƯA BOOT / CHƯA CHƠI ĐƯỢC",
+              "caveats": [
+                "Đụng bức tường Firmware mới nhất trên hệ máy console",
+                "Đừng bấm vào các link tải 'GTA 6 PC miễn phí' trôi nổi"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "GTA 6 trên Giả lập / Recomp",
+          "card_subtitle": "theo bạn mất bao lâu nữa?",
+          "callout_badge": "COMMENT DỰ ĐOÁN",
+          "bullets": [
+            "Bao lâu nữa mới chạm mốc 60 FPS?"
+          ],
+          "narration": "Theo bạn cộng đồng giả lập và Recomp sẽ mất bao lâu nữa để chạy mượt GTA 6 trên PC? Comment dự đoán của bạn bên dưới nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "GTA 6 · Giả lập & Recomp",
+              "line2": "theo bạn mất bao lâu nữa?",
+              "ctaPill1": "LƯU THEO DÕI 🔖",
+              "ctaPill2": "COMMENT DỰ ĐOÁN 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Phân tích kỹ thuật khách quan · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "turn_android_into_steam_deck_and_xr",
+      "pillar": "impossible_story",
+      "platform": "Android Emulation & AOT",
+      "title": "Biến điện thoại Android thành Steam Deck + Kính XR + SteamVR không cần PC!",
+      "accent_color": "#3B82F6",
+      "topic_pill": "Android thành Steam Deck",
+      "topic_icon": "🥽",
+      "hook_top_pill": "ĐIỆN THOẠI THÀNH STEAM DECK",
+      "hook_bottom_pill": "Chơi cả SteamVR, kính XR & gom mọi kho game PC vào 1 app!",
+      "youtube_title": "Biến điện thoại Android thành Steam Deck & chơi cả kính XR với DroidDeck #shorts",
+      "tiktok_caption": "Gom Steam, Epic, GOG, Xbox Cloud và cả chế độ kính XR vào 1 chiếc điện thoại Android — xem ngay sức mạnh của hệ sinh thái mới!",
+      "hashtags": [
+        "droiddeck",
+        "steamdeck",
+        "androidgaming",
+        "pcgaming",
+        "xrglasses"
+      ],
+      "keyword_comment_prompt": "Steam Deck",
+      "cover_poster": {
+        "appBadge": "Android × Handheld PC",
+        "appIcon": "🥽",
+        "headlineLine1": "BIẾN ĐIỆN THOẠI",
+        "headlineLine2": "THÀNH STEAM DECK",
+        "headlineLine3": "+ KÍNH XR & VR",
+        "headlineAccentLine": 2,
+        "ribbonText": "GOM MỌI KHO GAME VÀO 1 APP",
+        "accentColor": "#3B82F6",
+        "proofTags": [
+          {
+            "tag": "STORES",
+            "title": "Steam · Epic · GOG · Xbox",
+            "color": "#38BDF8"
+          },
+          {
+            "tag": "XR / VR",
+            "title": "Kính XREAL · Meta Quest",
+            "color": "#A78BFA"
+          },
+          {
+            "tag": "HUD",
+            "title": "Thanh Strip HUD 1 dòng",
+            "color": "#4ADE80"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook Gom 6 Kho Game",
+          "card_style": "editorial_categories",
+          "banner_top": "ĐIỆN THOẠI THÀNH STEAM DECK",
+          "banner_bottom": "Chơi cả SteamVR, kính XR & gom mọi kho game PC vào 1 app!",
+          "show_banner": true,
+          "card_title": "1 chiếc máy thay Steam Deck?",
+          "callout_badge": "ALL-IN-ONE",
+          "bullets": [
+            "ALL STORES | Steam, Epic, GOG, itch.io, Game Jolt",
+            "XR & VR | Kính XREAL, VITURE, Meta Quest 3",
+            "SYNCTHING | Đồng bộ file save tự động"
+          ],
+          "narration": "Chỉ cần kẹp thêm tay cầm vào điện thoại Android, các giao diện mới như DroidDeck hay Bannerlator đã biến máy bạn gần giống hệt một chiếc Steam Deck thu nhỏ.",
+          "editorial": {
+            "headline": "Điện thoại đã làm được gì?",
+            "categories": [
+              {
+                "tag": "6 STORES",
+                "title": "Một thư viện duy nhất",
+                "subtitle": "Gom Steam, Epic, GOG, Amazon, itch.io, Game Jolt",
+                "color": "#38BDF8",
+                "badge": "01"
+              },
+              {
+                "tag": "XR / VR",
+                "title": "Màn hình ảo khổng lồ",
+                "subtitle": "Hỗ trợ kính VITURE, XREAL và cả SteamVR trên Quest",
+                "color": "#A78BFA",
+                "badge": "02"
+              },
+              {
+                "tag": "SYNC",
+                "title": "Lưu đám mây tự động",
+                "subtitle": "Tích hợp Syncthing đồng bộ file save giữa PC & điện thoại",
+                "color": "#4ADE80",
+                "badge": "03"
+              }
+            ]
+          }
+        },
+        {
+          "label": "Giao Diện Strip HUD",
+          "card_style": "editorial_settings_ui",
+          "show_banner": false,
+          "card_title": "Strip HUD & Tay Cầm",
+          "callout_badge": "STRIP HUD 1 DÒNG",
+          "bullets": [
+            "Điều khiển 100% bằng tay cầm telescopic",
+            "Strip HUD gọn 1 dòng trên mép màn hình"
+          ],
+          "red_flash": true,
+          "narration": "Giao diện mới thiết kế hoàn toàn cho tay cầm nên không cần chạm chuột ảo rườm rà, kèm thanh Strip HUD một dòng hiển thị đầy đủ FPS, 1% Low và nhiệt độ.",
+          "editorial": {
+            "headline": "Trải nghiệm chuẩn máy cầm tay",
+            "settingsUi": {
+              "panelTitle": "Handheld Mode · Strip HUD",
+              "menuPath": "HUD Overlay → Strip HUD (Single Line) + Controller Shortcuts",
+              "stripHud": [
+                "DXVK 60.0 FPS",
+                "1%L 48.2",
+                "GPU 52%",
+                "CPU 51%",
+                "76°C"
+              ],
+              "rows": [
+                {
+                  "label": "Deck-Style Controller UI",
+                  "description": "Duyệt thư viện game 100% bằng phím tay cầm",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Built-in Syncthing Saves",
+                  "description": "Đang chơi PC tắt máy, cầm điện thoại chơi tiếp",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Strip HUD (One-Line)",
+                  "description": "Gom mọi thông số vào 1 thanh siêu gọn trên đỉnh",
+                  "enabled": true,
+                  "animateToggle": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "label": "The Catch Pin & Nhiệt",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Có thay hẳn Steam Deck được chưa?",
+          "callout_badge": "VẪN CẦN QUẠT TẢN NHIỆT",
+          "bullets": [
+            "Điện thoại không có quạt tản nhiệt vật lý như Steam Deck",
+            "Game nặng chơi lâu trên 30 phút nên gắn thêm sò lạnh"
+          ],
+          "narration": "Tuy nhiên điện thoại mỏng nhẹ không có quạt tản nhiệt lớn như Steam Deck. Để chơi game PC nặng trên ba mươi phút không tụt xung, một chiếc quạt sò lạnh gần như là bắt buộc.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Giới hạn nhiệt độ của smartphone",
+              "cardSubtitle": "Smartphone mỏng vs Steam Deck có quạt lớn",
+              "stampText": "NÊN DÙNG SÒ LẠNH",
+              "caveats": [
+                "Pin tụt nhanh hơn đáng kể khi chạy container Windows",
+                "Gắn quạt sò lạnh giữ xung GPU ổn định hơn nhiều"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Điện thoại thay Steam Deck?",
+          "card_subtitle": "bạn thấy đã đủ chưa?",
+          "callout_badge": "COMMENT NGAY",
+          "bullets": [
+            "Bạn chọn kẹp tay cầm điện thoại hay mua Steam Deck?"
+          ],
+          "narration": "Với tầm giá Steam Deck đang tăng cao, bạn sẽ kẹp tay cầm biến điện thoại thành máy chơi game hay vẫn mua máy cầm tay riêng? Comment bên dưới nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Phone + Tay cầm vs Steam Deck",
+              "line2": "bạn chọn phương án nào?",
+              "ctaPill1": "LƯU GỢI Ý 🔖",
+              "ctaPill2": "COMMENT Ý KIẾN 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Android Handheld Ecosystem · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "ai_decompilation_drama_and_future",
+      "pillar": "impossible_story",
+      "platform": "Android Emulation & AOT",
+      "title": "AI vừa giúp dịch ngược cả 1 game N64 — nhưng sao cộng đồng Decomp lại nổ ra tranh cãi?",
+      "accent_color": "#A855F7",
+      "topic_pill": "AI & Decompilation",
+      "topic_icon": "🤖",
+      "hook_top_pill": "AI DỊCH NGƯỢC GAME CỔ",
+      "hook_bottom_pill": "Giúp làm xong nhanh gấp nhiều lần nhưng vì sao bị cấm ở vài dự án?",
+      "youtube_title": "AI giúp dịch ngược cả game N64 nhưng sao cộng đồng decomp.dev lại tranh cãi? #shorts",
+      "tiktok_caption": "AI đang đẩy tốc độ dịch ngược game cổ nhanh chưa từng có, nhưng mặt trái khiến decomp.dev phải tạm gỡ bảng xếp hạng!",
+      "hashtags": [
+        "decomp",
+        "ai",
+        "retrogaming",
+        "gamepreservation",
+        "emulation"
+      ],
+      "keyword_comment_prompt": "AI Decomp",
+      "cover_poster": {
+        "appBadge": "Tin Nóng Cộng Đồng",
+        "appIcon": "🤖",
+        "headlineLine1": "AI DỊCH NGƯỢC",
+        "headlineLine2": "CẢ GAME N64",
+        "headlineLine3": "TẠI SAO BỊ CẤM?",
+        "headlineAccentLine": 2,
+        "ribbonText": "TỐC ĐỘ 10X VS RỦI RO BẢN QUYỀN",
+        "accentColor": "#A855F7",
+        "proofTitle": "Chuyện gì xảy ra ở decomp.dev?",
+        "proofLines": [
+          "AI agent giúp hoàn thành hàm khớp 100%",
+          "Nhưng xuất hiện fork ẩu & port vội",
+          "2 dự án lớn quyết định chặn code AI"
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook AI Decomp",
+          "card_style": "editorial_split_vs",
+          "banner_top": "AI DỊCH NGƯỢC GAME CỔ",
+          "banner_bottom": "Giúp làm xong nhanh gấp nhiều lần nhưng vì sao bị cấm ở vài dự án?",
+          "show_banner": true,
+          "card_title": "Cú sốc AI trong giới game cổ",
+          "callout_badge": "100% MATCH",
+          "bullets": [
+            "Trước: Fan mất 2–4 năm viết tay",
+            "Nay: AI agent phụ đẩy tiến độ cực nhanh"
+          ],
+          "narration": "Trước đây để dịch ngược hoàn chỉnh một game N64, cộng đồng phải mất nhiều năm viết tay từng hàm. Gần đây AI đã giúp đẩy xong cả một tựa game, nhưng lập tức nổ ra tranh cãi.",
+          "editorial": {
+            "headline": "Tốc độ tăng vọt nhưng gây sóng gió",
+            "splitVs": {
+              "topTitle": "Dịch ngược thủ công truyền thống",
+              "topSubtitle": "HÀNG TRĂM GIỜ ĐỌC MÃ MÁY",
+              "topMetric": "2 – 4 NĂM",
+              "topAccent": "#38BDF8",
+              "bottomTitle": "Dùng AI Agent hỗ trợ khớp Byte",
+              "bottomSubtitle": "TỰ THỬ & ĐỐI CHIẾU LIÊN TỤC",
+              "bottomMetric": "NHANH GẤP BỘI",
+              "bottomAccent": "#FACC15",
+              "vsLabel": "VS",
+              "bottomNote": "Nhưng làm nảy sinh nhiều tranh cãi"
+            }
+          }
+        },
+        {
+          "label": "Sơ Đồ AI Match Loop",
+          "card_style": "editorial_code_flow",
+          "show_banner": false,
+          "card_title": "AI giúp khớp 100% thế nào?",
+          "callout_badge": "AI AGENT LOOP",
+          "bullets": [
+            "Đọc Assembly -> AI viết C -> Biên dịch đối chiếu byte -> Lặp đến 100%"
+          ],
+          "red_flash": true,
+          "narration": "Vì decomp có thước đo rõ ràng là khớp từng byte sau biên dịch, AI agent có thể tự viết thử mã C, biên dịch rồi sửa đi sửa lại hàng trăm lần cho tới khi khớp một trăm phần trăm.",
+          "editorial": {
+            "headline": "Vòng lặp AI khớp byte gốc",
+            "accentColor": "#A855F7",
+            "bottomCaption": "AI tự viết mã C, biên dịch và so từng byte cho tới khi khớp",
+            "codeFlow": {
+              "modeBadge": "AI DECOMP LOOP",
+              "modeColor": "#A855F7",
+              "metricBadge": "Match",
+              "metricStart": 12,
+              "metricEnd": 100,
+              "metricSuffix": "%",
+              "inputLabel": "Hàm Assembly gốc của N64",
+              "inputCode": [
+                "ADDIU SP, SP, -0x20",
+                "SW RA, 0x14(SP) · JAL 0x8004"
+              ],
+              "actorIcon": "bolt",
+              "actorLabel": "AI Agent tự biên dịch & sửa",
+              "outputLabel": "Hàm C biên dịch ra đúng từng byte",
+              "outputCode": [
+                "s32 calc_snowboard_speed(s32 v) {",
+                "  return clamp_speed(v + ACCEL);",
+                "}"
+              ]
+            }
+          }
+        },
+        {
+          "label": "The Catch Tranh Cãi",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Vì sao decomp.dev phải tắt bảng xếp hạng?",
+          "callout_badge": "LẠM DỤNG & FORK ẨU",
+          "bullets": [
+            "Xuất hiện tình trạng fork cướp công & port vội nhiều lỗi",
+            "Code AI sinh khó đọc, khó bảo trì lâu dài"
+          ],
+          "narration": "Vấn đề không phải ở bản thân AI, mà là làn sóng chạy đua điểm xếp hạng, fork dự án ẩu và đẩy ra những đoạn code rối rắm khó đọc, khiến trang decomp.dev phải tạm gỡ bảng xếp hạng.",
+          "editorial": {
+            "headline": "Mặt trái của cuộc đua",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Phản ứng từ cộng đồng bảo tồn game",
+              "cardSubtitle": "decomp.dev · Clean-room preservation",
+              "stampText": "TẠM GỠ LEADERBOARD",
+              "caveats": [
+                "Code sinh vội khớp byte nhưng tên biến rối, khó mod về sau",
+                "Cộng đồng muốn giữ chất lượng mã sạch chứ không chạy đua thành tích"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "AI sẽ cứu hàng trăm game cổ?",
+          "card_subtitle": "bạn ủng hộ hay phản đối?",
+          "callout_badge": "COMMENT Ý KIẾN",
+          "bullets": [
+            "Nên dùng AI để hồi sinh game cổ nhanh hơn không?"
+          ],
+          "narration": "Theo bạn nên ủng hộ AI giúp hồi sinh nhanh các siêu phẩm game cổ lên Android và PC, hay giữ quy trình viết tay sạch? Comment góc nhìn của bạn nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "AI dịch ngược Game Cổ",
+              "line2": "bạn ủng hộ hay lo ngại?",
+              "ctaPill1": "LƯU TIN NÀY 🔖",
+              "ctaPill2": "COMMENT Ý KIẾN 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Bảo tồn & Công nghệ Game · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "liquid_cooling_gaming_phone_emulation",
+      "pillar": "impossible_story",
+      "platform": "Android Emulation & AOT",
+      "title": "Điện thoại chơi game có quạt + tản nhiệt chất lỏng giúp giả lập tăng FPS ra sao?",
+      "accent_color": "#06B6D4",
+      "topic_pill": "Gaming Phone & Giả lập",
+      "topic_icon": "❄️",
+      "hook_top_pill": "TẢN NHIỆT CHO GIẢ LẬP",
+      "hook_bottom_pill": "Bí mật giữ 60 FPS không tụt xung sau 30 phút chơi game PC!",
+      "youtube_title": "Quạt tích hợp & tản nhiệt chất lỏng trên Gaming Phone giúp giả lập Android mượt hơn ra sao? #shorts",
+      "tiktok_caption": "Chơi giả lập 5 phút đầu 60 FPS, phút 15 tụt còn 25 FPS? Xem lý do tản nhiệt chủ động là chìa khóa sống còn!",
+      "hashtags": [
+        "gamingphone",
+        "redmagic",
+        "gialapandroid",
+        "tannhiet",
+        "androidgaming"
+      ],
+      "keyword_comment_prompt": "Quạt tản nhiệt",
+      "cover_poster": {
+        "appBadge": "Phần Cứng Giả Lập",
+        "appIcon": "❄️",
+        "headlineLine1": "QUẠT TÍCH HỢP",
+        "headlineLine2": "GIỮ 60 FPS",
+        "headlineLine3": "KHÔNG TỤT XUNG",
+        "headlineAccentLine": 2,
+        "ribbonText": "TẢN NHIỆT CHỦ ĐỘNG VS THỤ ĐỘNG",
+        "accentColor": "#06B6D4",
+        "proofTitle": "Vì sao máy mạnh vẫn tụt FPS?",
+        "proofLines": [
+          "Không có quạt: 10 phút tụt xung còn 60%",
+          "Có quạt / sò lạnh: giữ nhiệt ổn định",
+          "Kéo dài tuổi thọ pin khi chạy PC/Switch"
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook Tụt Xung Nhiệt",
+          "card_style": "editorial_split_vs",
+          "banner_top": "TẢN NHIỆT CHO GIẢ LẬP",
+          "banner_bottom": "Bí mật giữ 60 FPS không tụt xung sau 30 phút chơi game PC!",
+          "show_banner": true,
+          "card_title": "Tại sao 5 phút mượt, 15 phút lag?",
+          "callout_badge": "THERMAL THROTTLING",
+          "bullets": [
+            "Không tản chủ động -> Quá 45°C tự hạ xung",
+            "Có quạt / sò lạnh -> Giữ đỉnh hiệu năng"
+          ],
+          "narration": "Cùng một con chip Snapdragon đầu bảng, nhưng vì sao điện thoại có quạt tích hợp hay gắn sò lạnh lại giữ khung hình giả lập ổn định hơn hẳn máy thường?",
+          "editorial": {
+            "headline": "Kẻ thù số 1 là tụt xung nhiệt",
+            "splitVs": {
+              "topTitle": "Tản nhiệt thụ động (Máy thường)",
+              "topSubtitle": "SAU 15 PHÚT CHẠY GAME PC",
+              "topMetric": "TỤT XUNG -40%",
+              "topAccent": "#EF4444",
+              "bottomTitle": "Quạt tích hợp / Sò lạnh gắn ngoài",
+              "bottomSubtitle": "ĐẨY NHIỆT RA NGOÀI LIÊN TỤC",
+              "bottomMetric": "GIỮ 95% XUNG",
+              "bottomAccent": "#06B6D4",
+              "vsLabel": "VS",
+              "bottomNote": "Giữ 60 FPS đều suốt cả tiếng chơi"
+            }
+          }
+        },
+        {
+          "label": "Biểu Đồ Sau 20 Phút",
+          "card_style": "editorial_frame_chart",
+          "show_banner": false,
+          "card_title": "Frame time phút thứ 20",
+          "callout_badge": "ỔN ĐỊNH DÀI HẠN",
+          "bullets": [
+            "Máy nóng chạm ngưỡng tự giảm xung GPU",
+            "Tản nhiệt tốt giữ đường 16 ms phẳng"
+          ],
+          "red_flash": true,
+          "narration": "Trên máy mỏng không quạt, nhiệt tích tụ trong thân máy làm hệ thống buộc phải bóp xung GPU để bảo vệ pin, khiến đường frame time nhảy loạn dù ban đầu rất mượt.",
+          "editorial": {
+            "headline": "Khác biệt lộ rõ sau 15 phút",
+            "frameChart": {
+              "chartTitle": "Frame time sau 20 phút tải nặng",
+              "targetLabel": "16.6 ms",
+              "beforeLabel": "Không quạt: bóp xung nhiệt, tụt FPS mạnh",
+              "afterLabel": "Có tản nhiệt chủ động: giữ đều khung hình",
+              "beforePoints": [
+                17,
+                18,
+                21,
+                26,
+                31,
+                35,
+                38,
+                41,
+                39,
+                43
+              ],
+              "afterPoints": [
+                16.7,
+                16.6,
+                16.7,
+                16.8,
+                16.7,
+                16.6,
+                16.7,
+                16.8,
+                16.6,
+                16.7
+              ],
+              "mode": "frame_time"
+            }
+          }
+        },
+        {
+          "label": "The Catch Quạt Trong Máy",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Đánh đổi của Gaming Phone có quạt",
+          "callout_badge": "ĐÁNH ĐỔI CHỐNG NƯỚC",
+          "bullets": [
+            "Khe gió dễ bám bụi và hạn chế chuẩn chống nước IP68",
+            "Máy thường vẫn giải quyết ngon bằng sò lạnh vài trăm nghìn"
+          ],
+          "narration": "Điểm đánh đổi của điện thoại có quạt tích hợp là khe thoát gió khó đạt chống nước toàn diện và giá khá cao. Nếu đang có máy sẵn, một chiếc sò lạnh gắn lưng đã giải quyết tám mươi phần trăm vấn đề.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Có cần mua Gaming Phone đắt tiền?",
+              "cardSubtitle": "RedMagic có quạt vs Flagship thường + Sò lạnh",
+              "stampText": "SÒ LẠNH LÀ ĐỦ NGON",
+              "caveats": [
+                "Khe quạt tích hợp hạn chế khả năng chống nước bụi",
+                "Sò lạnh gắn ngoài rẻ hơn nhiều và hạ nhiệt lưng máy cực nhanh"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Giữ mát = Giữ 60 FPS!",
+          "card_subtitle": "bạn có dùng sò lạnh khi chơi không?",
+          "callout_badge": "COMMENT NGAY",
+          "bullets": [
+            "Bạn thích Gaming Phone có quạt hay gắn sò lạnh?"
+          ],
+          "narration": "Bạn có sẵn sàng mua một chiếc điện thoại có quạt tản nhiệt bên trong, hay chỉ cần gắn sò lạnh là đủ? Comment bên dưới nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Gaming Phone vs Sò Lạnh",
+              "line2": "bạn chọn cách giữ mát nào?",
+              "ctaPill1": "LƯU KINH NGHIỆM 🔖",
+              "ctaPill2": "COMMENT Ý KIẾN 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Phần cứng cho Giả lập Android · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "mobile_ports_vs_emulation_reality",
+      "pillar": "impossible_story",
+      "platform": "Android Emulation & AOT",
+      "title": "Game PC/Console Port chính chủ lên Mobile vs Chạy qua Giả lập: Khác biệt nằm ở đâu?",
+      "accent_color": "#10B981",
+      "topic_pill": "Port Mobile vs Giả lập",
+      "topic_icon": "🚀",
+      "hook_top_pill": "PORT MOBILE VS GIẢ LẬP",
+      "hook_bottom_pill": "Tại sao bản Port 2 GB lại nhẹ và mát hơn bản giả lập 20 GB?",
+      "youtube_title": "Game PC/Console Port lên Android & iOS vs Giả lập: Khác biệt cốt lõi ở đâu? #shorts",
+      "tiktok_caption": "Cùng một tựa game PC nhưng bản Port Android/iOS lúc nào cũng nhẹ hơn bản chạy giả lập rất nhiều — xem 45 giây hiểu ngay lý do!",
+      "hashtags": [
+        "androidport",
+        "iosport",
+        "gialapandroid",
+        "gamemobile",
+        "gamepcandroid"
+      ],
+      "keyword_comment_prompt": "Port hay Giả lập",
+      "cover_poster": {
+        "appBadge": "Android & iOS Ports",
+        "appIcon": "🚀",
+        "headlineLine1": "BẢN PORT MOBILE",
+        "headlineLine2": "VS GIẢ LẬP PC",
+        "headlineLine3": "KHÁC GÌ NHAU?",
+        "headlineAccentLine": 2,
+        "ribbonText": "NHẸ PIN · CẢM ỨNG · KHÔNG DỊCH",
+        "accentColor": "#10B981",
+        "proofTags": [
+          {
+            "tag": "PORT",
+            "title": "Biên dịch gốc · Điều khiển chạm",
+            "color": "#4ADE80"
+          },
+          {
+            "tag": "GIẢ LẬP",
+            "title": "Chơi đủ Mod · Bản PC nguyên gốc",
+            "color": "#FACC15"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook Port vs Giả Lập",
+          "card_style": "editorial_split_vs",
+          "banner_top": "PORT MOBILE VS GIẢ LẬP",
+          "banner_bottom": "Tại sao bản Port 2 GB lại nhẹ và mát hơn bản giả lập 20 GB?",
+          "show_banner": true,
+          "card_title": "Cùng 1 game nhưng 2 thế giới",
+          "callout_badge": "SO SÁNH GỐC RỄ",
+          "bullets": [
+            "Port -> Biên dịch gốc ARM + Vulkan/Metal",
+            "Giả lập -> Mang nguyên bộ PC sang dịch lại"
+          ],
+          "narration": "Cùng một tựa game PC hay Console nổi tiếng, nhưng tại sao bản Port lên Android hay iOS lại nhẹ dung lượng, ít nóng máy hơn hẳn khi bạn chạy qua giả lập?",
+          "editorial": {
+            "headline": "Cùng 1 game, 2 cách chạy",
+            "splitVs": {
+              "topTitle": "Chạy bản PC qua Giả lập",
+              "topSubtitle": "MANG NGUYÊN BỘ CÀI WINDOWS",
+              "topMetric": "NẶNG · TỐN PIN",
+              "topAccent": "#FACC15",
+              "bottomTitle": "Bản Port Native Mobile",
+              "bottomSubtitle": "BIÊN DỊCH GỐC CHO ARM + CẢM ỨNG",
+              "bottomMetric": "NHẸ · MÁT MÁY",
+              "bottomAccent": "#4ADE80",
+              "vsLabel": "VS",
+              "bottomNote": "Tối ưu texture & nút bấm cảm ứng sẵn"
+            }
+          }
+        },
+        {
+          "label": "3 Khác Biệt Bên Trong",
+          "card_style": "editorial_categories",
+          "show_banner": false,
+          "card_title": "3 thứ bản Port làm lại từ đầu",
+          "callout_badge": "TỐI ƯU NATIVE",
+          "bullets": [
+            "MÃ GỐC | Biên dịch thẳng cho chip điện thoại",
+            "TEXTURE | Nén chuẩn ASTC tiết kiệm bộ nhớ",
+            "UI CHẠM | Thiết kế riêng cho màn hình cảm ứng"
+          ],
+          "red_flash": true,
+          "narration": "Bản Port biên dịch lại mã nguồn trực tiếp cho chip điện thoại, nén lại toàn bộ hình ảnh theo chuẩn di động và làm lại nút cảm ứng nên máy tầm trung cũng chạy cực mượt.",
+          "editorial": {
+            "headline": "Bản Port tối ưu 3 lớp này",
+            "categories": [
+              {
+                "tag": "NATIVE",
+                "title": "Không qua phiên dịch",
+                "subtitle": "Chạy thẳng trên CPU ARM64 & API Vulkan / Metal",
+                "color": "#4ADE80",
+                "badge": "01"
+              },
+              {
+                "tag": "TEXTURE",
+                "title": "Gọn dung lượng",
+                "subtitle": "Cắt tài nguyên 4K thừa, giảm RAM tới hơn một nửa",
+                "color": "#38BDF8",
+                "badge": "02"
+              },
+              {
+                "tag": "TOUCH UI",
+                "title": "Chơi không cần tay cầm",
+                "subtitle": "Tối ưu giao diện chữ lớn & nút bấm cảm ứng gọn gàng",
+                "color": "#FACC15",
+                "badge": "03"
+              }
+            ]
+          }
+        },
+        {
+          "label": "The Catch Giả Lập Vẫn Có Thế Mạnh",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Nhưng giả lập có thứ Port không có",
+          "callout_badge": "GIẢ LẬP ĐỦ MOD PC",
+          "bullets": [
+            "Không phải game PC nào cũng có bản Port Mobile",
+            "Giả lập cho cài Mod cộng đồng, Việt hóa và bản đồ họa gốc PC"
+          ],
+          "narration": "Ngược lại, rất nhiều siêu phẩm PC không bao giờ có bản Port chính thức, và giả lập vẫn là cách duy nhất để cài Mod cộng đồng hay giữ trọn đồ họa nguyên bản PC.",
+          "editorial": {
+            "headline": "Lý do dân chơi vẫn mê giả lập",
+            "accentColor": "#8B5CF6",
+            "catchStamp": {
+              "cardTitle": "Sức mạnh riêng của giả lập PC",
+              "cardSubtitle": "Mod cộng đồng · Bản Việt hóa · Kho game Steam",
+              "stampText": "GIẢ LẬP CHƠI ĐƯỢC MOD",
+              "caveats": [
+                "Không phụ thuộc hãng có chịu làm bản Mobile hay không",
+                "Cài được Mod & đồng bộ trực tiếp kho game Steam có sẵn"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Port gọn nhẹ · Giả lập tự do",
+          "card_subtitle": "bạn thích kiểu nào hơn?",
+          "callout_badge": "COMMENT NGAY",
+          "bullets": [
+            "Chờ bản Port hay tự kéo giả lập?"
+          ],
+          "narration": "Bạn thích chờ bản Port tối ưu sẵn cho điện thoại hay tự cài giả lập để chơi kho game PC nguyên bản? Lưu video và bình luận bên dưới nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Bản Port Mobile vs Giả lập",
+              "line2": "bạn thích bên nào hơn?",
+              "ctaPill1": "LƯU VIDEO 🔖",
+              "ctaPill2": "PORT HAY GIẢ LẬP? 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Android & iOS Ports vs Emulation · 1080×1920"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

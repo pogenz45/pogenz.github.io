@@ -106,3 +106,20 @@ python -u d:/Project/AI_video_tiktok/emulator_bot/pipeline.py run-once --max-per
     ```powershell
     python -u d:/Project/AI_video_tiktok/emulator_bot/pipeline.py run-once --force-gta6-fallback --dry-run-publisher
     ```
+
+---
+
+## 4. Luật Phân bổ 4 Lượt/Ngày v1.3 (`1 Tin Mới + 3 Chủ đề Kiểu @muaz_emulation` · `2026-11-30`)
+- **Luật bắt buộc mới (`--daily-policy 1news_3editorial` — mặc định trong `pipeline.py` & `run_scheduled_pipeline.ps1`):**
+  - Mỗi ngày theo giờ `Asia/Ho_Chi_Minh` chỉ đăng **tối đa `1` video tin cập nhật mới (`--news-daily-limit 1`)**, ưu tiên khung **`08:00` sáng**.
+  - **3 lượt còn lại (`02:00`, `14:00`, `20:00`, `--editorial-daily-limit 3`)** tự động lấy chủ đề chưa đăng từ ngân hàng [muaz_editorial_topics_bank.json](../../../training_data/emulator_news_bot/muaz_editorial_topics_bank.json) qua `emulator_bot/editorial_bank.py`, xoay vòng đều **3 trụ cột**: `explainer_tip` (Giải thích & Mẹo tối ưu) → `head_to_head` (So sánh đối đầu) → `impossible_story` (Công nghệ bất khả thi & Thực chiến).
+  - Toàn bộ 3 video Editorial được dựng bằng **Remotion v4 Template `F`** (4 vùng an toàn + 7 Micro-Diagram + `cover_poster.png` 4 lớp + beat `The catch` trung thực + CTA bản địa TikTok).
+  - **Khóa cứng 1 giọng duy nhất:** Giọng Nam miền Nam `vi-VN-NamMinhNeural` (`+14%`), cấm hoàn toàn giọng nữ và bỏ fallback `gTTS`.
+- **Lệnh kiểm tra hạn mức ngày hiện tại (`slot-status`):**
+  ```powershell
+  python -u d:/Project/AI_video_tiktok/emulator_bot/pipeline.py slot-status
+  ```
+- **Lệnh chạy thử 1 video Editorial (DRY-RUN, không đăng thật):**
+  ```powershell
+  python -u d:/Project/AI_video_tiktok/emulator_bot/pipeline.py run-once --slot-mode editorial --ignore-daily-quota --dry-run-publisher
+  ```

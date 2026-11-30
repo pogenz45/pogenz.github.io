@@ -259,3 +259,68 @@ def test_tts_locks_southern_male_voice_and_never_uses_female_or_gtts_cache(tmp_p
         assert "không fallback sang gTTS giọng nữ" in str(exc)
         assert len(calls) == 3
         assert all(c.startswith("vi-VN-NamMinhNeural:") for c in calls)
+
+
+def test_daily_slot_policy_enforces_1_news_and_3_editorial_rotating_pillars(tmp_path: Path) -> None:
+    from zoneinfo import ZoneInfo
+    from emulator_bot.editorial_bank import (
+        build_editorial_video_script,
+        decide_daily_slot,
+        select_editorial_topic_candidate,
+    )
+
+    vn = ZoneInfo("Asia/Ho_Chi_Minh")
+    store = SeenUpdatesStore(tmp_path / "seen.json")
+
+    # 1) 02:00 sáng VN -> chạy Editorial #1 (explainer_tip), dành suất 1 tin mới cho 08:00 sáng
+    d1 = decide_daily_slot(store, now=datetime(2026, 12, 1, 2, 0, tzinfo=vn))
+    assert d1.slot_type == "editorial"
+    assert d1.preferred_pillar == "explainer_tip"
+
+    ed1 = select_editorial_topic_candidate(seen_uids=set(), preferred_pillar=d1.preferred_pillar)
+    assert ed1 is not None
+    sc1 = build_editorial_video_script(ed1)
+    assert sc1.visual_theme == "editorial"
+    assert sc1.rubric.passed is True and sc1.rubric.total_score >= 95
+    store.mark_seen(ed1.item, extra={"slot_type": "editorial", "pillar": "explainer_tip"})
+    store.data["seen"][ed1.item.uid]["recorded_at"] = datetime(2026, 12, 1, 2, 2, tzinfo=vn).astimezone(timezone.utc).isoformat()
+
+    # 2) 08:00 sáng VN -> mở suất duy nhất 1 tin mới/ngày
+    d2 = decide_daily_slot(store, now=datetime(2026, 12, 1, 8, 0, tzinfo=vn))
+    assert d2.slot_type == "news"
+    news_item = UpdateItem(
+        uid="peanuts_native:v0.2.0",
+        source_id="peanuts_native",
+        group="native_aot",
+        source_name="Peanuts Native",
+        platform="Android",
+        title="Peanuts Native 0.2.0",
+        version="v0.2.0",
+        url="https://github.com/igawa6/peanuts-native/releases/tag/v0.2.0",
+    )
+    store.mark_seen(news_item, extra={"slot_type": "news"})
+    store.data["seen"][news_item.uid]["recorded_at"] = datetime(2026, 12, 1, 8, 3, tzinfo=vn).astimezone(timezone.utc).isoformat()
+
+    # 3) 14:00 chiều VN -> đã đủ 1/1 tin mới -> khóa tin mới, xoay sang Editorial #2 (head_to_head)
+    d3 = decide_daily_slot(store, now=datetime(2026, 12, 1, 14, 0, tzinfo=vn))
+    assert d3.slot_type == "editorial"
+    assert d3.preferred_pillar == "head_to_head"
+    ed2 = select_editorial_topic_candidate(seen_uids=set(store.data["seen"].keys()), preferred_pillar=d3.preferred_pillar)
+    assert ed2 is not None
+    store.mark_seen(ed2.item, extra={"slot_type": "editorial", "pillar": "head_to_head"})
+    store.data["seen"][ed2.item.uid]["recorded_at"] = datetime(2026, 12, 1, 14, 2, tzinfo=vn).astimezone(timezone.utc).isoformat()
+
+    # 4) 20:00 tối VN -> Editorial #3 (impossible_story)
+    d4 = decide_daily_slot(store, now=datetime(2026, 12, 1, 20, 0, tzinfo=vn))
+    assert d4.slot_type == "editorial"
+    assert d4.preferred_pillar == "impossible_story"
+    ed3 = select_editorial_topic_candidate(seen_uids=set(store.data["seen"].keys()), preferred_pillar=d4.preferred_pillar)
+    assert ed3 is not None
+    store.mark_seen(ed3.item, extra={"slot_type": "editorial", "pillar": "impossible_story"})
+    store.data["seen"][ed3.item.uid]["recorded_at"] = datetime(2026, 12, 1, 20, 2, tzinfo=vn).astimezone(timezone.utc).isoformat()
+
+    # 5) Lượt thứ 5 trong cùng ngày -> chạm trần 4 video/ngày (quota_reached)
+    d5 = decide_daily_slot(store, now=datetime(2026, 12, 1, 23, 0, tzinfo=vn))
+    assert d5.slot_type == "quota_reached"
+    assert d5.counts.news_count == 1
+    assert d5.counts.editorial_count == 3

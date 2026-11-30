@@ -34,7 +34,7 @@ class UpdateItem(BaseModel):
 
     uid: str = Field(..., description="Khóa định danh duy nhất dùng chống trùng lặp: <source_id>:<version_or_slug>")
     source_id: str
-    group: Literal["apkvision", "ios_ports", "native_aot", "android_ios_emulators", "gta6_fallback"]
+    group: Literal["apkvision", "ios_ports", "native_aot", "android_ios_emulators", "gta6_fallback", "muaz_editorial"]
     source_name: str
     platform: str
     title: str

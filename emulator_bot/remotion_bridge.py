@@ -303,13 +303,18 @@ def render_remotion_video(
     job_pub_dir.mkdir(parents=True, exist_ok=True)
 
     owner_avatar_rel: str | None = None
-    if fetch_owner_avatar(script.source_url, job_pub_dir / "owner.png"):
-        owner_avatar_rel = f"{job_rel_dir}/owner.png"
-
     release_shot_rel: str | None = None
-    shot_name = "release.jpg" if ("youtube.com" in script.source_url.lower() or "youtu.be" in script.source_url.lower()) else "release.png"
-    if capture_release_screenshot(script.source_url, job_pub_dir / shot_name):
-        release_shot_rel = f"{job_rel_dir}/{shot_name}"
+    if script.visual_theme != "editorial":
+        if fetch_owner_avatar(script.source_url, job_pub_dir / "owner.png"):
+            owner_avatar_rel = f"{job_rel_dir}/owner.png"
+
+        shot_name = (
+            "release.jpg"
+            if ("youtube.com" in script.source_url.lower() or "youtu.be" in script.source_url.lower())
+            else "release.png"
+        )
+        if capture_release_screenshot(script.source_url, job_pub_dir / shot_name):
+            release_shot_rel = f"{job_rel_dir}/{shot_name}"
 
     effective_channel = channel_name
     if channel_name == CHANNEL_NAME:
@@ -400,12 +405,33 @@ def render_remotion_video(
         "--audio-bitrate=128k",
         "--log=error",
     ]
+    cover_png_path: Path | None = None
     try:
         proc = subprocess.run(render_cmd, cwd=str(REMOTION_DIR), capture_output=True, text=True)
         if proc.returncode != 0:
             raise RuntimeError(
                 f"Remotion render thất bại (exit={proc.returncode}):\n{proc.stderr[-1800:]}\n{proc.stdout[-800:]}"
             )
+        if script.cover_poster:
+            cover_props = dict(script.cover_poster)
+            if release_shot_rel and "releaseScreenshotFile" not in cover_props:
+                cover_props["releaseScreenshotFile"] = release_shot_rel
+            cover_props_json = work_dir / "cover_poster_props.json"
+            cover_props_json.write_text(json.dumps(cover_props, ensure_ascii=False, indent=2), encoding="utf-8")
+            cover_png_path = out_dir / "cover_poster.png"
+            still_cmd = [
+                npx_bin,
+                "remotion",
+                "still",
+                "src/index.ts",
+                "EditorialCoverPoster",
+                str(cover_png_path.resolve()),
+                f"--props={cover_props_json.resolve()}",
+                "--log=error",
+            ]
+            proc_still = subprocess.run(still_cmd, cwd=str(REMOTION_DIR), capture_output=True, text=True)
+            if proc_still.returncode != 0:
+                cover_png_path = None
     finally:
         shutil.rmtree(job_pub_dir, ignore_errors=True)
 
@@ -443,23 +469,34 @@ def render_remotion_video(
         scene_starts_sec.append(acc_f / VIDEO_FPS)
         acc_f += sp["durationInFrames"]
 
-    qa_targets = [
-        ("qa_frame_00_thumb.png", 0.04),
-        (
-            "qa_frame_01_comparison.png",
-            min(total_dur - 1.0, (scene_starts_sec[1] + (scenes_props[1]["speechFrames"] / VIDEO_FPS) * 0.85) if len(scene_starts_sec) > 1 else 2.2),
-        ),
-        (
-            "qa_frame_02_interrupt.png",
-            min(total_dur - 1.0, (scene_starts_sec[2] + (scenes_props[2]["speechFrames"] / VIDEO_FPS) * 0.85) if len(scene_starts_sec) > 2 else total_dur * 0.48),
-        ),
-        (
-            "qa_frame_03_steps.png",
-            min(total_dur - 1.0, (scene_starts_sec[3] + (scenes_props[3]["speechFrames"] / VIDEO_FPS) * 0.85) if len(scene_starts_sec) > 3 else total_dur * 0.72),
-        ),
-        ("qa_frame_04_cta.png", max(1.0, total_dur - 2.0)),
-    ]
+    if script.visual_theme == "editorial":
+        qa_targets = [
+            (
+                f"qa_frame_beat_{idx + 1:02d}_{sp['cardStyle']}.png",
+                min(total_dur - 0.5, scene_starts_sec[idx] + (sp["speechFrames"] / VIDEO_FPS) * 0.65),
+            )
+            for idx, sp in enumerate(scenes_props)
+        ]
+    else:
+        qa_targets = [
+            ("qa_frame_00_thumb.png", 0.04),
+            (
+                "qa_frame_01_comparison.png",
+                min(total_dur - 1.0, (scene_starts_sec[1] + (scenes_props[1]["speechFrames"] / VIDEO_FPS) * 0.85) if len(scene_starts_sec) > 1 else 2.2),
+            ),
+            (
+                "qa_frame_02_interrupt.png",
+                min(total_dur - 1.0, (scene_starts_sec[2] + (scenes_props[2]["speechFrames"] / VIDEO_FPS) * 0.85) if len(scene_starts_sec) > 2 else total_dur * 0.48),
+            ),
+            (
+                "qa_frame_03_steps.png",
+                min(total_dur - 1.0, (scene_starts_sec[3] + (scenes_props[3]["speechFrames"] / VIDEO_FPS) * 0.85) if len(scene_starts_sec) > 3 else total_dur * 0.72),
+            ),
+            ("qa_frame_04_cta.png", max(1.0, total_dur - 2.0)),
+        ]
     qa_frames: list[str] = []
+    if cover_png_path and cover_png_path.exists():
+        qa_frames.append(str(cover_png_path))
     for fname, ts in qa_targets:
         qpath = work_dir / fname
         subprocess.run(

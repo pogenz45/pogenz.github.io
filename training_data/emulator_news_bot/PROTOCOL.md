@@ -89,3 +89,11 @@ Xây dựng pipeline tự động tại `d:\Project\AI_video_tiktok\emulator_bot
 - Tạo Workspace Skill chuyên biệt: `d:\Project\AI_video_tiktok\.agents\skills\emulator-news-video-generator\SKILL.md` (cùng `references/` nếu cần).
 - Bổ sung (additive) tham chiếu ngắn vào `AGENTS.md` (giữ nguyên 100% nội dung cũ).
 - Sau khi vòng test đầu tiên chạy ngon lành, hỏi người dùng có muốn gắn **Scheduled Automation** (kiểm tra tự động mỗi 6h / 12h / hằng ngày theo giờ `Asia/Ho_Chi_Minh`) bằng skill `automation` hay không.
+
+---
+
+## 4. Cập nhật Luật Phân bổ Ngày (`1 Tin Mới + 3 Chủ đề Kiểu @muaz_emulation` · `2026-11-30`)
+- Với lịch chạy 4 lần/ngày (`02:00`, `08:00`, `14:00`, `20:00` giờ `Asia/Ho_Chi_Minh`):
+  - **Tối đa đúng `1` video tin cập nhật mới / ngày** (`--news-daily-limit 1`, ưu tiên khung `08:00` sáng). Khi `seen_updates.json` đã ghi nhận `>= 1` tin mới trong ngày hiện tại, mọi lượt chạy còn lại tự động khóa nhánh tin mới.
+  - **`3` lượt còn lại / ngày** (`--editorial-daily-limit 3`, gồm `02:00`, `14:00`, `20:00`) tự động chạy chuỗi chủ đề tương tự `@muaz_emulation` từ `training_data/emulator_news_bot/muaz_editorial_topics_bank.json`, xoay vòng 3 trụ cột `explainer_tip` → `head_to_head` → `impossible_story`, dựng bằng Remotion v4 **Template `F` 4-Zone Editorial Micro-Diagram** + **Cover Poster 4 lớp**.
+  - **Khóa cứng 1 giọng duy nhất:** Giọng Nam miền Nam `vi-VN-NamMinhNeural` (`+14%`), không dùng giọng nữ và không fallback sang `gTTS`.
