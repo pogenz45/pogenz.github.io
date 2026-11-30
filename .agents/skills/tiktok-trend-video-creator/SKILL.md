@@ -41,7 +41,7 @@ Mở đọc [hook-bank.md](./references/hook-bank.md) để chọn đúng công 
 - **Lớp 3 — Audio / Câu nói mở miệng:** Trọn nghĩa trong ≤ 12 từ đầu tiên, đánh thẳng con số nỗi đau, tính khẩn cấp ("bắt buộc kiểm tra") hoặc niềm tin sai lầm cần phá bỏ.
 
 ### Bước 3 — Dựng Kịch bản Beat-by-Beat theo Template Đã Kiểm Chứng
-Mở đọc [script-templates.md](./references/script-templates.md), chọn 1 trong 5 khung kịch bản chuẩn (`Template A` đến `Template E`) khớp với Bước 1 và viết kịch bản theo bảng 4 cột bắt buộc:
+Mở đọc [script-templates.md](./references/script-templates.md), chọn 1 trong 6 khung kịch bản chuẩn (`Template A` đến `Template F`) khớp với Bước 1 và viết kịch bản theo bảng 4 cột bắt buộc:
 `| Mốc thời gian | Hình ảnh / Bố cục & Visual Anchor | Chữ trên màn hình (Banner / Phụ đề) | Lời thoại & Âm thanh / SFX |`
 
 **Nguyên tắc kiểm soát nhịp kịch bản:**
