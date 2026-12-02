@@ -17,14 +17,14 @@ description: >-
 ## 1. Ủy quyền Vận hành 4 Bài/Ngày cho `@stickman.what_if` (`tiktok_2`)
 Theo chỉ thị trực tiếp của chủ kênh (`2026-12-02`):
 - **Trần cứng & mục tiêu mỗi ngày:** Đúng **`4` video Stickman / ngày** theo múi giờ `Asia/Ho_Chi_Minh` đăng lên duy nhất kênh **`tiktok_2` (`@stickman.what_if`)**.
-- **4 Khung giờ chạy định kỳ tách hẳn lịch `emulator_bot` (`02:00/08:00/14:00/20:00`):**
-  1. **`08:30`** — **Slot #1 (`what_if`)**: Giả định cực hạn `"Điều gì xảy ra nếu..."` phong cách `S1_IFVERSE_NOIR` (kéo reach & tò mò buổi sáng).
-  2. **`12:00`** — **Slot #2 (`explainer`)**: Giải mã quy luật tâm lý / khoa học / tiền bạc phong cách `S2_MINIMAL_WHITEBOARD` hoặc `S3_RETRO_TV` (kéo lượt Lưu/Save giờ nghỉ trưa).
-  3. **`17:30`** — **Slot #3 (`prehistoric_satire`)**: Hài đen tiền sử / châm biếm đời sống & lịch sử lạ phong cách `S5_PREHISTORIC_CAVE` hoặc `S3_RETRO_TV` (kéo Share giờ tan tầm).
-  4. **`21:00`** — **Slot #4 (`survival_clock`)**: Sinh tồn / Đồng hồ đếm ngược / Cú Twist nghẹt thở phong cách `S4_SURVIVAL_CLOCK` hoặc `S1_IFVERSE_NOIR` (kéo comment chọn `1` hay `2` & binge Phần 2 buổi tối).
-- **Lệnh chuẩn mặc định cho mỗi lượt chạy:**
+- **4 Khung giờ chạy & đăng ngay trực tiếp (tách hẳn lịch `emulator_bot` `02:00/08:00/14:00/20:00`):**
+  1. **`08:30`** (lên sóng `~08:31`) — **Slot #1 (`what_if`)**: Giả định cực hạn `"Điều gì xảy ra nếu..."` phong cách `S1_IFVERSE_NOIR` (kéo reach & tò mò buổi sáng).
+  2. **`12:00`** (lên sóng `~12:01`) — **Slot #2 (`explainer`)**: Giải mã quy luật tâm lý / khoa học / tiền bạc phong cách `S2_MINIMAL_WHITEBOARD` hoặc `S3_RETRO_TV` (kéo lượt Lưu/Save giờ nghỉ trưa).
+  3. **`17:30`** (lên sóng `~17:31`) — **Slot #3 (`prehistoric_satire`)**: Hài đen tiền sử / châm biếm đời sống & lịch sử lạ phong cách `S5_PREHISTORIC_CAVE` hoặc `S3_RETRO_TV` (kéo Share giờ tan tầm).
+  4. **`21:00`** (lên sóng `~21:01`) — **Slot #4 (`survival_clock`)**: Sinh tồn / Đồng hồ đếm ngược / Cú Twist nghẹt thở phong cách `S4_SURVIVAL_CLOCK` hoặc `S1_IFVERSE_NOIR` (kéo comment chọn `1` hay `2` & binge Phần 2 buổi tối).
+- **Lệnh chuẩn mặc định cho mỗi lượt chạy (`--upload-schedule now` để đăng luôn đúng 4 khung giờ chạy, không bị trôi sang ngày hôm sau):**
   ```powershell
-  python -u d:/Project/AI_video_tiktok/stickman_video_bot/cli.py run-once --daily-limit 4 --ratio 9:16 --lang vi --channels tiktok_2 --commit-seen --skip-preview --auto-upload --upload-live --upload-schedule smart
+  python -u d:/Project/AI_video_tiktok/stickman_video_bot/cli.py run-once --daily-limit 4 --ratio 9:16 --lang vi --channels tiktok_2 --commit-seen --skip-preview --auto-upload --upload-live --upload-schedule now
   ```
 
 ---

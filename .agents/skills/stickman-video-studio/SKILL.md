@@ -121,8 +121,8 @@ python d:/Project/AI_video_tiktok/stickman_video_bot/cli.py slot-status
 # Tự động sinh trước 4 chủ đề mới mẻ xoay đủ 4 trụ cột (thêm --save-to-bank để lưu vào kho)
 python d:/Project/AI_video_tiktok/stickman_video_bot/cli.py gen-ideas --count 4 --pillar all
 
-# Chạy 1 lượt chuẩn rule 4 bài/ngày (tự dừng an toàn nếu hôm nay đã đủ 4/4 bài)
-python d:/Project/AI_video_tiktok/stickman_video_bot/cli.py run-once --daily-limit 4 --ratio 9:16 --lang vi --channels tiktok_2 --commit-seen --skip-preview --auto-upload --upload-live --upload-schedule smart
+# Chạy 1 lượt chuẩn rule 4 bài/ngày (đăng luôn đúng 4 khung giờ chạy, tự dừng nếu đã đủ 4/4)
+python d:/Project/AI_video_tiktok/stickman_video_bot/cli.py run-once --daily-limit 4 --ratio 9:16 --lang vi --channels tiktok_2 --commit-seen --skip-preview --auto-upload --upload-live --upload-schedule now
 
 # Đăng ký lịch Windows Task Scheduler 4 lần/ngày độc lập (AI_Video_TikTok_StickmanWhatIf_4xDaily)
 powershell -ExecutionPolicy Bypass -File d:/Project/AI_video_tiktok/stickman_video_bot/scripts/install_stickman_schedule.ps1

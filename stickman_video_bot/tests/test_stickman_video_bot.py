@@ -166,6 +166,7 @@ def test_publisher_bridge_strictly_locks_tiktok_2_and_run_once_offline(tmp_path:
     cmd = build_stickman_upload_cmd(slug="demo_slug", live=False, watch_dir=tmp_path)
     joined = " ".join(cmd)
     assert "--channels tiktok_2" in joined
+    assert "--schedule-mode now" in joined
     assert "yt_main" not in joined
     assert "tiktok_1" not in joined
     assert "--live" not in cmd

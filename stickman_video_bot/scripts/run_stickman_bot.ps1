@@ -7,8 +7,8 @@ param(
     [string]$Style = "",
     [ValidateSet("auto", "what_if", "explainer", "prehistoric_satire", "survival_clock")]
     [string]$Pillar = "auto",
-    [ValidateSet("smart", "manifest", "now")]
-    [string]$UploadSchedule = "smart",
+    [ValidateSet("now", "smart", "manifest")]
+    [string]$UploadSchedule = "now",
     [int]$NetworkWaitSeconds = 45
 )
 
