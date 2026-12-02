@@ -106,3 +106,30 @@
 | **00:04 – 00:26** | Giữ nguyên Pill Vùng 1; đổi **Vùng 3** mỗi `7–10s` bằng **Micro-Diagram riêng cho từng ý**: sơ đồ luồng mã nguồn đối xứng (`Machine code → Icon → Code`), thẻ Settings bật/tắt nút gạt, bảng telemetry phóng to (`FPS / 1%L / Driver`), hoặc filmstrip `[0][1][2][3]`. | Vùng 2 đổi tiêu đề từng mục (`Decomp`, `Immediate GPU fences`); Vùng 4 ghi câu dịch đời thường **hoặc đường dẫn menu (`Graphics → Advanced → ...`) để kéo Save**. | Dịch toàn bộ thuật ngữ kỹ thuật thành kết quả nhìn thấy được; tách bạch số liệu dev đo vs kết quả tự test (`my test`). |
 | **00:26 – 00:38** | Vẽ **biểu đồ `Frame time 16 ms`** hoặc thanh RAM ngang giải phóng bộ nhớ; chèn beat trung thực **`The catch`** với con dấu đỏ nghiêng (`NOT PLAYABLE YET` / `NEEDS 12 GB RAM`) nếu là dự án thử nghiệm. | Tiêu đề `Faster textures` / `The catch` + hộp phụ đề giải thích hạn chế trung thực. | Tạo niềm tin chuyên gia bằng sự khách quan, không giật tít câu view ảo. |
 | **00:38 – 00:46** | **Seamless Visual Loop** (trượt về đúng thẻ `Split VS` giây 0) HOẶC **TikTok-Native Outro** (2 thẻ `LƯU LẠI 🔖` + `COMMENT CHIP MÁY 💬`, **tuyệt đối bỏ nút `SUBSCRIBED` của YouTube**). | 1 câu chốt 2 dòng + câu hỏi phần cứng ngắn (`Snapdragon / Dimensity / Exynos?`). | Kéo xem lặp (Loop) hoặc kéo bình luận tên chip/kèo so sánh để nuôi vòng lặp video tiếp theo (`[R-09]`). |
+
+---
+
+## Template G — Faceless Mổ xẻ Case-Study Kênh YouTube View Ngoại (`60–68s` · `@loglee846`)
+- **Mục tiêu:** Đạt tỷ lệ **Save/Like `40%–62%`**, kéo bình luận 1 chữ số và chuyển đổi trực tiếp học viên/lead qua phễu DM TikTok mà không cần lộ mặt. *(Xem quy chuẩn đầy đủ tại skill [youtube-niche-case-study-video](../../youtube-niche-case-study-video/SKILL.md)).*
+- **Case Study kiểm chứng (`@loglee846`):** Link 1 `@IfverseTales` (`62s`, `1,085` likes, `675` saves = `62.2%`, `131` shares) · Link 2 `@stickknowsmedia` (`~67s`, `40.4%` Save/Like, end-card DM động).
+
+| Mốc thời gian | Hình ảnh & Bố cục (`#0E0E10` Hạt bụi + Thẻ YouTube Trắng) | Phụ đề 2 Dòng (`y=66–82%`, Trắng + Vàng) | Nhiệm vụ lời thoại (`vi-VN-NamMinhNeural`, `+14%`) |
+|---|---|---|---|
+| **00:00 – 00:04** | Thẻ trắng (`y=5–64%`) mở ngay tab `Popular` khoe bằng chứng lớn nhất (`4.6M / 4w` hoặc cắt nhanh `<1K → 159K/7d`) + con trỏ đỏ-trắng. | **Bắt buộc có chữ ngay giây 1:** `Hoạt hình / người que` hoặc `Từ 100 view / lên 159K / 7 ngày`. | Đập thẳng con số gây tò mò nhất trong ≤ 12 từ đầu tiên. |
+| **00:04 – 00:48** | Đổi thao tác thị giác mỗi `10–12s`: tô vàng từ khóa trên lưới `3×3` (`"What If"`), zoom nhãn `PART 2 / FINAL PART`, vẽ khung đỏ `#E53935` quanh thumbnail/số view, cuộn danh sách video hoặc mở hộp `More info` chứng minh tỷ lệ `4%`. | Phụ đề 2 dòng cực ngắn (`1–4` từ/dòng) luân phiên Trắng/Vàng theo từng quy luật. | Rút gọn toàn bộ bí quyết kênh mẫu thành `3–4` quy luật cụ thể dễ lưu về áp dụng. |
+| **00:48 – 00:58** | Gỡ thẻ trắng, bung toàn màn hình **Khảo sát 1 chữ số** (2 hoặc 4 thẻ pill `#1F1F23` số tròn vàng). | `Điều nào khó nhất? / Comment số bạn chọn` hoặc `Nếu là bạn? / Comment số 1 hay 2`. | Kéo dwell time (đọc hết lựa chọn) và kích bình luận 1 chữ số siêu dễ gõ. |
+| **00:58 – 01:05** | Nút vàng `Follow để xem video tiếp` HOẶC **End-Card Phễu DM Động** (con trỏ bấm nút `Tin nhắn` bật vàng → bung bóng chat `Mình muốn học xây kênh!`). | Nút pill vàng `Inbox cho mình nhé` + `TikTok @<handle>`. | Xóa rào cản ngại nhắn tin, chuyển thẳng người xem quan tâm sang hộp thư DM. |
+
+---
+
+## Template H — Dark-Mode 6-Slide Photo Carousel Giới thiệu Công cụ AI / Repo (`Photo Mode` · `@marketingthucchien`)
+- **Mục tiêu:** Tối đa hóa tỷ lệ **Save/Like (`>= 60%–73%`)**, Share cho đồng đội và thu phễu bình luận `"Quan tâm"` với chi phí sản xuất siêu thấp (6 ảnh PNG tự động hóa bằng HTML/CSS). *(Xem quy chuẩn đầy đủ tại skill [ai-tool-dark-carousel-deck](../../ai-tool-dark-carousel-deck/SKILL.md)).*
+- **Case Study kiểm chứng (`@marketingthucchien`):** Link 3 `kaomei/stickman-video-director` (`6` slides, `1,125` likes, **`821` saves = `73.0%`**, `152` shares, `6/6` bình luận `"Quan tâm"`).
+
+| Slide | Bố cục Dark-Mode (`#0A0A0A` Lưới mờ + Nhấn `#DC2626`, Khóa đáy `<= 78%`) | Nội dung & Vai trò chuyển đổi |
+|---|---|---|
+| **Slide 1** | Badge đỏ trên đầu + Tiêu đề 3 dòng (dòng giữa nền đỏ `#DC2626`) + Lưới `2×3` gồm `6` ảnh đầu ra thật. | Hook 3 lợi ích xóa rào cản (`Mã nguồn mở · Không cần dựng · Không lộ mặt`) kèm bằng chứng đẹp. |
+| **Slide 2** | Thẻ viền đỏ nổi bật chứa chính xác tên Repo/Tool (`owner/repo`, `MIT`, miễn phí) + lưới `2×2` sản phẩm mẫu. | **Đỉnh kéo Save #1:** Trao tên tài nguyên thật để người xem bấm Lưu ngay kẻo trôi. |
+| **Slide 3** | Lưới `2 cột × 4–5 hàng` liệt kê `8–10` phong cách/ứng dụng có mã đỏ (`A1–B4`). | Chứng minh đa ngách (khoa học, tâm lý, kể chuyện, lịch sử) giữ người xem vuốt tiếp. |
+| **Slide 4 ↔ 5** | Bố cục đối xứng: ảnh Hero `16:9` + `2` thẻ tính năng icon đỏ + `2` pill ngữ cảnh (Slide 4 = Bán thủ công cho người thường ↔ Slide 5 = Tự động 100%). | Kết nối cả 2 tệp (người không biết code lẫn dân automation) và tạo hiệu ứng "wow". |
+| **Slide 6** | 4 thẻ dọc `01→04`, thẻ `04` phủ nền đỏ đặc `#DC2626` + pill định dạng + CTA bản địa (`Lưu lại · Comment "QUAN TÂM" nhận hướng dẫn`). | Chốt đơn giản hóa thành 4 bước, kích bình luận lead và **giữ toàn bộ nội dung trên `y = 1495px`** (sạch 100% Safe Zone đáy `22%`). |

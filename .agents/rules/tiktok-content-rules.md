@@ -8,11 +8,12 @@ description: >-
 
 # Quy chuẩn Sản xuất Nội dung TikTok (`tiktok-content-rules`)
 
-> **Phiên bản:** `v1.1` (Cập nhật: `2026-11-30`)  
+> **Phiên bản:** `v1.2` (Cập nhật: `2026-12-02`)  
 > **Nguyên tắc bảo toàn (Additive Only):** Mọi phiên training kênh mới chỉ được **bổ sung quy tắc mới, nối thêm dẫn chứng hoặc mở rộng biến thể** — tuyệt đối KHÔNG tự ý xóa hoặc ghi đè các quy tắc cũ đang hoạt động.  
 > **Nguồn dữ liệu đã tích hợp:**
 > - `@tam_thefox` (*Tâm Thefox*, 495.7K followers, `median_views = 58,000` trên 248 video quét lưới, Đợt 1: 19 video mổ xẻ chi tiết tại `training_data/channels/tam_thefox/`).
 > - `@muaz_emulation` (*MEmulation*, 491 followers, `median_views = 863`, `mean_views = 2,573.3`, 9 Mega Outlier `8.7K–34.8K` trên **109/109 video quét lưới**, Đợt 1: 9 video mổ xẻ 10 trục tại `training_data/channels/muaz_emulation/`).
+> - `@loglee846` (*Minh Vương Creator / LongLEE*, 2 video case-study mổ xẻ kênh YouTube hoạt hình người que `Save/Like = 62.2%` & `40.4%`) & `@marketingthucchien` (*Hoàng Mạnh Cường Marketing*, bộ Photo Carousel 6 slide giới thiệu repo `kaomei/stickman-video-director` `Save/Like = 73.0%`, `100%` bình luận `"Quan tâm"`) tại `training_data/deep_format_analyzer/faceless_stickman_youtube_ecosystem/`.
 
 ---
 
@@ -110,3 +111,20 @@ Trước khi chốt bất kỳ kịch bản hoặc bản dựng nào, bắt bu�
   - **KHÔNG để lọt CTA của YouTube** (`SUBSCRIBED 🔔`, `"Like and subscribe"`, `"Full breakdown on my YouTube"`) lên video/caption TikTok; thay bằng **Seamless Visual Loop** (quay về khung Hook giây 0) hoặc CTA bản địa TikTok (`Lưu lại đường dẫn cài đặt` / hỏi tên chip máy ở bình luận).
   - **KHÔNG** xoay chủ đề hot (như `GTA 6`) sang bài cảnh báo mã độc/lừa đảo thuần túy (`Scam alert`, `#Malware`, lệnh `powershell`) lệch cảm xúc háo hức khám phá công nghệ của khán giả.
 - **Lý do & Bằng chứng (`@muaz_emulation` — 109 video):** Video `#1` (*Silksong 116 FPS*, ngang 16:9 dài `137s` có nút `SUBSCRIBED ✓`) tụt xuống **`286` views (`0.33x`, `0` comments)** dù có sơ đồ 3D rất đẹp; trên toàn bộ 109 video, nhóm caption nhắc `YouTube / Subscribe` (`n=16`) có median chỉ **`524.5` views (`0.61x`, giảm 39% so với trung vị kênh!)**; và video `#17` (`Scam alert / GTA 6 PC malware`, `40s`) là flop thấp nhất toàn giai đoạn Editorial (**`131` views, `0` likes, `0` comments**) — thấp hơn **10.5 lần** so với `#25` (*GTA 6 trên giả lập PS5?* — `1,376` views).
+
+---
+
+## [R-15] Bố cục Video Faceless Mổ xẻ Case-Study Kênh (`60–68s`), Poll 1 Chữ Số & Phễu DM Động
+- **Quy tắc bắt buộc (áp dụng cho nhánh video faceless phân tích kênh YouTube / MMO / tăng trưởng ngách — giữ nguyên toàn bộ `[R-01]`–`[R-14]`):**
+  - **Khung 2 vùng tương phản cao (`1080×1920`, `60–68s`):** Nền đen hạt bụi `#0E0E10`; **Vùng Trên (`y=5–64%`)** đặt thẻ trắng bo góc hiển thị giao diện thật của kênh mẫu (`Popular`, `Videos`, `More info`) có watermark kênh, đổi góc zoom/con trỏ đỏ-trắng/khung chữ nhật đỏ `#E53935`/highlight vàng mỗi `10–12s`; **Vùng Dưới (`y=66–82%`)** đặt phụ đề 2 dòng siêu đậm luân phiên **Trắng `#FFFFFF` + Vàng `#FFD600`** (`1–4` từ/dòng).
+  - **Khóa Hook giây 1 (Không để trống text mở đầu):** Bắt buộc đưa ngay con số bằng chứng lớn nhất (`4.6M / 4 tuần`, `159K / 7 ngày`) kèm 2 dòng chữ Hook ở `00:00–00:02`.
+  - **Phễu Kết 2 Chặng:** (1) Toàn màn hình **Khảo sát 1 chữ số** (`Comment số bạn chọn` `1–4` hoặc `Comment số 1 hay 2` gây tranh luận chiến lược) để kéo bình luận & dwell time; (2) Nút vàng `Follow để xem video tiếp` HOẶC **End-Card Phễu DM Động** mô phỏng chính trang cá nhân TikTok với con trỏ bấm nút `Tin nhắn` bật vàng → hiện bóng chat mẫu (`Mình muốn học xây kênh!`) + `Inbox cho mình nhé`.
+  - **Không lặp lỗi hashtag rác của bản gốc:** Luôn dùng `4–5` hashtag ngách sạch có dấu cách đúng `[R-08]` để tránh TikTok AI Search gắn sai chủ đề video.
+- **Lý do & Bằng chứng (`@loglee846`):** Video Link 1 (`7705299091256773906`, `62s`, mở đầu ngay bằng `4.6M` + chữ `Hoạt hình / người que`) đạt **`1,085` likes · `675` saves (`62.2%` Save/Like!) · `131` shares** nhưng bị TikTok AI gán nhầm chủ đề *"mẫu CapCut trend"* do lỗi `#capcut #tiktokviral #hottiktok#xuhuong`; trong khi Link 2 (`7705391978778856712`, cùng ngày `11-7`, có end-card DM động sắc nét & 4 hashtag ngách sạch nhưng bỏ trống chữ ở `00:01`) chỉ đạt `52` likes dù Save/Like vẫn giữ cao ở **`40.4%`**.
+
+## [R-16] Chuẩn Photo Mode Carousel Nền Tối Kéo Save (`Save-Trap`) & Khóa Safe Zone Đáy `>= 22%`
+- **Quy tắc bắt buộc (áp dụng cho bài dạng bộ ảnh trượt `photo_carousel` giới thiệu công cụ AI / repo GitHub / quy trình tự động hóa — giữ nguyên toàn bộ `[R-01]`–`[R-15]`):**
+  - **Thiết kế 6 Slide Save-Trap trên nền tối lưới mờ `#0A0A0A` + 1 màu nhấn đỏ duy nhất `#DC2626`:** (1) Cover Hook 3 lợi ích xóa rào cản (dòng giữa nền đỏ) + lưới 6 ảnh chứng thực thật → (2) Thẻ viền đỏ lộ tên Repo/Tool cụ thể (`MIT` / miễn phí) + 4 ảnh mẫu → (3) Ma trận 8–10 phong cách/ứng dụng đa ngách → (4) Lộ trình 1 bán thủ công cho người không biết code ↔ (5) Lộ trình 2 tự động 100% bố cục đối xứng → (6) Quy trình 4 bước đỉnh điểm đỏ `04` + CTA bình luận rõ (`Comment "QUAN TÂM"`).
+  - **Khóa cứng Safe Zone đáy `>= 22%` (`y <= 1495px` trên khung `1080×1920`):** Mọi hàng ảnh, thẻ số cuối và dải pill thông số trên Photo Carousel BẮT BUỘC kết thúc trên mốc `y = 78%` để hoàn toàn không bị dải chấm slide (`• • • • • •`), tên tác giả và caption TikTok che khuất.
+  - **Vận hành Lead 24h (`[R-09]`):** Bắt buộc chèn CTA từ khóa ở Slide 6, dùng `4–5` hashtag ngách sạch (không chỉ 2 tag thương hiệu) và phản hồi 100% bình luận `"Quan tâm"` trong 2–6 giờ đầu.
+- **Lý do & Bằng chứng (`@marketingthucchien`):** Bài Photo Carousel 6 slide `7704991299694251282` (*Stickman Video Director* — `kaomei/stickman-video-director`) đạt **`1,125` likes · `821` saves (`73.0%` Save/Like!) · `152` shares (`13.5%` Share/Like) · `100%` (6/6) bình luận là `"Quan tâm"`**, caption chuẩn giúp TikTok AI Search lập chỉ mục chính xác 100%, nhưng có lỗi đè đáy ~15–20% trên 5/6 slide và bỏ trống 0/6 phản hồi khách hàng.

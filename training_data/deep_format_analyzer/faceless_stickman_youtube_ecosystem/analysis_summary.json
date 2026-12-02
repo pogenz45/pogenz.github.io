@@ -1,0 +1,414 @@
+{
+  "case_slug": "faceless_stickman_youtube_ecosystem",
+  "case_title": "Hệ sinh thái Nội dung Hoạt hình Người que AI & Xây kênh YouTube View Ngoại (@loglee846 & @marketingthucchien)",
+  "ecosystem_theme": "Faceless Stickman Animation, YouTube View Ngoại Case-Study Breakdown & Open-Source AI Video Agent Workflow",
+  "analyzed_at": "2026-12-02",
+  "integrity": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Post #1 (7705299091256773906) [Hashtag]: Hashtag dính liền thiếu dấu cách trong caption: #hottiktok#xuhuong",
+      "Post #1 (7705299091256773906) [Hashtag]: Chứa hashtag chung chung bị cấm theo [R-08]: #tiktokviral, #hottiktok, #xuhuong",
+      "Post #3 (7704991299694251282) [Hashtag]: Số lượng hashtag (2) ngoài khung tối ưu 4–5 theo [R-08]/[R-12]",
+      "Post #3 (7704991299694251282) [Safe Zone]: phát hiện 6 lỗi đè UI cần sửa khi dựng lại."
+    ],
+    "post_count": 3,
+    "null_views_posts": 3,
+    "truthfulness_note": "Giữ nguyên views=null cho các bài TikTok desktop không hiển thị lượt xem; đánh giá hiệu suất bằng tỷ lệ Save/Like, Share/Like và phân loại ý định bình luận."
+  },
+  "totals": {
+    "posts": 3,
+    "unique_creators": 2,
+    "archetype_count": 2,
+    "total_likes": 2262,
+    "total_bookmarks": 1517,
+    "total_shares": 287,
+    "total_comments_reported": 29,
+    "total_comments_inspected": 17,
+    "weighted_save_to_like_pct": 67.06,
+    "weighted_share_to_like_pct": 12.69
+  },
+  "comment_psychology": {
+    "intent_counts": {
+      "lead_learn": 10,
+      "saturation_concern": 2,
+      "tool_debate": 1,
+      "other": 1,
+      "praise": 2,
+      "strategy_question": 1
+    },
+    "lead_learn_pct": 58.8,
+    "creator_reply_rate_pct": 23.5
+  },
+  "posts": [
+    {
+      "post_id": "7705299091256773906",
+      "input_url": "https://vt.tiktok.com/ZSsxuepQa/",
+      "resolved_url": "https://www.tiktok.com/@loglee846/video/7705299091256773906?_r=1&_t=ZS-9BsZwoVHDuL",
+      "author_handle": "@loglee846",
+      "author_display_name": "Minh Vương Creator",
+      "posted_date": "11-7",
+      "media_type": "video",
+      "archetype_key": "faceless_youtube_case_study_video",
+      "duration_sec": 62,
+      "slide_count": null,
+      "metrics": {
+        "views": null,
+        "likes": 1085,
+        "comments_count": 18,
+        "bookmarks": 675,
+        "shares": 131,
+        "save_to_like_pct": 62.21,
+        "share_to_like_pct": 12.07,
+        "comment_to_like_pct": 1.66,
+        "save_tier": "mega_save_trap"
+      },
+      "sound_name": "MAFIA - Soothewave",
+      "labels_or_anchors": null,
+      "beat_count": 6,
+      "observed_comment_count": 8,
+      "comment_intents": {
+        "lead_learn": 4,
+        "saturation_concern": 1,
+        "tool_debate": 1,
+        "other": 1,
+        "praise": 1
+      },
+      "lead_comment_pct": 50.0,
+      "creator_replied_count": 3,
+      "hashtag_audit": {
+        "count": 4,
+        "glued_tags": [
+          "#hottiktok#xuhuong"
+        ],
+        "banned_tags": [
+          "#tiktokviral",
+          "#hottiktok",
+          "#xuhuong"
+        ],
+        "clean_niche_tags": [
+          "#capcut"
+        ],
+        "compliant": false,
+        "warnings": [
+          "Hashtag dính liền thiếu dấu cách trong caption: #hottiktok#xuhuong",
+          "Chứa hashtag chung chung bị cấm theo [R-08]: #tiktokviral, #hottiktok, #xuhuong"
+        ]
+      },
+      "safe_zone_audit": {
+        "passed": true,
+        "issue_count": 0,
+        "issues": []
+      },
+      "youtube_leaks": []
+    },
+    {
+      "post_id": "7705391978778856712",
+      "input_url": "https://vt.tiktok.com/ZSsxm7n7R/",
+      "resolved_url": "https://www.tiktok.com/@loglee846/video/7705391978778856712?_r=1&_t=ZS-9BsZyOvpRbj",
+      "author_handle": "@loglee846",
+      "author_display_name": "Minh Vương Creator",
+      "posted_date": "11-7",
+      "media_type": "video",
+      "archetype_key": "faceless_youtube_case_study_video",
+      "duration_sec": null,
+      "slide_count": null,
+      "metrics": {
+        "views": null,
+        "likes": 52,
+        "comments_count": 5,
+        "bookmarks": 21,
+        "shares": 4,
+        "save_to_like_pct": 40.38,
+        "share_to_like_pct": 7.69,
+        "comment_to_like_pct": 9.62,
+        "save_tier": "high_save_blueprint"
+      },
+      "sound_name": "âm thanh gốc - LongLEE - Minh Vương Creator",
+      "labels_or_anchors": null,
+      "beat_count": 6,
+      "observed_comment_count": 3,
+      "comment_intents": {
+        "saturation_concern": 1,
+        "praise": 1,
+        "strategy_question": 1
+      },
+      "lead_comment_pct": 0.0,
+      "creator_replied_count": 1,
+      "hashtag_audit": {
+        "count": 4,
+        "glued_tags": [],
+        "banned_tags": [],
+        "clean_niche_tags": [
+          "#longlee",
+          "#ytb",
+          "#youtubeviewngoai",
+          "#tiktok"
+        ],
+        "compliant": true,
+        "warnings": []
+      },
+      "safe_zone_audit": {
+        "passed": true,
+        "issue_count": 0,
+        "issues": []
+      },
+      "youtube_leaks": []
+    },
+    {
+      "post_id": "7704991299694251282",
+      "input_url": "https://vt.tiktok.com/ZSsxm7dLC/",
+      "resolved_url": "https://www.tiktok.com/@marketingthucchien/photo/7704991299694251282?_r=1&_t=ZS-9Bsa2Ev2EEi",
+      "author_handle": "@marketingthucchien",
+      "author_display_name": "Hoàng Mạnh Cường Marketing",
+      "posted_date": "11-7",
+      "media_type": "photo_carousel",
+      "archetype_key": "dark_ai_tool_infographic_carousel",
+      "duration_sec": null,
+      "slide_count": 6,
+      "metrics": {
+        "views": null,
+        "likes": 1125,
+        "comments_count": 6,
+        "bookmarks": 821,
+        "shares": 152,
+        "save_to_like_pct": 72.98,
+        "share_to_like_pct": 13.51,
+        "comment_to_like_pct": 0.53,
+        "save_tier": "mega_save_trap"
+      },
+      "sound_name": "оригинальный звук - rvshishkin",
+      "labels_or_anchors": null,
+      "beat_count": 6,
+      "observed_comment_count": 6,
+      "comment_intents": {
+        "lead_learn": 6
+      },
+      "lead_comment_pct": 100.0,
+      "creator_replied_count": 0,
+      "hashtag_audit": {
+        "count": 2,
+        "glued_tags": [],
+        "banned_tags": [],
+        "clean_niche_tags": [
+          "#10xbusiness",
+          "#hoangmanhcuongtopmax"
+        ],
+        "compliant": false,
+        "warnings": [
+          "Số lượng hashtag (2) ngoài khung tối ưu 4–5 theo [R-08]/[R-12]"
+        ]
+      },
+      "safe_zone_audit": {
+        "passed": false,
+        "issue_count": 6,
+        "issues": [
+          "Bản gốc đặt hàng ảnh dưới cùng (Slide 1, Slide 3) và thẻ số 2 / thẻ 04 / pill đáy (Slide 4, 5, 6) thấp hơn mốc y=80%, bị phủ bởi tên tác giả, caption và thanh chấm carousel của TikTok.",
+          "[Slide 1] Hàng ảnh thứ 3 phía dưới bị thanh tác giả và caption TikTok che một phần.",
+          "[Slide 3] Hàng thứ 5 (A5, A6) bị lớp phủ đáy TikTok che một phần.",
+          "[Slide 4] Thẻ 2 và 2 pill đáy bị dải chấm slide + overlay đè lên.",
+          "[Slide 5] Thẻ 2 và 2 pill đáy bị dải chấm slide + overlay đè lên.",
+          "[Slide 6] Mô tả thẻ 04 và hàng pill định dạng bị chồng lên vùng tác giả TikTok."
+        ]
+      },
+      "youtube_leaks": []
+    }
+  ],
+  "archetypes": {
+    "faceless_youtube_case_study_video": {
+      "archetype_key": "faceless_youtube_case_study_video",
+      "media_types": [
+        "video"
+      ],
+      "post_ids": [
+        "7705299091256773906",
+        "7705391978778856712"
+      ],
+      "creators": [
+        "@loglee846"
+      ],
+      "post_count": 2,
+      "avg_save_to_like_pct": 51.3,
+      "min_save_to_like_pct": 40.38,
+      "max_save_to_like_pct": 62.21,
+      "avg_share_to_like_pct": 9.88,
+      "observed_durations_sec": [
+        62
+      ],
+      "observed_slide_counts": [],
+      "story_arcs": [
+        "Formula Dissection (Bằng chứng Triệu View → Công thức 2 từ 'What If' → Thủ thuật Series PART 2/FINAL PART → Luật Thumbnail → Chứng minh Tần suất → Khảo sát 4 lựa chọn + Follow/DM)",
+        "Pivot & Pareto Contrast (Chuỗi video lẹt đẹt <1K → Quy luật 4% số video kéo 2/3 tổng view kênh → Cú bẻ lái bùng nổ 159K/7 ngày → Poll lưỡng nan 1 hay 2 → End-card mô phỏng bấm nút Tin nhắn kéo DM)"
+      ],
+      "hooks": [
+        {
+          "post_id": "7705299091256773906",
+          "visual": "Thẻ trắng bo góc trên nền tối hiển thị ngay tab Popular của kênh @IfverseTales (60.4K subs, 32 videos) với video 'TOO SLOW.' đạt 4.6M views trong 4 tuần và con trỏ đỏ-trắng chỉ sát tiêu đề.",
+          "text": "Hoạt hình (Trắng) / người que (Vàng đậm #FFD600)",
+          "audio_or_verbal": "Nhạc nền điện tử nhịp tối MAFIA - Soothewave kết hợp nhịp dẫn lời ngắn đồng bộ phụ đề 2 dòng."
+        },
+        {
+          "post_id": "7705391978778856712",
+          "visual": "Cuộn mượt lưới video hoạt hình người que tiền sử ('TWO IS TOO MANY', 'THEY ATE BEARS', 'BORN TO KILL?') rồi phơi bày loạt video chỉ lẹt đẹt 74–125 views.",
+          "text": "Đa số (Trắng) / dưới 1.000 lượt xem (Vàng) → bẻ ngoặt sang 159.000 (Vàng) / lượt xem trong 7 ngày (Trắng)",
+          "audio_or_verbal": "Giọng đọc thuyết minh gốc của chủ kênh (âm thanh gốc - LongLEE - Minh Vương Creator)."
+        }
+      ],
+      "dominant_colors": [
+        "#0E0E10 (Dark particle canvas)",
+        "#FFFFFF (Rounded YouTube mockup card & primary caption)",
+        "#FFD600 (Highlight text, poll badges, CTA button)",
+        "#E53935 (Red highlight box & pointer accent)",
+        "#1F1F23 (Dark poll option pills)",
+        "#FFFFFF (Rounded YouTube card & primary text)",
+        "#FFD600 (Key numbers, highlight text, active DM button, speech bubble, CTA pill)",
+        "#E53935 (Red highlight box around 159K, Follow button & pointer)",
+        "#1B1B1F (Mockup TikTok profile card at end)"
+      ],
+      "layout_zones": [
+        "Vùng Trên (y=5%–65%): Thẻ trắng bo góc lớn chứa ảnh chụp màn hình/cuộn trang YouTube độ phân giải cao, zoom/pan mượt, gắn watermark góc dưới phải thẻ 'TikTok @longlee'.",
+        "Vùng Dưới (y=66%–84%): Sân khấu nền tối hiển thị phụ đề 2 dòng cỡ lớn căn giữa, nằm gọn trên vùng caption UI TikTok.",
+        "End-Card (2 giây cuối): Gỡ thẻ trắng, chiếm toàn màn hình nền hạt bụi tối cho bảng khảo sát 4 lựa chọn + nút pill vàng rộng toàn khung.",
+        "Vùng Trên (y=5%–65%): Thẻ trắng bo góc hiển thị lần lượt tab Videos → More info modal (@stickknowsmedia) → tab Popular; gắn watermark 'TikTok @longlee846'.",
+        "Vùng Dưới (y=66%–84%): Phụ đề 2 dòng Trắng/Vàng căn giữa sạch Safe Zone.",
+        "End-Card 2 chặng (10–12 giây cuối): Chặng 1 (00:55) Poll 2 lựa chọn đối lập; Chặng 2 (01:05–cuối) Thẻ mô phỏng giao diện Profile TikTok + con trỏ tự bấm nút 'Tin nhắn' bật vàng."
+      ],
+      "retention_triggers": [
+        "Đập ngay bằng chứng cực mạnh (4.6M & 1.4M views trong 3–4 tuần trên nét vẽ người que đơn giản) ở 00:01.",
+        "Mỗi 10–12 giây đổi góc zoom/thao tác trên thẻ YouTube (Popular → 3x3 Highlight → Sequel Badges → Thumbnail Red Box → Scroll Grid → Full-screen Poll).",
+        "Kết bằng bảng khảo sát 4 mục khiến người xem dừng đọc hết 4 dòng trong 2 giây cuối, đẩy tỷ lệ xem hết và xem lặp (rewatch).",
+        "Tạo kịch tính tương phản sâu (Contrast Gap): <1.000 views ở 96% video cũ đối đầu 159.000 views trong 7 ngày sau khi đổi chủ đề.",
+        "Dẫn chứng toán học Pareto cụ thể ('4 video = 4% số video dài' kéo gần 2/3 tổng 403K views) giữ chân người xem muốn xem bí quyết ở đoạn giữa."
+      ],
+      "save_triggers": [
+        "Save/Like đạt 62.2% (675 saves / 1,085 likes) vì công thức 4 bước ('What if' + PART 2/FINAL PART + chữ to trắng-vàng + thử nhiều) đóng vai trò như checklist làm kênh để lưu về áp dụng.",
+        "Save/Like đạt 40.4% (21 saves / 52 likes) — vẫn giữ mức High-Save nhờ tư duy bẻ lái chủ đề kèm kênh mẫu @stickknowsmedia để tự vào tra cứu."
+      ],
+      "comment_triggers": [
+        "Poll 1 chữ số siêu ít ma sát: 'Điều nào khó nhất? Comment số bạn chọn (1–4)'.",
+        "Khơi gợi chủ đề tranh luận nóng trong cộng đồng MMO: 'Key này nát chưa?' và 'Dùng Gemini code canvas hay dùng tool?' — chủ kênh trả lời trực diện để kéo dài chuỗi reply.",
+        "Poll nhị phân gây tranh luận chiến lược: 'Nếu là bạn, bạn sẽ chọn? Comment số 1 hay 2 (1 Giữ chủ đề cũ / 2 Đổi theo chủ đề hot)' — kích hoạt bình luận hỏi sâu về thuật toán (ví dụ Gờ ráp ke hỏi 'đổi chủ đề trên kênh hiện tại có bị bóp view không')."
+      ],
+      "conversion_funnels": [
+        "Phễu kép: Nút vàng cuối clip 'Follow để xem video tiếp' + Caption 'anh em nào muốn làm dạng này Ib mình nhé' chuyển thẳng người muốn học sang nhắn tin riêng (DM).",
+        "Phễu DM trực quan (Visual DM Instruction): Không chỉ nói suông 'inbox mình', mà mô phỏng từng bước bấm nút 'Tin nhắn' trên chính profile @longlee846 và gõ sẵn mẫu câu 'Mình muốn học xây kênh!' → xóa sạch ma sát tâm lý cho người mới."
+      ],
+      "optimization_fixes": [
+        "Caption mắc 2 lỗi [R-08]: dán dính liền '#hottiktok#xuhuong' và dùng toàn tag rác (#capcut #tiktokviral #hottiktok #xuhuong) khiến TikTok AI Search gắn sai hoàn toàn chủ đề thành 'mẫu CapCut trend' thay vì 'xây kênh YouTube hoạt hình người que'.",
+        "Giây 00:01 chưa hiện chữ Hook ở vùng dưới (chỉ cuộn hình) khiến cú dừng lướt 0–2s yếu hơn Link 1 (vốn hiện ngay 4.6M + chữ 'Hoạt hình người que' ở giây 1) — lý giải phần nào việc Link 2 chỉ đạt 52 likes so với 1,085 likes của Link 1 dù đăng cùng ngày 11-7!",
+        "Caption 'Share cho nát thị trường thì thôi 🤣' mang tính trêu đùa cá nhân, ít từ khóa tìm kiếm cụ thể về lợi ích video."
+      ]
+    },
+    "dark_ai_tool_infographic_carousel": {
+      "archetype_key": "dark_ai_tool_infographic_carousel",
+      "media_types": [
+        "photo_carousel"
+      ],
+      "post_ids": [
+        "7704991299694251282"
+      ],
+      "creators": [
+        "@marketingthucchien"
+      ],
+      "post_count": 1,
+      "avg_save_to_like_pct": 72.98,
+      "min_save_to_like_pct": 72.98,
+      "max_save_to_like_pct": 72.98,
+      "avg_share_to_like_pct": 13.51,
+      "observed_durations_sec": [],
+      "observed_slide_counts": [
+        6
+      ],
+      "story_arcs": [
+        "6-Slide Save-Trap Deck (Slide 1 Hook 3 Lợi ích + Proof → Slide 2 Lộ Repo GitHub Miễn phí → Slide 3 Ma trận 10 Phong cách → Slide 4 Cách 1 Bán thủ công cho người không biết code → Slide 5 Cách 2 Tự động 100% → Slide 6 Quy trình 4 bước đỉnh điểm đỏ)"
+      ],
+      "hooks": [
+        {
+          "post_id": "7704991299694251282",
+          "visual": "Slide 1 nền tối lưới kỹ thuật + thanh tiêu đề đỏ nổi bật đặt trên lưới 2x3 gồm 6 khung hình hoạt hình người que đa phong cách làm bằng chứng trực quan ngay lập tức.",
+          "text": "[Badge] Mã Nguồn Mở · Video Hoạt Hình | Biến Kịch Bản / [Red Block] Thành Video Người Que / Không Cần Lộ Mặt",
+          "audio_or_verbal": "Không cần lời thoại — dùng nhạc nền khí chất 'оригинальный звук - rvshishkin' để người xem tự vuốt đọc ở tốc độ cá nhân."
+        }
+      ],
+      "dominant_colors": [
+        "#0A0A0A (Matte dark grid canvas)",
+        "#161616–#1E1E1E (Dark rounded feature cards with subtle border)",
+        "#FFFFFF (Bold sans-serif headings)",
+        "#9CA3AF–#D1D5DB (Secondary explanatory gray text)",
+        "#DC2626 (Single crimson red accent: headline highlight bar, repo border, style badges, climax step 04 card)"
+      ],
+      "layout_zones": [
+        "Vùng Đầu Slide (y=6%–24%): Badge/Tiêu đề lớn + phụ đề 1 dòng chốt ý nghĩa slide.",
+        "Vùng Trung tâm (y=25%–76%): Thẻ Repo nổi bật, ma trận ảnh mẫu 2 cột, hoặc khung ảnh hero 16:9 + 2 thẻ tính năng xếp chồng + thẻ quy trình 01–04.",
+        "Vùng Đáy (y=77%–90% trên bản gốc — BỊ ĐÈ UI): Dải pill thông số nhỏ. KHI DỰNG LẠI BẮT BUỘC nâng toàn bộ nội dung lên trên y=78% (chừa đáy >= 22% cho author overlay + dấu chấm slide)."
+      ],
+      "retention_triggers": [
+        "Slide 1 dùng công thức Hook 3 lớp lợi ích ('Mã Nguồn Mở' + 'Biến Kịch Bản Thành Video Người Que' + 'Không Cần Lộ Mặt') kèm 6 khung hình minh chứng chất lượng thật.",
+        "Cấu trúc so sánh đối xứng giữa Slide 4 ('Cách 1: Tự làm đạo diễn' cho người thường) và Slide 5 ('Cách 2: Tự động hoàn toàn' bằng Claude Code/Codex) giữ chân cả người không biết code lẫn dân kỹ thuật."
+      ],
+      "save_triggers": [
+        "Kỷ lục Save/Like = 73.0% (821 saves / 1,125 likes) — Slide 2 đưa thẳng tên repo cụ thể 'kaomei / stickman-video-director' + Slide 3 liệt kê 10 mã phong cách A1–B4 + Slide 6 tóm gọn 4 bước triển khai tạo hiệu ứng 'tài liệu phải lưu ngay kẻo trôi'."
+      ],
+      "comment_triggers": [
+        "Dù Slide 6 chưa đặt câu CTA 'Comment Quan tâm', nhưng sự kết hợp giữa giá trị công cụ cực cao + rào cản kỹ thuật cài đặt Claude Code/Codex tự nhiên khiến 100% bình luận (6/6) là 'Quan tâm / em quan tâm / em nữa' để xin hướng dẫn."
+      ],
+      "conversion_funnels": [
+        "Organic Lead Capture qua bình luận 'Quan tâm' — hiện chủ kênh đang bỏ lỡ bước chốt cuối vì chưa đặt CTA bình luận rõ trên Slide 6 và chưa reply/auto-DM 6 lead đã bình luận."
+      ],
+      "optimization_fixes": [
+        "Vi phạm Safe Zone đáy trên 5/6 slide (phần đáy ~15–20% bị tên tác giả & dải chấm slide che một phần).",
+        "Chỉ dùng 2 hashtag thương hiệu (#10XBusiness, #hoangmanhcuongtopmax), thiếu 2–3 hashtag ngách (ví dụ #videoai #hoathinhnguoique #claudecode) so với mức tối ưu 4–5 hashtag của [R-08].",
+        "Thiếu CTA bình luận/lưu rõ ràng ở cuối Slide 6 và bỏ ngỏ 0/6 phản hồi cho các bình luận 'Quan tâm' trong 24h đầu (lệch [R-09])."
+      ]
+    }
+  },
+  "compliance_audit": {
+    "posts_with_fixable_issues": 2,
+    "details": [
+      {
+        "post_id": "7705299091256773906",
+        "author_handle": "@loglee846",
+        "hashtag_warnings": [
+          "Hashtag dính liền thiếu dấu cách trong caption: #hottiktok#xuhuong",
+          "Chứa hashtag chung chung bị cấm theo [R-08]: #tiktokviral, #hottiktok, #xuhuong"
+        ],
+        "safe_zone_issues": [],
+        "youtube_leaks": []
+      },
+      {
+        "post_id": "7704991299694251282",
+        "author_handle": "@marketingthucchien",
+        "hashtag_warnings": [
+          "Số lượng hashtag (2) ngoài khung tối ưu 4–5 theo [R-08]/[R-12]"
+        ],
+        "safe_zone_issues": [
+          "Bản gốc đặt hàng ảnh dưới cùng (Slide 1, Slide 3) và thẻ số 2 / thẻ 04 / pill đáy (Slide 4, 5, 6) thấp hơn mốc y=80%, bị phủ bởi tên tác giả, caption và thanh chấm carousel của TikTok.",
+          "[Slide 1] Hàng ảnh thứ 3 phía dưới bị thanh tác giả và caption TikTok che một phần.",
+          "[Slide 3] Hàng thứ 5 (A5, A6) bị lớp phủ đáy TikTok che một phần.",
+          "[Slide 4] Thẻ 2 và 2 pill đáy bị dải chấm slide + overlay đè lên.",
+          "[Slide 5] Thẻ 2 và 2 pill đáy bị dải chấm slide + overlay đè lên.",
+          "[Slide 6] Mô tả thẻ 04 và hàng pill định dạng bị chồng lên vùng tác giả TikTok."
+        ],
+        "youtube_leaks": []
+      }
+    ]
+  },
+  "shared_insights": [
+    "Cả 3 link thuộc cùng 1 hệ sinh thái đang bùng nổ tại Việt Nam: làm kênh YouTube/Shorts không lộ mặt dạng hoạt hình người que (Stickman / What If / Tiền sử) bằng AI — 2 bài của @loglee846 giải phẫu 'cách kênh khác kiếm triệu view' (Case-Study Video), còn bài 3 của @marketingthucchien giới thiệu 'công cụ mã nguồn mở làm ra chính dạng video đó' (Dark-Mode Infographic Carousel).",
+    "Cả 2 định dạng đều đạt tỷ lệ Lưu/Thích (Save-to-Like) cực cao — 62.2% (Link 1), 40.4% (Link 2) và 73.0% (Link 3) — vượt xa bài giải trí thông thường vì người xem lưu lại làm tài liệu tham khảo (công thức ngách, tên kênh mẫu, tên repo GitHub) để về tự triển khai.",
+    "Nhu cầu chuyển đổi sang học/nhận hướng dẫn áp đảo trong bình luận: 100% bình luận Link 3 là 'Quan tâm / em quan tâm', còn Link 1 tràn ngập 'em muốn học làm ạ', 'Dạy mình với ạ', 'Bạn có tool hay hướng dẫn mình làm dạng này với nha'.",
+    "Phát hiện 2 lỗi thực tế trên bài mẫu gốc cần sửa triệt để khi đóng gói Skill: (1) Link 1 vi phạm [R-08] khi dán liền hashtag '#hottiktok#xuhuong' và dùng nhóm tag rác (#tiktokviral, #hottiktok, #xuhuong) khiến TikTok AI gán nhầm chủ đề thành 'mẫu CapCut trend'; (2) Link 3 vi phạm [R-05] Safe Zone khi để phần đáy ~15–20% của Slide 1, 3, 4, 5, 6 bị chồng lên tên tác giả và chấm trượt carousel."
+  ],
+  "recommended_skills": [
+    {
+      "skill_name": "youtube-niche-case-study-video",
+      "archetype": "faceless_youtube_case_study_video",
+      "summary": "Skill dựng video dọc 9:16 (60–68s) mổ xẻ case-study kênh YouTube view ngoại theo phong cách @loglee846: nền tối hạt bụi #0E0E10, thẻ trắng bo góc hiển thị giao diện YouTube có khung đỏ + con trỏ đỏ-trắng, phụ đề 2 dòng Trắng/Vàng, khảo sát 1 chữ số và end-card phễu DM động."
+    },
+    {
+      "skill_name": "ai-tool-dark-carousel-deck",
+      "archetype": "dark_ai_tool_infographic_carousel",
+      "summary": "Skill thiết kế bộ ảnh trượt Photo Mode 6 slide (9:16) nền tối lưới mờ #0A0A0A + màu nhấn đỏ #DC2626 giới thiệu công cụ AI / repo GitHub mã nguồn mở theo cấu trúc Save-Trap 73% của @marketingthucchien (đã vá triệt để lỗi đè đáy 22% Safe Zone)."
+    }
+  ]
+}

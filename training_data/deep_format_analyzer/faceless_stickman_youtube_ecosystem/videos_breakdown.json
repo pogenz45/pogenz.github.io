@@ -1,0 +1,740 @@
+{
+  "case_slug": "faceless_stickman_youtube_ecosystem",
+  "case_title": "Hệ sinh thái Nội dung Hoạt hình Người que AI & Xây kênh YouTube View Ngoại (@loglee846 & @marketingthucchien)",
+  "ecosystem_theme": "Faceless Stickman Animation, YouTube View Ngoại Case-Study Breakdown & Open-Source AI Video Agent Workflow",
+  "analyzed_at": "2026-12-02",
+  "source_urls": [
+    "https://vt.tiktok.com/ZSsxuepQa/",
+    "https://vt.tiktok.com/ZSsxm7n7R/",
+    "https://vt.tiktok.com/ZSsxm7dLC/"
+  ],
+  "shared_insights": [
+    "Cả 3 link thuộc cùng 1 hệ sinh thái đang bùng nổ tại Việt Nam: làm kênh YouTube/Shorts không lộ mặt dạng hoạt hình người que (Stickman / What If / Tiền sử) bằng AI — 2 bài của @loglee846 giải phẫu 'cách kênh khác kiếm triệu view' (Case-Study Video), còn bài 3 của @marketingthucchien giới thiệu 'công cụ mã nguồn mở làm ra chính dạng video đó' (Dark-Mode Infographic Carousel).",
+    "Cả 2 định dạng đều đạt tỷ lệ Lưu/Thích (Save-to-Like) cực cao — 62.2% (Link 1), 40.4% (Link 2) và 73.0% (Link 3) — vượt xa bài giải trí thông thường vì người xem lưu lại làm tài liệu tham khảo (công thức ngách, tên kênh mẫu, tên repo GitHub) để về tự triển khai.",
+    "Nhu cầu chuyển đổi sang học/nhận hướng dẫn áp đảo trong bình luận: 100% bình luận Link 3 là 'Quan tâm / em quan tâm', còn Link 1 tràn ngập 'em muốn học làm ạ', 'Dạy mình với ạ', 'Bạn có tool hay hướng dẫn mình làm dạng này với nha'.",
+    "Phát hiện 2 lỗi thực tế trên bài mẫu gốc cần sửa triệt để khi đóng gói Skill: (1) Link 1 vi phạm [R-08] khi dán liền hashtag '#hottiktok#xuhuong' và dùng nhóm tag rác (#tiktokviral, #hottiktok, #xuhuong) khiến TikTok AI gán nhầm chủ đề thành 'mẫu CapCut trend'; (2) Link 3 vi phạm [R-05] Safe Zone khi để phần đáy ~15–20% của Slide 1, 3, 4, 5, 6 bị chồng lên tên tác giả và chấm trượt carousel."
+  ],
+  "recommended_skills": [
+    {
+      "skill_name": "youtube-niche-case-study-video",
+      "archetype": "faceless_youtube_case_study_video",
+      "summary": "Skill dựng video dọc 9:16 (60–68s) mổ xẻ case-study kênh YouTube view ngoại theo phong cách @loglee846: nền tối hạt bụi #0E0E10, thẻ trắng bo góc hiển thị giao diện YouTube có khung đỏ + con trỏ đỏ-trắng, phụ đề 2 dòng Trắng/Vàng, khảo sát 1 chữ số và end-card phễu DM động."
+    },
+    {
+      "skill_name": "ai-tool-dark-carousel-deck",
+      "archetype": "dark_ai_tool_infographic_carousel",
+      "summary": "Skill thiết kế bộ ảnh trượt Photo Mode 6 slide (9:16) nền tối lưới mờ #0A0A0A + màu nhấn đỏ #DC2626 giới thiệu công cụ AI / repo GitHub mã nguồn mở theo cấu trúc Save-Trap 73% của @marketingthucchien (đã vá triệt để lỗi đè đáy 22% Safe Zone)."
+    }
+  ],
+  "posts": [
+    {
+      "post_id": "7705299091256773906",
+      "input_url": "https://vt.tiktok.com/ZSsxuepQa/",
+      "resolved_url": "https://www.tiktok.com/@loglee846/video/7705299091256773906?_r=1&_t=ZS-9BsZwoVHDuL",
+      "author_handle": "@loglee846",
+      "author_display_name": "Minh Vương Creator",
+      "posted_date": "11-7",
+      "media_type": "video",
+      "archetype_key": "faceless_youtube_case_study_video",
+      "duration_sec": 62,
+      "slide_count": null,
+      "views": null,
+      "likes": 1085,
+      "comments_count": 18,
+      "bookmarks": 675,
+      "shares": 131,
+      "sound_name": "MAFIA - Soothewave",
+      "labels_or_anchors": null,
+      "caption": "Dạng đang rất trend gần đây, anh em nào muốn làm dạng này Ib mình nhé #capcut #tiktokviral #hottiktok#xuhuong",
+      "hashtags": [
+        "#capcut",
+        "#tiktokviral",
+        "#hottiktok",
+        "#xuhuong"
+      ],
+      "tiktok_ai_summary": "TikTok auto-summary gán nhầm chủ đề thành 'dạng video trend capcut / mẫu capcut trend tiktok' do bộ hashtag #capcut #tiktokviral #hottiktok#xuhuong.",
+      "notes": "Comments drawer header hiển thị '21 comments' (tính cả phản hồi); thanh action bar ngoài hiển thị 18 comments. Đọc đủ 8 bình luận gốc và chuỗi phản hồi của chủ kênh.",
+      "content": {
+        "niche": "MMO / Xây kênh YouTube View Ngoại không lộ mặt",
+        "sub_niche": "Phân tích công thức kênh hoạt hình người que 'What If' (Ifverse / @IfverseTales)",
+        "funnel_stage": "HYBRID_TOFU_BOFU",
+        "hook_visual": "Thẻ trắng bo góc trên nền tối hiển thị ngay tab Popular của kênh @IfverseTales (60.4K subs, 32 videos) với video 'TOO SLOW.' đạt 4.6M views trong 4 tuần và con trỏ đỏ-trắng chỉ sát tiêu đề.",
+        "hook_text": "Hoạt hình (Trắng) / người que (Vàng đậm #FFD600)",
+        "hook_verbal_or_audio": "Nhạc nền điện tử nhịp tối MAFIA - Soothewave kết hợp nhịp dẫn lời ngắn đồng bộ phụ đề 2 dòng.",
+        "story_arc_type": "Formula Dissection (Bằng chứng Triệu View → Công thức 2 từ 'What If' → Thủ thuật Series PART 2/FINAL PART → Luật Thumbnail → Chứng minh Tần suất → Khảo sát 4 lựa chọn + Follow/DM)",
+        "value_proposition": "Đóng gói toàn bộ bí quyết tăng trưởng của kênh người que 4.6M view thành 4 quy luật dễ sao chép trong 62 giây.",
+        "target_audience": "Người mới làm MMO, YouTube Automation, creator muốn xây kênh view ngoại không lộ mặt.",
+        "tone": "Thực chiến, cô đọng, trực diện kiểu chia sẻ bí kíp đồng môn ('anh em').",
+        "referenced_subject": "Ifverse (@IfverseTales — 60.4K subscribers, 32 videos, top video 'What If Your Reaction Time Was 10x Faster?' 4.6M views in 4 weeks)"
+      },
+      "production": {
+        "media_type": "video",
+        "aspect_ratio": "9:16",
+        "background_style": "Nền đen than #0E0E10 có hiệu ứng hạt bụi/tuyết bay chéo nhẹ toàn khung tạo chiều sâu điện ảnh.",
+        "color_palette": [
+          "#0E0E10 (Dark particle canvas)",
+          "#FFFFFF (Rounded YouTube mockup card & primary caption)",
+          "#FFD600 (Highlight text, poll badges, CTA button)",
+          "#E53935 (Red highlight box & pointer accent)",
+          "#1F1F23 (Dark poll option pills)"
+        ],
+        "typography": "Geometric sans-serif siêu đậm bo góc (phong cách Montserrat/TikTok Sans Bold), căn giữa 2 dòng, 1–4 từ/dòng, luân phiên Trắng và Vàng, chuyển mượt bằng fade opacity theo nhịp câu.",
+        "layout_zones": [
+          "Vùng Trên (y=5%–65%): Thẻ trắng bo góc lớn chứa ảnh chụp màn hình/cuộn trang YouTube độ phân giải cao, zoom/pan mượt, gắn watermark góc dưới phải thẻ 'TikTok @longlee'.",
+          "Vùng Dưới (y=66%–84%): Sân khấu nền tối hiển thị phụ đề 2 dòng cỡ lớn căn giữa, nằm gọn trên vùng caption UI TikTok.",
+          "End-Card (2 giây cuối): Gỡ thẻ trắng, chiếm toàn màn hình nền hạt bụi tối cho bảng khảo sát 4 lựa chọn + nút pill vàng rộng toàn khung."
+        ],
+        "motion_and_pointers": [
+          "Con trỏ chuột tam giác viền trắng lõi đỏ di chuyển chỉ thẳng vào video 4.6M và nhãn FINAL PART.",
+          "Tô nền vàng highlight chữ 'What If' đồng loạt trên lưới 3x3 video.",
+          "Vẽ khung chữ nhật viền đỏ (#E53935) khoanh sát chữ 'TOO SLOW.' trên ảnh bìa.",
+          "Cuộn dọc nhanh toàn bộ lưới video chứng minh tần suất thử nghiệm dày."
+        ],
+        "audio_design": "Nhạc nền điện tử tối màu MAFIA - Soothewave + lời dẫn thuyết minh ngắn gọn (không có thẻ <track> phụ đề rời, dùng phụ đề cứng 2 dòng). Khi tái tạo trong dự án AI_video_tiktok: khóa cứng Edge TTS Nam miền Nam vi-VN-NamMinhNeural (+14%).",
+        "watermark": "TikTok @longlee (góc dưới bên phải thẻ YouTube trắng)",
+        "automation_pipeline": "Tự động hóa 90% bằng Remotion v4 + React/SVG (nền particle, thẻ YouTube mockup/screenshot pan-zoom, khung đỏ SVG vẽ động, con trỏ chuột nội suy spring, phụ đề 2 dòng Trắng/Vàng, end-card poll + DM card) kết hợp Edge TTS vi-VN-NamMinhNeural.",
+        "safe_zone_issues": []
+      },
+      "mechanism": {
+        "retention_triggers": [
+          "Đập ngay bằng chứng cực mạnh (4.6M & 1.4M views trong 3–4 tuần trên nét vẽ người que đơn giản) ở 00:01.",
+          "Mỗi 10–12 giây đổi góc zoom/thao tác trên thẻ YouTube (Popular → 3x3 Highlight → Sequel Badges → Thumbnail Red Box → Scroll Grid → Full-screen Poll).",
+          "Kết bằng bảng khảo sát 4 mục khiến người xem dừng đọc hết 4 dòng trong 2 giây cuối, đẩy tỷ lệ xem hết và xem lặp (rewatch)."
+        ],
+        "save_triggers": [
+          "Save/Like đạt 62.2% (675 saves / 1,085 likes) vì công thức 4 bước ('What if' + PART 2/FINAL PART + chữ to trắng-vàng + thử nhiều) đóng vai trò như checklist làm kênh để lưu về áp dụng."
+        ],
+        "comment_triggers": [
+          "Poll 1 chữ số siêu ít ma sát: 'Điều nào khó nhất? Comment số bạn chọn (1–4)'.",
+          "Khơi gợi chủ đề tranh luận nóng trong cộng đồng MMO: 'Key này nát chưa?' và 'Dùng Gemini code canvas hay dùng tool?' — chủ kênh trả lời trực diện để kéo dài chuỗi reply."
+        ],
+        "share_triggers": [
+          "131 lượt chia sẻ (12.1% Share/Like) do người xem gửi cho bạn bè/team cùng làm YouTube Automation."
+        ],
+        "conversion_funnel": "Phễu kép: Nút vàng cuối clip 'Follow để xem video tiếp' + Caption 'anh em nào muốn làm dạng này Ib mình nhé' chuyển thẳng người muốn học sang nhắn tin riêng (DM).",
+        "strengths": [
+          "Tỷ lệ Save/Like cực cao (62.2%) và Share/Like tốt (12.1%).",
+          "Bố cục sạch, không lỗi Safe Zone, nhịp hình đổi đều mỗi ~11s, 0 lời rào đón thừa.",
+          "Chủ kênh tương tác seeding bình luận nhanh, khéo léo kéo dài tranh luận kỹ thuật."
+        ],
+        "weaknesses": [
+          "Caption mắc 2 lỗi [R-08]: dán dính liền '#hottiktok#xuhuong' và dùng toàn tag rác (#capcut #tiktokviral #hottiktok #xuhuong) khiến TikTok AI Search gắn sai hoàn toàn chủ đề thành 'mẫu CapCut trend' thay vì 'xây kênh YouTube hoạt hình người que'."
+        ]
+      },
+      "beats": [
+        {
+          "position": "00:01",
+          "role": "Hook — Bằng chứng Triệu View",
+          "visual_layout": "Thẻ trắng trên nền tối hiển thị tab Popular của @IfverseTales: video 'What If Your Reaction Time Was 10x Faster?' (7:13, 4.6M 4w ago, thumbnail 'TOO SLOW.') và 'What If You Had 500 IQ?' (1.4M 3w ago).",
+          "burnt_in_text": [
+            "Hoạt hình",
+            "người que"
+          ],
+          "overlay_elements": [
+            "Con trỏ đỏ-trắng chỉ sát video 4.6M",
+            "Watermark TikTok @longlee"
+          ],
+          "mechanics": "Bằng chứng 4.6M view bằng nét vẽ người que đơn giản tạo hiệu ứng 'dễ làm mà ăn lớn', chặn lướt tức thì."
+        },
+        {
+          "position": "00:11",
+          "role": "Công thức Tiêu đề Cốt lõi",
+          "visual_layout": "Thu phóng nhẹ toàn bộ banner + lưới 3x3 Popular của @IfverseTales (4.6M đến 116K), mọi tiêu đề đều được tô vàng cụm từ 'What If'.",
+          "burnt_in_text": [
+            "Xây trên hai chữ",
+            "\"What if\""
+          ],
+          "overlay_elements": [
+            "Highlight vàng đồng loạt trên cụm 'What If'"
+          ],
+          "mechanics": "Rút gọn chiến lược nội dung thành quy tắc 2 từ cực dễ nhớ để khán giả thấy có thể nhân bản."
+        },
+        {
+          "position": "00:22",
+          "role": "Thủ thuật Chuỗi Series giữ chân",
+          "visual_layout": "Zoom vào cặp video nối tiếp 'What If One Second Felt Like Ten?' (690K, nhãn đỏ PART 2) và 'What If One Second Felt Like Forever?' (387K, nhãn đỏ FINAL PART).",
+          "burnt_in_text": [
+            "Phần 2",
+            "và phần cuối"
+          ],
+          "overlay_elements": [
+            "Con trỏ đỏ-trắng chỉ thẳng vào badge FINAL PART"
+          ],
+          "mechanics": "Chỉ ra kỹ thuật đóng gói nhiều phần giúp kéo chuỗi lượt xem nối tiếp (binge-watching)."
+        },
+        {
+          "position": "00:34",
+          "role": "Quy luật Thiết kế Ảnh bìa (Thumbnail)",
+          "visual_layout": "Zoom cận cảnh thẻ video 4.6M 'TOO SLOW.', vẽ khung chữ nhật viền đỏ ôm sát phần chữ lớn trên ảnh bìa.",
+          "burnt_in_text": [
+            "Vài chữ to",
+            "trắng và vàng"
+          ],
+          "overlay_elements": [
+            "Khung chữ nhật đỏ (#E53935) quanh 'TOO SLOW.'",
+            "Hiệu ứng fade opacity trên phụ đề"
+          ],
+          "mechanics": "Biến nghệ thuật làm thumbnail thành 1 luật thị giác siêu đơn giản (2–3 chữ lớn trắng-vàng)."
+        },
+        {
+          "position": "00:47",
+          "role": "Chứng minh Tần suất & Thử nghiệm",
+          "visual_layout": "Cuộn dọc tốc độ cao qua toàn bộ lưới video Ifverse (247K xuống 33K) thể hiện sự đồng bộ nhân vật người que áo hoodie cam/xanh.",
+          "burnt_in_text": [
+            "Họ",
+            "thử nhiều"
+          ],
+          "overlay_elements": [
+            "Hiệu ứng cuộn màn hình mượt"
+          ],
+          "mechanics": "Chốt tư duy thực thi (đăng đều, thử nhiều) tạo nền cho câu hỏi khảo sát ngay sau đó."
+        },
+        {
+          "position": "01:00",
+          "role": "End-Card Khảo sát 4 Lựa chọn + CTA Follow",
+          "visual_layout": "Toàn màn hình nền tối hạt bụi, 4 thẻ pill xám đậm #1F1F23 gắn số tròn vàng 1–4, dưới cùng là nút pill vàng rộng toàn màn hình.",
+          "burnt_in_text": [
+            "Điều nào khó nhất?",
+            "Comment số bạn chọn",
+            "1 Ý tưởng trong 1 câu",
+            "2 Làm tiếp thứ đã thắng",
+            "3 Ảnh bìa dễ hiểu",
+            "4 Đăng thật đều",
+            "Follow để xem video tiếp"
+          ],
+          "overlay_elements": [
+            "4 thẻ khảo sát đánh số tròn vàng",
+            "Nút CTA vàng nền #FFD600 chữ đen"
+          ],
+          "mechanics": "Kéo dwell time (đọc 4 lựa chọn), kéo bình luận 1 chữ số cực dễ gõ và chuyển đổi Follow."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Quốc Anh",
+          "posted": "11-8",
+          "likes": 0,
+          "text": "Mình người mới đang tìm hiểu, bạn có thể hướng dẫn mình được k",
+          "intent_tag": "lead_learn"
+        },
+        {
+          "author": "Việt An",
+          "posted": "11-9",
+          "likes": 0,
+          "text": "Key này nát chưa b",
+          "intent_tag": "saturation_concern",
+          "creator_reply": "chưa b ơi, 1 năm nữa mới nát nha b",
+          "extra_replies": [
+            "Vừa học vừa chơi: nát r bạn chả ai xem nữa đâu"
+          ]
+        },
+        {
+          "author": "Mon Phán Xét",
+          "posted": "11-8",
+          "likes": 0,
+          "text": "Cái này giờ còn ai nào mà ko làm đc. code tí xong, quan trọng Yt nó có độ cho ko thôi 😂",
+          "intent_tag": "tool_debate",
+          "creator_reply": "Mình chưa biết làm b dạy mình được k 😅",
+          "extra_replies": [
+            "Mon Phán Xét hướng dẫn prompt Gemini code HTML5 canvas",
+            "Minh Vương Creator: cảm ơn bạn về câu trả lời nhé, nhưng Hi genmini là đã sai ngay từ câu hỏi rồi b, cái này mà làm bằng genmini thì sẽ rất khoai"
+          ]
+        },
+        {
+          "author": "The Yên - Cuộc sống An Yên",
+          "posted": "11-7",
+          "likes": 0,
+          "text": "Bạn có tool hay hướng dẫn mình làm dạng này với nha, thank bạn",
+          "intent_tag": "lead_learn",
+          "creator_reply": "Mình làm k mất 1 xu nào cho tool 😁",
+          "extra_replies": [
+            "Ông Chú LÀM KÊNH AI: Bất cứ cái gì làm cũng mất CÔNG và TIỀN 😏"
+          ]
+        },
+        {
+          "author": "Mũ đi chơi ở đây nè ☘️",
+          "posted": "11-15",
+          "likes": 0,
+          "text": "em muốn học làm ạ",
+          "intent_tag": "lead_learn"
+        },
+        {
+          "author": "Tuan",
+          "posted": "11-12",
+          "likes": 0,
+          "text": "Dạy mình với ạ",
+          "intent_tag": "lead_learn"
+        },
+        {
+          "author": "Phong",
+          "posted": "11-10",
+          "likes": 0,
+          "text": "Ib mình dạy nhé",
+          "intent_tag": "other"
+        },
+        {
+          "author": "TàixếSiêutốc",
+          "posted": "11-17",
+          "likes": 0,
+          "text": "🥰🥰🥰",
+          "intent_tag": "praise"
+        }
+      ]
+    },
+    {
+      "post_id": "7705391978778856712",
+      "input_url": "https://vt.tiktok.com/ZSsxm7n7R/",
+      "resolved_url": "https://www.tiktok.com/@loglee846/video/7705391978778856712?_r=1&_t=ZS-9BsZyOvpRbj",
+      "author_handle": "@loglee846",
+      "author_display_name": "Minh Vương Creator",
+      "posted_date": "11-7",
+      "media_type": "video",
+      "archetype_key": "faceless_youtube_case_study_video",
+      "duration_sec": null,
+      "slide_count": null,
+      "views": null,
+      "likes": 52,
+      "comments_count": 5,
+      "bookmarks": 21,
+      "shares": 4,
+      "sound_name": "âm thanh gốc - LongLEE - Minh Vương Creator",
+      "labels_or_anchors": null,
+      "caption": "Share cho nát thị trường thì thôi 🤣 #longlee #ytb #youtubeviewngoai #tiktok",
+      "hashtags": [
+        "#longlee",
+        "#ytb",
+        "#youtubeviewngoai",
+        "#tiktok"
+      ],
+      "tiktok_ai_summary": null,
+      "notes": "Quan sát trực tiếp thanh trượt đạt 01:05 tại mốc ~96% (aria-valuenow=0.9596), tổng thời lượng thực tế ~67–68s (giữ duration_sec=null vì chưa đọc được số giây cuối cùng). Khung bình luận ghi 5 comments, hiển thị 3 bình luận gốc + 1 phản hồi của chủ kênh.",
+      "content": {
+        "niche": "MMO / Xây kênh YouTube View Ngoại không lộ mặt",
+        "sub_niche": "Phân tích cú bẻ lái ngách (Pivot) & quy luật Pareto trên kênh @stickknowsmedia",
+        "funnel_stage": "BOFU",
+        "hook_visual": "Cuộn mượt lưới video hoạt hình người que tiền sử ('TWO IS TOO MANY', 'THEY ATE BEARS', 'BORN TO KILL?') rồi phơi bày loạt video chỉ lẹt đẹt 74–125 views.",
+        "hook_text": "Đa số (Trắng) / dưới 1.000 lượt xem (Vàng) → bẻ ngoặt sang 159.000 (Vàng) / lượt xem trong 7 ngày (Trắng)",
+        "hook_verbal_or_audio": "Giọng đọc thuyết minh gốc của chủ kênh (âm thanh gốc - LongLEE - Minh Vương Creator).",
+        "story_arc_type": "Pivot & Pareto Contrast (Chuỗi video lẹt đẹt <1K → Quy luật 4% số video kéo 2/3 tổng view kênh → Cú bẻ lái bùng nổ 159K/7 ngày → Poll lưỡng nan 1 hay 2 → End-card mô phỏng bấm nút Tin nhắn kéo DM)",
+        "value_proposition": "Chứng minh bằng số liệu thật của kênh @stickknowsmedia (107 video, 403.102 views) rằng dám đổi sang chủ đề hot ('What If You Have Infinite Aura?') có thể cứu cả kênh đang flop.",
+        "target_audience": "Chủ kênh YouTube nhỏ đang bị kẹt dưới 1.000 view phân vân giữa giữ ngách cũ hay xoay trục chủ đề.",
+        "tone": "Phân tích chiến lược sắc bén, pha chút tự tin bông đùa ở caption ('Share cho nát thị trường thì thôi 🤣').",
+        "referenced_subject": "@stickknowsmedia (India, joined Mar 23 2026, 2.97K subs, 107 videos, 403,102 total views; breakout 'What If You Have Infinite Aura?' 159K views in 7 days)"
+      },
+      "production": {
+        "media_type": "video",
+        "aspect_ratio": "9:16",
+        "background_style": "Đồng nhất 100% với Link 1: nền tối #0E0E10 hạt bụi chéo.",
+        "color_palette": [
+          "#0E0E10 (Dark particle canvas)",
+          "#FFFFFF (Rounded YouTube card & primary text)",
+          "#FFD600 (Key numbers, highlight text, active DM button, speech bubble, CTA pill)",
+          "#E53935 (Red highlight box around 159K, Follow button & pointer)",
+          "#1B1B1F (Mockup TikTok profile card at end)"
+        ],
+        "typography": "Geometric sans-serif siêu đậm bo góc, căn giữa 2 dòng, phóng cỡ chữ lớn cho con số đột phá ('159.000', '4 video = 4%').",
+        "layout_zones": [
+          "Vùng Trên (y=5%–65%): Thẻ trắng bo góc hiển thị lần lượt tab Videos → More info modal (@stickknowsmedia) → tab Popular; gắn watermark 'TikTok @longlee846'.",
+          "Vùng Dưới (y=66%–84%): Phụ đề 2 dòng Trắng/Vàng căn giữa sạch Safe Zone.",
+          "End-Card 2 chặng (10–12 giây cuối): Chặng 1 (00:55) Poll 2 lựa chọn đối lập; Chặng 2 (01:05–cuối) Thẻ mô phỏng giao diện Profile TikTok + con trỏ tự bấm nút 'Tin nhắn' bật vàng."
+        ],
+        "motion_and_pointers": [
+          "Cuộn dọc mượt qua danh sách video tiền sử ít view.",
+          "Vẽ khung chữ nhật đỏ quanh con số '159K' và đưa con trỏ đỏ-trắng chỉ sát vào đó.",
+          "Animation chuyển đổi DM đỉnh cao ở 3 giây cuối: con trỏ di tới nút 'Tin nhắn' màu xám → click làm nút bật vàng sáng → bật bóng chat vàng 'Mình muốn học xây kênh!'."
+        ],
+        "audio_design": "Giọng thuyết minh gốc rõ nét (voice-led). Khi tái tạo trong dự án AI_video_tiktok: khóa cứng Edge TTS Nam miền Nam vi-VN-NamMinhNeural (+14%).",
+        "watermark": "TikTok @longlee846 (góc dưới phải thẻ YouTube và dưới cùng end-card)",
+        "automation_pipeline": "Tái tạo 100% bằng Remotion v4 với 3 component chuẩn: YouTubeCardStage, BinaryPollCard, và AnimatedTikTokDmFunnelCard.",
+        "safe_zone_issues": []
+      },
+      "mechanism": {
+        "retention_triggers": [
+          "Tạo kịch tính tương phản sâu (Contrast Gap): <1.000 views ở 96% video cũ đối đầu 159.000 views trong 7 ngày sau khi đổi chủ đề.",
+          "Dẫn chứng toán học Pareto cụ thể ('4 video = 4% số video dài' kéo gần 2/3 tổng 403K views) giữ chân người xem muốn xem bí quyết ở đoạn giữa."
+        ],
+        "save_triggers": [
+          "Save/Like đạt 40.4% (21 saves / 52 likes) — vẫn giữ mức High-Save nhờ tư duy bẻ lái chủ đề kèm kênh mẫu @stickknowsmedia để tự vào tra cứu."
+        ],
+        "comment_triggers": [
+          "Poll nhị phân gây tranh luận chiến lược: 'Nếu là bạn, bạn sẽ chọn? Comment số 1 hay 2 (1 Giữ chủ đề cũ / 2 Đổi theo chủ đề hot)' — kích hoạt bình luận hỏi sâu về thuật toán (ví dụ Gờ ráp ke hỏi 'đổi chủ đề trên kênh hiện tại có bị bóp view không')."
+        ],
+        "share_triggers": [
+          "4 lượt chia sẻ (7.7% Share/Like)."
+        ],
+        "conversion_funnel": "Phễu DM trực quan (Visual DM Instruction): Không chỉ nói suông 'inbox mình', mà mô phỏng từng bước bấm nút 'Tin nhắn' trên chính profile @longlee846 và gõ sẵn mẫu câu 'Mình muốn học xây kênh!' → xóa sạch ma sát tâm lý cho người mới.",
+        "strengths": [
+          "Bộ 4 hashtag sạch hơn hẳn Link 1 (#longlee #ytb #youtubeviewngoai #tiktok — đúng ngách, không dính dấu cách, không dùng tag rác #xuhuong/#viral).",
+          "End-card mô phỏng bấm 'Tin nhắn' là đòn chuyển đổi BOFU cực kỳ trực quan, có thể nhân bản sang mọi kênh dịch vụ/giáo dục."
+        ],
+        "weaknesses": [
+          "Giây 00:01 chưa hiện chữ Hook ở vùng dưới (chỉ cuộn hình) khiến cú dừng lướt 0–2s yếu hơn Link 1 (vốn hiện ngay 4.6M + chữ 'Hoạt hình người que' ở giây 1) — lý giải phần nào việc Link 2 chỉ đạt 52 likes so với 1,085 likes của Link 1 dù đăng cùng ngày 11-7!",
+          "Caption 'Share cho nát thị trường thì thôi 🤣' mang tính trêu đùa cá nhân, ít từ khóa tìm kiếm cụ thể về lợi ích video."
+        ]
+      },
+      "beats": [
+        {
+          "position": "00:01",
+          "role": "Mở đầu — Cuộn lưới kênh tiền sử",
+          "visual_layout": "Cuộn dọc lưới video người que tiền sử ('TWO IS TOO MANY', 'THEY ATE BEARS', 'BORN TO KILL?') trong thẻ trắng bo góc.",
+          "burnt_in_text": [],
+          "overlay_elements": [
+            "Watermark TikTok @longlee846"
+          ],
+          "mechanics": "Tạo chuyển động thị giác mở đầu nhưng thiếu chữ Hook ngay giây 1 nên lực chặn lướt yếu hơn Link 1."
+        },
+        {
+          "position": "00:14",
+          "role": "Nỗi đau Nền tảng (<1.000 views)",
+          "visual_layout": "Cuộn xuống loạt video lẹt đẹt 74, 125, 102, 120, 112 lượt xem cách đây 2 tháng.",
+          "burnt_in_text": [
+            "Đa số",
+            "dưới 1.000 lượt xem"
+          ],
+          "overlay_elements": [
+            "Watermark TikTok @longlee846"
+          ],
+          "mechanics": "Chạm đúng nỗi đau phổ biến nhất của chủ kênh mới đăng đều nhưng không có view."
+        },
+        {
+          "position": "00:27",
+          "role": "Bùng nổ Tương phản (159K/7 ngày)",
+          "visual_layout": "Chuyển tab Popular: video 'What If You Have Infinite Aura?' (12:36, người que áo hoodie vàng phát sáng) nổi bật với khung chữ nhật đỏ + con trỏ đỏ-trắng chỉ thẳng vào '159K (7d ago)'.",
+          "burnt_in_text": [
+            "159.000",
+            "lượt xem trong 7 ngày"
+          ],
+          "overlay_elements": [
+            "Khung chữ nhật đỏ quanh 159K",
+            "Con trỏ đỏ-trắng chỉ trực tiếp"
+          ],
+          "mechanics": "Tạo cú bẻ ngoặt đối lập gấp >150 lần so với nền 100 views trước đó."
+        },
+        {
+          "position": "00:35",
+          "role": "Chứng minh Toán học Pareto (More Info)",
+          "visual_layout": "Hiển thị hộp thoại More info của youtube.com/@stickknowsmedia (India, Mar 23 2026, 2.97K subs, 107 videos, 403,102 views).",
+          "burnt_in_text": [
+            "4 video",
+            "= 4% số video dài"
+          ],
+          "overlay_elements": [
+            "Hộp More info YouTube xác thực nguồn thật"
+          ],
+          "mechanics": "Khẳng định 4% video đổi chủ đề đã gánh gần 2/3 tổng 403K lượt xem của cả kênh."
+        },
+        {
+          "position": "00:55",
+          "role": "Khảo sát Nhị phân Gây tranh luận",
+          "visual_layout": "Toàn màn hình tối hạt bụi với câu hỏi lưỡng nan 2 lựa chọn đánh số 1 và 2.",
+          "burnt_in_text": [
+            "Nếu là bạn, bạn sẽ chọn?",
+            "Comment số 1 hay 2",
+            "1 Giữ chủ đề cũ",
+            "2 Đổi theo chủ đề hot"
+          ],
+          "overlay_elements": [
+            "Thẻ poll 2 lựa chọn số tròn vàng"
+          ],
+          "mechanics": "Chia đôi quan điểm người xem thành 2 phe để kích bình luận 1 chữ số hoặc hỏi sâu chiến lược."
+        },
+        {
+          "position": "01:05–End",
+          "role": "End-Card Phễu DM Động",
+          "visual_layout": "Thẻ tối mô phỏng trang cá nhân LongLEE (@longlee846 · 🚀 Hành trình kiếm tiền YTB) có nút Follow đỏ và nút Tin nhắn; con trỏ bấm Tin nhắn bật vàng và hiện bóng chat mẫu.",
+          "burnt_in_text": [
+            "LongLEE / @longlee846",
+            "🚀 Hành trình kiếm tiền YTB",
+            "Follow | Tin nhắn",
+            "Mình muốn học xây kênh!",
+            "Inbox cho mình nhé",
+            "TikTok @longlee846"
+          ],
+          "overlay_elements": [
+            "Animation con trỏ bấm nút Tin nhắn bật vàng",
+            "Bóng chat mẫu màu vàng 'Mình muốn học xây kênh!'",
+            "Nút pill vàng 'Inbox cho mình nhé'"
+          ],
+          "mechanics": "Hướng dẫn trực quan hành động DM và viết sẵn câu mở lời giúp xóa rào cản ngại nhắn tin."
+        }
+      ],
+      "comments": [
+        {
+          "author": "dtraixautinh",
+          "handle": "@hpog1906",
+          "posted": "11-17",
+          "likes": 0,
+          "text": "giờ thì key này nát rồi",
+          "intent_tag": "saturation_concern"
+        },
+        {
+          "author": "Hiếu đang học tiếng Anh",
+          "handle": "@hiusems",
+          "posted": "11-8",
+          "likes": 0,
+          "text": "Hay",
+          "intent_tag": "praise"
+        },
+        {
+          "author": "Gờ ráp ke",
+          "handle": "@bakelelene",
+          "posted": "11-8",
+          "likes": 0,
+          "text": "đổi chủ đề ngay trên kênh hiện tại được lun à bạn , không bị bóp tương tác lượt hiển thị hay view lun hả",
+          "intent_tag": "strategy_question",
+          "creator_reply": "tùy bạn, tùy mình đổi sang chủ đề nào có đang hot k"
+        }
+      ]
+    },
+    {
+      "post_id": "7704991299694251282",
+      "input_url": "https://vt.tiktok.com/ZSsxm7dLC/",
+      "resolved_url": "https://www.tiktok.com/@marketingthucchien/photo/7704991299694251282?_r=1&_t=ZS-9Bsa2Ev2EEi",
+      "author_handle": "@marketingthucchien",
+      "author_display_name": "Hoàng Mạnh Cường Marketing",
+      "posted_date": "11-7",
+      "media_type": "photo_carousel",
+      "archetype_key": "dark_ai_tool_infographic_carousel",
+      "duration_sec": null,
+      "slide_count": 6,
+      "views": null,
+      "likes": 1125,
+      "comments_count": 6,
+      "bookmarks": 821,
+      "shares": 152,
+      "sound_name": "оригинальный звук - rvshishkin",
+      "labels_or_anchors": null,
+      "caption": "🔥 Không Cần Biết Dựng Video, Vẫn Có Thể Làm Hoạt Hình Người Que!\n\nStickman Video Director – Repo hỗ trợ biến kịch bản thành video hoạt hình người que bằng AI.\n#10XBusiness\n\n#hoangmanhcuongtopmax",
+      "hashtags": [
+        "#10XBusiness",
+        "#hoangmanhcuongtopmax"
+      ],
+      "tiktok_ai_summary": "Stickman Video Director: tạo video hoạt hình người que bằng AI (keywords: Stickman Video Director, video hoạt hình người que, hoạt hình người que bằng AI, chuyển kịch bản thành video, repo tạo video AI).",
+      "notes": "Bài dạng Photo Mode 6 slide chạy nhạc nền tự động. Toàn bộ 6/6 bình luận đều là tín hiệu dẫn khách ('Quan tâm' / 'em quan tâm' / 'em nữa') nhưng chủ kênh chưa phản hồi công khai.",
+      "content": {
+        "niche": "AI Automation / Marketing Thực chiến / Công cụ Tạo Video Không Lộ Mặt",
+        "sub_niche": "Giới thiệu Repo GitHub & AI Agent Skill mã nguồn mở (kaomei / stickman-video-director)",
+        "funnel_stage": "HYBRID_TOFU_BOFU",
+        "hook_visual": "Slide 1 nền tối lưới kỹ thuật + thanh tiêu đề đỏ nổi bật đặt trên lưới 2x3 gồm 6 khung hình hoạt hình người que đa phong cách làm bằng chứng trực quan ngay lập tức.",
+        "hook_text": "[Badge] Mã Nguồn Mở · Video Hoạt Hình | Biến Kịch Bản / [Red Block] Thành Video Người Que / Không Cần Lộ Mặt",
+        "hook_verbal_or_audio": "Không cần lời thoại — dùng nhạc nền khí chất 'оригинальный звук - rvshishkin' để người xem tự vuốt đọc ở tốc độ cá nhân.",
+        "story_arc_type": "6-Slide Save-Trap Deck (Slide 1 Hook 3 Lợi ích + Proof → Slide 2 Lộ Repo GitHub Miễn phí → Slide 3 Ma trận 10 Phong cách → Slide 4 Cách 1 Bán thủ công cho người không biết code → Slide 5 Cách 2 Tự động 100% → Slide 6 Quy trình 4 bước đỉnh điểm đỏ)",
+        "value_proposition": "Trao trực tiếp tên repo mã nguồn mở miễn phí giấy phép MIT giúp biến 1 câu chủ đề/kịch bản thành video hoạt hình người que hoàn chỉnh.",
+        "target_audience": "Người làm marketing, xây kênh faceless, chủ doanh nghiệp và creator không biết dựng phim hoặc muốn tự động hóa sản xuất bằng AI.",
+        "tone": "Chuyên nghiệp, gãy gọn chuẩn SaaS/Tech Deck, tạo cảm giác 'tài liệu đáng lưu gấp'.",
+        "referenced_subject": "GitHub repo kaomei/stickman-video-director (MIT License, AI Agent Skill cho Claude Code & Codex, 10 preset phong cách A1–A6 & B1–B4)"
+      },
+      "production": {
+        "media_type": "photo_carousel",
+        "aspect_ratio": "9:16",
+        "background_style": "Nền đen lì #0A0A0A–#111111 phủ lưới ô vuông kỹ thuật siêu mờ (subtle grid) tạo cảm giác công nghệ/developer cao cấp.",
+        "color_palette": [
+          "#0A0A0A (Matte dark grid canvas)",
+          "#161616–#1E1E1E (Dark rounded feature cards with subtle border)",
+          "#FFFFFF (Bold sans-serif headings)",
+          "#9CA3AF–#D1D5DB (Secondary explanatory gray text)",
+          "#DC2626 (Single crimson red accent: headline highlight bar, repo border, style badges, climax step 04 card)"
+        ],
+        "typography": "Sans-serif hiện đại sắc nét chuẩn UI/Figma, phân cấp rõ 3 tầng (Tiêu đề lớn trắng đậm → Phụ đề xám sáng → Thẻ nội dung + Pill tags nhỏ gọn).",
+        "layout_zones": [
+          "Vùng Đầu Slide (y=6%–24%): Badge/Tiêu đề lớn + phụ đề 1 dòng chốt ý nghĩa slide.",
+          "Vùng Trung tâm (y=25%–76%): Thẻ Repo nổi bật, ma trận ảnh mẫu 2 cột, hoặc khung ảnh hero 16:9 + 2 thẻ tính năng xếp chồng + thẻ quy trình 01–04.",
+          "Vùng Đáy (y=77%–90% trên bản gốc — BỊ ĐÈ UI): Dải pill thông số nhỏ. KHI DỰNG LẠI BẮT BUỘC nâng toàn bộ nội dung lên trên y=78% (chừa đáy >= 22% cho author overlay + dấu chấm slide)."
+        ],
+        "motion_and_pointers": [
+          "Photo Mode vuốt ngang / tự chuyển slide — tốc độ đọc do chính người xem điều khiển, kéo dwell time rất sâu."
+        ],
+        "audio_design": "Nhạc nền không lời/moody trending 'оригинальный звук - rvshishkin' giúp tập trung đọc chữ mà không gây nhiễu.",
+        "watermark": null,
+        "automation_pipeline": "Tự động hóa 100% bằng HTML/CSS template + Playwright/Chromium chụp 6 ảnh PNG 1080×1920 sắc nét (hoặc Remotion <Still>), tự động khóa padding-bottom >= 425px (22.1%) để đảm bảo 0 lỗi Safe Zone.",
+        "safe_zone_issues": [
+          "Bản gốc đặt hàng ảnh dưới cùng (Slide 1, Slide 3) và thẻ số 2 / thẻ 04 / pill đáy (Slide 4, 5, 6) thấp hơn mốc y=80%, bị phủ bởi tên tác giả, caption và thanh chấm carousel của TikTok."
+        ]
+      },
+      "mechanism": {
+        "retention_triggers": [
+          "Slide 1 dùng công thức Hook 3 lớp lợi ích ('Mã Nguồn Mở' + 'Biến Kịch Bản Thành Video Người Que' + 'Không Cần Lộ Mặt') kèm 6 khung hình minh chứng chất lượng thật.",
+          "Cấu trúc so sánh đối xứng giữa Slide 4 ('Cách 1: Tự làm đạo diễn' cho người thường) và Slide 5 ('Cách 2: Tự động hoàn toàn' bằng Claude Code/Codex) giữ chân cả người không biết code lẫn dân kỹ thuật."
+        ],
+        "save_triggers": [
+          "Kỷ lục Save/Like = 73.0% (821 saves / 1,125 likes) — Slide 2 đưa thẳng tên repo cụ thể 'kaomei / stickman-video-director' + Slide 3 liệt kê 10 mã phong cách A1–B4 + Slide 6 tóm gọn 4 bước triển khai tạo hiệu ứng 'tài liệu phải lưu ngay kẻo trôi'."
+        ],
+        "comment_triggers": [
+          "Dù Slide 6 chưa đặt câu CTA 'Comment Quan tâm', nhưng sự kết hợp giữa giá trị công cụ cực cao + rào cản kỹ thuật cài đặt Claude Code/Codex tự nhiên khiến 100% bình luận (6/6) là 'Quan tâm / em quan tâm / em nữa' để xin hướng dẫn."
+        ],
+        "share_triggers": [
+          "152 lượt chia sẻ (13.5% Share/Like) — dân marketing/creator gửi thẳng cho cộng sự hoặc lưu qua tin nhắn."
+        ],
+        "conversion_funnel": "Organic Lead Capture qua bình luận 'Quan tâm' — hiện chủ kênh đang bỏ lỡ bước chốt cuối vì chưa đặt CTA bình luận rõ trên Slide 6 và chưa reply/auto-DM 6 lead đã bình luận.",
+        "strengths": [
+          "Save/Like cực khủng (73.0%) và Share/Like cao nhất cụm (13.5%) dù chỉ dùng 6 ảnh tĩnh, chi phí sản xuất cực thấp.",
+          "Caption giàu từ khóa tự nhiên giúp TikTok AI Search tóm tắt và lập chỉ mục chuẩn xác 100% đúng ngách ('Stickman Video Director', 'video hoạt hình người que bằng AI').",
+          "Hệ màu tối + 1 màu nhấn đỏ duy nhất (#DC2626) tạo độ sang và khả năng đọc cực tốt."
+        ],
+        "weaknesses": [
+          "Vi phạm Safe Zone đáy trên 5/6 slide (phần đáy ~15–20% bị tên tác giả & dải chấm slide che một phần).",
+          "Chỉ dùng 2 hashtag thương hiệu (#10XBusiness, #hoangmanhcuongtopmax), thiếu 2–3 hashtag ngách (ví dụ #videoai #hoathinhnguoique #claudecode) so với mức tối ưu 4–5 hashtag của [R-08].",
+          "Thiếu CTA bình luận/lưu rõ ràng ở cuối Slide 6 và bỏ ngỏ 0/6 phản hồi cho các bình luận 'Quan tâm' trong 24h đầu (lệch [R-09])."
+        ]
+      },
+      "beats": [
+        {
+          "position": "Slide 1",
+          "role": "Cover Hook — 3 Lợi ích + 6 Ảnh Chứng thực",
+          "visual_layout": "Badge đỏ đậm trên cùng, tiêu đề trắng 3 dòng với khối nền đỏ đậm nổi bật ở dòng giữa, dưới là lưới 2x3 gồm 6 khung hình hoạt hình người que 16:9.",
+          "burnt_in_text": [
+            "Mã Nguồn Mở · Video Hoạt Hình",
+            "Biến Kịch Bản",
+            "Thành Video Người Que",
+            "Không Cần Lộ Mặt"
+          ],
+          "overlay_elements": [
+            "Khối nền đỏ #DC2626 sau dòng giữa",
+            "Lưới 6 khung hình mẫu đa phong cách"
+          ],
+          "mechanics": "Đánh trúng 3 khát khao (miễn phí/mã nguồn mở, không cần kỹ năng dựng, không lộ mặt) kèm bằng chứng đẹp ngay giây đầu.",
+          "safe_zone_issue": "Hàng ảnh thứ 3 phía dưới bị thanh tác giả và caption TikTok che một phần."
+        },
+        {
+          "position": "Slide 2",
+          "role": "Lộ diện Công cụ / Repo GitHub (Save Trigger chính)",
+          "visual_layout": "Tiêu đề trắng căn trái, thẻ GitHub viền đỏ nổi bật chứa tên repo + mô tả + 3 tag nhỏ, bên dưới là lưới 2x2 ảnh mẫu do chính skill tạo ra.",
+          "burnt_in_text": [
+            "Stickman Video Director",
+            "kaomei / stickman-video-director",
+            "Một skill cho AI: đưa chủ đề, bài viết hoặc kịch bản, nhận về video hoạt hình người que có hình, giọng đọc, phụ đề và âm thanh.",
+            "Skill miễn phí · Giấy phép MIT · Claude Code · Codex",
+            "Video mẫu làm bằng chính skill này"
+          ],
+          "overlay_elements": [
+            "Thẻ GitHub viền đỏ #DC2626",
+            "3 pill tags (Skill miễn phí / Giấy phép MIT / Claude Code · Codex)"
+          ],
+          "mechanics": "Cung cấp đúng tên tài nguyên miễn phí mở khóa hành vi Lưu (Bookmark) tức thì."
+        },
+        {
+          "position": "Slide 3",
+          "role": "Ma trận 10 Phong cách (Đa ngách)",
+          "visual_layout": "Tiêu đề + phụ đề xám trên danh mục 2 cột × 5 hàng gồm 10 ảnh 16:9 có mã đỏ (A1–A6, B1–B4) và tên tiếng Việt.",
+          "burnt_in_text": [
+            "10 phong cách hình có sẵn",
+            "Hợp đủ kiểu kênh: khoa học, tâm lý, kể chuyện",
+            "A1 Đen trắng cổ điển | A2 Pop hiện đại | A3 Hang động tiền sử | A4 Kể chuyện ấm áp | A5 Hoạt hình lịch sử",
+            "B1 Nét vẽ tối giản | B2 Vẽ tay nhiều màu | B3 TV cổ điển | B4 Sinh tồn ly kỳ | A6 Phố đêm ánh cam"
+          ],
+          "overlay_elements": [
+            "Badge mã phong cách đỏ (A1–B4)"
+          ],
+          "mechanics": "Cho thấy công cụ dùng được cho mọi ngách (khoa học, tâm lý, lịch sử, kể chuyện), giữ người xem vuốt tiếp.",
+          "safe_zone_issue": "Hàng thứ 5 (A5, A6) bị lớp phủ đáy TikTok che một phần."
+        },
+        {
+          "position": "Slide 4",
+          "role": "Lộ trình 1 — Bán thủ công cho người không biết code",
+          "visual_layout": "Tiêu đề + ảnh hero 16:9 người que mũ len đỏ trên hẻm núi + 2 thẻ tính năng nền tối có icon vuông đỏ + 2 pill đáy.",
+          "burnt_in_text": [
+            "Cách 1: Tự làm đạo diễn",
+            "AI lo kịch bản, bạn lo phần dựng",
+            "AI viết kịch bản, prompt từng cảnh / Kèm lời thoại, góc máy, âm thanh",
+            "Bạn tạo clip trên Google Flow, Kling... / Rồi ghép lại trong CapCut",
+            "Video ngắn 30 giây – 3 phút | Chạy trong mọi AI chat"
+          ],
+          "overlay_elements": [
+            "Hero 16:9 frame",
+            "2 thẻ tính năng icon đỏ",
+            "2 bottom pills"
+          ],
+          "mechanics": "Hạ rào cản cho người mới chỉ quen dùng AI chat, Kling, Google Flow và CapCut.",
+          "safe_zone_issue": "Thẻ 2 và 2 pill đáy bị dải chấm slide + overlay đè lên."
+        },
+        {
+          "position": "Slide 5",
+          "role": "Lộ trình 2 — Tự động hóa 100% (Đối xứng Slide 4)",
+          "visual_layout": "Bố cục đối xứng hoàn hảo với Slide 4: ảnh hero 16:9 thành phố hoàng hôn có đồng hồ đếm ngược đỏ '42Y 08:21:13' + 2 thẻ tính năng + 2 pill đáy.",
+          "burnt_in_text": [
+            "Cách 2: Tự động hoàn toàn",
+            "Đưa chủ đề, nhận về file video hoàn chỉnh",
+            "AI tự làm hình, giọng đọc, phụ đề / Thêm cả hiệu ứng âm thanh",
+            "Chạy trong Claude Code, Codex / Không cần tự ghép từng cảnh",
+            "Hợp video dài từ 10 phút | Có thể làm video ngắn"
+          ],
+          "overlay_elements": [
+            "Hero 16:9 frame kèm đồng hồ đếm ngược đỏ",
+            "2 thẻ tính năng đối xứng Slide 4"
+          ],
+          "mechanics": "Tạo bước nhảy 'wow' khi so sánh ghép tay vs tự động ra cả video YouTube dài 10+ phút.",
+          "safe_zone_issue": "Thẻ 2 và 2 pill đáy bị dải chấm slide + overlay đè lên."
+        },
+        {
+          "position": "Slide 6",
+          "role": "Chốt Quy trình 4 Bước & Thông số Đầu ra",
+          "visual_layout": "Tiêu đề + danh sách 4 thẻ dọc đánh số đỏ 01–04, riêng thẻ 04 phủ nền đỏ rực #DC2626 tạo đỉnh điểm thị giác + 4 pill đầu ra phía dưới.",
+          "burnt_in_text": [
+            "4 bước ra video hoàn chỉnh",
+            "01 Gửi chủ đề cho AI / Một câu, một đường link hay cả kịch bản đều được",
+            "02 Duyệt kịch bản / Sửa đoạn nào chưa ưng trước khi làm hình",
+            "03 Xem thử 20 giây có tiếng / Kiểm tra hình, giọng đọc, nhịp video",
+            "04 Nhận video hoàn chỉnh / Tự động làm hết cảnh, phụ đề, hiệu ứng âm thanh",
+            "9:16 | 16:9 | 1:1 | Đổi ngôn ngữ giọng đọc"
+          ],
+          "overlay_elements": [
+            "Thẻ cao trào 04 nền đỏ đậm #DC2626",
+            "4 pill thông số định dạng"
+          ],
+          "mechanics": "Biến công cụ kỹ thuật thành 4 bước đơn giản ai cũng muốn sở hữu, thúc đẩy Lưu (821) và bình luận 'Quan tâm'.",
+          "safe_zone_issue": "Mô tả thẻ 04 và hàng pill định dạng bị chồng lên vùng tác giả TikTok."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Rùa con",
+          "handle": "@ra.con115",
+          "posted": "14h ago",
+          "likes": 0,
+          "text": "Quan tâm",
+          "intent_tag": "lead_learn"
+        },
+        {
+          "author": "Do Le",
+          "handle": "@do.le238",
+          "posted": "3d ago",
+          "likes": 0,
+          "text": "em quan tâm",
+          "intent_tag": "lead_learn"
+        },
+        {
+          "author": "Truong :)",
+          "handle": "@meogoot",
+          "posted": "2d ago",
+          "likes": 0,
+          "text": "em nữa",
+          "intent_tag": "lead_learn"
+        },
+        {
+          "author": "kakashi1231",
+          "handle": "@kakashi12313",
+          "posted": "11-13",
+          "likes": 0,
+          "text": "em quan tân ạ",
+          "intent_tag": "lead_learn"
+        },
+        {
+          "author": "Kể Sử Nghe Chơi",
+          "handle": "@k.s.nghe.chi",
+          "posted": "11-12",
+          "likes": 0,
+          "text": "em quan tâm ạa",
+          "intent_tag": "lead_learn"
+        },
+        {
+          "author": "gà no cheese",
+          "handle": "@khoa09861",
+          "posted": "11-15",
+          "likes": 0,
+          "text": "em nữa",
+          "intent_tag": "lead_learn"
+        }
+      ]
+    }
+  ]
+}

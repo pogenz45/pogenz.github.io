@@ -101,3 +101,13 @@
   3. **Phá Độc quyền Phần cứng / Mở rộng Tệp phổ thông:** `"[App + Ver] vừa ra mắt — và lần này KHÔNG CÒN chỉ dành cho [CHIP ĐẮT TIỀN] nữa (`Mali / máy tầm trung` chạy được rồi)!"` *(kèm ảnh cầm máy thật trước trang GitHub + số vàng `60.2 FPS`)* — `#50` (`22.6K`, `OS 26.19x`), `#12` (`5,526`, `OS 6.40x`, Save `3.08%`).
   4. **Đảo ngược 1 Bước Tối ưu (Counter-Intuitive Pro-Tip):** `"[Tính năng AI] không phải phép màu — nhưng làm NGƯỢC LẠI 1 bước (`khóa FPS trước rồi mới bật`), [pin/chi phí] giảm còn 1/3!"` — `#86` (`13.9K`, `OS 16.11x`).
   5. **Góc `"NO [CÔNG CỤ CŨ]"` + Con số Thực chiến:** `"Chơi [Game nặng] trên điện thoại mà KHÔNG CẦN giả lập — chạy trực tiếp `60 FPS` (mình tự test)."` — `#3` (`2,496`, `OS 2.89x`), `#48` (`8,729`, `OS 10.11x`).
+
+---
+
+## Nhóm 7 — Faceless Case-Study Kênh Triệu View & Photo Carousel Công cụ AI Save-Trap (`@loglee846` & `@marketingthucchien`)
+*Phù hợp cho ngách MMO, xây kênh YouTube view ngoại, công cụ AI & tự động hóa — tối ưu tỷ lệ **Save/Like `40%–73%`** và dẫn khách DM / bình luận `"Quan tâm"`.*
+
+- **Mẫu điền khuyết đã kiểm chứng:**
+  1. **Hook Bằng chứng Giao diện Kênh Thật + Chữ 2 Dòng Trắng/Vàng (`@loglee846` Link 1 — `62.2%` Save/Like):** Thẻ trắng YouTube mở sẵn tab `Popular` hiện `4.6M / 4w ago` + con trỏ đỏ-trắng chỉ thẳng con số + chữ đáy **`Hoạt hình`** (trắng) / **`người que`** (vàng) → *"Kênh đơn giản này chỉ 32 video đã đạt 4,6 triệu view trong 4 tuần."*
+  2. **Hook Đối lập Cú Bẻ Lái Pareto (`@loglee846` Link 2 — `40.4%` Save/Like, đã vá lỗi mở đầu trống chữ):** Cắt ngay từ loạt video `< 1.000` view sang khung đỏ **`159.000 / 7 ngày`** kèm chữ **`Từ 100 view / lên 159K trong 7 ngày`** ngay giây `00:01`.
+  3. **Hook 3 Lợi ích Xóa Rào cản + Lưới 6 Ảnh Chứng thực (`@marketingthucchien` Link 3 — `73.0%` Save/Like, `100%` lead comment):** Badge đỏ `Mã Nguồn Mở · Video Hoạt Hình` + Headline 3 dòng với dòng giữa bọc khối đỏ `#DC2626` (`Biến Kịch Bản` / `[Thành Video Người Que]` / `Không Cần Lộ Mặt`) đặt trên lưới `2×3` gồm `6` ảnh đầu ra thật.

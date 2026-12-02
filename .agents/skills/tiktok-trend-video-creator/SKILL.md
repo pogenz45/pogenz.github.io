@@ -12,9 +12,11 @@ Quy trình thực chiến 6 bước để sản xuất kịch bản & kế hoạ
 
 > **Tài liệu tham chiếu (Progressive Disclosure — chỉ mở đọc khi tới bước tương ứng):**
 > - Ngân hàng mẫu Hook 0–3s thực chiến: [hook-bank.md](./references/hook-bank.md)
-> - 6 Khung kịch bản theo mốc thời gian (`Template A–F`) & Case Study đối chiếu: [script-templates.md](./references/script-templates.md)
+> - 8 Khung kịch bản theo mốc thời gian (`Template A–H`) & Case Study đối chiếu: [script-templates.md](./references/script-templates.md)
 > - Skill chuyên sâu cho video Faceless Công nghệ / Giả lập dạng Micro-Diagram (`@muaz_emulation`): [faceless-tech-explainer-video](../faceless-tech-explainer-video/SKILL.md)
-> - Bộ quy tắc bắt buộc toàn dự án (`[R-01]`–`[R-14]`): [tiktok-content-rules.md](../../rules/tiktok-content-rules.md)
+> - Skill chuyên sâu cho video Faceless Mổ xẻ Case-Study Kênh YouTube (`@loglee846`): [youtube-niche-case-study-video](../youtube-niche-case-study-video/SKILL.md)
+> - Skill chuyên sâu cho bộ Photo Carousel Nền Tối Giới thiệu Công cụ AI (`@marketingthucchien`): [ai-tool-dark-carousel-deck](../ai-tool-dark-carousel-deck/SKILL.md)
+> - Bộ quy tắc bắt buộc toàn dự án (`[R-01]`–`[R-16]`): [tiktok-content-rules.md](../../rules/tiktok-content-rules.md)
 
 ---
 
