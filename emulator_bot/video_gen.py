@@ -161,7 +161,14 @@ def write_script_markdown(script: VideoScript, beat_audios: list[BeatAudio], out
     return out_path
 
 
-def write_publish_manifest(script: VideoScript, video_path: Path, out_manifest_path: Path) -> Path:
+def write_publish_manifest(
+    script: VideoScript,
+    video_path: Path,
+    out_manifest_path: Path,
+    *,
+    thumbnail_path: Path | None = None,
+    video_cover_timestamp_ms: int = 60,
+) -> Path:
     """Create publish_manifest.json 100% compatible with publisher/src/models.py PublishRequest."""
     tz = ZoneInfo("Asia/Ho_Chi_Minh")
     now_local = datetime.now(tz)
@@ -175,6 +182,8 @@ def write_publish_manifest(script: VideoScript, video_path: Path, out_manifest_p
         "caption": script.tiktok_caption,
         "hashtags": script.hashtags,
         "tags": script.hashtags + ["shorts", "emulator"],
+        "thumbnail_path": str(thumbnail_path.resolve()) if thumbnail_path and thumbnail_path.exists() else None,
+        "video_cover_timestamp_ms": int(video_cover_timestamp_ms),
         "scheduled_at": sched_1.strftime("%Y-%m-%dT%H:%M:%S"),
         "timezone": "Asia/Ho_Chi_Minh",
         "is_ai_generated": True,
@@ -184,11 +193,13 @@ def write_publish_manifest(script: VideoScript, video_path: Path, out_manifest_p
             "tiktok_1": {
                 "caption": script.tiktok_caption,
                 "hashtags": script.hashtags,
+                "video_cover_timestamp_ms": int(video_cover_timestamp_ms),
                 "scheduled_at": sched_1.strftime("%Y-%m-%dT%H:%M:%S"),
             },
             "tiktok_2": {
                 "caption": f"{script.source_name}: {script.hook_bottom_pill}",
                 "hashtags": script.hashtags,
+                "video_cover_timestamp_ms": int(video_cover_timestamp_ms),
                 "scheduled_at": sched_2.strftime("%Y-%m-%dT%H:%M:%S"),
             },
         },

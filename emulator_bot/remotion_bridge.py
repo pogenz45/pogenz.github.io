@@ -358,7 +358,41 @@ def render_remotion_video(
             scene_item["editorial"] = beat.editorial
         scenes_props.append(scene_item)
 
+    def _trim_words(raw: str, max_chars: int) -> str:
+        words = raw.strip().split()
+        out: list[str] = []
+        for w in words:
+            cand = " ".join(out + [w])
+            if len(cand) <= max_chars or not out:
+                out.append(w)
+            else:
+                break
+        res = " ".join(out)
+        return res[:max_chars].rstrip(" -·,:")
+
     source_display = script.source_url.replace("https://", "").split("/tag/")[0]
+    cover_intro_frames = 6  # 0.20s @ 30fps Cover Poster intro for automatic TikTok thumbnail (video_cover_timestamp_ms=60)
+    effective_cover_poster: dict[str, Any]
+    if script.cover_poster:
+        effective_cover_poster = dict(script.cover_poster)
+    else:
+        first_bullets = [b.lstrip("•-▸ ").strip() for b in (script.beats[0].bullets[:3] if script.beats else []) if b.strip()]
+        line1 = _trim_words(script.source_name or script.hook_top_pill, 16)
+        line2 = _trim_words(script.hook_bottom_pill or script.version or "CẬP NHẬT MỚI", 18)
+        effective_cover_poster = {
+            "appBadge": _trim_words(f"{script.source_name} {script.version}", 26),
+            "appIcon": script.topic_icon or "🎮",
+            "headlineLine1": line1,
+            "headlineLine2": line2,
+            "headlineAccentLine": 2,
+            "ribbonText": _trim_words(effective_channel, 22),
+            "accentColor": script.accent_color or "#EF4444",
+            "proofTitle": f"{script.source_name} · {script.version}".strip(" ·"),
+            "proofLines": [_trim_words(b, 46) for b in first_bullets] or [_trim_words(script.title, 46)],
+        }
+    if release_shot_rel and "releaseScreenshotFile" not in effective_cover_poster:
+        effective_cover_poster["releaseScreenshotFile"] = release_shot_rel
+
     props_payload: dict[str, Any] = {
         "uid": script.uid,
         "channelName": effective_channel,
@@ -367,8 +401,10 @@ def render_remotion_video(
         "sourceUrl": script.source_url,
         "sourceDisplay": source_display,
         "fps": VIDEO_FPS,
-        "totalDurationInFrames": total_frames,
+        "totalDurationInFrames": total_frames + cover_intro_frames,
         "visualTheme": script.visual_theme,
+        "coverIntroFrames": cover_intro_frames,
+        "coverPoster": effective_cover_poster,
         "scenes": scenes_props,
     }
     if script.accent_color:
@@ -377,8 +413,6 @@ def render_remotion_video(
         props_payload["topicPill"] = script.topic_pill
     if script.topic_icon:
         props_payload["topicIcon"] = script.topic_icon
-    if script.cover_poster:
-        props_payload["coverPoster"] = script.cover_poster
     if owner_avatar_rel:
         props_payload["ownerAvatarFile"] = owner_avatar_rel
     if release_shot_rel:
@@ -412,12 +446,9 @@ def render_remotion_video(
             raise RuntimeError(
                 f"Remotion render thất bại (exit={proc.returncode}):\n{proc.stderr[-1800:]}\n{proc.stdout[-800:]}"
             )
-        if script.cover_poster:
-            cover_props = dict(script.cover_poster)
-            if release_shot_rel and "releaseScreenshotFile" not in cover_props:
-                cover_props["releaseScreenshotFile"] = release_shot_rel
+        if effective_cover_poster:
             cover_props_json = work_dir / "cover_poster_props.json"
-            cover_props_json.write_text(json.dumps(cover_props, ensure_ascii=False, indent=2), encoding="utf-8")
+            cover_props_json.write_text(json.dumps(effective_cover_poster, ensure_ascii=False, indent=2), encoding="utf-8")
             cover_png_path = out_dir / "cover_poster.png"
             still_cmd = [
                 npx_bin,
@@ -464,13 +495,13 @@ def render_remotion_video(
     meta = probe_video_ffprobe(final_mp4)
     total_dur = float(meta["duration_seconds"])
     scene_starts_sec: list[float] = []
-    acc_f = 0
+    acc_f = cover_intro_frames
     for sp in scenes_props:
         scene_starts_sec.append(acc_f / VIDEO_FPS)
         acc_f += sp["durationInFrames"]
 
     if script.visual_theme == "editorial":
-        qa_targets = [
+        qa_targets = [("qa_frame_00_tiktok_cover.png", 0.06)] + [
             (
                 f"qa_frame_beat_{idx + 1:02d}_{sp['cardStyle']}.png",
                 min(total_dur - 0.5, scene_starts_sec[idx] + (sp["speechFrames"] / VIDEO_FPS) * 0.65),
@@ -479,7 +510,7 @@ def render_remotion_video(
         ]
     else:
         qa_targets = [
-            ("qa_frame_00_thumb.png", 0.04),
+            ("qa_frame_00_thumb.png", 0.06),
             (
                 "qa_frame_01_comparison.png",
                 min(total_dur - 1.0, (scene_starts_sec[1] + (scenes_props[1]["speechFrames"] / VIDEO_FPS) * 0.85) if len(scene_starts_sec) > 1 else 2.2),
@@ -511,7 +542,13 @@ def render_remotion_video(
     script_md = write_script_markdown(script, beat_audios, out_dir / "script.md")
     rubric_json = out_dir / "rubric.json"
     rubric_json.write_text(script.rubric.model_dump_json(indent=2), encoding="utf-8")
-    manifest_json = write_publish_manifest(script, final_mp4, out_dir / "publish_manifest.json")
+    manifest_json = write_publish_manifest(
+        script,
+        final_mp4,
+        out_dir / "publish_manifest.json",
+        thumbnail_path=cover_png_path,
+        video_cover_timestamp_ms=60,
+    )
 
     return RenderResult(
         uid=script.uid,

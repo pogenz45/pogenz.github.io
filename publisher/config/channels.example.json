@@ -28,7 +28,8 @@
         "allow_duet": true,
         "allow_stitch": true,
         "is_aigc": false,
-        "post_mode": "DIRECT_POST"
+        "post_mode": "DIRECT_POST",
+        "video_cover_timestamp_ms": 60
       }
     },
     {
@@ -45,7 +46,8 @@
         "allow_duet": true,
         "allow_stitch": true,
         "is_aigc": false,
-        "post_mode": "DIRECT_POST"
+        "post_mode": "DIRECT_POST",
+        "video_cover_timestamp_ms": 60
       }
     }
   ]

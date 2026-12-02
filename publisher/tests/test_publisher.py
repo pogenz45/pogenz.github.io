@@ -215,11 +215,13 @@ def test_zernio_presigned_upload_and_shared_url_for_two_tiktok_channels(tmp_path
         title="Video AI test",
         caption="Caption chung",
         hashtags=["ai", "tiktok"],
+        video_cover_timestamp_ms=60,
         scheduled_at=datetime(2026, 12, 1, 19, 0, 0),
         is_ai_generated=True,
         channel_overrides={
             "tiktok_2": ChannelOverride(
                 caption="Caption riêng kênh 2",
+                video_cover_timestamp_ms=120,
                 scheduled_at=datetime(2026, 12, 1, 20, 30, 0),
             )
         },
@@ -240,9 +242,11 @@ def test_zernio_presigned_upload_and_shared_url_for_two_tiktok_channels(tmp_path
     assert post_payloads[0]["scheduledFor"] == "2026-12-01T19:00:00"
     assert post_payloads[0]["tiktokSettings"]["is_aigc"] is True
     assert post_payloads[0]["tiktokSettings"]["content_preview_confirmed"] is True
+    assert post_payloads[0]["tiktokSettings"]["video_cover_timestamp_ms"] == 60
 
     assert post_payloads[1]["platforms"][0]["accountId"] == "acc_tt_2"
     assert post_payloads[1]["scheduledFor"] == "2026-12-01T20:30:00"
+    assert post_payloads[1]["tiktokSettings"]["video_cover_timestamp_ms"] == 120
     assert "Caption riêng kênh 2" in post_payloads[1]["content"]
 
     # Chạy lại lần 2 cùng request -> phải bị SKIPPED nhờ chống trùng lặp SQLite!

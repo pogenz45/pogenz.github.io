@@ -7,7 +7,7 @@ from pathlib import Path
 import subprocess
 from typing import Any
 
-from .config import STICKMAN_OUTPUT_ROOT, WORKSPACE_ROOT
+from .config import STICKMAN_OUTPUT_ROOT, TIKTOK_COVER_TIMESTAMP_MS, WORKSPACE_ROOT
 from .schemas import StickmanProject
 
 DEFAULT_STICKMAN_CHANNELS = ["tiktok_2"]
@@ -39,6 +39,10 @@ def write_publish_manifest(
     if len(short_caption) > 190:
         short_caption = project.title
 
+    cover_9x16 = output_dir / "cover_9x16.png"
+    thumb_16x9 = output_dir / "thumbnail_16x9.png"
+    chosen_thumb = cover_9x16 if cover_9x16.exists() else (thumb_16x9 if thumb_16x9.exists() else None)
+
     manifest: dict[str, Any] = {
         "video_path": str(video_path.resolve()),
         "title": f"{project.title} #shorts" if "#shorts" not in project.title.lower() else project.title,
@@ -46,6 +50,8 @@ def write_publish_manifest(
         "caption": short_caption,
         "hashtags": clean_tags,
         "tags": clean_tags + ["stickman", "whatif", "shorts"],
+        "thumbnail_path": str(chosen_thumb.resolve()) if chosen_thumb else None,
+        "video_cover_timestamp_ms": TIKTOK_COVER_TIMESTAMP_MS,
         "scheduled_at": sched_dt,
         "timezone": "Asia/Ho_Chi_Minh",
         "is_ai_generated": True,
@@ -55,6 +61,7 @@ def write_publish_manifest(
             ch: {
                 "caption": short_caption,
                 "hashtags": clean_tags,
+                "video_cover_timestamp_ms": TIKTOK_COVER_TIMESTAMP_MS,
                 "scheduled_at": sched_dt,
             }
             for ch in targets

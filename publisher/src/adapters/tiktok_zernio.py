@@ -163,6 +163,14 @@ class ZernioTikTokAdapter(BasePublisherAdapter):
         if payload.is_ai_generated:
             tiktok_settings["is_aigc"] = True
 
+        cover_ts = (
+            payload.video_cover_timestamp_ms
+            if payload.video_cover_timestamp_ms is not None
+            else payload.extra.get("video_cover_timestamp_ms")
+        )
+        if cover_ts is not None and int(cover_ts) >= 0:
+            tiktok_settings["video_cover_timestamp_ms"] = int(cover_ts)
+
         body: dict[str, Any] = {
             "content": payload.caption[:2200],
             "mediaItems": [{"type": "video", "url": media_url}],

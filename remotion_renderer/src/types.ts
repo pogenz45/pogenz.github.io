@@ -176,6 +176,7 @@ export const emulatorVideoSchema = z.object({
   accentColor: z.string().optional(),
   topicPill: z.string().optional(),
   topicIcon: z.string().optional(),
+  coverIntroFrames: z.number().optional(),
   coverPoster: coverPosterSchema.optional(),
   scenes: z.array(sceneSchema),
 });

@@ -18,6 +18,8 @@ RATIO_DIMENSIONS: dict[str, tuple[int, int]] = {
 
 DEFAULT_FPS = 30
 PREVIEW_MAX_SECONDS = 20.0
+COVER_INTRO_SECONDS = 0.20
+TIKTOK_COVER_TIMESTAMP_MS = 60
 
 # Voice locks: Vietnamese strictly locked to Southern Vietnamese Male (no female voice!)
 VOICE_PROFILES: dict[str, dict[str, str]] = {

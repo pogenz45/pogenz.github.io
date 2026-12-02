@@ -228,6 +228,11 @@ def execute_upload_batch(
                 base_ov["privacy"] = priv
             merged_overrides[ch_key] = ChannelOverride.model_validate(base_ov)
 
+        raw_thumb = raw_manifest.get("thumbnail_path")
+        thumb_path = Path(raw_thumb) if raw_thumb and Path(raw_thumb).exists() else None
+        raw_cover_ts = raw_manifest.get("video_cover_timestamp_ms")
+        cover_ts = int(raw_cover_ts) if raw_cover_ts is not None else None
+
         # Đặt scheduled_at ở mức request bằng None để mỗi kênh lấy chính xác từ channel_overrides (kể cả mode='now')
         req = PublishRequest(
             video_path=item.video_path,
@@ -237,6 +242,8 @@ def execute_upload_batch(
             caption=raw_manifest.get("caption"),
             hashtags=list(raw_manifest.get("hashtags") or []),
             tags=list(raw_manifest.get("tags") or []),
+            thumbnail_path=thumb_path,
+            video_cover_timestamp_ms=cover_ts,
             scheduled_at=None,
             timezone=str(raw_manifest.get("timezone") or settings.default_timezone or DEFAULT_TIMEZONE),
             is_ai_generated=bool(raw_manifest.get("is_ai_generated", True)),

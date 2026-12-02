@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, Series, useCurrentFrame } from "remotion";
 import { EditorialSceneShell } from "./components/EditorialSceneShell";
 import { SceneShell } from "./components/SceneShell";
+import { EditorialCoverPoster } from "./scenes/EditorialCoverPoster";
 import {
   EditorialCatchStampScene,
   EditorialCategoriesScene,
@@ -57,13 +58,24 @@ export const EmulatorNewsVideo: React.FC<EmulatorVideoProps> = (props) => {
   useVietnameseFont();
   const frame = useCurrentFrame();
 
-  // Build synchronized SFX cue timeline across all scenes
-  let cursor = 0;
+  const coverIntroFrames = props.coverPoster ? Math.max(0, props.coverIntroFrames ?? 0) : 0;
+  const coverOverlay =
+    coverIntroFrames > 0 && props.coverPoster && frame < coverIntroFrames ? (
+      <AbsoluteFill style={{ zIndex: 100 }}>
+        <EditorialCoverPoster
+          {...props.coverPoster}
+          releaseScreenshotFile={props.coverPoster.releaseScreenshotFile || props.releaseScreenshotFile}
+        />
+      </AbsoluteFill>
+    ) : null;
+
+  // Build synchronized SFX cue timeline across all scenes (shifted by coverIntroFrames)
+  let cursor = coverIntroFrames;
   const sfxCues: SfxCue[] = props.scenes.flatMap((scene, i) => {
     const start = cursor;
     cursor += scene.durationInFrames;
     const cues: SfxCue[] = [
-      { frame: i === 0 ? 0 : Math.max(0, start - SCENE_SOUND_LEAD_FRAMES), sound: "mallet" },
+      { frame: i === 0 ? coverIntroFrames : Math.max(coverIntroFrames, start - SCENE_SOUND_LEAD_FRAMES), sound: "mallet" },
       ...scene.reveals.map((r) => ({
         frame: start + Math.round(scene.speechFrames * r.ratio),
         sound: r.sound,
@@ -75,7 +87,8 @@ export const EmulatorNewsVideo: React.FC<EmulatorVideoProps> = (props) => {
   // Gentle ambient orb drift across the entire clip
   const driftX = Math.sin(frame / 45) * 40;
   const driftY = Math.cos(frame / 55) * 35;
-  const progressPct = Math.min(100, (frame / Math.max(1, props.totalDurationInFrames)) * 100);
+  const contentDuration = Math.max(1, props.totalDurationInFrames - coverIntroFrames);
+  const progressPct = Math.min(100, (Math.max(0, frame - coverIntroFrames) / contentDuration) * 100);
 
   const isEditorial =
     props.visualTheme === "editorial" ||
@@ -119,6 +132,11 @@ export const EmulatorNewsVideo: React.FC<EmulatorVideoProps> = (props) => {
         <SfxTrack cues={sfxCues} />
 
         <Series>
+          {coverIntroFrames > 0 ? (
+            <Series.Sequence key="cover-intro" durationInFrames={coverIntroFrames}>
+              <AbsoluteFill />
+            </Series.Sequence>
+          ) : null}
           {props.scenes.map((scene, idx) => (
             <Series.Sequence key={`${scene.beatIndex}-${scene.cardStyle}`} durationInFrames={scene.durationInFrames}>
               <EditorialSceneShell
@@ -135,6 +153,7 @@ export const EmulatorNewsVideo: React.FC<EmulatorVideoProps> = (props) => {
             </Series.Sequence>
           ))}
         </Series>
+        {coverOverlay}
       </AbsoluteFill>
     );
   }
@@ -209,6 +228,11 @@ export const EmulatorNewsVideo: React.FC<EmulatorVideoProps> = (props) => {
 
       {/* Main Series of Animated Scenes */}
       <Series>
+        {coverIntroFrames > 0 ? (
+          <Series.Sequence key="cover-intro-classic" durationInFrames={coverIntroFrames}>
+            <AbsoluteFill />
+          </Series.Sequence>
+        ) : null}
         {props.scenes.map((scene, idx) => (
           <Series.Sequence key={`${scene.beatIndex}-${scene.cardStyle}`} durationInFrames={scene.durationInFrames}>
             <SceneShell
@@ -245,6 +269,7 @@ export const EmulatorNewsVideo: React.FC<EmulatorVideoProps> = (props) => {
           }}
         />
       </div>
+      {coverOverlay}
     </AbsoluteFill>
   );
 };

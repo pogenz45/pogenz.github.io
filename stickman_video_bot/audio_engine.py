@@ -222,6 +222,7 @@ def build_project_audio(
     work_dir: Path,
     *,
     max_seconds: float | None = None,
+    intro_lead_sec: float = 0.0,
     use_synthetic_voice: bool = False,
 ) -> dict:
     """Build 3-layer mastered audio (Voice + Ambience + Synced SFX) and return exact shot timings."""
@@ -229,7 +230,7 @@ def build_project_audio(
     shot_clips: list[Path] = []
     timings: list[dict] = []
 
-    cursor = 0.0
+    cursor = max(0.0, float(intro_lead_sec))
     pad_between = 0.22
 
     for shot in project.shots:

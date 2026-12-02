@@ -66,6 +66,7 @@ class ChannelOverride(BaseModel):
     tags: list[str] | None = None
     scheduled_at: datetime | None = None
     thumbnail_path: Path | None = None
+    video_cover_timestamp_ms: int | None = None
     privacy: str | None = None
     is_ai_generated: bool | None = None
     post_mode: Literal["DIRECT_POST", "MEDIA_UPLOAD"] | None = None
@@ -84,6 +85,7 @@ class PublishRequest(BaseModel):
     hashtags: list[str] = Field(default_factory=list)
     tags: list[str] = Field(default_factory=list)
     thumbnail_path: Path | None = None
+    video_cover_timestamp_ms: int | None = None
 
     # Lịch đăng mặc định (naive -> hiểu theo timezone mặc định; aware -> giữ timezone)
     scheduled_at: datetime | None = None
@@ -114,6 +116,7 @@ class ResolvedTargetPayload(BaseModel):
     caption: str
     tags: list[str] = Field(default_factory=list)
     thumbnail_path: Path | None = None
+    video_cover_timestamp_ms: int | None = None
     scheduled_at: datetime | None = None
     timezone: str = "Asia/Ho_Chi_Minh"
     privacy: str

@@ -9,7 +9,14 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from .audio_engine import build_project_audio
-from .config import CODE_ENGINE_STYLES, RATIO_DIMENSIONS, StylePreset, resolve_font_path
+from .config import (
+    CODE_ENGINE_STYLES,
+    COVER_INTRO_SECONDS,
+    RATIO_DIMENSIONS,
+    TIKTOK_COVER_TIMESTAMP_MS,
+    StylePreset,
+    resolve_font_path,
+)
 from .schemas import CharacterProfile, StickmanProject, StickmanShot
 
 
@@ -718,8 +725,8 @@ def _load_fonts(width: int, height: int) -> dict[str, ImageFont.FreeTypeFont]:
     }
 
 
-def render_thumbnail_image(project: StickmanProject, out_path: Path, ratio: str = "16:9") -> Path:
-    """Render iconic @IfverseTales high-contrast White+Yellow 2-3 word Thumbnail / Cover PNG."""
+def build_thumbnail_image(project: StickmanProject, ratio: str = "16:9") -> Image.Image:
+    """Build iconic @IfverseTales high-contrast White+Yellow 2-3 word Thumbnail / Cover Image."""
     w, h = RATIO_DIMENSIONS[ratio]
     preset = CODE_ENGINE_STYLES[project.style_id]
     frame = _make_base_background(w, h, preset)
@@ -739,7 +746,7 @@ def render_thumbnail_image(project: StickmanProject, out_path: Path, ratio: str 
         if hook_shot.prop != "none":
             _draw_prop(draw, hook_shot.prop, hook_shot.prop_label, w * 0.46, h * 0.58, scale * 1.0, 0.55, 2.0, preset, fonts["prop"], fonts["mono"])
 
-    # Huge White + Yellow 2-3 word headline
+    # Huge White + Yellow 2-3 word headline (auto-fitted cleanly within canvas width)
     display_p = str(resolve_font_path("display"))
     big_font = ImageFont.truetype(display_p, int((132 if is_portrait else 112) * scale))
     sub_font = ImageFont.truetype(display_p, int((58 if is_portrait else 48) * scale))
@@ -755,14 +762,22 @@ def render_thumbnail_image(project: StickmanProject, out_path: Path, ratio: str 
     sub = (project.thumbnail_subline or "").upper()
 
     if is_portrait:
-        _draw_centered_text_with_outline(draw, head, w * 0.50, h * 0.14, big_font, (*preset.text_highlight, 255), outline_c, stroke=10)
+        _draw_centered_text_with_outline(draw, head, w * 0.50, h * 0.14, big_font, (*preset.text_highlight, 255), outline_c, stroke=10, max_width=w * 0.88)
         if sub:
-            _draw_centered_text_with_outline(draw, sub, w * 0.50, h * 0.24, sub_font, (*preset.text_primary, 255), outline_c, stroke=6)
+            _draw_centered_text_with_outline(draw, sub, w * 0.50, h * 0.24, sub_font, (*preset.text_primary, 255), outline_c, stroke=6, max_width=w * 0.86)
     else:
-        draw.text((int(56 * scale), int(150 * scale)), head, font=big_font, fill=(*preset.text_highlight, 255), stroke_width=10, stroke_fill=outline_c)
+        fitted_big = _fit_font(big_font, head, w * 0.56)
+        draw.text((int(56 * scale), int(150 * scale)), head, font=fitted_big, fill=(*preset.text_highlight, 255), stroke_width=10, stroke_fill=outline_c)
         if sub:
-            draw.text((int(60 * scale), int(295 * scale)), sub, font=sub_font, fill=(*preset.text_primary, 255), stroke_width=6, stroke_fill=outline_c)
+            fitted_sub = _fit_font(sub_font, sub, w * 0.54)
+            draw.text((int(60 * scale), int(295 * scale)), sub, font=fitted_sub, fill=(*preset.text_primary, 255), stroke_width=6, stroke_fill=outline_c)
 
+    return frame
+
+
+def render_thumbnail_image(project: StickmanProject, out_path: Path, ratio: str = "16:9") -> Path:
+    """Render iconic @IfverseTales high-contrast White+Yellow 2-3 word Thumbnail / Cover PNG."""
+    frame = build_thumbnail_image(project, ratio=ratio)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     frame.save(out_path, format="PNG")
     return out_path
@@ -803,30 +818,36 @@ def render_stickman_video(
     *,
     preview_only: bool = False,
     preview_seconds: float = 20.0,
+    embed_cover_intro: bool = True,
     use_synthetic_voice: bool = False,
 ) -> dict[str, Any]:
-    """End-to-end Code Engine B renderer: 3-layer Audio + 30fps Stickman Animation -> MP4 + QA Sheet + Thumbnails."""
+    """End-to-end Code Engine B renderer: 0.20s Cover Poster Intro + 3-layer Audio + 30fps Stickman Animation -> MP4."""
     output_dir.mkdir(parents=True, exist_ok=True)
     work_dir = output_dir / "_work"
     work_dir.mkdir(parents=True, exist_ok=True)
+
+    width, height = RATIO_DIMENSIONS[project.ratio]
+    fps = int(project.fps or 30)
+    intro_frames = max(0, int(round(COVER_INTRO_SECONDS * fps))) if embed_cover_intro else 0
+    intro_lead_sec = round(intro_frames / fps, 3)
 
     audio_manifest = build_project_audio(
         project=project,
         work_dir=work_dir,
         max_seconds=preview_seconds if preview_only else None,
+        intro_lead_sec=intro_lead_sec,
         use_synthetic_voice=use_synthetic_voice,
     )
     total_dur = float(audio_manifest["total_duration"])
     timings = audio_manifest["shot_timings"]
     shot_by_id = {s.shot_id: s for s in project.shots}
-
-    width, height = RATIO_DIMENSIONS[project.ratio]
-    fps = int(project.fps or 30)
     total_frames = max(1, int(math.ceil(total_dur * fps)))
 
     preset = CODE_ENGINE_STYLES[project.style_id]
     base_bg = _make_base_background(width, height, preset)
     fonts = _load_fonts(width, height)
+    cover_frame = build_thumbnail_image(project, ratio=project.ratio) if intro_frames > 0 else None
+    cover_bytes = cover_frame.tobytes() if cover_frame is not None else b""
 
     out_mp4 = output_dir / ("preview_20s.mp4" if preview_only else "final_video.mp4")
 
@@ -879,6 +900,9 @@ def render_stickman_video(
 
         try:
             for frame_idx in range(total_frames):
+                if frame_idx < intro_frames and cover_frame is not None:
+                    proc.stdin.write(cover_bytes)
+                    continue
                 t_global = frame_idx / fps
                 active_timing = timings[-1]
                 for item in timings:
@@ -921,6 +945,8 @@ def render_stickman_video(
         "resolution": f"{width}x{height}",
         "fps": fps,
         "shots_rendered": len(timings),
+        "cover_intro_frames": intro_frames,
+        "video_cover_timestamp_ms": TIKTOK_COVER_TIMESTAMP_MS if intro_frames > 0 else 1000,
         "preview_only": preview_only,
     }
 

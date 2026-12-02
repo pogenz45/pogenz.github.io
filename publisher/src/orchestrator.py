@@ -117,6 +117,16 @@ class HybridOrchestrator:
         thumbnail_path = (
             ov.thumbnail_path if ov and ov.thumbnail_path is not None else request.thumbnail_path
         )
+        default_cover_ts = defaults.get("video_cover_timestamp_ms")
+        video_cover_ts = (
+            ov.video_cover_timestamp_ms
+            if ov and ov.video_cover_timestamp_ms is not None
+            else (
+                request.video_cover_timestamp_ms
+                if request.video_cover_timestamp_ms is not None
+                else (int(default_cover_ts) if default_cover_ts is not None else None)
+            )
+        )
 
         default_privacy = (
             defaults.get("privacy_status", "public")
@@ -151,6 +161,7 @@ class HybridOrchestrator:
             caption=caption,
             tags=tags,
             thumbnail_path=thumbnail_path,
+            video_cover_timestamp_ms=video_cover_ts,
             scheduled_at=scheduled_at,
             timezone=request.timezone or self.settings.default_timezone,
             privacy=privacy,

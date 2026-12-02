@@ -193,6 +193,7 @@ def test_publisher_bridge_strictly_locks_tiktok_2_and_run_once_offline(tmp_path:
     out_dir = tmp_path / "smoke_auto_stickman"
     manifest = json.loads((out_dir / "publish_manifest.json").read_text(encoding="utf-8"))
     assert manifest["target_channels"] == ["tiktok_2"]
+    assert manifest["video_cover_timestamp_ms"] == 60
     assert (out_dir / "final_video.mp4").exists()
     seen_data = json.loads(seen_file.read_text(encoding="utf-8"))
     assert "smoke_auto_stickman" in seen_data["seen"]
