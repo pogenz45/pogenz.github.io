@@ -197,3 +197,139 @@ def test_publisher_bridge_strictly_locks_tiktok_2_and_run_once_offline(tmp_path:
     assert (out_dir / "final_video.mp4").exists()
     seen_data = json.loads(seen_file.read_text(encoding="utf-8"))
     assert "smoke_auto_stickman" in seen_data["seen"]
+
+
+def test_idea_generator_all_tiers_pass_rubric_and_never_repeat(tmp_path: Path) -> None:
+    from stickman_video_bot.idea_generator import (
+        FRESH_EPISODE_BLUEPRINTS,
+        _COMBO_SEEDS,
+        _build_combo_episode,
+        _synthesize_matrix_episode,
+        generate_sequel_episode,
+        list_idea_pool_stats,
+    )
+    from stickman_video_bot.topic_bank import (
+        DAILY_PILLAR_ROTATION,
+        SeenEpisodesStore,
+        episode_to_project,
+        select_or_generate_next_episode,
+    )
+
+    stats = list_idea_pool_stats()
+    assert stats["total_distinct_pre_sequel"] >= 40
+
+    # 1. Every bespoke fresh blueprint must pass >= 90/100 with 0 fatal errors
+    for ep in FRESH_EPISODE_BLUEPRINTS:
+        proj = episode_to_project(ep, ratio="9:16", language="vi")
+        assert proj.voice == "vi-VN-NamMinhNeural"
+        audit = audit_stickman_project(proj)
+        assert audit.passed is True, f"{ep['uid']} failed: {audit.fatal_errors} / {audit.warnings}"
+        assert audit.total_score >= 90, f"{ep['uid']} low score {audit.total_score}: {audit.warnings}"
+
+    # 2. Every combo seed must pass >= 90/100
+    for pillar, seeds in _COMBO_SEEDS.items():
+        for seed in seeds:
+            ep = _build_combo_episode(seed, pillar, avoid_style=None)
+            proj = episode_to_project(ep, ratio="9:16", language="vi")
+            audit = audit_stickman_project(proj)
+            assert audit.passed is True, f"{ep['uid']} failed: {audit.fatal_errors}"
+            assert audit.total_score >= 90, f"{ep['uid']} low score {audit.total_score}: {audit.warnings}"
+
+    # 3. Matrix concept & PART 2 sequel must pass >= 90/100
+    mat = _synthesize_matrix_episode("what_if", set(), avoid_style=None)
+    assert mat is not None
+    mat_audit = audit_stickman_project(episode_to_project(mat, ratio="9:16", language="vi"))
+    assert mat_audit.passed is True and mat_audit.total_score >= 90
+
+    seq = generate_sequel_episode(
+        [{"uid": "what_if_iq_500", "slug": "what_if_iq_500_24h", "title": "Điều gì xảy ra nếu bạn có IQ 500 trong 24 giờ?", "style_id": "S1_IFVERSE_NOIR", "archetype": "what_if"}],
+        {"what_if_iq_500"},
+    )
+    assert seq is not None and seq["uid"] == "what_if_iq_500_part2"
+    seq_audit = audit_stickman_project(episode_to_project(seq, ratio="9:16", language="vi"))
+    assert seq_audit.passed is True and seq_audit.total_score >= 90
+
+    # 4. 40 consecutive episodes across 4 pillars produce 40 distinct UIDs (bank -> auto_generated)
+    store = SeenEpisodesStore(tmp_path / "seen_40.json")
+    seen_uids_order: list[str] = []
+    sources: set[str] = set()
+    for i in range(40):
+        pillar = DAILY_PILLAR_ROTATION[i % len(DAILY_PILLAR_ROTATION)]
+        ep, src = select_or_generate_next_episode(store, preferred_pillar=pillar)
+        assert ep is not None
+        assert ep["uid"] not in seen_uids_order, f"Duplicate generated at step {i}: {ep['uid']}"
+        proj = episode_to_project(ep, ratio="9:16", language="vi")
+        audit = audit_stickman_project(proj)
+        assert audit.passed is True and audit.total_score >= 90
+        seen_uids_order.append(ep["uid"])
+        sources.add(src)
+        store.mark_seen(
+            ep["uid"],
+            {"slug": ep["slug"], "title": ep["title"], "style_id": ep["style_id"], "archetype": ep["story_archetype"]},
+        )
+    assert len(set(seen_uids_order)) == 40
+    assert sources == {"bank", "auto_generated"}
+
+
+def test_daily_4_slot_rotation_and_limit_enforcement(tmp_path: Path) -> None:
+    from datetime import datetime
+    from stickman_video_bot.topic_bank import (
+        DAILY_PILLAR_ROTATION,
+        SeenEpisodesStore,
+        decide_daily_stickman_slot,
+    )
+
+    seen_file = tmp_path / "seen_daily.json"
+    store = SeenEpisodesStore(seen_file)
+    fixed_now = datetime(2026, 12, 2, 10, 0, 0)
+
+    # Yesterday's post must NOT count toward today's 4-slot quota
+    store.mark_seen("old_ep", {"archetype": "what_if", "style_id": "S1_IFVERSE_NOIR"}, produced_at="2026-12-01T21:00:00")
+
+    chosen_pillars: list[str] = []
+    for slot_num in range(1, 5):
+        slot = decide_daily_stickman_slot(store, daily_limit=4, now_dt=fixed_now)
+        assert slot["limit_reached"] is False
+        assert slot["slot_index"] == slot_num
+        assert slot["count_today"] == slot_num - 1
+        chosen_pillars.append(slot["preferred_pillar"])
+        store.mark_seen(
+            f"today_ep_{slot_num}",
+            {"archetype": slot["preferred_pillar"], "style_id": f"STYLE_{slot_num}"},
+            produced_at=f"2026-12-02T0{slot_num + 7}:30:00",
+        )
+    assert tuple(chosen_pillars) == DAILY_PILLAR_ROTATION
+
+    # Slot #5 must be blocked cleanly
+    slot5 = decide_daily_stickman_slot(store, daily_limit=4, now_dt=fixed_now)
+    assert slot5["limit_reached"] is True
+    assert slot5["count_today"] == 4
+    assert slot5["remaining_today"] == 0
+
+    # CLI run-once must exit 0 and skip rendering when 4/4 reached today
+    store_today = SeenEpisodesStore(tmp_path / "seen_cli_cap.json")
+    for idx, pillar in enumerate(DAILY_PILLAR_ROTATION, start=1):
+        store_today.mark_seen(f"live_ep_{idx}", {"archetype": pillar, "style_id": "S1_IFVERSE_NOIR"})
+    store_today.save()
+
+    out_dir = tmp_path / "cap_out"
+    rc_skip = cli_main(
+        [
+            "run-once",
+            "--daily-limit",
+            "4",
+            "--seen-file",
+            str(tmp_path / "seen_cli_cap.json"),
+            "--output-root",
+            str(out_dir),
+            "--synthetic-voice",
+        ]
+    )
+    assert rc_skip == 0
+    assert not out_dir.exists()
+
+
+def test_cli_slot_status_and_gen_ideas(tmp_path: Path) -> None:
+    seen_file = tmp_path / "seen_status.json"
+    assert cli_main(["slot-status", "--seen-file", str(seen_file)]) == 0
+    assert cli_main(["gen-ideas", "--count", "4", "--pillar", "all", "--json", "--seen-file", str(seen_file)]) == 0

@@ -1,13 +1,63 @@
 param(
+    [switch]$DryRun,
     [switch]$Live,
+    [switch]$PreferFresh,
+    [int]$DailyLimit = 4,
     [string]$Uid = "",
     [string]$Style = "",
+    [ValidateSet("auto", "what_if", "explainer", "prehistoric_satire", "survival_clock")]
+    [string]$Pillar = "auto",
     [ValidateSet("smart", "manifest", "now")]
     [string]$UploadSchedule = "smart",
-    [switch]$SkipPreview
+    [int]$NetworkWaitSeconds = 45
 )
 
 $ErrorActionPreference = "Stop"
+
+# Windows API helper to keep PC awake (without turning display on) while running unattended after S3 Wake
+Add-Type -TypeDefinition @"
+using System;
+using System.Runtime.InteropServices;
+public static class StickmanWakePowerHelper {
+    public const uint ES_CONTINUOUS = 0x80000000;
+    public const uint ES_SYSTEM_REQUIRED = 0x00000001;
+    [DllImport("kernel32.dll", CharSet = CharSet.Auto, SetLastError = true)]
+    public static extern uint SetThreadExecutionState(uint esFlags);
+}
+"@ -ErrorAction SilentlyContinue
+
+function Wait-ForNetworkReady {
+    param(
+        [int]$TimeoutSeconds = 45,
+        [string]$LogPath = ""
+    )
+    $deadline = (Get-Date).AddSeconds($TimeoutSeconds)
+    $attempt = 0
+    while ((Get-Date) -lt $deadline) {
+        $attempt++
+        try {
+            $client = New-Object System.Net.Sockets.TcpClient
+            $iar = $client.BeginConnect("github.com", 443, $null, $null)
+            $connected = $iar.AsyncWaitHandle.WaitOne(2500, $false)
+            if ($connected -and $client.Connected) {
+                $client.EndConnect($iar)
+                $client.Close()
+                if ($LogPath) {
+                    "[WAKE-NET] Network ready on attempt $attempt at $(Get-Date -Format 'HH:mm:ss')." | Out-File -FilePath $LogPath -Append -Encoding UTF8
+                }
+                return $true
+            }
+            $client.Close()
+        } catch {
+            # Card mang co the dang reconnect sau khi tinh day tu Sleep S3
+        }
+        Start-Sleep -Seconds 3
+    }
+    if ($LogPath) {
+        "[WAKE-NET] Warning: Network check timed out after ${TimeoutSeconds}s; continuing anyway." | Out-File -FilePath $LogPath -Append -Encoding UTF8
+    }
+    return $false
+}
 
 $ProjectRoot = "d:\Project\AI_video_tiktok"
 $PythonExe = "C:\Users\nghialt2\AppData\Local\Programs\Python\Python310\python.exe"
@@ -44,24 +94,37 @@ $LogFile = Join-Path $LogDir "stickman_run_$stamp.log"
 Set-Content -Path $LockFile -Value "PID=$PID Started=$(Get-Date -Format o)" -Encoding UTF8
 
 try {
+    try {
+        [StickmanWakePowerHelper]::SetThreadExecutionState([StickmanWakePowerHelper]::ES_CONTINUOUS -bor [StickmanWakePowerHelper]::ES_SYSTEM_REQUIRED) | Out-Null
+    } catch {}
+
     Set-Location $ProjectRoot
-    "=== Stickman Bot Run (@stickman.what_if / tiktok_2) started at $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz') ===" | Out-File -FilePath $LogFile -Encoding UTF8
+    "=== Stickman Bot 4xDaily Run (@stickman.what_if / tiktok_2) started at $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz') ===" | Out-File -FilePath $LogFile -Encoding UTF8
+
+    if ($NetworkWaitSeconds -gt 0) {
+        Wait-ForNetworkReady -TimeoutSeconds $NetworkWaitSeconds -LogPath $LogFile | Out-Null
+    }
 
     $argsList = @(
         "-u",
         (Join-Path $ProjectRoot "stickman_video_bot\cli.py"),
         "run-once",
+        "--daily-limit", "$DailyLimit",
+        "--pillar", $Pillar,
         "--ratio", "9:16",
         "--lang", "vi",
         "--channels", "tiktok_2",
         "--commit-seen",
+        "--skip-preview",
         "--auto-upload",
         "--upload-schedule", $UploadSchedule
     )
     if ($Uid) { $argsList += @("--uid", $Uid) }
     if ($Style) { $argsList += @("--style", $Style) }
-    if ($SkipPreview) { $argsList += "--skip-preview" }
-    if ($Live) { $argsList += "--upload-live" }
+    if ($PreferFresh) { $argsList += "--prefer-fresh" }
+    if (-not $DryRun) {
+        $argsList += "--upload-live"
+    }
 
     "Command: $PythonExe $($argsList -join ' ')" | Out-File -FilePath $LogFile -Append -Encoding UTF8
     $prevPref = $ErrorActionPreference
@@ -75,7 +138,17 @@ try {
     $ErrorActionPreference = $prevPref
 
     "=== Finished at $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz') with exit code $exitCode ===" | Out-File -FilePath $LogFile -Append -Encoding UTF8
+
+    # Keep latest 60 log files only
+    Get-ChildItem -Path $LogDir -Filter "stickman_run_*.log" |
+        Sort-Object LastWriteTime -Descending |
+        Select-Object -Skip 60 |
+        Remove-Item -Force -ErrorAction SilentlyContinue
+
     exit $exitCode
 } finally {
+    try {
+        [StickmanWakePowerHelper]::SetThreadExecutionState([StickmanWakePowerHelper]::ES_CONTINUOUS) | Out-Null
+    } catch {}
     Remove-Item -Force $LockFile -ErrorAction SilentlyContinue
 }

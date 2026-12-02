@@ -1,0 +1,32 @@
+{
+  "seen": {
+    "what_if_iq_500": {
+      "uid": "what_if_iq_500",
+      "produced_at": "2026-12-02T11:07:39",
+      "slug": "what_if_iq_500_24h",
+      "title": "Điều gì xảy ra nếu bạn có IQ 500 trong 24 giờ?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "rubric_score": 100,
+      "target_channels": [
+        "tiktok_2"
+      ],
+      "remote_post_id": "6b0f997009c04549c7d18888"
+    }
+  },
+  "history": [
+    {
+      "uid": "what_if_iq_500",
+      "produced_at": "2026-12-02T11:07:39",
+      "slug": "what_if_iq_500_24h",
+      "title": "Điều gì xảy ra nếu bạn có IQ 500 trong 24 giờ?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "rubric_score": 100,
+      "target_channels": [
+        "tiktok_2"
+      ],
+      "remote_post_id": "6b0f997009c04549c7d18888"
+    }
+  ]
+}

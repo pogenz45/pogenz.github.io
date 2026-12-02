@@ -20,6 +20,7 @@ from stickman_video_bot.config import (
     VOICE_PROFILES,
     resolve_font_path,
 )
+from stickman_video_bot.idea_generator import generate_fresh_episode, list_idea_pool_stats
 from stickman_video_bot.publisher_bridge import (
     DEFAULT_STICKMAN_CHANNELS,
     run_stickman_queue,
@@ -33,12 +34,18 @@ from stickman_video_bot.story_engine import (
     export_publishing_kit,
 )
 from stickman_video_bot.topic_bank import (
+    DAILY_PILLAR_ROTATION,
+    DAILY_SLOT_TIMES,
+    DEFAULT_STICKMAN_DAILY_LIMIT,
     SEEN_EPISODES_FILE,
     TOPIC_BANK_FILE,
     SeenEpisodesStore,
+    append_episodes_to_bank,
+    decide_daily_stickman_slot,
     episode_to_project,
     load_topic_bank,
     select_next_episode,
+    select_or_generate_next_episode,
 )
 
 
@@ -65,17 +72,30 @@ def _cmd_doctor(_args: argparse.Namespace) -> int:
     episodes = load_topic_bank()
     store = SeenEpisodesStore()
     unseen_count = sum(1 for ep in episodes if not store.is_seen(ep["uid"]))
+    slot = decide_daily_stickman_slot(store, daily_limit=DEFAULT_STICKMAN_DAILY_LIMIT)
 
     payload = {
         "ok": all(checks.values()),
         "checks": checks,
         "voices": VOICE_PROFILES,
         "default_upload_channels": DEFAULT_STICKMAN_CHANNELS,
+        "daily_rule": {
+            "posts_per_day": DEFAULT_STICKMAN_DAILY_LIMIT,
+            "slot_times_vn": list(DAILY_SLOT_TIMES),
+            "pillar_rotation": list(DAILY_PILLAR_ROTATION),
+            "today_status": {
+                "local_date": slot["local_date"],
+                "count_today": slot["count_today"],
+                "remaining_today": slot["remaining_today"],
+                "next_pillar": slot["preferred_pillar"],
+            },
+        },
         "topic_bank": {
             "path": str(TOPIC_BANK_FILE),
             "total_episodes": len(episodes),
             "unseen_episodes": unseen_count,
         },
+        "auto_idea_generator": list_idea_pool_stats(),
         "output_root": str(STICKMAN_OUTPUT_ROOT),
         "isolation_note": "Bot Stickman độc lập 100%, khóa kênh đăng tiktok_2 (@stickman.what_if), 0% ảnh hưởng tới emulator_bot.",
     }
@@ -96,10 +116,18 @@ def _cmd_styles(_args: argparse.Namespace) -> int:
 def _cmd_bank_list(args: argparse.Namespace) -> int:
     episodes = load_topic_bank(args.bank_path)
     store = SeenEpisodesStore(args.seen_file)
-    next_ep = select_next_episode(store, bank_path=args.bank_path)
+    slot = decide_daily_stickman_slot(store, daily_limit=DEFAULT_STICKMAN_DAILY_LIMIT)
+    next_ep, next_src = select_or_generate_next_episode(
+        store,
+        bank_path=args.bank_path,
+        preferred_pillar=slot["preferred_pillar"],
+    )
     next_uid = next_ep["uid"] if next_ep else None
 
-    print(f"=== Stickman What-If Topic Bank ({len(episodes)} episodes | Target: tiktok_2 @stickman.what_if) ===")
+    print(
+        f"=== Stickman What-If Topic Bank ({len(episodes)} curated | Today: {slot['count_today']}/{slot['daily_limit']} | "
+        f"Next Pillar: {slot['preferred_pillar']} | Target: tiktok_2 @stickman.what_if) ==="
+    )
     for idx, ep in enumerate(episodes, start=1):
         uid = ep["uid"]
         status = "SEEN" if store.is_seen(uid) else ("NEXT" if uid == next_uid else "NEW ")
@@ -107,7 +135,138 @@ def _cmd_bank_list(args: argparse.Namespace) -> int:
             f"{idx:2d}. [{status}] {uid:<28} | {ep.get('style_id'):<21} | "
             f"{ep.get('story_archetype'):<18} | {ep.get('title')}"
         )
+    if next_src == "auto_generated" and next_ep:
+        print(
+            f"\n[AUTO-GEN READY] Tập kế tiếp sẽ tự sinh từ idea_generator.py: "
+            f"{next_ep['uid']} [{next_ep['style_id']} | {next_ep['story_archetype']}] -> {next_ep['title']}"
+        )
     return 0
+
+
+def _cmd_slot_status(args: argparse.Namespace) -> int:
+    """Display today's 4-posts/day Stickman quota status, pillars covered, and exact next episode preview."""
+    store = SeenEpisodesStore(args.seen_file)
+    slot = decide_daily_stickman_slot(store, daily_limit=args.daily_limit)
+    next_ep, next_source = select_or_generate_next_episode(
+        store,
+        bank_path=args.bank_path,
+        preferred_pillar=slot["preferred_pillar"],
+        prefer_fresh=args.prefer_fresh,
+    )
+
+    next_preview = None
+    if next_ep is not None:
+        proj = episode_to_project(next_ep, ratio="9:16", language="vi")
+        audit = audit_stickman_project(proj)
+        next_preview = {
+            "uid": next_ep["uid"],
+            "source": next_source,
+            "pillar": next_ep["story_archetype"],
+            "style_id": next_ep["style_id"],
+            "thumbnail_headline": next_ep.get("thumbnail_headline"),
+            "title": next_ep["title"],
+            "rubric_score": audit.total_score,
+            "rubric_passed": audit.passed,
+        }
+
+    payload = {
+        "channel": "tiktok_2 (@stickman.what_if)",
+        "rule": ".agents/rules/stickman-auto-publish.md",
+        "daily_schedule_vn": [
+            {"slot": idx + 1, "time": DAILY_SLOT_TIMES[idx], "pillar": DAILY_PILLAR_ROTATION[idx]}
+            for idx in range(len(DAILY_PILLAR_ROTATION))
+        ],
+        "today": slot,
+        "next_episode_preview": next_preview,
+        "auto_generator_capacity": list_idea_pool_stats(),
+    }
+    print(json.dumps(payload, ensure_ascii=False, indent=2))
+    return 0
+
+
+def _cmd_gen_ideas(args: argparse.Namespace) -> int:
+    """Auto-generate N fresh, non-duplicate, Rubric-verified Stickman episodes across pillars."""
+    store = SeenEpisodesStore(args.seen_file)
+    bank_episodes = load_topic_bank(args.bank_path)
+    used_uids = store.seen_uids() | {str(ep.get("uid", "")) for ep in bank_episodes}
+    history = store.history()
+    avoid_style = store.last_style_id()
+
+    if args.pillar == "all":
+        pillars_seq = [DAILY_PILLAR_ROTATION[i % len(DAILY_PILLAR_ROTATION)] for i in range(args.count)]
+    else:
+        pillars_seq = [args.pillar for _ in range(args.count)]
+
+    generated_list: list[dict] = []
+    report_items: list[dict] = []
+
+    for idx, pillar in enumerate(pillars_seq, start=1):
+        ep = generate_fresh_episode(
+            pillar=pillar,
+            seen_uids=used_uids,
+            seen_records=history,
+            avoid_style=avoid_style,
+        )
+        proj = episode_to_project(ep, ratio=args.ratio, language=args.lang)
+        audit = audit_stickman_project(proj)
+        used_uids.add(ep["uid"])
+        avoid_style = ep["style_id"]
+        history.append(
+            {
+                "uid": ep["uid"],
+                "slug": ep["slug"],
+                "title": ep["title"],
+                "style_id": ep["style_id"],
+                "archetype": ep["story_archetype"],
+            }
+        )
+        generated_list.append(ep)
+        report_items.append(
+            {
+                "index": idx,
+                "uid": ep["uid"],
+                "pillar": ep["story_archetype"],
+                "style_id": ep["style_id"],
+                "thumbnail": f"{ep.get('thumbnail_headline')} | {ep.get('thumbnail_subline')}",
+                "title": ep["title"],
+                "shots": len(ep.get("shots", [])),
+                "rubric_score": audit.total_score,
+                "rubric_passed": audit.passed,
+                "fatal_errors": audit.fatal_errors,
+            }
+        )
+
+    saved_count = 0
+    if args.save_to_bank:
+        saved_count = append_episodes_to_bank(generated_list, bank_path=args.bank_path)
+
+    if args.json:
+        print(
+            json.dumps(
+                {
+                    "generated_count": len(report_items),
+                    "saved_to_bank": saved_count,
+                    "ideas": report_items,
+                },
+                ensure_ascii=False,
+                indent=2,
+            )
+        )
+    else:
+        print(f"=== Tự Động Sinh {len(report_items)} Chủ Đề Stickman Mới Mẻ (Target: tiktok_2 @stickman.what_if) ===")
+        for item in report_items:
+            ok_lbl = "PASS" if item["rubric_passed"] else "FAIL"
+            print(
+                f"{item['index']:2d}. [{ok_lbl} {item['rubric_score']}/100] [{item['pillar']:<18} | {item['style_id']:<21}] "
+                f"{item['uid']}"
+            )
+            print(f"    Title: {item['title']}")
+            print(f"    Thumb: {item['thumbnail']}")
+        if args.save_to_bank:
+            print(f"\nĐã lưu thêm {saved_count} tập mới vào {args.bank_path}")
+
+    all_passed = all(i["rubric_passed"] for i in report_items)
+    return 0 if all_passed else 1
 
 
 def _write_project_artifacts(project: StickmanProject, project_dir: Path) -> dict[str, Path]:
@@ -251,9 +410,16 @@ def _cmd_quick(args: argparse.Namespace) -> int:
 
 
 def _cmd_run_once(args: argparse.Namespace) -> int:
-    """Autonomous end-to-end Stickman Bot cycle: Pick unseen topic -> QA -> Render -> Manifest -> Optional Upload to tiktok_2."""
+    """Autonomous 4-posts/day Stickman Bot cycle: Daily Slot Check -> Pick/Auto-Gen -> QA -> Render -> Manifest -> Optional Upload."""
     store = SeenEpisodesStore(args.seen_file)
+    slot = decide_daily_stickman_slot(store, daily_limit=args.daily_limit)
+
+    if slot["limit_reached"] and not args.force_daily_limit and not args.topic and not args.uid:
+        print(f"[STICKMAN BOT] SKIP: {slot['reason']}", flush=True)
+        return 0
+
     chosen_uid: str | None = None
+    ep_source = "custom_topic"
 
     if args.topic:
         project = build_project_from_topic(
@@ -267,16 +433,19 @@ def _cmd_run_once(args: argparse.Namespace) -> int:
         )
         chosen_uid = project.slug
     else:
-        ep = select_next_episode(
+        preferred_pillar = slot["preferred_pillar"] if args.pillar == "auto" else args.pillar
+        ep, ep_source = select_or_generate_next_episode(
             store,
             bank_path=args.bank_path,
             target_uid=args.uid,
+            preferred_pillar=preferred_pillar,
             preferred_style=args.style,
             allow_seen=args.allow_seen,
+            prefer_fresh=args.prefer_fresh,
         )
         if ep is None:
-            print("Không còn tập Stickman chưa chạy trong stickman_topics_bank.json (dùng --allow-seen hoặc thêm chủ đề mới).")
-            return 0
+            print(f"[STICKMAN BOT] Không tìm thấy tập '{args.uid}' (trạng thái: {ep_source}).", file=sys.stderr)
+            return 1
         chosen_uid = str(ep["uid"])
         project = episode_to_project(
             ep,
@@ -290,8 +459,9 @@ def _cmd_run_once(args: argparse.Namespace) -> int:
     audit = audit_stickman_project(project)
     (proj_dir / "rubric.json").write_text(json.dumps(audit.to_dict(), ensure_ascii=False, indent=2), encoding="utf-8")
     print(
-        f"[STICKMAN BOT] Episode={chosen_uid} | Style={project.style_id} | Ratio={project.ratio} | "
-        f"Voice={project.voice} | Rubric={audit.total_score}/100 (passed={audit.passed})",
+        f"[STICKMAN BOT] Slot=#{slot['slot_index']}/{args.daily_limit} | Source={ep_source} | "
+        f"Pillar={project.story_archetype} | Episode={chosen_uid} | Style={project.style_id} | "
+        f"Ratio={project.ratio} | Voice={project.voice} | Rubric={audit.total_score}/100 (passed={audit.passed})",
         flush=True,
     )
     if not audit.passed:
@@ -324,6 +494,7 @@ def _cmd_run_once(args: argparse.Namespace) -> int:
     full_res["rubric_score"] = audit.total_score
     full_res["manifest_path"] = str(manifest_path)
     full_res["target_channels"] = target_channels
+    full_res["source"] = ep_source
     (proj_dir / "render_manifest.json").write_text(json.dumps(full_res, ensure_ascii=False, indent=2), encoding="utf-8")
 
     if args.commit_seen and chosen_uid:
@@ -334,6 +505,7 @@ def _cmd_run_once(args: argparse.Namespace) -> int:
                 "title": project.title,
                 "style_id": project.style_id,
                 "archetype": project.story_archetype,
+                "source": ep_source,
                 "rubric_score": audit.total_score,
                 "video_path": full_res["video_path"],
                 "target_channels": target_channels,
@@ -342,8 +514,12 @@ def _cmd_run_once(args: argparse.Namespace) -> int:
         store.save()
 
     summary: dict = {
+        "slot_index": slot["slot_index"],
+        "daily_limit": args.daily_limit,
+        "source": ep_source,
         "uid": chosen_uid,
         "slug": project.slug,
+        "pillar": project.story_archetype,
         "rubric_score": audit.total_score,
         "target_channels": target_channels,
         "preview": preview_res,
@@ -411,11 +587,11 @@ def main(argv: list[str] | None = None) -> int:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
     parser = argparse.ArgumentParser(
-        description="Stickman Video Bot Riêng Biệt (Độc lập 100% — chuyên sản xuất & đăng video Stickman lên tiktok_2 @stickman.what_if)"
+        description="Stickman Video Bot Riêng Biệt (Độc lập 100% — 4 bài/ngày, tự sinh chủ đề mới mẻ, đăng tiktok_2 @stickman.what_if)"
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
-    p_doc = sub.add_parser("doctor", help="Kiểm tra FFmpeg, Pillow, numpy, edge-tts, font & kho chủ đề Stickman")
+    p_doc = sub.add_parser("doctor", help="Kiểm tra FFmpeg, Pillow, numpy, edge-tts, font, hạn mức 4 bài/ngày & kho chủ đề")
     p_doc.set_defaults(func=_cmd_doctor)
 
     p_st = sub.add_parser("styles", help="Liệt kê 5 phong cách Code Engine B & 9 phong cách Model Engine A")
@@ -426,12 +602,44 @@ def main(argv: list[str] | None = None) -> int:
     p_bank.add_argument("--seen-file", type=Path, default=SEEN_EPISODES_FILE)
     p_bank.set_defaults(func=_cmd_bank_list)
 
-    p_run = sub.add_parser("run-once", help="Chạy tự động 1 tập Stickman mới (chọn chủ đề -> QA -> Render -> Manifest tiktok_2 -> Optional Upload)")
-    p_run.add_argument("--uid", default=None, help="Chỉ định 1 mã tập cụ thể trong stickman_topics_bank.json")
-    p_run.add_argument("--topic", default=None, help="Hoặc nhập nhanh ý tưởng tùy chỉnh thay vì lấy từ kho")
+    p_slot = sub.add_parser("slot-status", help="Xem trạng thái 4 bài/ngày hôm nay & xem trước tập kế tiếp sẽ chạy/tự sinh")
+    p_slot.add_argument("--daily-limit", type=int, default=DEFAULT_STICKMAN_DAILY_LIMIT)
+    p_slot.add_argument("--prefer-fresh", action="store_true", help="Xem trước tập tự sinh mới từ idea_generator.py")
+    p_slot.add_argument("--bank-path", type=Path, default=TOPIC_BANK_FILE)
+    p_slot.add_argument("--seen-file", type=Path, default=SEEN_EPISODES_FILE)
+    p_slot.set_defaults(func=_cmd_slot_status)
+
+    p_gen = sub.add_parser("gen-ideas", help="Tự động sinh N chủ đề Stickman mới mẻ, không trùng và tự kiểm duyệt Rubric >= 80")
+    p_gen.add_argument("--count", type=int, default=4, help="Số chủ đề mới muốn sinh (mặc định 4 cho đủ 1 ngày)")
+    p_gen.add_argument(
+        "--pillar",
+        choices=["all", "what_if", "explainer", "prehistoric_satire", "survival_clock"],
+        default="all",
+        help="Chọn trụ cột nội dung hoặc 'all' để xoay vòng đủ 4 trụ cột",
+    )
+    p_gen.add_argument("--ratio", choices=list(RATIO_DIMENSIONS), default="9:16")
+    p_gen.add_argument("--lang", choices=["vi", "en"], default="vi")
+    p_gen.add_argument("--save-to-bank", action="store_true", help="Lưu nối tiếp các chủ đề mới sinh vào stickman_topics_bank.json")
+    p_gen.add_argument("--json", action="store_true", help="Xuất định dạng JSON")
+    p_gen.add_argument("--bank-path", type=Path, default=TOPIC_BANK_FILE)
+    p_gen.add_argument("--seen-file", type=Path, default=SEEN_EPISODES_FILE)
+    p_gen.set_defaults(func=_cmd_gen_ideas)
+
+    p_run = sub.add_parser("run-once", help="Chạy tự động 1 tập Stickman mới (giới hạn 4 bài/ngày -> chọn/tự sinh -> QA -> Render -> tiktok_2)")
+    p_run.add_argument("--uid", default=None, help="Chỉ định 1 mã tập cụ thể trong kho hoặc fresh blueprints")
+    p_run.add_argument("--topic", default=None, help="Hoặc nhập nhanh ý tưởng tùy chỉnh thay vì lấy từ kho/tự sinh")
     p_run.add_argument("--slug", default=None)
     p_run.add_argument("--style", choices=list(CODE_ENGINE_STYLES), default=None)
     p_run.add_argument("--archetype", choices=["what_if", "explainer", "survival_clock", "prehistoric_satire"], default="what_if")
+    p_run.add_argument(
+        "--pillar",
+        choices=["auto", "what_if", "explainer", "prehistoric_satire", "survival_clock"],
+        default="auto",
+        help="Trụ cột ưu tiên cho slot hôm nay (mặc định 'auto' tự xoay vòng 4 trụ cột/ngày)",
+    )
+    p_run.add_argument("--daily-limit", type=int, default=DEFAULT_STICKMAN_DAILY_LIMIT, help="Trần cứng số bài/ngày (mặc định 4, đặt 0 để tắt)")
+    p_run.add_argument("--force-daily-limit", action="store_true", help="Bỏ qua trần ngày nếu muốn chạy thêm thủ công")
+    p_run.add_argument("--prefer-fresh", action="store_true", help="Bỏ qua kho tĩnh và ép tự sinh chủ đề hoàn toàn mới từ idea_generator.py")
     p_run.add_argument("--ratio", choices=list(RATIO_DIMENSIONS), default="9:16")
     p_run.add_argument("--lang", choices=["vi", "en"], default="vi")
     p_run.add_argument("--series-tag", default="PART 1")

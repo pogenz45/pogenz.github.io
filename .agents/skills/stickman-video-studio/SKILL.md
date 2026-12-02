@@ -105,3 +105,25 @@ python d:/Project/AI_video_tiktok/stickman_video_bot/cli.py upload --slug <slug>
 # 4. Chạy script lịch tự động độc lập (mặc định DRY-RUN; thêm -Live khi muốn bật đăng thật)
 powershell -ExecutionPolicy Bypass -File d:/Project/AI_video_tiktok/stickman_video_bot/scripts/run_stickman_bot.ps1
 ```
+
+---
+
+## Quy chuẩn 4 Bài/Ngày & Tự Động Sinh Chủ Đề Mới Mẻ (`stickman-auto-publish`)
+
+Tuân thủ rule độc lập [.agents/rules/stickman-auto-publish.md](../../rules/stickman-auto-publish.md) cho kênh **`tiktok_2` (`@stickman.what_if`)** — **0% ảnh hưởng** tới lịch `emulator_bot`:
+- **4 khung giờ cố định mỗi ngày (giờ VN):** `08:30` (`what_if`) → `12:00` (`explainer`) → `17:30` (`prehistoric_satire`) → `21:00` (`survival_clock`).
+- **Tự sinh chủ đề không cạn nguồn (`idea_generator.py`):** Khi kho tuyển chọn hết tập thuộc trụ cột cần đăng (hoặc bật `--prefer-fresh`), bot tự động sinh tập mới 6 cảnh (Hook sốc 0–3s → Leo thang → Cái giá thật → Plot Twist → Poll 1/2), tự sinh `PART 2` nối tiếp và ép qua QA Gate `Rubric >= 80/100`.
+
+```powershell
+# Xem hạn mức 4 bài/ngày hôm nay & tập tiếp theo (kho tĩnh hoặc tự sinh)
+python d:/Project/AI_video_tiktok/stickman_video_bot/cli.py slot-status
+
+# Tự động sinh trước 4 chủ đề mới mẻ xoay đủ 4 trụ cột (thêm --save-to-bank để lưu vào kho)
+python d:/Project/AI_video_tiktok/stickman_video_bot/cli.py gen-ideas --count 4 --pillar all
+
+# Chạy 1 lượt chuẩn rule 4 bài/ngày (tự dừng an toàn nếu hôm nay đã đủ 4/4 bài)
+python d:/Project/AI_video_tiktok/stickman_video_bot/cli.py run-once --daily-limit 4 --ratio 9:16 --lang vi --channels tiktok_2 --commit-seen --skip-preview --auto-upload --upload-live --upload-schedule smart
+
+# Đăng ký lịch Windows Task Scheduler 4 lần/ngày độc lập (AI_Video_TikTok_StickmanWhatIf_4xDaily)
+powershell -ExecutionPolicy Bypass -File d:/Project/AI_video_tiktok/stickman_video_bot/scripts/install_stickman_schedule.ps1
+```

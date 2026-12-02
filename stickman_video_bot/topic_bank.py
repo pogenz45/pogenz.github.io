@@ -1,16 +1,41 @@
 from __future__ import annotations
 
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
 from typing import Any
+from zoneinfo import ZoneInfo
 
 from .config import CODE_ENGINE_STYLES, STICKMAN_DATA_ROOT, VOICE_PROFILES
+from .idea_generator import FRESH_EPISODE_BLUEPRINTS, generate_fresh_episode
 from .schemas import StickmanProject, StickmanShot
 from .story_engine import _attach_model_a_prompts, _character_for_style, _generate_title_variants
 
 TOPIC_BANK_FILE = STICKMAN_DATA_ROOT / "stickman_topics_bank.json"
 SEEN_EPISODES_FILE = Path(__file__).resolve().parent / "data" / "seen_episodes.json"
+
+DEFAULT_STICKMAN_DAILY_LIMIT = 4
+DEFAULT_TIMEZONE = "Asia/Ho_Chi_Minh"
+DAILY_PILLAR_ROTATION: tuple[str, ...] = (
+    "what_if",
+    "explainer",
+    "prehistoric_satire",
+    "survival_clock",
+)
+DAILY_SLOT_TIMES: tuple[str, ...] = ("08:30", "12:00", "17:30", "21:00")
+
+
+def _now_in_tz(tz_name: str = DEFAULT_TIMEZONE, now_dt: datetime | None = None) -> datetime:
+    try:
+        tz = ZoneInfo(tz_name)
+    except Exception:
+        # Windows environments without tzdata fallback safely to UTC+7 (Vietnam time)
+        tz = timezone(timedelta(hours=7))
+    if now_dt is None:
+        return datetime.now(tz)
+    if now_dt.tzinfo is None:
+        return now_dt.replace(tzinfo=tz)
+    return now_dt.astimezone(tz)
 
 
 class SeenEpisodesStore:
@@ -35,20 +60,113 @@ class SeenEpisodesStore:
     def is_seen(self, uid: str) -> bool:
         return uid in self.data.get("seen", {})
 
+    def seen_uids(self) -> set[str]:
+        return set(self.data.get("seen", {}).keys())
+
+    def history(self) -> list[dict[str, Any]]:
+        return [r for r in self.data.get("history", []) if isinstance(r, dict)]
+
     def last_style_id(self) -> str | None:
-        hist = self.data.get("history", [])
-        if hist and isinstance(hist[-1], dict):
+        hist = self.history()
+        if hist:
             return hist[-1].get("style_id")
         return None
 
-    def mark_seen(self, uid: str, meta: dict[str, Any]) -> None:
-        record = {"uid": uid, "produced_at": datetime.now().isoformat(timespec="seconds"), **meta}
+    def mark_seen(self, uid: str, meta: dict[str, Any], *, produced_at: str | None = None) -> None:
+        ts = produced_at or _now_in_tz().isoformat(timespec="seconds")
+        record = {"uid": uid, "produced_at": ts, **meta}
         self.data.setdefault("seen", {})[uid] = record
         self.data.setdefault("history", []).append(record)
 
     def save(self) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.path.write_text(json.dumps(self.data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def count_today_episodes(
+    store: SeenEpisodesStore,
+    *,
+    tz_name: str = DEFAULT_TIMEZONE,
+    now_dt: datetime | None = None,
+) -> dict[str, Any]:
+    """Count Stickman episodes produced today in Vietnam local time (Asia/Ho_Chi_Minh)."""
+    local_now = _now_in_tz(tz_name, now_dt)
+    today_str = local_now.strftime("%Y-%m-%d")
+
+    records_today: list[dict[str, Any]] = []
+    seen_in_day: set[str] = set()
+
+    # Check history first (chronological order), then fallback to seen map if history missing
+    combined = list(store.history()) + list(store.data.get("seen", {}).values())
+    for rec in combined:
+        if not isinstance(rec, dict):
+            continue
+        uid = str(rec.get("uid", ""))
+        if not uid or uid in seen_in_day:
+            continue
+        ts_raw = str(rec.get("produced_at", "")).strip()
+        if not ts_raw:
+            continue
+        rec_date = ts_raw[:10]
+        if rec_date == today_str:
+            seen_in_day.add(uid)
+            records_today.append(rec)
+
+    return {
+        "local_date": today_str,
+        "count_today": len(records_today),
+        "uids_today": [str(r.get("uid", "")) for r in records_today],
+        "pillars_today": [str(r.get("archetype") or "what_if") for r in records_today],
+        "styles_today": [str(r.get("style_id") or "") for r in records_today],
+    }
+
+
+def decide_daily_stickman_slot(
+    store: SeenEpisodesStore,
+    *,
+    daily_limit: int = DEFAULT_STICKMAN_DAILY_LIMIT,
+    tz_name: str = DEFAULT_TIMEZONE,
+    now_dt: datetime | None = None,
+) -> dict[str, Any]:
+    """Decide today's Stickman daily quota status & next content pillar (4 posts/day rotation)."""
+    counts = count_today_episodes(store, tz_name=tz_name, now_dt=now_dt)
+    count_today = int(counts["count_today"])
+    limit_reached = (daily_limit > 0) and (count_today >= daily_limit)
+    slot_index = count_today + 1
+
+    pillars_done = set(counts["pillars_today"])
+    preferred_pillar = next(
+        (p for p in DAILY_PILLAR_ROTATION if p not in pillars_done),
+        DAILY_PILLAR_ROTATION[count_today % len(DAILY_PILLAR_ROTATION)],
+    )
+    avoid_style = store.last_style_id()
+    slot_time_hint = DAILY_SLOT_TIMES[min(count_today, len(DAILY_SLOT_TIMES) - 1)]
+
+    if limit_reached:
+        reason = (
+            f"Đã đạt trần {count_today}/{daily_limit} video Stickman hôm nay ({counts['local_date']}) "
+            f"cho kênh tiktok_2 (@stickman.what_if)."
+        )
+    else:
+        reason = (
+            f"Slot #{slot_index}/{daily_limit} hôm nay ({counts['local_date']}, khung ~{slot_time_hint}) "
+            f"-> ưu tiên trụ cột '{preferred_pillar}'"
+            + (f", tránh lặp style '{avoid_style}'." if avoid_style else ".")
+        )
+
+    return {
+        "local_date": counts["local_date"],
+        "daily_limit": daily_limit,
+        "count_today": count_today,
+        "remaining_today": max(0, daily_limit - count_today) if daily_limit > 0 else 999,
+        "limit_reached": limit_reached,
+        "slot_index": slot_index,
+        "slot_time_hint": slot_time_hint,
+        "preferred_pillar": preferred_pillar,
+        "avoid_style": avoid_style,
+        "counts": counts,
+        "reason": reason,
+    }
 
 
 def load_topic_bank(bank_path: Path = TOPIC_BANK_FILE) -> list[dict[str, Any]]:
@@ -58,15 +176,41 @@ def load_topic_bank(bank_path: Path = TOPIC_BANK_FILE) -> list[dict[str, Any]]:
     return list(raw.get("episodes", []))
 
 
+def append_episodes_to_bank(
+    new_episodes: list[dict[str, Any]],
+    bank_path: Path = TOPIC_BANK_FILE,
+) -> int:
+    """Safely append non-duplicate generated episodes into stickman_topics_bank.json (additive only)."""
+    if bank_path.exists():
+        raw = json.loads(bank_path.read_text(encoding="utf-8"))
+    else:
+        raw = {"channel": "tiktok_2 (@stickman.what_if)", "episodes": []}
+    existing = list(raw.get("episodes", []))
+    existing_uids = {str(ep.get("uid", "")) for ep in existing}
+    added = 0
+    for ep in new_episodes:
+        uid = str(ep.get("uid", ""))
+        if uid and uid not in existing_uids:
+            existing.append(ep)
+            existing_uids.add(uid)
+            added += 1
+    if added > 0:
+        raw["episodes"] = existing
+        bank_path.parent.mkdir(parents=True, exist_ok=True)
+        bank_path.write_text(json.dumps(raw, ensure_ascii=False, indent=2), encoding="utf-8")
+    return added
+
+
 def select_next_episode(
     store: SeenEpisodesStore,
     *,
     bank_path: Path = TOPIC_BANK_FILE,
     target_uid: str | None = None,
     preferred_style: str | None = None,
+    preferred_pillar: str | None = None,
     allow_seen: bool = False,
 ) -> dict[str, Any] | None:
-    """Select the next unseen episode, rotating visual styles cleanly so the feed stays fresh."""
+    """Select the next unseen episode from stickman_topics_bank.json, rotating pillar & visual style cleanly."""
     episodes = load_topic_bank(bank_path)
     if not episodes:
         return None
@@ -83,6 +227,13 @@ def select_next_episode(
     if not candidates:
         return None
 
+    if preferred_pillar:
+        pillared = [ep for ep in candidates if ep.get("story_archetype") == preferred_pillar]
+        if pillared:
+            candidates = pillared
+        else:
+            return None
+
     if preferred_style:
         styled = [ep for ep in candidates if ep.get("style_id") == preferred_style]
         if styled:
@@ -98,6 +249,64 @@ def select_next_episode(
     return candidates[0]
 
 
+def select_or_generate_next_episode(
+    store: SeenEpisodesStore,
+    *,
+    bank_path: Path = TOPIC_BANK_FILE,
+    target_uid: str | None = None,
+    preferred_pillar: str | None = None,
+    preferred_style: str | None = None,
+    allow_seen: bool = False,
+    prefer_fresh: bool = False,
+) -> tuple[dict[str, Any] | None, str]:
+    """
+    2-tier episode selector for the 4-posts/day Stickman engine:
+      1. Tier 1: Unseen curated episode in stickman_topics_bank.json matching preferred_pillar (unless prefer_fresh=True).
+      2. Tier 2: Guaranteed-fresh auto-generated episode via idea_generator.py (never runs out of topics!).
+    Returns (episode_dict, source_label) where source_label is 'bank' or 'auto_generated'.
+    """
+    if target_uid:
+        ep = select_next_episode(
+            store,
+            bank_path=bank_path,
+            target_uid=target_uid,
+            preferred_style=preferred_style,
+            allow_seen=allow_seen,
+        )
+        if ep is not None:
+            return ep, "bank"
+        for fresh_ep in FRESH_EPISODE_BLUEPRINTS:
+            if fresh_ep.get("uid") == target_uid or fresh_ep.get("slug") == target_uid:
+                if allow_seen or not store.is_seen(fresh_ep["uid"]):
+                    return dict(fresh_ep), "auto_generated"
+                return None, "seen"
+        return None, "not_found"
+
+    if not prefer_fresh:
+        bank_ep = select_next_episode(
+            store,
+            bank_path=bank_path,
+            preferred_style=preferred_style,
+            preferred_pillar=preferred_pillar,
+            allow_seen=allow_seen,
+        )
+        if bank_ep is not None:
+            return bank_ep, "bank"
+
+    # Tier 2: Auto-generate a brand-new, non-duplicate captivating Stickman episode!
+    pillar = preferred_pillar or DAILY_PILLAR_ROTATION[0]
+    avoid_style = store.last_style_id()
+    generated = generate_fresh_episode(
+        pillar=pillar,
+        seen_uids=store.seen_uids(),
+        seen_records=store.history(),
+        avoid_style=avoid_style,
+    )
+    if preferred_style and preferred_style in CODE_ENGINE_STYLES:
+        generated["style_id"] = preferred_style
+    return generated, "auto_generated"
+
+
 def episode_to_project(
     episode: dict[str, Any],
     *,
@@ -105,7 +314,7 @@ def episode_to_project(
     language: str = "vi",
     style_override: str | None = None,
 ) -> StickmanProject:
-    """Convert a curated stickman_topics_bank episode entry into a full StickmanProject."""
+    """Convert a curated or auto-generated episode entry into a full StickmanProject."""
     style_id = style_override or str(episode.get("style_id", "S1_IFVERSE_NOIR"))
     if style_id not in CODE_ENGINE_STYLES:
         style_id = "S1_IFVERSE_NOIR"
