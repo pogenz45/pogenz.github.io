@@ -129,3 +129,70 @@ def test_supported_ratios_match_standard_dimensions() -> None:
     assert RATIO_DIMENSIONS["9:16"] == (1080, 1920)
     assert RATIO_DIMENSIONS["16:9"] == (1280, 720)
     assert RATIO_DIMENSIONS["1:1"] == (1080, 1080)
+
+
+def test_topic_bank_all_episodes_pass_rubric_and_rotate_styles(tmp_path: Path) -> None:
+    from stickman_video_bot.topic_bank import (
+        SeenEpisodesStore,
+        episode_to_project,
+        load_topic_bank,
+        select_next_episode,
+    )
+
+    episodes = load_topic_bank()
+    assert len(episodes) >= 8
+    for ep in episodes:
+        proj = episode_to_project(ep, ratio="9:16", language="vi")
+        assert proj.voice == "vi-VN-NamMinhNeural"
+        audit = audit_stickman_project(proj)
+        assert audit.passed is True, f"Episode {ep['uid']} failed audit: {audit.fatal_errors} / {audit.warnings}"
+        assert audit.total_score >= 90
+
+    store = SeenEpisodesStore(tmp_path / "seen.json")
+    first = select_next_episode(store)
+    assert first is not None
+    store.mark_seen(first["uid"], {"style_id": first["style_id"]})
+    second = select_next_episode(store)
+    assert second is not None
+    assert second["uid"] != first["uid"]
+    # Rotation should pick a different style than the one just produced
+    assert second["style_id"] != first["style_id"]
+
+
+def test_publisher_bridge_strictly_locks_tiktok_2_and_run_once_offline(tmp_path: Path) -> None:
+    import json
+    from stickman_video_bot.publisher_bridge import build_stickman_upload_cmd
+
+    cmd = build_stickman_upload_cmd(slug="demo_slug", live=False, watch_dir=tmp_path)
+    joined = " ".join(cmd)
+    assert "--channels tiktok_2" in joined
+    assert "yt_main" not in joined
+    assert "tiktok_1" not in joined
+    assert "--live" not in cmd
+
+    seen_file = tmp_path / "seen_episodes.json"
+    rc = cli_main(
+        [
+            "run-once",
+            "--topic",
+            "bạn có 1 triệu mỗi bước đi",
+            "--slug",
+            "smoke_auto_stickman",
+            "--ratio",
+            "16:9",
+            "--skip-preview",
+            "--commit-seen",
+            "--synthetic-voice",
+            "--seen-file",
+            str(seen_file),
+            "--output-root",
+            str(tmp_path),
+        ]
+    )
+    assert rc == 0
+    out_dir = tmp_path / "smoke_auto_stickman"
+    manifest = json.loads((out_dir / "publish_manifest.json").read_text(encoding="utf-8"))
+    assert manifest["target_channels"] == ["tiktok_2"]
+    assert (out_dir / "final_video.mp4").exists()
+    seen_data = json.loads(seen_file.read_text(encoding="utf-8"))
+    assert "smoke_auto_stickman" in seen_data["seen"]

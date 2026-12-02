@@ -84,3 +84,24 @@ Xuất trọn bộ sản phẩm hoàn chỉnh tại `output/stickman_videos/<slu
 - `publishing_kit.md` & `model_a_prompts.md`
 
 *(Hoặc chạy gọn 1 lệnh từ ý tưởng tới full video bằng `cli.py quick --topic "..." --full`.)*
+
+---
+
+## Chế độ Bot Tự Động Độc Lập cho Kênh `tiktok_2` (`@stickman.what_if`)
+
+Bot Stickman có sẵn **kho chủ đề riêng** (`training_data/stickman_video_bot/stickman_topics_bank.json`), **sổ chống trùng riêng** (`stickman_video_bot/data/seen_episodes.json`) và **cầu nối đăng khóa cứng kênh `tiktok_2` (`@stickman.what_if`)**:
+
+```powershell
+# 1. Xem danh sách chủ đề Stickman What-If & tập tiếp theo bot sẽ chọn
+python d:/Project/AI_video_tiktok/stickman_video_bot/cli.py bank-list
+
+# 2. Chạy tự động 1 tập mới + kiểm thử đăng DRY-RUN lên đúng tiktok_2 (@stickman.what_if)
+python d:/Project/AI_video_tiktok/stickman_video_bot/cli.py run-once --commit-seen --auto-upload
+
+# 3. Xem hàng đợi riêng trong output/stickman_videos/ hoặc đăng thật (--live) lên tiktok_2
+python d:/Project/AI_video_tiktok/stickman_video_bot/cli.py upload --queue
+python d:/Project/AI_video_tiktok/stickman_video_bot/cli.py upload --slug <slug> --channels tiktok_2 --live
+
+# 4. Chạy script lịch tự động độc lập (mặc định DRY-RUN; thêm -Live khi muốn bật đăng thật)
+powershell -ExecutionPolicy Bypass -File d:/Project/AI_video_tiktok/stickman_video_bot/scripts/run_stickman_bot.ps1
+```

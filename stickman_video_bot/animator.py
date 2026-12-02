@@ -865,48 +865,50 @@ def render_stickman_video(
         str(out_mp4),
     ]
 
-    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-    assert proc.stdin is not None
+    ffmpeg_log_path = work_dir / ("ffmpeg_preview.log" if preview_only else "ffmpeg_render.log")
+    with ffmpeg_log_path.open("wb") as log_fh:
+        proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=log_fh)
+        assert proc.stdin is not None
 
-    # Capture 1 mid-point QA frame per rendered shot
-    mid_targets = {
-        item["shot_id"]: int(round((item["start"] + item["duration"] * 0.48) * fps))
-        for item in timings
-    }
-    captured_qa: list[tuple[str, Image.Image]] = []
+        # Capture 1 mid-point QA frame per rendered shot
+        mid_targets = {
+            item["shot_id"]: int(round((item["start"] + item["duration"] * 0.48) * fps))
+            for item in timings
+        }
+        captured_qa: list[tuple[str, Image.Image]] = []
 
-    try:
-        for frame_idx in range(total_frames):
-            t_global = frame_idx / fps
-            active_timing = timings[-1]
-            for item in timings:
-                if item["start"] <= t_global < item["end"]:
-                    active_timing = item
-                    break
-            shot = shot_by_id[active_timing["shot_id"]]
-            t_local = max(0.0, t_global - active_timing["start"])
-            frame = render_shot_frame(
-                project=project,
-                shot=shot,
-                t_local=t_local,
-                shot_duration=active_timing["duration"],
-                t_global=t_global,
-                total_duration=total_dur,
-                base_bg=base_bg,
-                fonts=fonts,
-                width=width,
-                height=height,
-            )
-            if frame_idx == mid_targets.get(shot.shot_id):
-                captured_qa.append((f"Shot {shot.shot_id} ({shot.role}) @ {t_global:.1f}s", frame.copy()))
-            proc.stdin.write(frame.tobytes())
-    finally:
-        proc.stdin.close()
+        try:
+            for frame_idx in range(total_frames):
+                t_global = frame_idx / fps
+                active_timing = timings[-1]
+                for item in timings:
+                    if item["start"] <= t_global < item["end"]:
+                        active_timing = item
+                        break
+                shot = shot_by_id[active_timing["shot_id"]]
+                t_local = max(0.0, t_global - active_timing["start"])
+                frame = render_shot_frame(
+                    project=project,
+                    shot=shot,
+                    t_local=t_local,
+                    shot_duration=active_timing["duration"],
+                    t_global=t_global,
+                    total_duration=total_dur,
+                    base_bg=base_bg,
+                    fonts=fonts,
+                    width=width,
+                    height=height,
+                )
+                if frame_idx == mid_targets.get(shot.shot_id):
+                    captured_qa.append((f"Shot {shot.shot_id} ({shot.role}) @ {t_global:.1f}s", frame.copy()))
+                proc.stdin.write(frame.tobytes())
+        finally:
+            proc.stdin.close()
 
-    stderr_bytes = proc.stderr.read() if proc.stderr else b""
-    rc = proc.wait()
+        rc = proc.wait()
     if rc != 0:
-        raise RuntimeError(f"FFmpeg encode failed (code {rc}): {stderr_bytes.decode('utf-8', errors='replace')[-800:]}")
+        err_tail = ffmpeg_log_path.read_text(encoding="utf-8", errors="replace")[-800:]
+        raise RuntimeError(f"FFmpeg encode failed (code {rc}): {err_tail}")
 
     qa_sheet_path = output_dir / ("qa_preview_sheet.png" if preview_only else "qa_contact_sheet.png")
     render_qa_contact_sheet(captured_qa, qa_sheet_path)
