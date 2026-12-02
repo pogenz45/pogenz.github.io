@@ -1,0 +1,543 @@
+{
+  "analysis_meta": {
+    "analyzer": "Bot_tiktok_format_deep_analyzer",
+    "analysis_date": "2026-12-02",
+    "input_url": "https://vt.tiktok.com/ZSsxu6kbP/",
+    "resolved_target_url": "https://www.tiktok.com/@khositainguyengiare/video/7705104099930393876?_r=1&_t=ZS-9Bsa6ceGQ3m",
+    "resolved_type": "single_video_expanded_to_full_profile",
+    "target_grid_index": 8,
+    "data_integrity_note": "100% số liệu, văn bản trên khung hình, caption, hashtag, auto-caption ASR và bình luận được quan sát trực tiếp qua browser subagent (Model: flash) trên https://www.tiktok.com; trường không hiển thị ghi rõ null."
+  },
+  "channel": {
+    "handle": "@khositainguyengiare",
+    "display_name": "🇻🇳Tue - Tài Nguyên, Tools",
+    "profile_url": "https://www.tiktok.com/@khositainguyengiare",
+    "verified": false,
+    "bio": "☎️ Liên hê: 0358668845\nChuyên Tài Nguyên, Tools Chất Lượng. Cộng đồng Zanoo Ở Tin 👇",
+    "bio_links": [],
+    "following": 11,
+    "followers": 1471,
+    "total_likes": 8178,
+    "pinned_videos_count": 3,
+    "grid_videos_scanned": 38,
+    "deep_dissected_count": 10,
+    "total_grid_views": 241359,
+    "median_views": 1276.0,
+    "mean_views": 6351.6,
+    "min_views": 97,
+    "max_views": 66900
+  },
+  "summary_statistics": {
+    "by_era": {
+      "era_1_pricelist_billboard": {
+        "grid_range": "#28-#38",
+        "count": 11,
+        "median_views": 489.0,
+        "mean_views": 723.3,
+        "min_views": 97,
+        "max_views": 3486,
+        "lift_vs_channel_median": 0.38
+      },
+      "era_2_batch_ai_tool_demo": {
+        "grid_range": "#3, #13-#27",
+        "count": 16,
+        "median_views": 2995.0,
+        "mean_views": 8484.3,
+        "min_views": 807,
+        "max_views": 66900,
+        "lift_vs_channel_median": 2.35
+      },
+      "era_3_case_study_and_affiliate": {
+        "grid_range": "#1-#2, #4-#12",
+        "count": 11,
+        "median_views": 1298.0,
+        "mean_views": 8877.6,
+        "min_views": 524,
+        "max_views": 30600,
+        "lift_vs_channel_median": 1.02
+      }
+    },
+    "era_3_internal_split": {
+      "viral_case_study_contrast_niche": {
+        "grid_indices": [2, 6, 8, 11, 12],
+        "count": 5,
+        "median_views": 20100.0,
+        "mean_views": 18319.8,
+        "max_views": 30600,
+        "lift_vs_channel_median": 15.75
+      },
+      "affiliate_fashion_product_pitch": {
+        "grid_indices": [1, 4, 5, 7, 9, 10],
+        "count": 6,
+        "median_views": 918.0,
+        "mean_views": 1009.2,
+        "max_views": 1723,
+        "lift_vs_channel_median": 0.72
+      },
+      "winner_vs_loser_median_ratio": 21.9
+    },
+    "by_tool_product": {
+      "Tool Muse": { "count": 7, "median_views": 17900.0, "mean_views": 13308.9, "min_views": 524, "max_views": 30600 },
+      "Tool Seedance": { "count": 11, "median_views": 4561.0, "mean_views": 11252.4, "min_views": 1203, "max_views": 66900 },
+      "Tool Veo3": { "count": 1, "median_views": 3088.0, "mean_views": 3088.0, "min_views": 3088, "max_views": 3088 },
+      "Tool Elevenlabs": { "count": 4, "median_views": 1973.0, "mean_views": 2221.2, "min_views": 807, "max_views": 4132 },
+      "Tool Affiliate": { "count": 4, "median_views": 1047.5, "mean_views": 1123.0, "min_views": 674, "max_views": 1723 },
+      "Account Resell (Price List)": { "count": 11, "median_views": 489.0, "mean_views": 723.3, "min_views": 97, "max_views": 3486 }
+    }
+  },
+  "deep_dissected_videos": [
+    {
+      "grid_index": 8,
+      "is_target_input": true,
+      "pinned": false,
+      "video_id": "7705104099930393876",
+      "url": "https://www.tiktok.com/@khositainguyengiare/video/7705104099930393876",
+      "upload_date_text": "11-6",
+      "era": "era_3_case_study_and_affiliate",
+      "sub_format": "Comment-Reply Case Study + 4-Step AI Cloning Workflow",
+      "tool_product": "Tool Muse",
+      "metrics": {
+        "views": 20100,
+        "outlier_score": 15.75,
+        "likes": 375,
+        "comments": 56,
+        "saves": 250,
+        "shares": 60,
+        "duration_sec": 128,
+        "like_rate_pct": 1.87,
+        "comment_rate_pct": 0.28,
+        "save_rate_pct": 1.24,
+        "share_rate_pct": 0.30,
+        "save_to_like_ratio_pct": 66.7,
+        "total_engagement_rate_pct": 3.69
+      },
+      "caption": "Trả lời @Tiệm Đồ Ăn Vặt Cách tạo hàng loạt Short Video AI siêu hay, dễ viral, chỉ với Tool Muse #museai #tools #ai #mmo #chatgpt",
+      "hashtags": ["#museai", "#tools", "#ai", "#mmo", "#chatgpt"],
+      "sound": {
+        "title": "4t98 Mucsic - Vcs Music✅",
+        "type": "music_track_under_male_voiceover",
+        "voiceover_present": true
+      },
+      "badges_and_anchors": {
+        "capcut_anchor": true,
+        "reply_sticker": "Trả lời bình luận của Tiệm Đồ Ăn Vặt: Kênh fb kia đã đc bkt chưa nhỉ?",
+        "paid_partnership": false,
+        "ai_generated_label": false,
+        "location_tag": null
+      },
+      "visual_architecture": {
+        "camera_style": "Faceless handheld/tripod phone filming desktop MSI monitor + backlit mechanical keyboard in front of dark window",
+        "persistent_overlays": [
+          { "slot": "top_pill", "y_pct": "12%-18%", "style": "Warm-yellow rounded pill, black bold sans-serif", "text": "🔥Tool Muse" },
+          { "slot": "comment_reply_sticker", "y_pct": "19%-29%", "style": "Native TikTok white speech-bubble sticker", "text": "Trả lời bình luận của Tiệm Đồ Ăn Vặt — Kênh fb kia đã đc bkt chưa nhỉ?" },
+          { "slot": "bottom_cta_pill", "y_pct": "74%-83%", "style": "Bright red rounded box, white bold sans-serif 2 lines", "text": "✅ Hỗ trợ làm video AI hàng loạt, miễn phí, không tốn tiền mua tài khoản" }
+        ],
+        "safe_zone_issues": [
+          "Bottom red CTA pill (74%-83%) overlaps the left half of TikTok auto-captions (DivVideoClosedCaption) and sits directly above CapCut anchor.",
+          "Final frame (02:08) cuts to solid black underneath static text pills instead of a clean CTA card or loop."
+        ]
+      },
+      "timeline_beats": [
+        {
+          "time_range": "00:00-00:15",
+          "beat_name": "Social-Proof Hook & Real-Time Growth Answer",
+          "on_screen_software": "Facebook Reels grid -> Page Header: Linh Mít Daily (2,1M followers; reels 2.9M, 4.3M, 6M, 8.2M, 14M views)",
+          "key_spoken_lines_asr": "nhiều bác hỏi em là kênh AI này đã bật kiếm tiền hay chưa -> trả lời là có rồi -> vài ngày trước chỉ 1.8M, hiện tại đã vượt 2.1M người theo dõi rồi"
+        },
+        {
+          "time_range": "00:15-00:45",
+          "beat_name": "Income Anchor + Sample Output Proof + Open Loop Question",
+          "on_screen_software": "Tool Muse desktop batch queue (rows 50-52 with green progress bars) + floating vertical player playing 10s photorealistic family kitchen AI clip",
+          "key_spoken_lines_asr": "doanh thu có thể lên đến vài nghìn đô mỗi tháng -> đây em cho các bác xem một số video mẫu mà em đã làm, mỗi video chỉ dài khoảng 10 giây -> lấy đâu ra ý tưởng và kịch bản để làm liên tục? hôm nay em chia sẻ luôn cách em đang làm"
+        },
+        {
+          "time_range": "00:45-00:57",
+          "beat_name": "Step 1 & 2: Pick Winning Channel & Download 10-20 Reference Videos",
+          "on_screen_software": "Browser tab FDown.vn (Facebook HD download options 720p/1080p)",
+          "key_spoken_lines_asr": "đầu tiên tìm một kênh đang phát triển tốt -> lựa chọn 10 đến 20 video tiêu biểu -> sử dụng trang web tải video để tải về máy"
+        },
+        {
+          "time_range": "00:57-01:35",
+          "beat_name": "Step 3: Reverse-Engineer Style & Mass-Generate Episode Table + Prompts in ChatGPT",
+          "on_screen_software": "ChatGPT ('Viết kịch bản Veo 3': TẬP 91 CHÓ BỎ GARA ĐI LÀM GIÁM ĐỐC -> scrolled to 'Bảng chọn 10 tập' 108-117 & scene breakdown)",
+          "key_spoken_lines_asr": "mở ChatGPT để phân tích cách xây dựng nội dung, nhân vật, bối cảnh -> yêu cầu tự lên ý tưởng từ tập 108, 109, 110 -> chia thành từng phân cảnh và viết prompt"
+        },
+        {
+          "time_range": "01:35-02:00",
+          "beat_name": "Step 4: Batch Scale in Tool Muse + 151-Video File Explorer Proof",
+          "on_screen_software": "Windows File Explorer (workflows > 1 > downloads > original — 151 items) with large vertical AI video thumbnails & live preview pane",
+          "key_spoken_lines_asr": "sao chép prompt đưa vào công cụ Muse của bên em -> điểm thích nhất là tạo video hàng loạt không thao tác thủ công -> đây những video em đã tạo khá sắc nét cho nhiều kênh TikTok/YouTube"
+        },
+        {
+          "time_range": "02:00-02:08",
+          "beat_name": "Soft DM Lead-Gen CTA (ends on black frame)",
+          "on_screen_software": "File Explorer -> solid black frame at 02:08",
+          "key_spoken_lines_asr": "bác nào đang quan tâm đến công cụ Muse của bên em thì cứ nhắn tin trực tiếp nhá, em sẽ tư vấn và hướng dẫn chi tiết"
+        }
+      ],
+      "comment_insights": {
+        "total_comments": 56,
+        "inspected_count": 40,
+        "dominant_clusters": [
+          "Direct buyer/pricing leads (>50% of comments: 'xin giá', 'giá tool ntn', 'Ib ad', 'tôi cần mua tool', 'cho e xin thông tin tool')",
+          "Technical & device blockers ('đt sử dụng được không', 'có phải đổi IP sang Mẽo', 'mua tool có phải mua thêm tài khoản', 'sao không đồng nhất nhân vật')",
+          "Monetization doubts ('10 giây vẫn được bật kiếm tiền à b', 'Fb cá nhân hay phải tạo trang fb')",
+          "Muse referral code cross-promo ('Mã mời OHZ493', 'chéo nhé LB1RPX', 'UNCJSM')",
+          "Skepticism & competitor callouts ('Mấy bà dùng muse google ý dùng thoải mái mà siêu nét', 'Ông nội nào củng lấy kênh này đi lừa', 'tìm fb có ra kênh đấy đâu? hay bay page r')"
+        ],
+        "top_comments_sample": [
+          { "user": "@ngoc.xinh17", "likes": 0, "creator_heart": false, "text": "Mấy bà dùng muse google ý dùng thoải mái mà siêu nét" },
+          { "user": "@taphoadhh2", "likes": 2, "creator_heart": true, "text": "mua tool rồi có phải mua thêm tài khoản để xài tool muse ko vậy" },
+          { "user": "@kutinoutfit", "likes": 2, "creator_heart": true, "text": "giá tool ntn" },
+          { "user": "@bachhoamint", "likes": 0, "creator_heart": false, "text": "Muse phải đổi IP sang Mẽo mới dùng đc à bạn", "creator_reply": "Mua là dùng thôi bác, không cần chuyển Ip / Bác check ib em nhé" },
+          { "user": "@nghi0512x", "likes": 1, "creator_heart": false, "text": "10 giây vẫn được bật kiếm tiền à b", "creator_reply": "Vâng bác ạ" },
+          { "user": "@subin._.94", "likes": 1, "creator_heart": true, "text": "sao mình dùng nó không đồng nhất nhân vật nhỉ", "creator_reply": "Do prompt chưa tối ưu bác ạ" },
+          { "user": "@minhduc.260597", "likes": 0, "creator_heart": false, "text": "Ông nội nào củng lấy kênh này đi lừa" },
+          { "user": "@huan.7991", "likes": 0, "creator_heart": false, "text": "ủa tìm fb có ra kênh đấy đâu? hay bay page r" }
+        ]
+      }
+    },
+    {
+      "grid_index": 3,
+      "is_target_input": false,
+      "pinned": true,
+      "video_id": "7681163496322567444",
+      "url": "https://www.tiktok.com/@khositainguyengiare/video/7681163496322567444",
+      "upload_date_text": "9-3",
+      "era": "era_2_batch_ai_tool_demo",
+      "sub_format": "Short High-Impact AI Showcase + Batch Tool Demo (49s)",
+      "tool_product": "Tool Seedance",
+      "metrics": {
+        "views": 66900,
+        "outlier_score": 52.43,
+        "likes": 1719,
+        "comments": 229,
+        "saves": 1140,
+        "shares": 214,
+        "duration_sec": 49,
+        "like_rate_pct": 2.57,
+        "comment_rate_pct": 0.34,
+        "save_rate_pct": 1.70,
+        "share_rate_pct": 0.32,
+        "save_to_like_ratio_pct": 66.3,
+        "total_engagement_rate_pct": 4.94
+      },
+      "caption": "Giới thiệu cho quý anh chị Tool Seedance bên em mới phát triển. Tạo video Seedance AI 30s hoàn toàn miễn phí #tools #ai #seedance #mmo",
+      "hashtags": ["#tools", "#ai", "#seedance", "#mmo"],
+      "sound": { "title": "nhạc nền - Music Save My Life🎵", "type": "music_track_under_male_voiceover", "voiceover_present": true },
+      "badges_and_anchors": { "capcut_anchor": false, "reply_sticker": null, "paid_partnership": false, "ai_generated_label": false },
+      "key_visual_and_hook": "Cover/opening shows photorealistic fluffy AI cat on flower petals + clean upper-zone text ONLY (y=15%-40%: blue-glow 'Tool Seedance' + 4 bullets, ZERO bottom safe-zone collision!); then shows Seedance batch UI, Windows Explorer 30s AI video list, and ends on his TikTok profile/Zalo contact page.",
+      "hook_asr": "tạo video AI 30 giây vô hạn mà hoàn toàn free cho anh em -> các bác xem thử đoạn video siêu thực đỉnh cao như thế này",
+      "comment_insights_summary": "Massive buyer-lead wave (229 comments: 'qtam', 'Quan tâm', 'Tool bn e', 'Xin gias ak', 'Một tháng bao nhiêu cá', 'mua 1 lần dùng vĩnh viễn à bạn') + 1,140 saves."
+    },
+    {
+      "grid_index": 12,
+      "is_target_input": false,
+      "pinned": false,
+      "video_id": "7701935188988759316",
+      "url": "https://www.tiktok.com/@khositainguyengiare/video/7701935188988759316",
+      "upload_date_text": "10-29",
+      "era": "era_3_case_study_and_affiliate",
+      "sub_format": "Original Viral Case Study + 3-Step Cloning Tutorial (Origin of #8 Reply)",
+      "tool_product": "Tool Muse",
+      "metrics": {
+        "views": 30600,
+        "outlier_score": 23.98,
+        "likes": 572,
+        "comments": 53,
+        "saves": 378,
+        "shares": 104,
+        "duration_sec": 127,
+        "like_rate_pct": 1.87,
+        "comment_rate_pct": 0.17,
+        "save_rate_pct": 1.24,
+        "share_rate_pct": 0.34,
+        "save_to_like_ratio_pct": 66.1,
+        "total_engagement_rate_pct": 3.62
+      },
+      "caption": "Hướng dẫn quy trình tạo video AI hàng loạt bằng Tool Muse #tools #museai #youtube #ai #mmo",
+      "hashtags": ["#tools", "#museai", "#youtube", "#ai", "#mmo"],
+      "sound": { "title": "nhạc nền - 𝙆𝙃𝙊𝘼 𝙈𝙐𝙎𝙄𝘾 - 𝑽𝒊𝒏𝒂𝒉𝒐𝒖𝒔𝒆 𝒄𝒍𝒖𝒃", "type": "music_track_under_male_voiceover", "voiceover_present": true },
+      "badges_and_anchors": { "capcut_anchor": true, "reply_sticker": null, "paid_partnership": false, "ai_generated_label": false },
+      "key_visual_and_hook": "Phone filming MSI monitor + RGB keyboard walking through: (1) FB Reels 'Linh Mít Daily' (1.8M followers at 10-29), (2) ChatGPT with uploaded FDown.vn video + prompt request, (3) 10s AI family video playback. Bottom yellow pill (75%-85%) collides with CapCut anchor & caption.",
+      "comment_flywheel_proof": "CONFIRMED origin of Video #8: Comment #3 on this video is @Tiệm Đồ Ăn Vặt (11-3, 1 like): 'Kênh fb kia đã đc bkt chưa nhỉ?'.",
+      "comment_insights_summary": "High debate + curiosity (skepticism: 'thấy AI là lướt', 'vi phạm chính sách k bkt đc', '10s tiền QC dc mấy xu đâu') paired with leads ('Xin hướng dẫn', 'hd e vs', 'E xin giá với')."
+    },
+    {
+      "grid_index": 2,
+      "is_target_input": false,
+      "pinned": true,
+      "video_id": "7699531741953789205",
+      "url": "https://www.tiktok.com/@khositainguyengiare/video/7699531741953789205",
+      "upload_date_text": "10-22",
+      "era": "era_3_case_study_and_affiliate",
+      "sub_format": "Cost-Contrast Hook (❌ Paid vs ✅ Free Tool) + Dual-Screen Proof (70s)",
+      "tool_product": "Tool Muse",
+      "metrics": {
+        "views": 22200,
+        "outlier_score": 17.40,
+        "likes": 318,
+        "comments": 63,
+        "saves": 188,
+        "shares": 51,
+        "duration_sec": 70,
+        "like_rate_pct": 1.43,
+        "comment_rate_pct": 0.28,
+        "save_rate_pct": 0.85,
+        "share_rate_pct": 0.23,
+        "save_to_like_ratio_pct": 59.1,
+        "total_engagement_rate_pct": 2.79
+      },
+      "caption": "Giới thiệu tool tạo video AI miễn phí, không tốn tiền mua tài khoản hàng tháng nữa #museai #tools #youtube #ai #mmo",
+      "hashtags": ["#museai", "#tools", "#youtube", "#ai", "#mmo"],
+      "sound": { "title": "nhạc nền - Music Save My Life🎵", "type": "music_track_under_male_voiceover", "voiceover_present": true },
+      "badges_and_anchors": { "capcut_anchor": true, "reply_sticker": null, "paid_partnership": false, "ai_generated_label": false },
+      "key_visual_and_hook": "Dual-screen POV: top monitor displays million-view viral video grid (2.2M, 3.8M, 2.5M, 1.5M); bottom laptop plays realistic English AI kitchen drama clip then ManixAI V10.1.2 Muse tab. Top yellow contrast pill '❌ Veo3, Grok / ✅ Tool Muse'. Bottom red stacked bullets (71%-83%) collide with CapCut anchor & captions.",
+      "comment_insights_summary": "Purchase leads ('Mua toll giá như nào', 'e có inbox check giúp mình cần mua', 'xin giắ'), compatibility ('Chạy được trên máy tính macmini ko'), referral codes, and skepticism ('Lên facebook mà tìm, người ta share đầy', 6 likes)."
+    },
+    {
+      "grid_index": 6,
+      "is_target_input": false,
+      "pinned": false,
+      "video_id": "7707912119840279828",
+      "url": "https://www.tiktok.com/@khositainguyengiare/video/7707912119840279828",
+      "upload_date_text": "11-14",
+      "era": "era_3_case_study_and_affiliate",
+      "sub_format": "High-Demand Viral Genre Workflow (Short AI Drama: Tổng tài / Xuyên không / Kiếm hiệp)",
+      "tool_product": "Tool Muse",
+      "metrics": {
+        "views": 17900,
+        "outlier_score": 14.03,
+        "likes": 366,
+        "comments": 46,
+        "saves": 234,
+        "shares": 48,
+        "duration_sec": 123,
+        "like_rate_pct": 2.04,
+        "comment_rate_pct": 0.26,
+        "save_rate_pct": 1.31,
+        "share_rate_pct": 0.27,
+        "save_to_like_ratio_pct": 63.9,
+        "total_engagement_rate_pct": 3.88
+      },
+      "caption": "Hướng dẫn cách làm video AI phim ngắn, chủ đề: tổng tài, xuyên không, kiếm hiệp, tu tiên,… siêu hay và dễ dàng #tools #museai #mmo #ai",
+      "hashtags": ["#tools", "#museai", "#mmo", "#ai"],
+      "sound": { "title": "nhạc nền - 𝙆𝙃𝙊𝘼 𝙈𝙐𝙎𝙄𝘾 - 𝑽𝒊𝒏𝒂𝒉𝒐𝒖𝒔𝒆 𝒄𝒍𝒖𝒃", "type": "music_track_under_male_voiceover", "voiceover_present": true },
+      "badges_and_anchors": { "capcut_anchor": false, "reply_sticker": null, "paid_partnership": false, "ai_generated_label": false },
+      "key_visual_and_hook": "MSI monitor showing ManixAI V10.2.0 Muse batch queue adding prompts live + Chinese martial-arts/short-drama workflow. No CapCut anchor so bottom pill (74%-81%) stays above caption (only touches auto-captions).",
+      "comment_insights_summary": "Pricing & trial leads ('Xin giá ạ', '2tr là trọn đơuf hay tn bác', 'test tool được không ạ', 'xài bao nhiêu lâu') + technical questions (character consistency bug, VN access restriction)."
+    },
+    {
+      "grid_index": 20,
+      "is_target_input": false,
+      "pinned": false,
+      "video_id": "7688607439649819924",
+      "url": "https://www.tiktok.com/@khositainguyengiare/video/7688607439649819924",
+      "upload_date_text": "9-23",
+      "era": "era_2_batch_ai_tool_demo",
+      "sub_format": "Batch Progress Visual Proof + Multi-Genre Output Showcase (75s)",
+      "tool_product": "Tool Seedance",
+      "metrics": {
+        "views": 16400,
+        "outlier_score": 12.85,
+        "likes": 208,
+        "comments": 86,
+        "saves": 172,
+        "shares": 38,
+        "duration_sec": 75,
+        "like_rate_pct": 1.27,
+        "comment_rate_pct": 0.52,
+        "save_rate_pct": 1.05,
+        "share_rate_pct": 0.23,
+        "save_to_like_ratio_pct": 82.7,
+        "total_engagement_rate_pct": 3.07
+      },
+      "caption": "Giới thiệu Tool Seedance tạo video AI vô cùng sắc nét, tạo bao nhiêu tuỳ ý mà hoàn toàn miễn phí #seedance #tools #youtube #mmo #ai",
+      "hashtags": ["#seedance", "#tools", "#youtube", "#mmo", "#ai"],
+      "sound": { "title": "nhạc nền - Music Save My Life🎵", "type": "music_track_under_male_voiceover", "voiceover_present": true },
+      "badges_and_anchors": { "capcut_anchor": false, "reply_sticker": null, "paid_partnership": false, "ai_generated_label": false },
+      "key_visual_and_hook": "MSI monitor running Seedance V8.3.0 batch green progress bars (tasks 242-251) + Explorer showing animal/anime/Chinese drama thumbnails. Highest Comment% (0.52%) and Save/Like (82.7%) among Top Outliers.",
+      "comment_insights_summary": "Near-100% buyer/trial leads ('Dùng thử 1 ngày phí bao nhiêu', 'xin giá b nhé', 'tv', 'Cho xin giá bạn ơi', 'tool giá sao vậy'), all hearted by creator."
+    },
+    {
+      "grid_index": 1,
+      "is_target_input": false,
+      "pinned": true,
+      "video_id": "7705762188153195796",
+      "url": "https://www.tiktok.com/@khositainguyengiare/video/7705762188153195796",
+      "upload_date_text": "11-8",
+      "era": "era_3_case_study_and_affiliate",
+      "sub_format": "LOW-MID COMPARISON — Narrow Affiliate Product Link-to-Video Demo",
+      "tool_product": "Tool Affiliate",
+      "metrics": {
+        "views": 1298,
+        "outlier_score": 1.02,
+        "likes": 13,
+        "comments": 6,
+        "saves": 11,
+        "shares": 5,
+        "duration_sec": 118,
+        "like_rate_pct": 1.00,
+        "comment_rate_pct": 0.46,
+        "save_rate_pct": 0.85,
+        "share_rate_pct": 0.39,
+        "save_to_like_ratio_pct": 84.6,
+        "total_engagement_rate_pct": 2.70
+      },
+      "caption": "🔥🔥 Hướng dẫn làm video bán hành, affiliate siêu dễ cho người mới bắt đầu, sản xuất hàng trăm video như thế này mỗi ngày #museai #tools #affiliatetiktok #mmo #ai",
+      "hashtags": ["#museai", "#tools", "#affiliatetiktok", "#mmo", "#ai"],
+      "sound": { "title": "4t98 Mucsic - Vcs Music✅", "type": "music_track_under_male_voiceover", "voiceover_present": true },
+      "badges_and_anchors": { "capcut_anchor": true, "reply_sticker": null, "paid_partnership": false, "ai_generated_label": false },
+      "failure_factors": [
+        "Narrow e-commerce/Shopee affiliate angle lacks broad curiosity vs million-view Reels case study (#8/#12).",
+        "No viral proof numbers (views/followers) in 0-3s hook; opens directly on mundane product dashboard (polo shirt, Comfort detergent).",
+        "Caption typo ('bán hành') + bottom yellow pill (73%-81%) collides with auto-captions & CapCut anchor."
+      ]
+    },
+    {
+      "grid_index": 9,
+      "is_target_input": false,
+      "pinned": false,
+      "video_id": "7704270149611703558",
+      "url": "https://www.tiktok.com/@khositainguyengiare/video/7704270149611703558",
+      "upload_date_text": "11-4",
+      "era": "era_3_case_study_and_affiliate",
+      "sub_format": "LOW-VIEW A/B CONTRAST — Same ChatGPT+Muse Topic but Hard-Sell Fashion Pitch (19.3x LOWER than #8!)",
+      "tool_product": "Tool Muse",
+      "metrics": {
+        "views": 1039,
+        "outlier_score": 0.81,
+        "likes": 11,
+        "comments": 3,
+        "saves": 8,
+        "shares": 3,
+        "duration_sec": 134,
+        "like_rate_pct": 1.06,
+        "comment_rate_pct": 0.29,
+        "save_rate_pct": 0.77,
+        "share_rate_pct": 0.29,
+        "save_to_like_ratio_pct": 72.7,
+        "total_engagement_rate_pct": 2.41
+      },
+      "caption": "Cách tạo video bán hàng, affiliate về thời trang,… giúp nhiều người đổi đời #museai #tools #affiliatetiktok #ai #mmo",
+      "hashtags": ["#museai", "#tools", "#affiliatetiktok", "#ai", "#mmo"],
+      "sound": { "title": "FULL NHẠC NGHE TRÊN KÊNH YOUTUBE UYÊN MUSIC - Frexs Records", "type": "music_track_under_male_voiceover", "voiceover_present": true },
+      "badges_and_anchors": { "capcut_anchor": true, "reply_sticker": null, "paid_partnership": false, "ai_generated_label": false },
+      "failure_factors": [
+        "Hard-sell sales pitch right in the top 0-3s overlay ('📌 Cần mua Tool tạo video AI nhắn em ạ') triggers instant ad-fatigue.",
+        "Exaggerated scammy-sounding hype ('= Tiền tỷ', 'giúp nhiều người đổi đời') without real channel social proof.",
+        "Narrow fashion affiliate framing + typo ('Affilate') + bottom pill (77%-82%) overlapped by captions."
+      ]
+    },
+    {
+      "grid_index": 10,
+      "is_target_input": false,
+      "pinned": false,
+      "video_id": "7703846465940229397",
+      "url": "https://www.tiktok.com/@khositainguyengiare/video/7703846465940229397",
+      "upload_date_text": "11-3",
+      "era": "era_3_case_study_and_affiliate",
+      "sub_format": "FLOP A/B CONTRAST — Direct Raw AI Clip, Silent/Removed Audio, Ad Banner (38.4x LOWER than #8!)",
+      "tool_product": "Tool Muse",
+      "metrics": {
+        "views": 524,
+        "outlier_score": 0.41,
+        "likes": 2,
+        "comments": 0,
+        "saves": 1,
+        "shares": 1,
+        "duration_sec": 20,
+        "like_rate_pct": 0.38,
+        "comment_rate_pct": 0.00,
+        "save_rate_pct": 0.19,
+        "share_rate_pct": 0.19,
+        "save_to_like_ratio_pct": 50.0,
+        "total_engagement_rate_pct": 0.76
+      },
+      "caption": "Tool cho các bác làm video bán hàng, affiliate, thời trang mà không cần thuê mẫu, video ra siêu đẹp và thật #museai #tools #affiliatetiktok #ai #mmo",
+      "hashtags": ["#museai", "#tools", "#affiliatetiktok", "#ai", "#mmo"],
+      "sound": { "title": "This sound isn’t available.", "type": "removed_silent", "voiceover_present": false },
+      "badges_and_anchors": { "capcut_anchor": true, "reply_sticker": null, "paid_partnership": false, "ai_generated_label": true },
+      "failure_factors": [
+        "No voiceover (sound removed/unavailable) violates [R-07].",
+        "Raw full-screen AI clip with NO monitor/workflow proof gets flagged 'Contains AI-generated media' and feels like generic spam.",
+        "Hard-sell banner ('🔥🔥 Bác ơi, HOT tool...') sits at 69%-78% and is crushed under CapCut badge & expanded caption."
+      ]
+    },
+    {
+      "grid_index": 32,
+      "is_target_input": false,
+      "pinned": false,
+      "video_id": "7650378963331616020",
+      "url": "https://www.tiktok.com/@khositainguyengiare/video/7650378963331616020",
+      "upload_date_text": "6-12",
+      "era": "era_1_pricelist_billboard",
+      "sub_format": "WORST CHANNEL FLOP — Static Price-List Text Wall + Music Only (690x LOWER than #3!)",
+      "tool_product": "Account Resell (Price List)",
+      "metrics": {
+        "views": 97,
+        "outlier_score": 0.08,
+        "likes": 2,
+        "comments": 0,
+        "saves": 0,
+        "shares": 0,
+        "duration_sec": 22,
+        "like_rate_pct": 2.06,
+        "comment_rate_pct": 0.00,
+        "save_rate_pct": 0.00,
+        "share_rate_pct": 0.00,
+        "save_to_like_ratio_pct": 0.0,
+        "total_engagement_rate_pct": 2.06
+      },
+      "caption": "Bên e Sỉ/lẻ NL MMO Giá Rẻ (12/6/2026) #mmo #affiliatetiktok #youtube #chatgpt #grok",
+      "hashtags": ["#mmo", "#affiliatetiktok", "#youtube", "#chatgpt", "#grok"],
+      "sound": { "title": "阿衣莫 A Y Mạc - HMusiC", "type": "music_only_no_voiceover", "voiceover_present": false },
+      "badges_and_anchors": { "capcut_anchor": false, "reply_sticker": null, "paid_partnership": false, "ai_generated_label": false },
+      "failure_factors": [
+        "14-line dense yellow price list covers 21%-70% of the frame — reads immediately as a spam classified ad.",
+        "Zero voiceover narration (music-only B-roll over static queue).",
+        "Zero educational value, zero problem framing, zero social proof."
+      ]
+    }
+  ],
+  "all_38_grid_videos": [
+    { "grid_index": 1, "video_id": "7705762188153195796", "pinned": true, "views": 1298, "outlier_score": 1.02, "era": "era_3", "tool": "Tool Affiliate", "deep_dissected": true },
+    { "grid_index": 2, "video_id": "7699531741953789205", "pinned": true, "views": 22200, "outlier_score": 17.40, "era": "era_3", "tool": "Tool Muse", "deep_dissected": true },
+    { "grid_index": 3, "video_id": "7681163496322567444", "pinned": true, "views": 66900, "outlier_score": 52.43, "era": "era_2", "tool": "Tool Seedance", "deep_dissected": true },
+    { "grid_index": 4, "video_id": "7711029324639390996", "pinned": false, "views": 797, "outlier_score": 0.62, "era": "era_3", "tool": "Tool Affiliate", "deep_dissected": false },
+    { "grid_index": 5, "video_id": "7708408739065351425", "pinned": false, "views": 1723, "outlier_score": 1.35, "era": "era_3", "tool": "Tool Affiliate", "deep_dissected": false },
+    { "grid_index": 6, "video_id": "7707912119840279828", "pinned": false, "views": 17900, "outlier_score": 14.03, "era": "era_3", "tool": "Tool Muse", "deep_dissected": true },
+    { "grid_index": 7, "video_id": "7706818101404241204", "pinned": false, "views": 674, "outlier_score": 0.53, "era": "era_3", "tool": "Tool Affiliate", "deep_dissected": false },
+    { "grid_index": 8, "video_id": "7705104099930393876", "pinned": false, "views": 20100, "outlier_score": 15.75, "era": "era_3", "tool": "Tool Muse", "deep_dissected": true, "is_target": true },
+    { "grid_index": 9, "video_id": "7704270149611703558", "pinned": false, "views": 1039, "outlier_score": 0.81, "era": "era_3", "tool": "Tool Muse", "deep_dissected": true },
+    { "grid_index": 10, "video_id": "7703846465940229397", "pinned": false, "views": 524, "outlier_score": 0.41, "era": "era_3", "tool": "Tool Muse", "deep_dissected": true },
+    { "grid_index": 11, "video_id": "7703030524863859989", "pinned": false, "views": 799, "outlier_score": 0.63, "era": "era_3", "tool": "Tool Muse", "deep_dissected": false },
+    { "grid_index": 12, "video_id": "7701935188988759316", "pinned": false, "views": 30600, "outlier_score": 23.98, "era": "era_3", "tool": "Tool Muse", "deep_dissected": true },
+    { "grid_index": 13, "video_id": "7697660741268065556", "pinned": false, "views": 5916, "outlier_score": 4.64, "era": "era_2", "tool": "Tool Seedance", "deep_dissected": false },
+    { "grid_index": 14, "video_id": "7696531373997313301", "pinned": false, "views": 1863, "outlier_score": 1.46, "era": "era_2", "tool": "Tool Seedance", "deep_dissected": false },
+    { "grid_index": 15, "video_id": "7694510376548961556", "pinned": false, "views": 1203, "outlier_score": 0.94, "era": "era_2", "tool": "Tool Seedance", "deep_dissected": false },
+    { "grid_index": 16, "video_id": "7693141383686720788", "pinned": false, "views": 1468, "outlier_score": 1.15, "era": "era_2", "tool": "Tool Seedance", "deep_dissected": false },
+    { "grid_index": 17, "video_id": "7692085604640673044", "pinned": false, "views": 4561, "outlier_score": 3.57, "era": "era_2", "tool": "Tool Seedance", "deep_dissected": false },
+    { "grid_index": 18, "video_id": "7691035932882947349", "pinned": false, "views": 807, "outlier_score": 0.63, "era": "era_2", "tool": "Tool Elevenlabs", "deep_dissected": false },
+    { "grid_index": 19, "video_id": "7690150198068186389", "pinned": false, "views": 11400, "outlier_score": 8.93, "era": "era_2", "tool": "Tool Seedance", "deep_dissected": false },
+    { "grid_index": 20, "video_id": "7688607439649819924", "pinned": false, "views": 16400, "outlier_score": 12.85, "era": "era_2", "tool": "Tool Seedance", "deep_dissected": true },
+    { "grid_index": 21, "video_id": "7686808937206746388", "pinned": false, "views": 1254, "outlier_score": 0.98, "era": "era_2", "tool": "Tool Seedance", "deep_dissected": false },
+    { "grid_index": 22, "video_id": "7684527203014528277", "pinned": false, "views": 2902, "outlier_score": 2.27, "era": "era_2", "tool": "Tool Elevenlabs", "deep_dissected": false },
+    { "grid_index": 23, "video_id": "7683147015551044885", "pinned": false, "views": 3088, "outlier_score": 2.42, "era": "era_2", "tool": "Tool Veo3", "deep_dissected": false },
+    { "grid_index": 24, "video_id": "7680151645820439829", "pinned": false, "views": 1044, "outlier_score": 0.82, "era": "era_2", "tool": "Tool Elevenlabs", "deep_dissected": false },
+    { "grid_index": 25, "video_id": "7678936312107322644", "pinned": false, "views": 1711, "outlier_score": 1.34, "era": "era_2", "tool": "Tool Seedance", "deep_dissected": false },
+    { "grid_index": 26, "video_id": "7677984136484736276", "pinned": false, "views": 11100, "outlier_score": 8.70, "era": "era_2", "tool": "Tool Seedance", "deep_dissected": false },
+    { "grid_index": 27, "video_id": "7676899749953375508", "pinned": false, "views": 4132, "outlier_score": 3.24, "era": "era_2", "tool": "Tool Elevenlabs", "deep_dissected": false },
+    { "grid_index": 28, "video_id": "7654926573858016532", "pinned": false, "views": 297, "outlier_score": 0.23, "era": "era_1", "tool": "Account Resell", "deep_dissected": false },
+    { "grid_index": 29, "video_id": "7653414016555027733", "pinned": false, "views": 706, "outlier_score": 0.55, "era": "era_1", "tool": "Account Resell", "deep_dissected": false },
+    { "grid_index": 30, "video_id": "7652975335310396693", "pinned": false, "views": 322, "outlier_score": 0.25, "era": "era_1", "tool": "Account Resell", "deep_dissected": false },
+    { "grid_index": 31, "video_id": "7651125307893681428", "pinned": false, "views": 498, "outlier_score": 0.39, "era": "era_1", "tool": "Account Resell", "deep_dissected": false },
+    { "grid_index": 32, "video_id": "7650378963331616020", "pinned": false, "views": 97, "outlier_score": 0.08, "era": "era_1", "tool": "Account Resell", "deep_dissected": true },
+    { "grid_index": 33, "video_id": "7638849107687197972", "pinned": false, "views": 533, "outlier_score": 0.42, "era": "era_1", "tool": "Account Resell", "deep_dissected": false },
+    { "grid_index": 34, "video_id": "7637465814928510229", "pinned": false, "views": 436, "outlier_score": 0.34, "era": "era_1", "tool": "Account Resell", "deep_dissected": false },
+    { "grid_index": 35, "video_id": "7636222607855045909", "pinned": false, "views": 442, "outlier_score": 0.35, "era": "era_1", "tool": "Account Resell", "deep_dissected": false },
+    { "grid_index": 36, "video_id": "7635189657726209301", "pinned": false, "views": 650, "outlier_score": 0.51, "era": "era_1", "tool": "Account Resell", "deep_dissected": false },
+    { "grid_index": 37, "video_id": "7634849719772007701", "pinned": false, "views": 3486, "outlier_score": 2.73, "era": "era_1", "tool": "Account Resell", "deep_dissected": false },
+    { "grid_index": 38, "video_id": "7634446826283732244", "pinned": false, "views": 489, "outlier_score": 0.38, "era": "era_1", "tool": "Account Resell", "deep_dissected": false }
+  ]
+}
