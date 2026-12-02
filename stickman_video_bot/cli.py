@@ -97,7 +97,7 @@ def _cmd_doctor(_args: argparse.Namespace) -> int:
         },
         "auto_idea_generator": list_idea_pool_stats(),
         "output_root": str(STICKMAN_OUTPUT_ROOT),
-        "isolation_note": "Bot Stickman độc lập 100%, khóa kênh đăng tiktok_2 (@stickman.what_if), 0% ảnh hưởng tới emulator_bot.",
+        "isolation_note": "Bot Stickman độc lập 100%, khóa kênh đăng tiktok_2 (@stickman.what_if) + yt_stickman (YouTube Stickman), 0% ảnh hưởng tới emulator_bot, yt_main hay tiktok_1.",
     }
     print(json.dumps(payload, ensure_ascii=False, indent=2))
     return 0 if payload["ok"] else 1
@@ -170,7 +170,8 @@ def _cmd_slot_status(args: argparse.Namespace) -> int:
         }
 
     payload = {
-        "channel": "tiktok_2 (@stickman.what_if)",
+        "channel": "tiktok_2 (@stickman.what_if) + yt_stickman (YouTube)",
+        "default_upload_channels": DEFAULT_STICKMAN_CHANNELS,
         "rule": ".agents/rules/stickman-auto-publish.md",
         "daily_schedule_vn": [
             {"slot": idx + 1, "time": DAILY_SLOT_TIMES[idx], "pillar": DAILY_PILLAR_ROTATION[idx]}
@@ -586,8 +587,9 @@ def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
+    default_channels_csv = ",".join(DEFAULT_STICKMAN_CHANNELS)
     parser = argparse.ArgumentParser(
-        description="Stickman Video Bot Riêng Biệt (Độc lập 100% — 4 bài/ngày, tự sinh chủ đề mới mẻ, đăng tiktok_2 @stickman.what_if)"
+        description="Stickman Video Bot Riêng Biệt (Độc lập 100% — 4 bài/ngày, tự sinh chủ đề mới mẻ, đăng tiktok_2 @stickman.what_if + yt_stickman)"
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
@@ -643,13 +645,13 @@ def main(argv: list[str] | None = None) -> int:
     p_run.add_argument("--ratio", choices=list(RATIO_DIMENSIONS), default="9:16")
     p_run.add_argument("--lang", choices=["vi", "en"], default="vi")
     p_run.add_argument("--series-tag", default="PART 1")
-    p_run.add_argument("--channels", default="tiktok_2", help="Kênh đăng đích (mặc định khóa tiktok_2 @stickman.what_if)")
+    p_run.add_argument("--channels", default=default_channels_csv, help="Kênh đăng đích (mặc định tiktok_2,yt_stickman; cấm yt_main/tiktok_1)")
     p_run.add_argument("--commit-seen", action="store_true", help="Lưu đánh dấu tập đã sản xuất vào seen_episodes.json")
     p_run.add_argument("--allow-seen", action="store_true", help="Cho phép chạy lại tập đã có trong seen_episodes.json")
     p_run.add_argument("--skip-preview", action="store_true", help="Bỏ qua bước xuất riêng preview_20s.mp4 để chạy nhanh hơn")
     p_run.add_argument("--preview-seconds", type=float, default=PREVIEW_MAX_SECONDS)
     p_run.add_argument("--auto-upload", action="store_true", help="Gọi uploader_bot chế độ DRY-RUN sau khi render")
-    p_run.add_argument("--upload-live", action="store_true", help="Đăng thật lên tiktok_2 (@stickman.what_if)")
+    p_run.add_argument("--upload-live", action="store_true", help="Đăng thật lên kênh đích Stickman (mặc định tiktok_2,yt_stickman)")
     p_run.add_argument("--upload-schedule", choices=["now", "smart", "manifest"], default="now")
     p_run.add_argument("--upload-privacy", choices=["public", "private"], default=None)
     p_run.add_argument("--synthetic-voice", action="store_true")
@@ -658,10 +660,10 @@ def main(argv: list[str] | None = None) -> int:
     p_run.add_argument("--output-root", type=Path, default=STICKMAN_OUTPUT_ROOT)
     p_run.set_defaults(func=_cmd_run_once)
 
-    p_up = sub.add_parser("upload", help="Xem hàng đợi hoặc đăng video Stickman riêng lên tiktok_2 (@stickman.what_if)")
+    p_up = sub.add_parser("upload", help="Xem hàng đợi hoặc đăng video Stickman lên tiktok_2 + yt_stickman")
     p_up.add_argument("--queue", action="store_true", help="Chỉ hiển thị hàng đợi video trong output/stickman_videos/")
     p_up.add_argument("--slug", default=None, help="Chỉ định 1 thư mục video Stickman cụ thể")
-    p_up.add_argument("--channels", default="tiktok_2", help="Mặc định khóa tiktok_2 (@stickman.what_if)")
+    p_up.add_argument("--channels", default=default_channels_csv, help="Mặc định tiktok_2,yt_stickman")
     p_up.add_argument("--schedule-mode", choices=["now", "smart", "manifest"], default="now")
     p_up.add_argument("--privacy-override", choices=["public", "private"], default=None)
     p_up.add_argument("--max-videos", type=int, default=1)
@@ -692,9 +694,9 @@ def main(argv: list[str] | None = None) -> int:
     p_prev.add_argument("--synthetic-voice", action="store_true")
     p_prev.set_defaults(func=_cmd_preview)
 
-    p_ren = sub.add_parser("render", help="Bước 4: Render full video MP4 + Thumbnail + QA Sheet + publish_manifest.json (tiktok_2)")
+    p_ren = sub.add_parser("render", help="Bước 4: Render full video MP4 + Thumbnail + QA Sheet + publish_manifest.json (tiktok_2,yt_stickman)")
     p_ren.add_argument("project_json", type=Path)
-    p_ren.add_argument("--channels", default="tiktok_2")
+    p_ren.add_argument("--channels", default=default_channels_csv)
     p_ren.add_argument("--allow-low-rubric", action="store_true")
     p_ren.add_argument("--synthetic-voice", action="store_true")
     p_ren.set_defaults(func=_cmd_render)
@@ -708,7 +710,7 @@ def main(argv: list[str] | None = None) -> int:
     p_qk.add_argument("--lang", choices=["vi", "en"], default="vi")
     p_qk.add_argument("--series-tag", default="PART 1")
     p_qk.add_argument("--thumb-headline", default=None)
-    p_qk.add_argument("--channels", default="tiktok_2")
+    p_qk.add_argument("--channels", default=default_channels_csv)
     p_qk.add_argument("--preview-seconds", type=float, default=PREVIEW_MAX_SECONDS)
     p_qk.add_argument("--full", action="store_true")
     p_qk.add_argument("--synthetic-voice", action="store_true")

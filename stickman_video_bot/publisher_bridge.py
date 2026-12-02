@@ -10,8 +10,19 @@ from typing import Any
 from .config import STICKMAN_OUTPUT_ROOT, TIKTOK_COVER_TIMESTAMP_MS, WORKSPACE_ROOT
 from .schemas import StickmanProject
 
-DEFAULT_STICKMAN_CHANNELS = ["tiktok_2"]
+DEFAULT_STICKMAN_CHANNELS = ["tiktok_2", "yt_stickman"]
+FORBIDDEN_EMULATOR_CHANNELS = frozenset({"yt_main", "tiktok_1"})
 PUBLISHER_PYTHON = WORKSPACE_ROOT / "publisher" / ".venv" / "Scripts" / "python.exe"
+
+
+def _validate_stickman_channels(channels: list[str]) -> list[str]:
+    blocked = [ch for ch in channels if ch in FORBIDDEN_EMULATOR_CHANNELS]
+    if blocked:
+        raise ValueError(
+            f"Cấm gửi video Stickman sang kênh thuộc emulator_bot: {blocked}. "
+            "Chỉ cho phép kênh của nhánh Stickman (vd: tiktok_2, yt_stickman)."
+        )
+    return channels
 
 
 def _clean_hashtag_names(tags: list[str]) -> list[str]:
@@ -30,8 +41,10 @@ def write_publish_manifest(
     *,
     target_channels: list[str] | None = None,
 ) -> Path:
-    """Write uploader_bot-compatible publish_manifest.json strictly targeting tiktok_2 (@stickman.what_if)."""
-    targets = list(target_channels) if target_channels else list(DEFAULT_STICKMAN_CHANNELS)
+    """Write uploader_bot-compatible publish_manifest.json scoped strictly to Stickman channels (tiktok_2 + yt_stickman)."""
+    targets = _validate_stickman_channels(
+        list(target_channels) if target_channels else list(DEFAULT_STICKMAN_CHANNELS)
+    )
     clean_tags = _clean_hashtag_names(project.hashtags)
     sched_dt = (datetime.now() + timedelta(minutes=30)).replace(second=0, microsecond=0).isoformat()
 
@@ -39,17 +52,56 @@ def write_publish_manifest(
     if len(short_caption) > 190:
         short_caption = project.title
 
+    is_vertical_short = project.ratio == "9:16"
+    base_title = project.title.strip()
+    if is_vertical_short and "#shorts" not in base_title.lower():
+        if len(base_title) > 91:
+            base_title = base_title[:90].rstrip() + "…"
+        yt_title = f"{base_title} #shorts"
+    else:
+        yt_title = base_title[:100]
+
     cover_9x16 = output_dir / "cover_9x16.png"
     thumb_16x9 = output_dir / "thumbnail_16x9.png"
-    chosen_thumb = cover_9x16 if cover_9x16.exists() else (thumb_16x9 if thumb_16x9.exists() else None)
+    if project.ratio in ("16:9", "16:9-hd"):
+        chosen_thumb = thumb_16x9 if thumb_16x9.exists() else (cover_9x16 if cover_9x16.exists() else None)
+    else:
+        chosen_thumb = cover_9x16 if cover_9x16.exists() else (thumb_16x9 if thumb_16x9.exists() else None)
+
+    yt_desc = project.description.strip()
+    tag_line = " ".join(f"#{t}" for t in clean_tags)
+    if tag_line and tag_line not in yt_desc:
+        yt_desc = f"{yt_desc}\n\n{tag_line}" if yt_desc else tag_line
+    if is_vertical_short and "#shorts" not in yt_desc.lower():
+        yt_desc = f"{yt_desc} #shorts".strip()
+
+    extra_tags = ["stickman", "whatif", "shorts" if is_vertical_short else "animation"]
+    yt_tags = list(dict.fromkeys([*clean_tags, *extra_tags]))
+
+    channel_overrides: dict[str, dict[str, Any]] = {}
+    for ch in targets:
+        if ch.startswith("yt_"):
+            channel_overrides[ch] = {
+                "title": yt_title,
+                "description": yt_desc,
+                "tags": yt_tags,
+                "scheduled_at": sched_dt,
+            }
+        else:
+            channel_overrides[ch] = {
+                "caption": short_caption,
+                "hashtags": clean_tags,
+                "video_cover_timestamp_ms": TIKTOK_COVER_TIMESTAMP_MS,
+                "scheduled_at": sched_dt,
+            }
 
     manifest: dict[str, Any] = {
         "video_path": str(video_path.resolve()),
-        "title": f"{project.title} #shorts" if "#shorts" not in project.title.lower() else project.title,
-        "description": project.description,
+        "title": yt_title,
+        "description": yt_desc,
         "caption": short_caption,
         "hashtags": clean_tags,
-        "tags": clean_tags + ["stickman", "whatif", "shorts"],
+        "tags": yt_tags,
         "thumbnail_path": str(chosen_thumb.resolve()) if chosen_thumb else None,
         "video_cover_timestamp_ms": TIKTOK_COVER_TIMESTAMP_MS,
         "scheduled_at": sched_dt,
@@ -57,15 +109,7 @@ def write_publish_manifest(
         "is_ai_generated": True,
         "normalize_video": False,
         "target_channels": targets,
-        "channel_overrides": {
-            ch: {
-                "caption": short_caption,
-                "hashtags": clean_tags,
-                "video_cover_timestamp_ms": TIKTOK_COVER_TIMESTAMP_MS,
-                "scheduled_at": sched_dt,
-            }
-            for ch in targets
-        },
+        "channel_overrides": channel_overrides,
     }
     manifest_path = output_dir / "publish_manifest.json"
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -88,8 +132,10 @@ def build_stickman_upload_cmd(
     watch_dir: Path = STICKMAN_OUTPUT_ROOT,
     max_videos: int = 1,
 ) -> list[str]:
-    """Build strict uploader_bot command scoped ONLY to output/stickman_videos and tiktok_2."""
-    target_channels = list(channels) if channels else list(DEFAULT_STICKMAN_CHANNELS)
+    """Build strict uploader_bot command scoped ONLY to output/stickman_videos and Stickman channels."""
+    target_channels = _validate_stickman_channels(
+        list(channels) if channels else list(DEFAULT_STICKMAN_CHANNELS)
+    )
     py_exe = find_publisher_python()
     cmd = [
         str(py_exe),

@@ -53,7 +53,11 @@ def channels(
         ident = (
             ch.account_id
             if ch.provider.value == "zernio"
-            else (ch.upload_post_user if ch.provider.value == "upload_post" else str(settings.youtube_token_file.name))
+            else (
+                ch.upload_post_user
+                if ch.provider.value == "upload_post"
+                else str(ch.youtube_token_file or settings.youtube_token_file.name)
+            )
         )
         table.add_row(ch.key, ch.platform.value, ch.provider.value, str(ident or "-"), str(ch.enabled))
 
@@ -61,11 +65,60 @@ def channels(
 
 
 @app.command("auth-youtube")
-def auth_youtube() -> None:
+def auth_youtube(
+    channel: str | None = typer.Option(
+        None,
+        "--channel",
+        help="Mã kênh YouTube trong channels.json (vd: yt_main, yt_stickman) để tự lấy file secret & token riêng",
+    ),
+    client_secrets: Path | None = typer.Option(
+        None,
+        "--client-secrets",
+        help="Đường dẫn file OAuth client secret JSON riêng (nếu muốn tách Google Cloud Project)",
+    ),
+    token_file: Path | None = typer.Option(
+        None,
+        "--token-file",
+        help="Đường dẫn file OAuth token JSON đầu ra riêng cho kênh này",
+    ),
+    browser: str | None = typer.Option(
+        None,
+        "--browser",
+        help="Trình duyệt ưu tiên để mở OAuth (vd: chrome)",
+    ),
+    config: Path | None = typer.Option(None, "--config", help="Đường dẫn file channels.json"),
+) -> None:
     """Đăng nhập Google OAuth2 Desktop Flow 1 lần để lấy refresh_token cho kênh YouTube."""
     settings = load_settings()
+    resolved_secrets = client_secrets
+    resolved_token = token_file
+
+    if channel:
+        cfg_path = config or settings.channels_config_path
+        items = load_channels(cfg_path)
+        matched = next((ch for ch in items if ch.key == channel), None)
+        if matched is None:
+            raise typer.BadParameter(f"Không tìm thấy kênh '{channel}' trong {cfg_path}")
+        if matched.platform != Platform.YOUTUBE:
+            raise typer.BadParameter(f"Kênh '{channel}' không phải kênh YouTube (platform={matched.platform.value})")
+        if resolved_secrets is None and matched.youtube_client_secrets_file:
+            resolved_secrets = Path(matched.youtube_client_secrets_file)
+        if resolved_token is None and matched.youtube_token_file:
+            resolved_token = Path(matched.youtube_token_file)
+
     adapter = YouTubeOfficialAdapter(settings)
-    saved = adapter.authenticate_interactive()
+    used_secrets = resolved_secrets or settings.youtube_client_secrets_file
+    if not used_secrets.is_absolute():
+        used_secrets = settings.base_dir / used_secrets
+    console.print(
+        f"[cyan]Đang mở trình duyệt xác thực YouTube OAuth[/cyan] "
+        f"(client_secrets={used_secrets.name}, browser={browser or 'default'})..."
+    )
+    saved = adapter.authenticate_interactive(
+        token_path=resolved_token,
+        client_secrets_path=resolved_secrets,
+        browser=browser,
+    )
     console.print(f"[bold green]Đã lưu YouTube OAuth token thành công tại:[/bold green] {saved}")
 
 

@@ -1,6 +1,8 @@
 from __future__ import annotations
 
+import os
 import time
+import webbrowser
 from datetime import timezone
 from pathlib import Path
 from typing import Any, Callable
@@ -49,9 +51,22 @@ class YouTubeOfficialAdapter(BasePublisherAdapter):
             return p if p.is_absolute() else (self.settings.base_dir / p)
         return self.settings.youtube_token_file
 
-    def authenticate_interactive(self, token_path: Path | None = None) -> Path:
+    def _resolve_client_secrets_path(self, payload: ResolvedTargetPayload | None = None) -> Path:
+        if payload and payload.channel.youtube_client_secrets_file:
+            p = Path(payload.channel.youtube_client_secrets_file)
+            return p if p.is_absolute() else (self.settings.base_dir / p)
+        return self.settings.youtube_client_secrets_file
+
+    def authenticate_interactive(
+        self,
+        token_path: Path | None = None,
+        client_secrets_path: Path | None = None,
+        browser: str | None = None,
+    ) -> Path:
         """Mở trình duyệt đăng nhập OAuth2 Desktop Flow 1 lần để lưu refresh_token."""
-        secrets_file = self.settings.youtube_client_secrets_file
+        secrets_file = client_secrets_path or self.settings.youtube_client_secrets_file
+        if not secrets_file.is_absolute():
+            secrets_file = self.settings.base_dir / secrets_file
         if not secrets_file.exists():
             raise FileNotFoundError(
                 f"Chưa tìm thấy file OAuth client secret tại: {secrets_file}. "
@@ -59,10 +74,30 @@ class YouTubeOfficialAdapter(BasePublisherAdapter):
             )
 
         target_token = token_path or self.settings.youtube_token_file
+        if not target_token.is_absolute():
+            target_token = self.settings.base_dir / target_token
         target_token.parent.mkdir(parents=True, exist_ok=True)
 
+        chosen_browser = browser
+        if chosen_browser and chosen_browser.strip().lower() == "chrome":
+            chrome_candidates = [
+                Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe"),
+                Path(r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe"),
+                Path(os.environ.get("LOCALAPPDATA", "")) / "Google" / "Chrome" / "Application" / "chrome.exe",
+            ]
+            for cand in chrome_candidates:
+                if cand.is_file():
+                    webbrowser.register("chrome", None, webbrowser.BackgroundBrowser(str(cand)), preferred=True)
+                    chosen_browser = "chrome"
+                    break
+
         flow = InstalledAppFlow.from_client_secrets_file(str(secrets_file), YOUTUBE_SCOPES)
-        creds = flow.run_local_server(port=0, access_type="offline", prompt="consent")
+        creds = flow.run_local_server(
+            port=0,
+            access_type="offline",
+            prompt="consent",
+            browser=chosen_browser,
+        )
         target_token.write_text(creds.to_json(), encoding="utf-8")
         return target_token
 
@@ -124,6 +159,7 @@ class YouTubeOfficialAdapter(BasePublisherAdapter):
     def build_request_preview(self, payload: ResolvedTargetPayload) -> dict[str, Any]:
         return {
             "endpoint": "YouTube Data API v3 videos.insert (Resumable)",
+            "client_secrets_file": str(self._resolve_client_secrets_path(payload)),
             "token_file": str(self._resolve_token_path(payload)),
             "video_path": str(payload.video_path),
             "thumbnail_path": str(payload.thumbnail_path) if payload.thumbnail_path else None,

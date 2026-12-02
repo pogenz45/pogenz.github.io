@@ -159,17 +159,23 @@ def test_topic_bank_all_episodes_pass_rubric_and_rotate_styles(tmp_path: Path) -
     assert second["style_id"] != first["style_id"]
 
 
-def test_publisher_bridge_strictly_locks_tiktok_2_and_run_once_offline(tmp_path: Path) -> None:
+def test_publisher_bridge_locks_stickman_channels_and_blocks_emulator_channels(tmp_path: Path) -> None:
     import json
     from stickman_video_bot.publisher_bridge import build_stickman_upload_cmd
 
     cmd = build_stickman_upload_cmd(slug="demo_slug", live=False, watch_dir=tmp_path)
     joined = " ".join(cmd)
-    assert "--channels tiktok_2" in joined
+    assert "--channels tiktok_2,yt_stickman" in joined
     assert "--schedule-mode now" in joined
     assert "yt_main" not in joined
     assert "tiktok_1" not in joined
     assert "--live" not in cmd
+
+    # Guard must hard-block emulator_bot channels
+    with pytest.raises(ValueError):
+        build_stickman_upload_cmd(slug="demo_slug", channels=["yt_main"], watch_dir=tmp_path)
+    with pytest.raises(ValueError):
+        build_stickman_upload_cmd(slug="demo_slug", channels=["tiktok_1"], watch_dir=tmp_path)
 
     seen_file = tmp_path / "seen_episodes.json"
     rc = cli_main(
@@ -193,8 +199,13 @@ def test_publisher_bridge_strictly_locks_tiktok_2_and_run_once_offline(tmp_path:
     assert rc == 0
     out_dir = tmp_path / "smoke_auto_stickman"
     manifest = json.loads((out_dir / "publish_manifest.json").read_text(encoding="utf-8"))
-    assert manifest["target_channels"] == ["tiktok_2"]
+    assert manifest["target_channels"] == ["tiktok_2", "yt_stickman"]
     assert manifest["video_cover_timestamp_ms"] == 60
+    assert "tiktok_2" in manifest["channel_overrides"]
+    assert "yt_stickman" in manifest["channel_overrides"]
+    # 16:9 horizontal video must not force #shorts and should prefer thumbnail_16x9.png
+    assert "#shorts" not in manifest["title"].lower()
+    assert str(manifest["thumbnail_path"]).endswith("thumbnail_16x9.png")
     assert (out_dir / "final_video.mp4").exists()
     seen_data = json.loads(seen_file.read_text(encoding="utf-8"))
     assert "smoke_auto_stickman" in seen_data["seen"]

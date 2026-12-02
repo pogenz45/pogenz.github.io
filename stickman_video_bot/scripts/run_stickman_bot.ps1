@@ -9,6 +9,7 @@ param(
     [string]$Pillar = "auto",
     [ValidateSet("now", "smart", "manifest")]
     [string]$UploadSchedule = "now",
+    [string]$Channels = "tiktok_2,yt_stickman",
     [int]$NetworkWaitSeconds = 45
 )
 
@@ -99,7 +100,7 @@ try {
     } catch {}
 
     Set-Location $ProjectRoot
-    "=== Stickman Bot 4xDaily Run (@stickman.what_if / tiktok_2) started at $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz') ===" | Out-File -FilePath $LogFile -Encoding UTF8
+    "=== Stickman Bot 4xDaily Run ($Channels) started at $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz') ===" | Out-File -FilePath $LogFile -Encoding UTF8
 
     if ($NetworkWaitSeconds -gt 0) {
         Wait-ForNetworkReady -TimeoutSeconds $NetworkWaitSeconds -LogPath $LogFile | Out-Null
@@ -113,7 +114,7 @@ try {
         "--pillar", $Pillar,
         "--ratio", "9:16",
         "--lang", "vi",
-        "--channels", "tiktok_2",
+        "--channels", $Channels,
         "--commit-seen",
         "--skip-preview",
         "--auto-upload",

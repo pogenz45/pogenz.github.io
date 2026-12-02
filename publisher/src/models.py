@@ -42,6 +42,8 @@ class ChannelConfig(BaseModel):
     upload_post_user: str | None = None
     # Dùng nếu muốn tách token riêng cho nhiều kênh YouTube về sau
     youtube_token_file: str | None = None
+    # Dùng nếu muốn tách riêng Google Cloud Project / OAuth client secret cho từng kênh YouTube (tránh chia sẻ quota 10k/ngày)
+    youtube_client_secrets_file: str | None = None
 
     defaults: dict[str, Any] = Field(default_factory=dict)
 

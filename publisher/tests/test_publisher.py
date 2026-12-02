@@ -161,6 +161,65 @@ def test_youtube_official_scheduling_and_thumbnail(tmp_path: Path) -> None:
     assert fake_service.thumbnail_calls == ["yt_vid_123"]
 
 
+def test_youtube_channel_custom_token_and_client_secrets_resolution(tmp_path: Path) -> None:
+    settings = _make_settings(tmp_path)
+    video = tmp_path / "stickman.mp4"
+    video.write_bytes(b"fake_mp4")
+
+    yt_main = _sample_channels()[0]
+    yt_stickman = ChannelConfig(
+        key="yt_stickman",
+        platform=Platform.YOUTUBE,
+        provider=Provider.YOUTUBE_OFFICIAL,
+        display_name="YouTube Stickman",
+        youtube_client_secrets_file=".secrets/youtube_client_secret_stickman.json",
+        youtube_token_file=".secrets/youtube_token_stickman.json",
+        defaults={"privacy_status": "public", "category_id": "24", "made_for_kids": False},
+    )
+
+    seen_token_paths: list[Path] = []
+    fake_service = _FakeYouTubeService()
+
+    def factory(token_path: Path) -> Any:
+        seen_token_paths.append(token_path)
+        return fake_service
+
+    adapter = YouTubeOfficialAdapter(settings, service_factory=factory, sleep_fn=lambda _s: None)
+    p_main = ResolvedTargetPayload(
+        channel=yt_main,
+        video_path=video,
+        title="Main",
+        description="Main",
+        caption="Main",
+        privacy="public",
+        extra=yt_main.defaults,
+    )
+    p_stick = ResolvedTargetPayload(
+        channel=yt_stickman,
+        video_path=video,
+        title="Stickman #shorts",
+        description="Stickman",
+        caption="Stickman",
+        privacy="public",
+        is_ai_generated=True,
+        extra=yt_stickman.defaults,
+    )
+
+    prev_main = adapter.build_request_preview(p_main)
+    prev_stick = adapter.build_request_preview(p_stick)
+    assert Path(prev_main["token_file"]) == settings.youtube_token_file
+    assert Path(prev_main["client_secrets_file"]) == settings.youtube_client_secrets_file
+    assert Path(prev_stick["token_file"]) == tmp_path / ".secrets" / "youtube_token_stickman.json"
+    assert (
+        Path(prev_stick["client_secrets_file"])
+        == tmp_path / ".secrets" / "youtube_client_secret_stickman.json"
+    )
+
+    res = adapter.publish(p_stick, "idem_yt_stickman_1")
+    assert res.status == JobStatus.SUCCESS
+    assert seen_token_paths == [tmp_path / ".secrets" / "youtube_token_stickman.json"]
+
+
 def test_zernio_presigned_upload_and_shared_url_for_two_tiktok_channels(tmp_path: Path) -> None:
     settings = _make_settings(tmp_path)
     video = tmp_path / "clip.mp4"
