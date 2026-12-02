@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Affiliate Flow Studio · Google Flow Ultra</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0f172a;
+      --surface-2: #162036;
+      --border: rgba(148, 163, 184, 0.18);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --green: #22c55e;
+      --yellow: #facc15;
+      --red: #ef4444;
+      --orange: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.12), transparent 36%),
+                  radial-gradient(circle at 88% 85%, rgba(34, 197, 94, 0.10), transparent 36%),
+                  var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 26px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-badge {
+      background: linear-gradient(135deg, #0ea5e9, #22c55e);
+      color: #03111c;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+    }
+    .brand h1 { margin: 0; font-size: 18px; }
+    .brand p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+    .pill-info {
+      display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
+    }
+    .chip {
+      font-size: 12px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+    }
+    .chip.green { border-color: rgba(34,197,94,0.45); color: #86efac; }
+    .chip.yellow { border-color: rgba(250,204,21,0.45); color: #fde047; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 430px 1fr;
+      gap: 20px;
+      max-width: 1520px;
+      margin: 0 auto;
+      padding: 20px 24px 48px;
+    }
+    @media (max-width: 1080px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .drop-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .drop-zone {
+      border: 2px dashed rgba(148, 163, 184, 0.35);
+      border-radius: 14px;
+      padding: 12px;
+      text-align: center;
+      cursor: pointer;
+      background: rgba(22, 32, 54, 0.65);
+      transition: all 0.15s ease;
+      position: relative;
+      min-height: 168px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      outline: none;
+    }
+    .drop-zone:hover, .drop-zone:focus, .drop-zone.active {
+      border-color: var(--accent);
+      background: rgba(14, 165, 233, 0.10);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16);
+    }
+    .drop-zone.filled { border-style: solid; border-color: rgba(34, 197, 94, 0.65); }
+    .drop-zone img {
+      max-width: 100%;
+      max-height: 126px;
+      border-radius: 10px;
+      object-fit: contain;
+      margin-bottom: 6px;
+    }
+    .drop-title { font-weight: 700; font-size: 13px; margin-bottom: 4px; }
+    .drop-sub { font-size: 11px; color: var(--muted); line-height: 1.4; }
+    label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: #cbd5e1;
+      margin: 10px 0 5px;
+    }
+    input[type="text"], input[type="number"], textarea, select {
+      width: 100%;
+      background: #0b1222;
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 13px;
+      font-family: inherit;
+    }
+    textarea { resize: vertical; min-height: 82px; }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .credit-box {
+      margin-top: 12px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      background: rgba(34, 197, 94, 0.08);
+      border: 1px solid rgba(34, 197, 94, 0.30);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.1s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-primary {
+      width: 100%;
+      background: linear-gradient(135deg, #0ea5e9, #22c55e);
+      color: #03111c;
+      margin-top: 14px;
+      padding: 12px;
+      font-size: 14px;
+    }
+    .btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    .btn-warn { background: #f59e0b; color: #111827; }
+    .btn-sm { padding: 6px 10px; font-size: 12px; border-radius: 8px; }
+
+    .jobs-list { display: flex; flex-direction: column; gap: 8px; max-height: 260px; overflow-y: auto; }
+    .job-item {
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .job-item.active { border-color: var(--accent); background: rgba(14,165,233,0.14); }
+    .job-item small { color: var(--muted); display: block; font-size: 11px; }
+
+    .agent-banner {
+      background: linear-gradient(135deg, rgba(14,165,233,0.16), rgba(34,197,94,0.14));
+      border: 1px solid rgba(56,189,248,0.45);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+    .code-cmd {
+      background: #060a12;
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-family: Consolas, monospace;
+      font-size: 12px;
+      color: #7dd3fc;
+      margin: 8px 0;
+      word-break: break-word;
+    }
+    .scene-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px;
+      margin-bottom: 12px;
+    }
+    .scene-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(148,163,184,0.18);
+      color: #cbd5e1;
+    }
+    .badge.ok { background: rgba(34,197,94,0.20); color: #86efac; }
+    .badge.wait { background: rgba(245,158,11,0.20); color: #fcd34d; }
+    .prompt-box {
+      background: #090f1d;
+      border: 1px solid rgba(148,163,184,0.2);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 12px;
+      font-family: Consolas, monospace;
+      color: #cbd5e1;
+      margin-top: 6px;
+      white-space: pre-wrap;
+    }
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin: 10px 0 14px;
+    }
+    .video-preview-grid {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+    @media (max-width: 780px) {
+      .video-preview-grid { grid-template-columns: 1fr; }
+    }
+    video {
+      width: 100%;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: #000;
+      max-height: 500px;
+    }
+    .qa-img {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #0f172a;
+      border: 1px solid var(--green);
+      color: #bbf7d0;
+      padding: 11px 16px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      display: none;
+      z-index: 99;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.45);
+    }
+    .muted { color: var(--muted); font-size: 12px; }
+    .empty-state {
+      text-align: center;
+      padding: 56px 20px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="brand-badge">AFFILIATE FLOW</div>
+      <div>
+        <h1>Affiliate Flow Studio · Google Flow Ultra</h1>
+        <p>Độc lập 100% (0% ảnh hưởng tool cũ) · Dán ảnh SP + Model + Nội dung → Tự tạo Video Affiliate 9:16 Safe Zone ≤ 71%</p>
+      </div>
+    </div>
+    <div class="pill-info">
+      <span class="chip green">🍌 Nano Banana 2.1: 0 credit</span>
+      <span class="chip yellow">🎬 Veo 3.1 - Lite: 40 credit / video 4 cảnh</span>
+      <a href="https://flow.google.com/" target="_blank" class="btn btn-secondary btn-sm" style="text-decoration:none">Mở Google Flow ↗</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- LEFT COLUMN: INPUT FORM + JOB HISTORY -->
+    <div>
+      <div class="card">
+        <h2>1. Dán Ảnh & Nhập Nội dung Quảng cáo</h2>
+        <p class="muted" style="margin-top:-6px">Mẹo nhanh: <b>Bấm vào ô ảnh rồi nhấn Ctrl+V</b> để dán thẳng ảnh từ clipboard, hoặc kéo-thả / bấm chọn file.</p>
+
+        <div class="drop-grid">
+          <div id="prodZone" class="drop-zone" tabindex="0">
+            <input id="prodInput" type="file" accept="image/*" hidden />
+            <div id="prodPreview"></div>
+            <div class="drop-title">📦 Ảnh Sản Phẩm *</div>
+            <div class="drop-sub">Click để chọn hoặc<br/>chọn ô & bấm <b>Ctrl+V</b></div>
+          </div>
+
+          <div id="modelZone" class="drop-zone" tabindex="0">
+            <input id="modelInput" type="file" accept="image/*" hidden />
+            <div id="modelPreview"></div>
+            <div class="drop-title">🧍 Ảnh Mẫu Model</div>
+            <div class="drop-sub">Khuyên dán để khóa mặt<br/>(hoặc bỏ trống tự sinh)</div>
+          </div>
+        </div>
+
+        <label for="productName">Tên sản phẩm Affiliate *</label>
+        <input id="productName" type="text" placeholder="VD: Nồi chiên không dầu mặt kính 6L, Áo sơ mi chống nhăn..." />
+
+        <label for="adBrief">Nội dung quảng cáo / Điểm bán chính *</label>
+        <textarea id="adBrief" placeholder="Dán mô tả sản phẩm, nỗi đau khách hay gặp, 2-3 công dụng nổi bật nhất..."></textarea>
+
+        <div class="row-2">
+          <div>
+            <label for="priceOffer">Giá / Ưu đãi ngắn (tùy chọn)</label>
+            <input id="priceOffer" type="text" placeholder="VD: đang giảm còn 299K" />
+          </div>
+          <div>
+            <label for="blueprint">Kiểu Video Affiliate Kiểu Mới</label>
+            <select id="blueprint">
+              <option value="A1" selected>A1 · Story Đời thường (Dễ viral nhất)</option>
+              <option value="A2">A2 · Mini-Drama → Sản phẩm cứu cánh</option>
+              <option value="A3">A3 · AI Showcase / Thử đồ nâng cấp</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div>
+            <label for="flowModel">Model Google Flow Ultra</label>
+            <select id="flowModel" onchange="updateCreditPreview()">
+              <option value="veo_3_1_lite" selected>Veo 3.1 - Lite (8s · 5 credit/clip)</option>
+              <option value="omni_1_2_flash_720p">Omni 1.2 Flash 720p (10s · 30 credit/clip)</option>
+            </select>
+          </div>
+          <div>
+            <label for="outputsPerScene">Số bản / cảnh trên Flow</label>
+            <select id="outputsPerScene" onchange="updateCreditPreview()">
+              <option value="1">x1 (Tiết kiệm tối đa)</option>
+              <option value="2" selected>x2 (Khuyên dùng chọn bản đẹp)</option>
+              <option value="3">x3</option>
+              <option value="4">x4</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div>
+            <label for="voiceSelect">Giọng đọc tiếng Việt</label>
+            <select id="voiceSelect">
+              <option value="vi-VN-NamMinhNeural" selected>Nam miền Nam (NamMinhNeural)</option>
+              <option value="vi-VN-HoaiMyNeural">Nữ Review nhẹ (HoaiMyNeural)</option>
+            </select>
+          </div>
+          <div>
+            <label for="flowUrl">Link Project Google Flow đang mở</label>
+            <input id="flowUrl" type="text" value="https://flow.google.com/" />
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div>
+            <label for="productNotes">Ghi chú ngoại hình SP (tùy chọn)</label>
+            <input id="productNotes" type="text" placeholder="VD: màu trắng kem, tay cầm vàng mờ" />
+          </div>
+          <div>
+            <label for="modelNotes">Ghi chú Model / Bối cảnh (tùy chọn)</label>
+            <input id="modelNotes" type="text" placeholder="VD: nữ 26 tuổi mặc áo linen kem" />
+          </div>
+        </div>
+
+        <div id="creditBox" class="credit-box"></div>
+
+        <button id="createBtn" class="btn btn-primary" onclick="createJob()">
+          ✨ Tạo Kịch bản & Bộ Prompt Google Flow (4 Cảnh)
+        </button>
+      </div>
+
+      <div class="card">
+        <h2>
+          <span>📂 Các Job Affiliate Đã Tạo</span>
+          <button class="btn btn-secondary btn-sm" onclick="loadJobs()">Làm mới</button>
+        </h2>
+        <div id="jobsList" class="jobs-list">
+          <div class="muted">Chưa có job nào.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN: WORKSPACE / PROMPTS / CLIPS / FINAL MP4 -->
+    <div id="workspace">
+      <div class="card empty-state">
+        <h2 style="justify-content:center;font-size:18px;color:var(--text)">Sẵn sàng tạo Video Affiliate AI Kiểu Mới</h2>
+        <p>Dán <b>Ảnh sản phẩm</b> + <b>Ảnh mẫu model</b> + <b>Nội dung quảng cáo</b> ở cột bên trái để tự động sinh:</p>
+        <p>① Master DNA khóa mặt & sản phẩm · ② 4 Prompt <b>Nano Banana 2.1 (0 credit)</b> + <b>Veo 3.1 - Lite</b> · ③ Lệnh 1-click để Agent tự chạy trên tab Google Flow Ultra & ghép MP4 <b>Safe Zone Giỏ hàng ≤ 71%</b>!</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    let productFile = null;
+    let modelFile = null;
+    let activeJob = null;
+    let activePasteTarget = 'product';
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.style.display = 'block';
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => { t.style.display = 'none'; }, 2800);
+    }
+
+    function updateCreditPreview() {
+      const m = document.getElementById('flowModel').value;
+      const out = parseInt(document.getElementById('outputsPerScene').value || '2', 10);
+      const perClip = m === 'veo_3_1_lite' ? 5 : 30;
+      const dur = m === 'veo_3_1_lite' ? 8 : 10;
+      const total = 4 * out * perClip;
+      const maxVideos = Math.floor(23700 / total);
+      document.getElementById('creditBox').innerHTML =
+        `<b>Dự toán Google Flow Ultra:</b><br/>` +
+        `• Tạo 4 ảnh Keyframe khóa SP+Model (<b>Nano Banana 2.1</b>): <b>0 tín dụng</b><br/>` +
+        `• Tạo 4 cảnh Video (${dur}s · 9:16 · x${out}): <b>${total} tín dụng / video</b> (~<b>${maxVideos} video</b> từ 23.700 tín dụng)`;
+    }
+
+    function setZoneFile(kind, file) {
+      if (!file || !file.type.startsWith('image/')) return;
+      const url = URL.createObjectURL(file);
+      if (kind === 'product') {
+        productFile = file;
+        document.getElementById('prodZone').classList.add('filled');
+        document.getElementById('prodPreview').innerHTML = `<img src="${url}" alt="product"/>`;
+        showToast('Đã nạp Ảnh Sản Phẩm!');
+      } else {
+        modelFile = file;
+        document.getElementById('modelZone').classList.add('filled');
+        document.getElementById('modelPreview').innerHTML = `<img src="${url}" alt="model"/>`;
+        showToast('Đã nạp Ảnh Mẫu Model!');
+      }
+    }
+
+    function setupDropZone(zoneId, inputId, kind) {
+      const zone = document.getElementById(zoneId);
+      const input = document.getElementById(inputId);
+      zone.addEventListener('click', () => { activePasteTarget = kind; input.click(); });
+      zone.addEventListener('focus', () => { activePasteTarget = kind; });
+      input.addEventListener('change', (e) => { if (e.target.files[0]) setZoneFile(kind, e.target.files[0]); });
+      zone.addEventListener('dragover', (e) => { e.preventDefault(); zone.classList.add('active'); });
+      zone.addEventListener('dragleave', () => zone.classList.remove('active'));
+      zone.addEventListener('drop', (e) => {
+        e.preventDefault();
+        zone.classList.remove('active');
+        if (e.dataTransfer.files[0]) setZoneFile(kind, e.dataTransfer.files[0]);
+      });
+    }
+
+    // Hỗ trợ dán Ctrl+V ảnh trực tiếp vào ô đang chọn (mặc định SP trước, rồi Model)
+    document.addEventListener('paste', (e) => {
+      const items = e.clipboardData?.items || [];
+      for (const item of items) {
+        if (item.type.startsWith('image/')) {
+          const blob = item.getAsFile();
+          if (!blob) continue;
+          const target = activePasteTarget === 'model' || (productFile && document.activeElement?.id === 'modelZone') ? 'model' : (!productFile ? 'product' : activePasteTarget);
+          setZoneFile(target, new File([blob], `${target}_pasted.png`, { type: blob.type }));
+          e.preventDefault();
+          break;
+        }
+      }
+    });
+
+    async function createJob() {
+      const productName = document.getElementById('productName').value.trim();
+      const adBrief = document.getElementById('adBrief').value.trim();
+      if (!productFile) { showToast('⚠️ Hãy dán (Ctrl+V) hoặc chọn Ảnh Sản Phẩm trước!'); return; }
+      if (!productName || adBrief.length < 10) { showToast('⚠️ Nhập tên sản phẩm và nội dung quảng cáo (>= 10 ký tự)!'); return; }
+
+      const btn = document.getElementById('createBtn');
+      btn.disabled = true;
+      btn.textContent = '⏳ Đang sinh kịch bản & bộ Prompt DNA...';
+
+      try {
+        const fd = new FormData();
+        fd.append('product_name', productName);
+        fd.append('ad_brief', adBrief);
+        fd.append('price_or_offer', document.getElementById('priceOffer').value.trim());
+        fd.append('blueprint', document.getElementById('blueprint').value);
+        fd.append('flow_model', document.getElementById('flowModel').value);
+        fd.append('outputs_per_scene', document.getElementById('outputsPerScene').value);
+        fd.append('voice', document.getElementById('voiceSelect').value);
+        fd.append('flow_project_url', document.getElementById('flowUrl').value.trim());
+        fd.append('product_visual_notes', document.getElementById('productNotes').value.trim());
+        fd.append('model_visual_notes', document.getElementById('modelNotes').value.trim());
+        fd.append('use_nano_banana_keyframes', 'true');
+        fd.append('product_image', productFile);
+        if (modelFile) fd.append('model_image', modelFile);
+
+        const res = await fetch('/api/jobs', { method: 'POST', body: fd });
+        if (!res.ok) throw new Error(await res.text());
+        activeJob = await res.json();
+        renderWorkspace(activeJob);
+        await loadJobs();
+        showToast('✅ Đã tạo xong Job Pack & 4 Prompt Google Flow!');
+      } catch (err) {
+        alert('Lỗi tạo job: ' + err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '✨ Tạo Kịch bản & Bộ Prompt Google Flow (4 Cảnh)';
+      }
+    }
+
+    async function loadJobs() {
+      const res = await fetch('/api/jobs');
+      const data = await res.json();
+      const list = document.getElementById('jobsList');
+      if (!data.jobs.length) {
+        list.innerHTML = '<div class="muted">Chưa có job nào.</div>';
+        return;
+      }
+      list.innerHTML = data.jobs.map(j => {
+        const clips = j.scenes.filter(s => s.clip_filename).length;
+        const isAct = activeJob && activeJob.job_id === j.job_id ? 'active' : '';
+        return `
+          <div class="job-item ${isAct}" onclick="openJob('${j.job_id}')">
+            <div>
+              <b style="font-size:13px">${escapeHtml(j.input.product_name)}</b>
+              <small>${j.job_id} · ${j.input.blueprint} · Clips: ${clips}/4</small>
+            </div>
+            <span class="badge ${j.status === 'rendered' ? 'ok' : 'wait'}">${j.status}</span>
+          </div>`;
+      }).join('');
+    }
+
+    async function openJob(jobId) {
+      const res = await fetch(`/api/jobs/${jobId}`);
+      if (!res.ok) return;
+      activeJob = await res.json();
+      renderWorkspace(activeJob);
+      await loadJobs();
+    }
+
+    function copyText(text, label) {
+      navigator.clipboard.writeText(text).then(() => showToast(`📋 Đã copy ${label}!`));
+    }
+
+    function escapeHtml(s) {
+      return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
+    function renderWorkspace(job) {
+      const clipsCount = job.scenes.filter(s => s.clip_filename).length;
+      const videoUrl = job.final_video_file
+        ? `/api/jobs/${job.job_id}/files/${job.final_video_file}?t=${Date.now()}`
+        : (job.preview_video_file ? `/api/jobs/${job.job_id}/files/${job.preview_video_file}?t=${Date.now()}` : null);
+      const qaUrl = job.qa_sheet_file ? `/api/jobs/${job.job_id}/files/${job.qa_sheet_file}?t=${Date.now()}` : null;
+
+      document.getElementById('workspace').innerHTML = `
+        <div class="agent-banner">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+            <div>
+              <b style="font-size:15px">🤖 Chạy Tự động trên Tab Google Flow Ultra Đang Mở</b>
+              <div class="muted">Copy 1 dòng lệnh bên dưới dán vào khung chat Antigravity — Agent sẽ tự upload ảnh SP + Model, gen 4 keyframe Nano Banana 2.1 (0 credit) + 4 clip ${escapeHtml(job.credit_estimate.video_model_ui)}, tải về và ghép MP4 hoàn chỉnh!</div>
+            </div>
+            <button class="btn btn-warn btn-sm" onclick="copyText(${JSON.stringify(job.agent_trigger_command)}, 'Lệnh chạy Agent')">📋 Copy Lệnh Chạy Agent</button>
+          </div>
+          <div class="code-cmd">${escapeHtml(job.agent_trigger_command)}</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+            <span class="chip green">Rubric: ${job.rubric.total_score}/100 (${job.rubric.passed ? 'ĐẠT' : 'CẦN SỬA'})</span>
+            <span class="chip yellow">Dự toán Flow: ${job.credit_estimate.total_video_credits} tín dụng (${job.credit_estimate.video_model_ui})</span>
+            <span class="chip">Clip Google Flow đã nạp: ${clipsCount}/4</span>
+            <button class="btn btn-secondary btn-sm" onclick="openJob('${job.job_id}')">🔄 Quét lại thư mục clip</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>
+            <span>🎬 2. Nạp Clip Google Flow & Xuất Video Affiliate 9:16 (-14 LUFS)</span>
+            <div style="display:flex;gap:8px">
+              <button id="previewBtn" class="btn btn-secondary btn-sm" onclick="renderVideo(true)">▶ Xem thử Storyboard (0 credit)</button>
+              <button id="renderBtn" class="btn btn-warn btn-sm" onclick="renderVideo(false)">🎬 Ghép Video Affiliate MP4</button>
+            </div>
+          </h2>
+          <div class="media-grid">
+            ${job.scenes.map(sc => `
+              <div>
+                <label>Clip Cảnh ${sc.scene_index} (.mp4 từ Google Flow) ${sc.clip_filename ? '<span class="badge ok">Đã có</span>' : '<span class="badge wait">Chưa có</span>'}</label>
+                <input type="file" id="clip_0${sc.scene_index}" accept="video/*" />
+              </div>`).join('')}
+            <div>
+              <label>Clip quay sản phẩm thật (2–4s ghép Cảnh 3 · tùy chọn) ${job.real_broll_clip ? '<span class="badge ok">Đã có</span>' : ''}</label>
+              <input type="file" id="realBroll" accept="video/*" />
+            </div>
+            <div>
+              <label>Nhạc nền sạch từ Flow Music (.mp3/.wav · tùy chọn) ${job.bgm_audio ? '<span class="badge ok">Đã có</span>' : ''}</label>
+              <input type="file" id="bgmAudio" accept="audio/*" />
+            </div>
+          </div>
+          <button id="uploadMediaBtn" class="btn btn-secondary btn-sm" onclick="uploadMedia()">⬆️ Lưu các file Clip / Nhạc đã chọn vào Job</button>
+
+          ${videoUrl ? `
+            <hr style="border:0;border-top:1px solid var(--border);margin:16px 0"/>
+            <div class="video-preview-grid">
+              <div>
+                <video controls src="${videoUrl}"></video>
+                <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap">
+                  <a class="btn btn-primary btn-sm" style="margin-top:0;width:auto;text-decoration:none" href="${videoUrl}" download="${job.final_video_file || job.preview_video_file}">⬇️ Tải MP4</a>
+                  <span class="chip">${job.render_meta?.duration_sec || '?'}s · ${job.render_meta?.width || 1080}×${job.render_meta?.height || 1920} · ${job.render_meta?.size_mb || '?'} MB</span>
+                </div>
+              </div>
+              <div>
+                <b style="font-size:13px">Kiểm duyệt Safe Zone Giỏ hàng TikTok Shop (Khóa cứng ≤ 71%)</b>
+                <p class="muted" style="margin:4px 0 8px">Đường kẻ đỏ là ranh giới 71% — toàn bộ vùng dưới 72–100% trống sạch cho Thẻ Giỏ hàng TikTok Shop & Caption.</p>
+                ${qaUrl ? `<img class="qa-img" src="${qaUrl}" alt="QA Safe Zone Sheet"/>` : ''}
+                <div style="margin-top:10px">
+                  <label>Caption & 4–5 Hashtag sạch chuẩn đăng</label>
+                  <div class="prompt-box">${escapeHtml(job.tiktok_caption)}</div>
+                  <button class="btn btn-secondary btn-sm" style="margin-top:6px" onclick="copyText(${JSON.stringify(job.tiktok_caption)}, 'Caption & Hashtag')">📋 Copy Caption</button>
+                </div>
+              </div>
+            </div>
+          ` : ''}
+        </div>
+
+        <div class="card">
+          <h2>
+            <span>📝 3. Kịch bản & 4 Bộ Prompt Google Flow (Có thể sửa trực tiếp)</span>
+            <button class="btn btn-secondary btn-sm" onclick="saveSceneEdits()">💾 Lưu chỉnh sửa kịch bản</button>
+          </h2>
+          ${job.scenes.map(sc => `
+            <div class="scene-card">
+              <div class="scene-head">
+                <b>${escapeHtml(sc.role)}</b>
+                <div style="display:flex;gap:6px">
+                  <span class="badge">${sc.duration_sec}s · ${sc.flow_mode_recommended}</span>
+                  <span class="badge ${sc.clip_filename ? 'ok' : 'wait'}">${sc.clip_filename ? 'Đã có clip' : 'Chờ clip Flow'}</span>
+                </div>
+              </div>
+              <div class="row-2">
+                <div>
+                  <label>Lời thoại tiếng Việt (Edge TTS)</label>
+                  <textarea id="vo_${sc.scene_index}" style="min-height:60px">${escapeHtml(sc.voiceover_vi)}</textarea>
+                </div>
+                <div>
+                  <label>Phụ đề cứng khóa Safe Zone (≤ 71%)</label>
+                  <input type="text" id="sub_${sc.scene_index}" value="${escapeHtml(sc.subtitle_text)}" />
+                  <label style="margin-top:6px">Top Hook Pill (11–18%)</label>
+                  <input type="text" id="pill_${sc.scene_index}" value="${escapeHtml(sc.top_pill_text)}" />
+                </div>
+              </div>
+              <div style="margin-top:8px">
+                <div style="display:flex;justify-content:space-between;align-items:center">
+                  <label style="margin:0">🍌 Prompt Keyframe (Nano Banana 2.1 · 0 credit · 9:16)</label>
+                  <button class="btn btn-secondary btn-sm" onclick="copyText(document.getElementById('nb_${sc.scene_index}').value, 'Prompt Ảnh Cảnh ${sc.scene_index}')">Copy</button>
+                </div>
+                <textarea id="nb_${sc.scene_index}" style="min-height:58px;margin-top:4px;font-family:Consolas,monospace;font-size:11.5px">${escapeHtml(sc.nano_banana_prompt)}</textarea>
+              </div>
+              <div style="margin-top:8px">
+                <div style="display:flex;justify-content:space-between;align-items:center">
+                  <label style="margin:0">🎬 Prompt Video (${escapeHtml(job.credit_estimate.video_model_ui)} · ${sc.duration_sec}s · 9:16)</label>
+                  <button class="btn btn-secondary btn-sm" onclick="copyText(document.getElementById('vid_${sc.scene_index}').value, 'Prompt Video Cảnh ${sc.scene_index}')">Copy</button>
+                </div>
+                <textarea id="vid_${sc.scene_index}" style="min-height:58px;margin-top:4px;font-family:Consolas,monospace;font-size:11.5px">${escapeHtml(sc.flow_video_prompt)}</textarea>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    async function saveSceneEdits() {
+      if (!activeJob) return;
+      const updates = activeJob.scenes.map(sc => ({
+        scene_index: sc.scene_index,
+        voiceover_vi: document.getElementById(`vo_${sc.scene_index}`).value,
+        subtitle_text: document.getElementById(`sub_${sc.scene_index}`).value,
+        top_pill_text: document.getElementById(`pill_${sc.scene_index}`).value,
+        nano_banana_prompt: document.getElementById(`nb_${sc.scene_index}`).value,
+        flow_video_prompt: document.getElementById(`vid_${sc.scene_index}`).value,
+      }));
+      const res = await fetch(`/api/jobs/${activeJob.job_id}/scenes/update`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(updates),
+      });
+      if (res.ok) {
+        activeJob = await res.json();
+        renderWorkspace(activeJob);
+        showToast('✅ Đã lưu kịch bản & chấm lại Rubric!');
+      }
+    }
+
+    async function uploadMedia() {
+      if (!activeJob) return;
+      const fd = new FormData();
+      let count = 0;
+      for (let i = 1; i <= 4; i++) {
+        const f = document.getElementById(`clip_0${i}`)?.files[0];
+        if (f) { fd.append(`scene_0${i}`, f); count++; }
+      }
+      const broll = document.getElementById('realBroll')?.files[0];
+      if (broll) { fd.append('real_broll', broll); count++; }
+      const bgm = document.getElementById('bgmAudio')?.files[0];
+      if (bgm) { fd.append('bgm_audio', bgm); count++; }
+      if (!count) { showToast('⚠️ Bạn chưa chọn file clip/nhạc nào để tải lên!'); return; }
+
+      const btn = document.getElementById('uploadMediaBtn');
+      btn.disabled = true;
+      btn.textContent = '⏳ Đang lưu file...';
+      try {
+        const res = await fetch(`/api/jobs/${activeJob.job_id}/upload-media`, { method: 'POST', body: fd });
+        if (!res.ok) throw new Error(await res.text());
+        activeJob = await res.json();
+        renderWorkspace(activeJob);
+        await loadJobs();
+        showToast(`✅ Đã nạp ${count} file media vào job!`);
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    async function renderVideo(preview) {
+      if (!activeJob) return;
+      const btn = document.getElementById(preview ? 'previewBtn' : 'renderBtn');
+      const oldText = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = preview ? '⏳ Đang render bản xem thử...' : '⏳ Đang ghép MP4 1080×1920 (-14 LUFS)...';
+      try {
+        const res = await fetch(`/api/jobs/${activeJob.job_id}/render?preview=${preview ? 'true' : 'false'}`, { method: 'POST' });
+        if (!res.ok) throw new Error(await res.text());
+        activeJob = await res.json();
+        renderWorkspace(activeJob);
+        await loadJobs();
+        showToast(preview ? '✅ Đã xong bản xem thử Storyboard!' : '🎉 Đã xuất Video Affiliate 9:16 hoàn chỉnh!');
+      } catch (err) {
+        alert('Lỗi render: ' + err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = oldText;
+      }
+    }
+
+    setupDropZone('prodZone', 'prodInput', 'product');
+    setupDropZone('modelZone', 'modelInput', 'model');
+    updateCreditPreview();
+    loadJobs();
+  </script>
+</body>
+</html>

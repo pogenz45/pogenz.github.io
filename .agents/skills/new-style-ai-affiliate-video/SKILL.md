@@ -19,6 +19,7 @@ Quy trình thực chiến **7 bước** tạo **Video Affiliate Kiểu Mới b�
 > **Tài liệu tham chiếu đi kèm (Progressive Disclosure — chỉ mở khi tới bước tương ứng):**
 > - Quy chuẩn **Khóa Nhân vật/Sản phẩm (DNA Lock)**, **Safe Zone Giỏ hàng TikTok Shop (`y <= 71%`)** & Pipeline sản xuất độc lập: [visual-and-production-spec.md](./references/visual-and-production-spec.md)
 > - Kho mẫu Hook 0–3s, **4 Khung kịch bản Affiliate Kiểu Mới (`A1–A4`)**, **Bộ 3 Prompt ChatGPT đẻ 10 tập hàng loạt** & Đối chiếu Thắng/Thua: [script-and-hook-blueprints.md](./references/script-and-hook-blueprints.md)
+> - **Quy trình Tự động Chạy Google Flow Ultra (`affiliate_flow_studio/` — Web Form dán ảnh SP + Model → Nano Banana 2.1 `0` credit + Veo 3.1 - Lite `40` credit → Tự ghép MP4):** [google-flow-ultra-automation.md](./references/google-flow-ultra-automation.md)
 > - Kho dữ liệu phân tích gốc 38 video `@khositainguyengiare`: [deep_analysis_report.md](../../../training_data/deep_format_analyzer/khositainguyengiare_ai_tool_workflow/deep_analysis_report.md)
 
 ---
