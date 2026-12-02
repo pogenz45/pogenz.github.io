@@ -31,6 +31,7 @@ Khôi phục nhanh toàn bộ **6 Bot Conversation chuyên biệt** của dự �
 | `bot_auto_upload_tiktok_youtube` | `Bot_auto_upload_tiktok_youtube` | Kiểm duyệt hàng đợi & đăng YouTube/TikTok (`uploader_bot`) |
 | `bot_custom_video_creator` | `Bot_custom_video_creator` | Xưởng dựng video 9:16 tùy chỉnh (`custom_video_bot`) |
 | `bot_stickman_video_studio` | `Bot_stickman_video_studio` | Bot độc lập hoạt hình Stickman cho `tiktok_2` (`@stickman.what_if`) |
+| `bot_ai_daily_life_studio` | `Bot_ai_daily_life_studio` | Bot độc lập 100% phân tích & sản xuất video AI đời thường / gia đình (`@linhmitdaily`, skill `ai-daily-life-family-video`, Tool Flow `Daily Life AI Studio (Auto-Gen)`) |
 
 ---
 
