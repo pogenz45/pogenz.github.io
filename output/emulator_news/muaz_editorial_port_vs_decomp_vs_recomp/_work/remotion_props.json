@@ -1,0 +1,452 @@
+{
+  "uid": "muaz_editorial:port_vs_decomp_vs_recomp",
+  "channelName": "EMULATOR NEWS",
+  "sourceName": "Port vs Decomp vs Recomp",
+  "version": "explainer_tip",
+  "sourceUrl": "https://www.tiktok.com/@muaz_emulation",
+  "sourceDisplay": "www.tiktok.com/@muaz_emulation",
+  "fps": 30,
+  "totalDurationInFrames": 1072,
+  "visualTheme": "editorial",
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "Hook 3 Thẻ Khái Niệm",
+      "cardStyle": "editorial_categories",
+      "bannerTop": "KHÔNG CẦN GIẢ LẬP",
+      "bannerBottom": "3 cách chơi game cũ nhưng 90% gọi nhầm làm một",
+      "showBanner": true,
+      "cardTitle": "Game cũ, không giả lập",
+      "cardSubtitle": "",
+      "calloutBadge": "3 CÁCH KHÁC NHAU",
+      "bullets": [
+        "PORT | Mã nguồn gốc",
+        "DECOMP | Fan viết lại",
+        "RECOMP | Tool tự dịch"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Port, Decomp và Recomp: ba cách chơi game cũ không cần giả lập. Nhưng chín mươi phần trăm đang gọi nhầm làm một.",
+      "audioFile": "jobs/muaz_editorial_port_vs_decomp_vs_recomp/beat_01.mp3",
+      "speechFrames": 211,
+      "durationInFrames": 217,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 15,
+          "text": "Port,"
+        },
+        {
+          "startFrame": 16,
+          "endFrame": 53,
+          "text": "Decomp và Recomp:"
+        },
+        {
+          "startFrame": 54,
+          "endFrame": 88,
+          "text": "ba cách chơi game cũ không"
+        },
+        {
+          "startFrame": 89,
+          "endFrame": 126,
+          "text": "cần giả lập."
+        },
+        {
+          "startFrame": 127,
+          "endFrame": 163,
+          "text": "Nhưng chín mươi phần trăm đang"
+        },
+        {
+          "startFrame": 164,
+          "endFrame": 211,
+          "text": "gọi nhầm làm một."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.05,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.25,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.45,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Game cũ, không giả lập",
+        "categories": [
+          {
+            "tag": "PORT",
+            "title": "GTA San Andreas",
+            "subtitle": "Bắt đầu từ mã nguồn gốc của hãng",
+            "color": "#38BDF8",
+            "badge": "01"
+          },
+          {
+            "tag": "DECOMP",
+            "title": "Super Mario 64",
+            "subtitle": "Fan viết lại từng hàm khớp byte gốc",
+            "color": "#FACC15",
+            "badge": "02"
+          },
+          {
+            "tag": "RECOMP",
+            "title": "Zelda Majora's Mask",
+            "subtitle": "Công cụ tự dịch thẳng sang mã gốc",
+            "color": "#EC4899",
+            "badge": "03"
+          }
+        ]
+      }
+    },
+    {
+      "beatIndex": 2,
+      "label": "Decomp Code Flow",
+      "cardStyle": "editorial_code_flow",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Decomp",
+      "cardSubtitle": "",
+      "calloutBadge": "DECOMP",
+      "bullets": [
+        "Machine code -> Fan viết tay -> Readable C"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Decomp là khi cộng đồng fan dịch ngược mã máy rồi viết lại từng hàm bằng tay, cho tới khi biên dịch khớp một trăm phần trăm byte gốc.",
+      "audioFile": "jobs/muaz_editorial_port_vs_decomp_vs_recomp/beat_02.mp3",
+      "speechFrames": 198,
+      "durationInFrames": 204,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 48,
+          "text": "Decomp là khi cộng đồng fan"
+        },
+        {
+          "startFrame": 49,
+          "endFrame": 78,
+          "text": "dịch ngược mã máy rồi viết"
+        },
+        {
+          "startFrame": 79,
+          "endFrame": 112,
+          "text": "lại từng hàm bằng tay,"
+        },
+        {
+          "startFrame": 113,
+          "endFrame": 142,
+          "text": "cho tới khi biên dịch khớp"
+        },
+        {
+          "startFrame": 143,
+          "endFrame": 198,
+          "text": "một trăm phần trăm byte gốc."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.34,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.64,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Decomp",
+        "accentColor": "#FACC15",
+        "bottomCaption": "Fan viết lại từng hàm cho đến khi khớp 100% byte gốc",
+        "codeFlow": {
+          "modeBadge": "DECOMP",
+          "modeColor": "#FACC15",
+          "metricBadge": "Match",
+          "metricStart": 0,
+          "metricEnd": 100,
+          "metricSuffix": "%",
+          "inputLabel": "Machine code (Hex gốc)",
+          "inputCode": [
+            "27BDFFE8  AFBF0014  0C001420",
+            "8FBF0014  03E00008  27BD0018"
+          ],
+          "actorIcon": "pencil",
+          "actorLabel": "Cộng đồng fan viết tay",
+          "outputLabel": "Readable source code",
+          "outputCode": [
+            "void update_player(Player *p) {",
+            "  p->vel_y -= GRAVITY_STEP;",
+            "  apply_physics(p);",
+            "}"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 3,
+      "label": "Recomp Code Flow",
+      "cardStyle": "editorial_code_flow",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Recomp",
+      "cardSubtitle": "",
+      "calloutBadge": "RECOMP",
+      "bullets": [
+        "Machine code -> Tool tự dịch -> Native C"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Còn Recomp thì nhanh hơn hẳn: một công cụ tự dịch thẳng mã máy cũ sang mã chạy gốc mà không cần ai viết tay từng dòng.",
+      "audioFile": "jobs/muaz_editorial_port_vs_decomp_vs_recomp/beat_03.mp3",
+      "speechFrames": 193,
+      "durationInFrames": 199,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 53,
+          "text": "Còn Recomp thì nhanh hơn hẳn:"
+        },
+        {
+          "startFrame": 54,
+          "endFrame": 85,
+          "text": "một công cụ tự dịch thẳng"
+        },
+        {
+          "startFrame": 86,
+          "endFrame": 117,
+          "text": "mã máy cũ sang mã chạy"
+        },
+        {
+          "startFrame": 118,
+          "endFrame": 151,
+          "text": "gốc mà không cần ai viết"
+        },
+        {
+          "startFrame": 152,
+          "endFrame": 193,
+          "text": "tay từng dòng."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.34,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.64,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Recomp",
+        "accentColor": "#EC4899",
+        "bottomCaption": "Công cụ tự động dịch thẳng sang mã native",
+        "codeFlow": {
+          "modeBadge": "RECOMP",
+          "modeColor": "#EC4899",
+          "metricBadge": "AUTO TRANSLATE",
+          "inputLabel": "Machine code (Hex gốc)",
+          "inputCode": [
+            "27BDFFE8  AFBF0014  0C001420",
+            "8FBF0014  03E00008  27BD0018"
+          ],
+          "actorIcon": "gear",
+          "actorLabel": "Công cụ dịch tự động",
+          "outputLabel": "Generated native code",
+          "outputCode": [
+            "ctx->r29 = ADD32(ctx->r29, -24);",
+            "MEM_W(ctx->r29 + 20) = ctx->r31;",
+            "recomp_call_0x80005080(rdram, ctx);"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 4,
+      "label": "The Catch Trung Thực",
+      "cardStyle": "editorial_catch_stamp",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Điểm cần lưu ý",
+      "cardSubtitle": "",
+      "calloutBadge": "CẦN FILE GAME GỐC",
+      "bullets": [
+        "Không đi kèm ROM bản quyền",
+        "Tự dùng bản sao game hợp pháp của bạn"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Điểm chung cần lưu ý là cả Decomp lẫn Recomp đều không kèm file game sẵn, bạn vẫn phải dùng bản sao hợp pháp của chính mình.",
+      "audioFile": "jobs/muaz_editorial_port_vs_decomp_vs_recomp/beat_04.mp3",
+      "speechFrames": 204,
+      "durationInFrames": 210,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 34,
+          "text": "Điểm chung cần lưu ý là"
+        },
+        {
+          "startFrame": 35,
+          "endFrame": 89,
+          "text": "cả Decomp lẫn Recomp đều không"
+        },
+        {
+          "startFrame": 90,
+          "endFrame": 120,
+          "text": "kèm file game sẵn,"
+        },
+        {
+          "startFrame": 121,
+          "endFrame": 153,
+          "text": "bạn vẫn phải dùng bản sao"
+        },
+        {
+          "startFrame": 154,
+          "endFrame": 204,
+          "text": "hợp pháp của chính mình."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.16,
+          "sound": "mallet"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "tick"
+        }
+      ],
+      "editorial": {
+        "headline": "Điểm cần lưu ý",
+        "accentColor": "#EF4444",
+        "catchStamp": {
+          "cardTitle": "Bản dựng cộng đồng",
+          "cardSubtitle": "N64 Recomp · Mario 64 Decomp · AOT",
+          "stampText": "CẦN FILE GAME GỐC",
+          "caveats": [
+            "Không kèm ROM bản quyền — tự cung cấp file gốc",
+            "Chạy thẳng trên CPU nên nhẹ hơn giả lập rõ rệt"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 5,
+      "label": "Outro Bản Địa TikTok",
+      "cardStyle": "editorial_outro",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Port · Decomp · Recomp",
+      "cardSubtitle": "giờ bạn đã rõ!",
+      "calloutBadge": "LƯU & COMMENT",
+      "bullets": [
+        "Cách nào chạy mượt nhất?"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Theo bạn cách nào tối ưu nhất: Port, Decomp hay Recomp? Lưu video lại và bình luận bên dưới nhé!",
+      "audioFile": "jobs/muaz_editorial_port_vs_decomp_vs_recomp/beat_05.mp3",
+      "speechFrames": 202,
+      "durationInFrames": 242,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 18,
+          "text": "Theo bạn cách"
+        },
+        {
+          "startFrame": 19,
+          "endFrame": 48,
+          "text": "nào tối ưu nhất:"
+        },
+        {
+          "startFrame": 49,
+          "endFrame": 62,
+          "text": "Port,"
+        },
+        {
+          "startFrame": 63,
+          "endFrame": 116,
+          "text": "Decomp hay Recomp?"
+        },
+        {
+          "startFrame": 117,
+          "endFrame": 160,
+          "text": "Lưu video lại và bình luận"
+        },
+        {
+          "startFrame": 161,
+          "endFrame": 202,
+          "text": "bên dưới nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.35,
+          "sound": "chime"
+        }
+      ],
+      "editorial": {
+        "outro": {
+          "line1": "Port · Decomp · Recomp",
+          "line2": "giờ bạn đã rõ!",
+          "ctaPill1": "LƯU LẠI 🔖",
+          "ctaPill2": "COMMENT Ý KIẾN 💬",
+          "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+          "deviceFooter": "Faceless Tech Explainer · 1080×1920"
+        }
+      }
+    }
+  ],
+  "accentColor": "#8B5CF6",
+  "topicPill": "Port vs Decomp vs Recomp",
+  "topicIcon": "🎮",
+  "coverPoster": {
+    "appBadge": "Port · Decomp · Recomp",
+    "appIcon": "🎮",
+    "headlineLine1": "KHÔNG CẦN GIẢ LẬP",
+    "headlineLine2": "3 CÁCH CHƠI",
+    "headlineLine3": "GAME CŨ CỰC MƯỢT",
+    "headlineAccentLine": 2,
+    "ribbonText": "PORT · DECOMP · RECOMP",
+    "accentColor": "#8B5CF6",
+    "proofTags": [
+      {
+        "tag": "PORT",
+        "title": "Từ mã nguồn gốc",
+        "color": "#38BDF8"
+      },
+      {
+        "tag": "DECOMP",
+        "title": "Fan viết lại tay",
+        "color": "#FACC15"
+      },
+      {
+        "tag": "RECOMP",
+        "title": "Tool tự dịch mã",
+        "color": "#EC4899"
+      }
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "fingerprint": "8356e1fabdc2aa17",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 9.576,
+  "word_timings": [
+    {
+      "text": "Nhìn",
+      "start_sec": 0.1,
+      "end_sec": 0.30833299999999997
+    },
+    {
+      "text": "nhanh",
+      "start_sec": 0.308333,
+      "end_sec": 0.505708
+    },
+    {
+      "text": "vào",
+      "start_sec": 0.505708,
+      "end_sec": 0.6043740000000001
+    },
+    {
+      "text": "bảng",
+      "start_sec": 0.604375,
+      "end_sec": 0.790791
+    },
+    {
+      "text": "tóm",
+      "start_sec": 0.790791,
+      "end_sec": 0.988166
+    },
+    {
+      "text": "tắt",
+      "start_sec": 0.988166,
+      "end_sec": 1.1526239999999999
+    },
+    {
+      "text": "này",
+      "start_sec": 1.152625,
+      "end_sec": 1.339041
+    },
+    {
+      "text": "để",
+      "start_sec": 1.339041,
+      "end_sec": 1.448666
+    },
+    {
+      "text": "xem",
+      "start_sec": 1.448666,
+      "end_sec": 1.6569989999999999
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.657,
+      "end_sec": 1.8653330000000001
+    },
+    {
+      "text": "v0",
+      "start_sec": 1.865333,
+      "end_sec": 2.2600829
+    },
+    {
+      "text": "4",
+      "start_sec": 2.260083,
+      "end_sec": 2.5561239999999996
+    },
+    {
+      "text": "1-alpha04",
+      "start_sec": 2.578083,
+      "end_sec": 3.762291
+    },
+    {
+      "text": "có",
+      "start_sec": 3.762291,
+      "end_sec": 3.849999
+    },
+    {
+      "text": "sửa",
+      "start_sec": 3.85,
+      "end_sec": 4.0035
+    },
+    {
+      "text": "đúng",
+      "start_sec": 4.0035,
+      "end_sec": 4.189916
+    },
+    {
+      "text": "lỗi",
+      "start_sec": 4.189916,
+      "end_sec": 4.343416
+    },
+    {
+      "text": "bạn",
+      "start_sec": 4.343416,
+      "end_sec": 4.584624000000001
+    },
+    {
+      "text": "đang",
+      "start_sec": 4.584666,
+      "end_sec": 4.760082000000001
+    },
+    {
+      "text": "gặp",
+      "start_sec": 4.760083,
+      "end_sec": 4.902623999999999
+    },
+    {
+      "text": "không",
+      "start_sec": 4.902625,
+      "end_sec": 5.176749999999999
+    },
+    {
+      "text": "Nhớ",
+      "start_sec": 5.90525,
+      "end_sec": 6.21225
+    },
+    {
+      "text": "kiểm",
+      "start_sec": 6.212291,
+      "end_sec": 6.431582
+    },
+    {
+      "text": "tra",
+      "start_sec": 6.431583,
+      "end_sec": 6.606999
+    },
+    {
+      "text": "đúng",
+      "start_sec": 6.607,
+      "end_sec": 6.771458
+    },
+    {
+      "text": "phiên",
+      "start_sec": 6.7715,
+      "end_sec": 6.968875
+    },
+    {
+      "text": "bản",
+      "start_sec": 6.968875,
+      "end_sec": 7.210083
+    },
+    {
+      "text": "và",
+      "start_sec": 7.210083,
+      "end_sec": 7.418416
+    },
+    {
+      "text": "yêu",
+      "start_sec": 7.418416,
+      "end_sec": 7.571916
+    },
+    {
+      "text": "cầu",
+      "start_sec": 7.571916,
+      "end_sec": 7.758332
+    },
+    {
+      "text": "phần",
+      "start_sec": 7.758333,
+      "end_sec": 7.966666
+    },
+    {
+      "text": "cứng",
+      "start_sec": 7.966666,
+      "end_sec": 8.196916
+    },
+    {
+      "text": "trước",
+      "start_sec": 8.196916,
+      "end_sec": 8.328499
+    },
+    {
+      "text": "khi",
+      "start_sec": 8.3285,
+      "end_sec": 8.460083000000001
+    },
+    {
+      "text": "cài",
+      "start_sec": 8.460083,
+      "end_sec": 8.668415999999999
+    },
+    {
+      "text": "đặt",
+      "start_sec": 8.668416,
+      "end_sec": 8.832874
+    }
+  ],
+  "sentence_cues": []
+}

@@ -1,0 +1,208 @@
+{
+  "fingerprint": "536f4d81bfbaef85",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 12.504,
+  "word_timings": [
+    {
+      "text": "Peanuts",
+      "start_sec": 0.1,
+      "end_sec": 0.490625
+    },
+    {
+      "text": "Native",
+      "start_sec": 0.490625,
+      "end_sec": 0.8700829999999999
+    },
+    {
+      "text": "0",
+      "start_sec": 0.870083,
+      "end_sec": 1.137958
+    },
+    {
+      "text": "1",
+      "start_sec": 1.137958,
+      "end_sec": 1.439291
+    },
+    {
+      "text": "9",
+      "start_sec": 1.439291,
+      "end_sec": 1.684832
+    },
+    {
+      "text": "vừa",
+      "start_sec": 1.684833,
+      "end_sec": 1.796416
+    },
+    {
+      "text": "ra",
+      "start_sec": 1.796416,
+      "end_sec": 1.930332
+    },
+    {
+      "text": "mắt",
+      "start_sec": 1.930375,
+      "end_sec": 2.13125
+    },
+    {
+      "text": "kéo",
+      "start_sec": 2.309833,
+      "end_sec": 2.5107079999999997
+    },
+    {
+      "text": "tới",
+      "start_sec": 2.510708,
+      "end_sec": 2.7004580000000002
+    },
+    {
+      "text": "87",
+      "start_sec": 2.700458,
+      "end_sec": 3.180332
+    },
+    {
+      "text": "game",
+      "start_sec": 3.180375,
+      "end_sec": 3.3924160000000003
+    },
+    {
+      "text": "Switch",
+      "start_sec": 3.392416,
+      "end_sec": 3.593291
+    },
+    {
+      "text": "chạy",
+      "start_sec": 3.593291,
+      "end_sec": 3.749541
+    },
+    {
+      "text": "thẳng",
+      "start_sec": 3.749541,
+      "end_sec": 3.995082
+    },
+    {
+      "text": "trên",
+      "start_sec": 3.995083,
+      "end_sec": 4.229458
+    },
+    {
+      "text": "Android",
+      "start_sec": 4.229458,
+      "end_sec": 4.664708
+    },
+    {
+      "text": "Đáng",
+      "start_sec": 5.407125,
+      "end_sec": 5.6638329999999995
+    },
+    {
+      "text": "chú",
+      "start_sec": 5.663833,
+      "end_sec": 5.831249000000001
+    },
+    {
+      "text": "ý",
+      "start_sec": 5.83125,
+      "end_sec": 5.9875
+    },
+    {
+      "text": "nhất",
+      "start_sec": 5.9875,
+      "end_sec": 6.233041
+    },
+    {
+      "text": "là",
+      "start_sec": 6.233041,
+      "end_sec": 6.478582
+    },
+    {
+      "text": "11",
+      "start_sec": 6.478583,
+      "end_sec": 6.802249000000001
+    },
+    {
+      "text": "tựa",
+      "start_sec": 6.80225,
+      "end_sec": 6.9585
+    },
+    {
+      "text": "game",
+      "start_sec": 6.9585,
+      "end_sec": 7.148208
+    },
+    {
+      "text": "mới",
+      "start_sec": 7.148208,
+      "end_sec": 7.371416
+    },
+    {
+      "text": "như",
+      "start_sec": 7.371416,
+      "end_sec": 7.561166
+    },
+    {
+      "text": "One",
+      "start_sec": 7.561166,
+      "end_sec": 7.739749
+    },
+    {
+      "text": "Piece",
+      "start_sec": 7.73975,
+      "end_sec": 7.974125
+    },
+    {
+      "text": "Pirate",
+      "start_sec": 7.974125,
+      "end_sec": 8.275458
+    },
+    {
+      "text": "Warriors",
+      "start_sec": 8.275458,
+      "end_sec": 8.621416
+    },
+    {
+      "text": "4",
+      "start_sec": 8.621416,
+      "end_sec": 8.945082
+    },
+    {
+      "text": "Batman",
+      "start_sec": 9.101333,
+      "end_sec": 9.614708
+    },
+    {
+      "text": "Arkham",
+      "start_sec": 9.61475,
+      "end_sec": 9.92725
+    },
+    {
+      "text": "Knight",
+      "start_sec": 9.92725,
+      "end_sec": 10.23975
+    },
+    {
+      "text": "và",
+      "start_sec": 10.23975,
+      "end_sec": 10.407125
+    },
+    {
+      "text": "hai",
+      "start_sec": 10.407125,
+      "end_sec": 10.596875
+    },
+    {
+      "text": "phần",
+      "start_sec": 10.596875,
+      "end_sec": 10.808916
+    },
+    {
+      "text": "Final",
+      "start_sec": 10.808916,
+      "end_sec": 11.132582
+    },
+    {
+      "text": "Fantasy",
+      "start_sec": 11.132583,
+      "end_sec": 11.735249
+    }
+  ],
+  "sentence_cues": []
+}

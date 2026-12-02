@@ -1,0 +1,378 @@
+{
+  "uid": "nx2android_x:v0.4.1-alpha03",
+  "channelName": "EMULATOR NEWS",
+  "sourceName": "nx2androidX",
+  "version": "v0.4.1-alpha03",
+  "sourceUrl": "https://github.com/zFitness/nx2androidX/releases/tag/v0.4.1-alpha03",
+  "sourceDisplay": "github.com/zFitness/nx2androidX/releases",
+  "fps": 30,
+  "totalDurationInFrames": 1499,
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "00:00-00:08 · Hook 3 Lớp",
+      "cardStyle": "hook_release",
+      "bannerTop": "NX2ANDROIDX V0.4.1-ALPHA03",
+      "bannerBottom": "Cập nhật mới trên Android",
+      "showBanner": true,
+      "cardTitle": "nx2androidX · v0.4.1-alpha03",
+      "cardSubtitle": "github.com/zFitness/nx2androidX/releases/tag/v0.4.1-alpha03",
+      "calloutBadge": "MỚI v0.4.1-alpha03",
+      "bullets": [
+        "• The pause menu is rebuilt as one shared menu on every platform, and the",
+        "• Export a ported game as a standalone APK from its page: your own",
+        "• A second package joins the APK: the ARM64 Linux AppImage for the",
+        "• The app is nx2Arm everywhere now; the package name is unchanged, so"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "nx2androidX vừa tung bản cập nhật v0.4.1-alpha03 dành cho Android. Điểm đáng chú ý nhất là The pause menu is rebuilt as one shared menu on every platform, and the.",
+      "audioFile": "jobs/nx2android_x_v0_4_1_alpha03/beat_01.mp3",
+      "speechFrames": 356,
+      "durationInFrames": 362,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 62,
+          "text": "nx2androidX vừa tung bản cập nhật"
+        },
+        {
+          "startFrame": 63,
+          "endFrame": 128,
+          "text": "v0.4.1-alpha03 dành cho Android."
+        },
+        {
+          "startFrame": 129,
+          "endFrame": 196,
+          "text": "Điểm đáng chú ý nhất là"
+        },
+        {
+          "startFrame": 197,
+          "endFrame": 246,
+          "text": "The pause menu is rebuilt as"
+        },
+        {
+          "startFrame": 247,
+          "endFrame": 316,
+          "text": "one shared menu on every platform,"
+        },
+        {
+          "startFrame": 317,
+          "endFrame": 356,
+          "text": "and the."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.14,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.34,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.56,
+          "sound": "pop"
+        }
+      ]
+    },
+    {
+      "beatIndex": 2,
+      "label": "00:08-00:22 · Điểm nâng cấp chính",
+      "cardStyle": "comparison",
+      "bannerTop": "NX2ANDROIDX V0.4.1-ALPHA03",
+      "bannerBottom": "Tóm tắt thay đổi xác minh từ nguồn chính thức",
+      "showBanner": true,
+      "cardTitle": "CHI TIẾT BẢN v0.4.1-alpha03",
+      "cardSubtitle": "v0.4.1-alpha03",
+      "calloutBadge": "CHANGELOG THẬT",
+      "bullets": [
+        "Phiên bản mới: v0.4.1-alpha03",
+        "Nền tảng: Android (Switch AOT / Port Fork)",
+        "Cải tiến 1: The pause menu is rebuilt as one shared menu on every platform, and ",
+        "Cải tiến 2: Export a ported game as a standalone APK from its page: your own"
+      ],
+      "highlightIndex": 2,
+      "redFlash": false,
+      "narration": "Theo thông tin phát hành chính thức, bản v0.4.1-alpha03 tập trung vào nâng cấp trải nghiệm người dùng và khả năng tương thích thiết bị. Đây là bản cập nhật rất đáng thử nếu máy bạn từng gặp giật lag.",
+      "audioFile": "jobs/nx2android_x_v0_4_1_alpha03/beat_02.mp3",
+      "speechFrames": 323,
+      "durationInFrames": 329,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 17,
+          "text": "Theo thông tin"
+        },
+        {
+          "startFrame": 18,
+          "endFrame": 44,
+          "text": "phát hành chính thức,"
+        },
+        {
+          "startFrame": 45,
+          "endFrame": 120,
+          "text": "bản v0.4.1-alpha03 tập trung vào nâng"
+        },
+        {
+          "startFrame": 121,
+          "endFrame": 154,
+          "text": "cấp trải nghiệm người dùng và"
+        },
+        {
+          "startFrame": 155,
+          "endFrame": 183,
+          "text": "khả năng tương thích thiết bị."
+        },
+        {
+          "startFrame": 184,
+          "endFrame": 245,
+          "text": "Đây là bản cập nhật rất"
+        },
+        {
+          "startFrame": 246,
+          "endFrame": 281,
+          "text": "đáng thử nếu máy bạn từng"
+        },
+        {
+          "startFrame": 282,
+          "endFrame": 323,
+          "text": "gặp giật lag."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.28,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.52,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.74,
+          "sound": "pop"
+        }
+      ]
+    },
+    {
+      "beatIndex": 3,
+      "label": "00:22-00:35 · Pattern Interrupt",
+      "cardStyle": "game_grid",
+      "bannerTop": "ĐIỂM NỔI BẬT",
+      "bannerBottom": "Tổng hợp các thay đổi quan trọng nhất",
+      "showBanner": true,
+      "cardTitle": "NX2ANDROIDX — CHECKLIST",
+      "cardSubtitle": "Ghi nhận trực tiếp từ changelog công khai",
+      "calloutBadge": "PATTERN INTERRUPT",
+      "bullets": [
+        "The pause menu is rebuilt as one shared me|Xác minh changelog",
+        "Export a ported game as a standalone APK f|Xác minh changelog",
+        "A second package joins the APK: the ARM64 |Xác minh changelog",
+        "The app is nx2Arm everywhere now; the pack|Xác minh changelog"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Nhìn nhanh vào bảng tóm tắt này để xem bản v0.4.1-alpha03 có sửa đúng lỗi bạn đang gặp không. Nhớ kiểm tra đúng phiên bản và yêu cầu phần cứng trước khi cài đặt.",
+      "audioFile": "jobs/nx2android_x_v0_4_1_alpha03/beat_03.mp3",
+      "speechFrames": 291,
+      "durationInFrames": 297,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 34,
+          "text": "Nhìn nhanh vào bảng tóm tắt"
+        },
+        {
+          "startFrame": 35,
+          "endFrame": 111,
+          "text": "này để xem bản v0.4.1-alpha03 có"
+        },
+        {
+          "startFrame": 112,
+          "endFrame": 125,
+          "text": "sửa đúng lỗi"
+        },
+        {
+          "startFrame": 126,
+          "endFrame": 147,
+          "text": "bạn đang gặp không."
+        },
+        {
+          "startFrame": 148,
+          "endFrame": 210,
+          "text": "Nhớ kiểm tra đúng phiên bản"
+        },
+        {
+          "startFrame": 211,
+          "endFrame": 252,
+          "text": "và yêu cầu phần cứng trước"
+        },
+        {
+          "startFrame": 253,
+          "endFrame": 291,
+          "text": "khi cài đặt."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.18,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.32,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.46,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.6,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.74,
+          "sound": "pop"
+        }
+      ]
+    },
+    {
+      "beatIndex": 4,
+      "label": "00:35-00:46 · Hướng dẫn cập nhật an toàn",
+      "cardStyle": "steps_guide",
+      "bannerTop": "CÁCH CẬP NHẬT AN TOÀN",
+      "bannerBottom": "Tải đúng nguồn chính chủ, sao lưu dữ liệu trước",
+      "showBanner": true,
+      "cardTitle": "3 BƯỚC CẬP NHẬT CHUẨN",
+      "cardSubtitle": "github.com/zFitness/nx2androidX/releases/tag/v0.4.1-alpha03",
+      "calloutBadge": "AN TOÀN & HỢP PHÁP",
+      "bullets": [
+        "1. Sao lưu file save trước khi cài đè phiên bản mới",
+        "2. Kiểm tra link phát hành chính chủ đúng hash/tag",
+        "3. Dùng bản dump/game hợp pháp của riêng bạn"
+      ],
+      "highlightIndex": 1,
+      "redFlash": false,
+      "narration": "Trước khi cập nhật, anh em nhớ sao lưu lại dữ liệu game cũ và kiểm tra kỹ trang phát hành chính chủ để tránh tải nhầm file giả mạo.",
+      "audioFile": "jobs/nx2android_x_v0_4_1_alpha03/beat_04.mp3",
+      "speechFrames": 202,
+      "durationInFrames": 208,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 29,
+          "text": "Trước khi cập nhật,"
+        },
+        {
+          "startFrame": 30,
+          "endFrame": 61,
+          "text": "anh em nhớ sao lưu lại"
+        },
+        {
+          "startFrame": 62,
+          "endFrame": 97,
+          "text": "dữ liệu game cũ và kiểm"
+        },
+        {
+          "startFrame": 98,
+          "endFrame": 129,
+          "text": "tra kỹ trang phát hành chính"
+        },
+        {
+          "startFrame": 130,
+          "endFrame": 151,
+          "text": "chủ để tránh tải"
+        },
+        {
+          "startFrame": 152,
+          "endFrame": 202,
+          "text": "nhầm file giả mạo."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.12,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.38,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.64,
+          "sound": "ding"
+        }
+      ]
+    },
+    {
+      "beatIndex": 5,
+      "label": "00:46-00:54 · Comment Loop & CTA",
+      "cardStyle": "comment_cta",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "MÁY BẠN ĐANG DÙNG CHIP NÀO?",
+      "cardSubtitle": "Lưu video lại để theo dõi các bản nx2androidX tiếp theo",
+      "calloutBadge": "BÌNH LUẬN NX2ANDROIDX",
+      "bullets": [
+        "Bạn đã thử nx2androidX v0.4.1-alpha03 chưa?",
+        "Để lại tên máy & chip bên dưới nhé!"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Bạn đã thử nx2androidX v0.4.1-alpha03 trên máy của mình chưa? Bình luận tên máy hoặc chip bên dưới để mọi người cùng tham khảo nhé!",
+      "audioFile": "jobs/nx2android_x_v0_4_1_alpha03/beat_05.mp3",
+      "speechFrames": 263,
+      "durationInFrames": 303,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 67,
+          "text": "Bạn đã thử nx2androidX v0.4.1-alpha03 trên"
+        },
+        {
+          "startFrame": 68,
+          "endFrame": 119,
+          "text": "máy của mình chưa?"
+        },
+        {
+          "startFrame": 120,
+          "endFrame": 180,
+          "text": "Bình luận tên máy hoặc chip"
+        },
+        {
+          "startFrame": 181,
+          "endFrame": 220,
+          "text": "bên dưới để mọi người cùng"
+        },
+        {
+          "startFrame": 221,
+          "endFrame": 263,
+          "text": "tham khảo nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.38,
+          "sound": "chime"
+        }
+      ]
+    }
+  ],
+  "ownerAvatarFile": "jobs/nx2android_x_v0_4_1_alpha03/owner.png",
+  "releaseScreenshotFile": "jobs/nx2android_x_v0_4_1_alpha03/release.png"
+}

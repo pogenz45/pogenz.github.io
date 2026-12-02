@@ -1,0 +1,153 @@
+{
+  "fingerprint": "987ba0f4791d3d02",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.584,
+  "word_timings": [
+    {
+      "text": "Rất",
+      "start_sec": 0.1,
+      "end_sec": 0.341208
+    },
+    {
+      "text": "nhiều",
+      "start_sec": 0.341208,
+      "end_sec": 0.5166660000000001
+    },
+    {
+      "text": "bạn",
+      "start_sec": 0.516666,
+      "end_sec": 0.692124
+    },
+    {
+      "text": "hỏi",
+      "start_sec": 0.692125,
+      "end_sec": 0.845625
+    },
+    {
+      "text": "kèo",
+      "start_sec": 0.845625,
+      "end_sec": 1.043
+    },
+    {
+      "text": "Peanuts",
+      "start_sec": 1.043,
+      "end_sec": 1.404833
+    },
+    {
+      "text": "Native",
+      "start_sec": 1.404833,
+      "end_sec": 1.810541
+    },
+    {
+      "text": "đấu",
+      "start_sec": 1.810541,
+      "end_sec": 2.018874
+    },
+    {
+      "text": "với",
+      "start_sec": 2.018875,
+      "end_sec": 2.183333
+    },
+    {
+      "text": "Eden",
+      "start_sec": 2.183333,
+      "end_sec": 2.545166
+    },
+    {
+      "text": "thì",
+      "start_sec": 2.545166,
+      "end_sec": 2.687707
+    },
+    {
+      "text": "chọn",
+      "start_sec": 2.687708,
+      "end_sec": 2.917958
+    },
+    {
+      "text": "bên",
+      "start_sec": 2.918,
+      "end_sec": 3.049541
+    },
+    {
+      "text": "nào",
+      "start_sec": 3.049541,
+      "end_sec": 3.290749
+    },
+    {
+      "text": "Hai",
+      "start_sec": 4.019291,
+      "end_sec": 4.249541
+    },
+    {
+      "text": "app",
+      "start_sec": 4.249541,
+      "end_sec": 4.4578739999999994
+    },
+    {
+      "text": "này",
+      "start_sec": 4.457875,
+      "end_sec": 4.644291
+    },
+    {
+      "text": "thực",
+      "start_sec": 4.644291,
+      "end_sec": 4.797791
+    },
+    {
+      "text": "chất",
+      "start_sec": 4.797791,
+      "end_sec": 4.929374
+    },
+    {
+      "text": "đại",
+      "start_sec": 4.929375,
+      "end_sec": 5.0828750000000005
+    },
+    {
+      "text": "diện",
+      "start_sec": 5.082875,
+      "end_sec": 5.335082999999999
+    },
+    {
+      "text": "cho",
+      "start_sec": 5.335083,
+      "end_sec": 5.4557080000000004
+    },
+    {
+      "text": "hai",
+      "start_sec": 5.455708,
+      "end_sec": 5.609208
+    },
+    {
+      "text": "trường",
+      "start_sec": 5.609208,
+      "end_sec": 5.861416
+    },
+    {
+      "text": "phái",
+      "start_sec": 5.861416,
+      "end_sec": 6.014916
+    },
+    {
+      "text": "hoàn",
+      "start_sec": 6.014916,
+      "end_sec": 6.201332000000001
+    },
+    {
+      "text": "toàn",
+      "start_sec": 6.201333,
+      "end_sec": 6.387708
+    },
+    {
+      "text": "khác",
+      "start_sec": 6.387708,
+      "end_sec": 6.574124
+    },
+    {
+      "text": "nhau",
+      "start_sec": 6.574125,
+      "end_sec": 6.8372910000000005
+    }
+  ],
+  "sentence_cues": []
+}

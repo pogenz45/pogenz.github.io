@@ -1,0 +1,54 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\apkvision_ports_nier_136096_v0_2\\apkvision_ports_nier_136096_v0_2.mp4",
+  "title": "APKVision v0.2: Cập nhật mới cực hot cho mobile #shorts",
+  "description": "Tổng hợp nhanh bản cập nhật NieR Full v0.2 (Android Port) (Android (Port)).\nNguồn chính thức đã xác minh: https://apkvision.org/games/action/nier-136096/\n\n#apkvision #gameportandroid #gamemobile #androidgaming #gamepcandroid",
+  "caption": "APKVision v0.2 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+  "hashtags": [
+    "apkvision",
+    "gameportandroid",
+    "gamemobile",
+    "androidgaming",
+    "gamepcandroid"
+  ],
+  "tags": [
+    "apkvision",
+    "gameportandroid",
+    "gamemobile",
+    "androidgaming",
+    "gamepcandroid",
+    "shorts",
+    "emulator"
+  ],
+  "scheduled_at": "2026-11-28T17:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "APKVision v0.2 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+      "hashtags": [
+        "apkvision",
+        "gameportandroid",
+        "gamemobile",
+        "androidgaming",
+        "gamepcandroid"
+      ],
+      "scheduled_at": "2026-11-28T17:00:00"
+    },
+    "tiktok_2": {
+      "caption": "APKVision — Android Ports & New Releases: Port Android mới trên APKVision!",
+      "hashtags": [
+        "apkvision",
+        "gameportandroid",
+        "gamemobile",
+        "androidgaming",
+        "gamepcandroid"
+      ],
+      "scheduled_at": "2026-11-28T18:30:00"
+    }
+  }
+}

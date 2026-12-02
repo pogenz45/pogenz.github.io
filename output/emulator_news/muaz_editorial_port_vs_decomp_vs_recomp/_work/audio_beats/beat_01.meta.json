@@ -1,0 +1,123 @@
+{
+  "fingerprint": "6d8886702f39059d",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.032,
+  "word_timings": [
+    {
+      "text": "Port",
+      "start_sec": 0.1,
+      "end_sec": 0.38508299999999995
+    },
+    {
+      "text": "Decomp",
+      "start_sec": 0.538583,
+      "end_sec": 1.010083
+    },
+    {
+      "text": "và",
+      "start_sec": 1.010083,
+      "end_sec": 1.130708
+    },
+    {
+      "text": "Recomp",
+      "start_sec": 1.130708,
+      "end_sec": 1.646041
+    },
+    {
+      "text": "ba",
+      "start_sec": 1.788583,
+      "end_sec": 2.018833
+    },
+    {
+      "text": "cách",
+      "start_sec": 2.018875,
+      "end_sec": 2.183333
+    },
+    {
+      "text": "chơi",
+      "start_sec": 2.183333,
+      "end_sec": 2.325874
+    },
+    {
+      "text": "game",
+      "start_sec": 2.325875,
+      "end_sec": 2.5561249999999998
+    },
+    {
+      "text": "cũ",
+      "start_sec": 2.556125,
+      "end_sec": 2.7754160000000003
+    },
+    {
+      "text": "không",
+      "start_sec": 2.775458,
+      "end_sec": 2.972791
+    },
+    {
+      "text": "cần",
+      "start_sec": 2.972791,
+      "end_sec": 3.159207
+    },
+    {
+      "text": "giả",
+      "start_sec": 3.159208,
+      "end_sec": 3.3236660000000002
+    },
+    {
+      "text": "lập",
+      "start_sec": 3.323666,
+      "end_sec": 3.521041
+    },
+    {
+      "text": "Nhưng",
+      "start_sec": 4.249541,
+      "end_sec": 4.567540999999999
+    },
+    {
+      "text": "chín",
+      "start_sec": 4.567541,
+      "end_sec": 4.753957000000001
+    },
+    {
+      "text": "mươi",
+      "start_sec": 4.753958,
+      "end_sec": 4.841666
+    },
+    {
+      "text": "phần",
+      "start_sec": 4.841666,
+      "end_sec": 5.049999
+    },
+    {
+      "text": "trăm",
+      "start_sec": 5.05,
+      "end_sec": 5.28025
+    },
+    {
+      "text": "đang",
+      "start_sec": 5.28025,
+      "end_sec": 5.455708
+    },
+    {
+      "text": "gọi",
+      "start_sec": 5.455708,
+      "end_sec": 5.674999
+    },
+    {
+      "text": "nhầm",
+      "start_sec": 5.675,
+      "end_sec": 5.927208
+    },
+    {
+      "text": "làm",
+      "start_sec": 5.927208,
+      "end_sec": 6.0807080000000004
+    },
+    {
+      "text": "một",
+      "start_sec": 6.080708,
+      "end_sec": 6.278083
+    }
+  ],
+  "sentence_cues": []
+}

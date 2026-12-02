@@ -1,0 +1,158 @@
+{
+  "fingerprint": "8d04a53cf0e4cbc1",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 6.6,
+  "word_timings": [
+    {
+      "text": "Trước",
+      "start_sec": 0.1,
+      "end_sec": 0.319291
+    },
+    {
+      "text": "khi",
+      "start_sec": 0.319291,
+      "end_sec": 0.439916
+    },
+    {
+      "text": "cập",
+      "start_sec": 0.439916,
+      "end_sec": 0.604374
+    },
+    {
+      "text": "nhật",
+      "start_sec": 0.604375,
+      "end_sec": 0.834625
+    },
+    {
+      "text": "anh",
+      "start_sec": 0.999125,
+      "end_sec": 1.174541
+    },
+    {
+      "text": "em",
+      "start_sec": 1.174541,
+      "end_sec": 1.317082
+    },
+    {
+      "text": "nhớ",
+      "start_sec": 1.317125,
+      "end_sec": 1.536416
+    },
+    {
+      "text": "sao",
+      "start_sec": 1.536416,
+      "end_sec": 1.733791
+    },
+    {
+      "text": "lưu",
+      "start_sec": 1.733791,
+      "end_sec": 1.887291
+    },
+    {
+      "text": "lại",
+      "start_sec": 1.887291,
+      "end_sec": 2.040791
+    },
+    {
+      "text": "dữ",
+      "start_sec": 2.040791,
+      "end_sec": 2.194291
+    },
+    {
+      "text": "liệu",
+      "start_sec": 2.194291,
+      "end_sec": 2.4026240000000003
+    },
+    {
+      "text": "game",
+      "start_sec": 2.402625,
+      "end_sec": 2.632875
+    },
+    {
+      "text": "cũ",
+      "start_sec": 2.632875,
+      "end_sec": 2.896041
+    },
+    {
+      "text": "và",
+      "start_sec": 2.896041,
+      "end_sec": 3.0057069999999997
+    },
+    {
+      "text": "kiểm",
+      "start_sec": 3.005708,
+      "end_sec": 3.214041
+    },
+    {
+      "text": "tra",
+      "start_sec": 3.214041,
+      "end_sec": 3.345624
+    },
+    {
+      "text": "kỹ",
+      "start_sec": 3.345625,
+      "end_sec": 3.532
+    },
+    {
+      "text": "trang",
+      "start_sec": 3.532,
+      "end_sec": 3.740333
+    },
+    {
+      "text": "phát",
+      "start_sec": 3.740333,
+      "end_sec": 3.8938330000000003
+    },
+    {
+      "text": "hành",
+      "start_sec": 3.893875,
+      "end_sec": 4.069291
+    },
+    {
+      "text": "chính",
+      "start_sec": 4.069291,
+      "end_sec": 4.255707
+    },
+    {
+      "text": "chủ",
+      "start_sec": 4.255708,
+      "end_sec": 4.474999
+    },
+    {
+      "text": "để",
+      "start_sec": 4.475,
+      "end_sec": 4.573665999999999
+    },
+    {
+      "text": "tránh",
+      "start_sec": 4.573666,
+      "end_sec": 4.792957
+    },
+    {
+      "text": "tải",
+      "start_sec": 4.793,
+      "end_sec": 4.979375
+    },
+    {
+      "text": "nhầm",
+      "start_sec": 4.979375,
+      "end_sec": 5.198666
+    },
+    {
+      "text": "file",
+      "start_sec": 5.198666,
+      "end_sec": 5.374124
+    },
+    {
+      "text": "giả",
+      "start_sec": 5.374125,
+      "end_sec": 5.5495410000000005
+    },
+    {
+      "text": "mạo",
+      "start_sec": 5.549541,
+      "end_sec": 5.856541
+    }
+  ],
+  "sentence_cues": []
+}

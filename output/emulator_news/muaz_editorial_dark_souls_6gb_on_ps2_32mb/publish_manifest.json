@@ -1,0 +1,54 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_dark_souls_6gb_on_ps2_32mb\\muaz_editorial_dark_souls_6gb_on_ps2_32mb.mp4",
+  "title": "Dark Souls đòi 6 GB RAM nhưng có người port lên PS2 32 MB RAM?! Thực hư ra sao? #shorts",
+  "description": "Dark Souls đòi 6 GB RAM nhưng có người đang port xuống PS2 chỉ 32 MB RAM!\n\n#darksouls #ps2 #homebrew #retrogaming #emulation",
+  "caption": "Dark Souls Remastered cần 6 GB RAM, còn máy PS2 chỉ có 32 MB RAM — nhưng dự án homebrew này vẫn dựng được Firelink Shrine!",
+  "hashtags": [
+    "darksouls",
+    "ps2",
+    "homebrew",
+    "retrogaming",
+    "emulation"
+  ],
+  "tags": [
+    "darksouls",
+    "ps2",
+    "homebrew",
+    "retrogaming",
+    "emulation",
+    "shorts",
+    "emulator"
+  ],
+  "scheduled_at": "2026-12-01T23:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Dark Souls Remastered cần 6 GB RAM, còn máy PS2 chỉ có 32 MB RAM — nhưng dự án homebrew này vẫn dựng được Firelink Shrine!",
+      "hashtags": [
+        "darksouls",
+        "ps2",
+        "homebrew",
+        "retrogaming",
+        "emulation"
+      ],
+      "scheduled_at": "2026-12-01T23:00:00"
+    },
+    "tiktok_2": {
+      "caption": "DARK SOULS PS2: Chênh nhau gần 200 lần nhưng có người vẫn port Dark Souls lên PS2!",
+      "hashtags": [
+        "darksouls",
+        "ps2",
+        "homebrew",
+        "retrogaming",
+        "emulation"
+      ],
+      "scheduled_at": "2026-12-02T00:30:00"
+    }
+  }
+}

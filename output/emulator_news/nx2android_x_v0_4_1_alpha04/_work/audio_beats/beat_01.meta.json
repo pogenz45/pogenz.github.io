@@ -1,0 +1,178 @@
+{
+  "fingerprint": "e814688c03436f2b",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 12.384,
+  "word_timings": [
+    {
+      "text": "nx2androidX",
+      "start_sec": 0.1,
+      "end_sec": 1.2184160000000002
+    },
+    {
+      "text": "vừa",
+      "start_sec": 1.218416,
+      "end_sec": 1.371916
+    },
+    {
+      "text": "tung",
+      "start_sec": 1.371916,
+      "end_sec": 1.5583319999999998
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.558333,
+      "end_sec": 1.755708
+    },
+    {
+      "text": "cập",
+      "start_sec": 1.755708,
+      "end_sec": 1.909208
+    },
+    {
+      "text": "nhật",
+      "start_sec": 1.909208,
+      "end_sec": 2.084666
+    },
+    {
+      "text": "v0",
+      "start_sec": 2.084666,
+      "end_sec": 2.4684159
+    },
+    {
+      "text": "4",
+      "start_sec": 2.468416,
+      "end_sec": 2.797374
+    },
+    {
+      "text": "1-alpha04",
+      "start_sec": 2.797375,
+      "end_sec": 3.981583
+    },
+    {
+      "text": "dành",
+      "start_sec": 3.981583,
+      "end_sec": 4.156999
+    },
+    {
+      "text": "cho",
+      "start_sec": 4.157,
+      "end_sec": 4.332458
+    },
+    {
+      "text": "Android",
+      "start_sec": 4.332458,
+      "end_sec": 4.792999
+    },
+    {
+      "text": "Điểm",
+      "start_sec": 5.5215,
+      "end_sec": 5.762708
+    },
+    {
+      "text": "đáng",
+      "start_sec": 5.762708,
+      "end_sec": 5.927166
+    },
+    {
+      "text": "chú",
+      "start_sec": 5.927208,
+      "end_sec": 6.113583
+    },
+    {
+      "text": "ý",
+      "start_sec": 6.113583,
+      "end_sec": 6.267083
+    },
+    {
+      "text": "nhất",
+      "start_sec": 6.267125,
+      "end_sec": 6.508333
+    },
+    {
+      "text": "là",
+      "start_sec": 6.508333,
+      "end_sec": 6.804374
+    },
+    {
+      "text": "The",
+      "start_sec": 6.804375,
+      "end_sec": 6.946916
+    },
+    {
+      "text": "game",
+      "start_sec": 6.946916,
+      "end_sec": 7.199123999999999
+    },
+    {
+      "text": "drawer",
+      "start_sec": 7.199125,
+      "end_sec": 7.560958
+    },
+    {
+      "text": "is",
+      "start_sec": 7.560958,
+      "end_sec": 7.889916
+    },
+    {
+      "text": "tabbed",
+      "start_sec": 7.889916,
+      "end_sec": 8.218874
+    },
+    {
+      "text": "now",
+      "start_sec": 8.218875,
+      "end_sec": 8.493
+    },
+    {
+      "text": "and",
+      "start_sec": 8.6465,
+      "end_sec": 8.832875
+    },
+    {
+      "text": "the",
+      "start_sec": 8.832875,
+      "end_sec": 8.975416
+    },
+    {
+      "text": "running",
+      "start_sec": 8.975458,
+      "end_sec": 9.260541
+    },
+    {
+      "text": "game's",
+      "start_sec": 9.260541,
+      "end_sec": 9.556582
+    },
+    {
+      "text": "runtime",
+      "start_sec": 9.556583,
+      "end_sec": 9.929374
+    },
+    {
+      "text": "switches",
+      "start_sec": 9.929375,
+      "end_sec": 10.291208000000001
+    },
+    {
+      "text": "its",
+      "start_sec": 10.44475,
+      "end_sec": 10.642125
+    },
+    {
+      "text": "language",
+      "start_sec": 10.642125,
+      "end_sec": 11.168416
+    },
+    {
+      "text": "and",
+      "start_sec": 11.168416,
+      "end_sec": 11.387707
+    },
+    {
+      "text": "d",
+      "start_sec": 11.387708,
+      "end_sec": 11.650874
+    }
+  ],
+  "sentence_cues": []
+}

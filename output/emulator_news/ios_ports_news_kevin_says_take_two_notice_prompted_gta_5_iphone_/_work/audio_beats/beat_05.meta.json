@@ -1,0 +1,168 @@
+{
+  "fingerprint": "b5e032ca2c09dd36",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 10.968,
+  "word_timings": [
+    {
+      "text": "Bạn",
+      "start_sec": 0.1,
+      "end_sec": 0.390166
+    },
+    {
+      "text": "đã",
+      "start_sec": 0.390166,
+      "end_sec": 0.490624
+    },
+    {
+      "text": "thử",
+      "start_sec": 0.490625,
+      "end_sec": 0.702666
+    },
+    {
+      "text": "iOS",
+      "start_sec": 0.702666,
+      "end_sec": 1.2160410000000001
+    },
+    {
+      "text": "iPhone",
+      "start_sec": 1.361166,
+      "end_sec": 1.729457
+    },
+    {
+      "text": "Game",
+      "start_sec": 1.729458,
+      "end_sec": 1.919208
+    },
+    {
+      "text": "Ports",
+      "start_sec": 1.919208,
+      "end_sec": 2.164749
+    },
+    {
+      "text": "News",
+      "start_sec": 2.16475,
+      "end_sec": 2.47725
+    },
+    {
+      "text": "Google",
+      "start_sec": 2.655791,
+      "end_sec": 3.046416
+    },
+    {
+      "text": "News",
+      "start_sec": 3.046416,
+      "end_sec": 3.370082
+    },
+    {
+      "text": "RSS",
+      "start_sec": 3.370083,
+      "end_sec": 3.838833
+    },
+    {
+      "text": "20261128",
+      "start_sec": 4.00625,
+      "end_sec": 5.60225
+    },
+    {
+      "text": "trên",
+      "start_sec": 5.60225,
+      "end_sec": 5.747332999999999
+    },
+    {
+      "text": "máy",
+      "start_sec": 5.747333,
+      "end_sec": 5.925874
+    },
+    {
+      "text": "của",
+      "start_sec": 5.925875,
+      "end_sec": 6.015166
+    },
+    {
+      "text": "mình",
+      "start_sec": 6.015166,
+      "end_sec": 6.216041
+    },
+    {
+      "text": "chưa",
+      "start_sec": 6.216083,
+      "end_sec": 6.517416
+    },
+    {
+      "text": "Bình",
+      "start_sec": 7.259833,
+      "end_sec": 7.471874000000001
+    },
+    {
+      "text": "luận",
+      "start_sec": 7.471875,
+      "end_sec": 7.6504579999999995
+    },
+    {
+      "text": "tên",
+      "start_sec": 7.650458,
+      "end_sec": 7.8289990000000005
+    },
+    {
+      "text": "máy",
+      "start_sec": 7.829,
+      "end_sec": 8.029875
+    },
+    {
+      "text": "hoặc",
+      "start_sec": 8.029916,
+      "end_sec": 8.230791
+    },
+    {
+      "text": "chip",
+      "start_sec": 8.230791,
+      "end_sec": 8.453999
+    },
+    {
+      "text": "bên",
+      "start_sec": 8.454,
+      "end_sec": 8.666041
+    },
+    {
+      "text": "dưới",
+      "start_sec": 8.666083,
+      "end_sec": 8.900458
+    },
+    {
+      "text": "để",
+      "start_sec": 8.900458,
+      "end_sec": 8.989749
+    },
+    {
+      "text": "mọi",
+      "start_sec": 8.98975,
+      "end_sec": 9.168291
+    },
+    {
+      "text": "người",
+      "start_sec": 9.168291,
+      "end_sec": 9.391499
+    },
+    {
+      "text": "cùng",
+      "start_sec": 9.3915,
+      "end_sec": 9.592375
+    },
+    {
+      "text": "tham",
+      "start_sec": 9.592416,
+      "end_sec": 9.759832
+    },
+    {
+      "text": "khảo",
+      "start_sec": 9.759833,
+      "end_sec": 9.960708
+    },
+    {
+      "text": "nhé",
+      "start_sec": 9.960708,
+      "end_sec": 10.206249
+    }
+  ],
+  "sentence_cues": []
+}

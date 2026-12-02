@@ -1,0 +1,283 @@
+{
+  "fingerprint": "c32bec7bf18acd43",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 16.632,
+  "word_timings": [
+    {
+      "text": "Bản",
+      "start_sec": 0.1,
+      "end_sec": 0.36787499999999995
+    },
+    {
+      "text": "0",
+      "start_sec": 0.367875,
+      "end_sec": 0.624541
+    },
+    {
+      "text": "1",
+      "start_sec": 0.624541,
+      "end_sec": 0.9147069999999999
+    },
+    {
+      "text": "9",
+      "start_sec": 0.91475,
+      "end_sec": 1.137958
+    },
+    {
+      "text": "sửa",
+      "start_sec": 1.137958,
+      "end_sec": 1.338833
+    },
+    {
+      "text": "thẳng",
+      "start_sec": 1.338833,
+      "end_sec": 1.573208
+    },
+    {
+      "text": "những",
+      "start_sec": 1.573208,
+      "end_sec": 1.740624
+    },
+    {
+      "text": "lỗi",
+      "start_sec": 1.740625,
+      "end_sec": 1.908041
+    },
+    {
+      "text": "khó",
+      "start_sec": 1.908041,
+      "end_sec": 2.153582
+    },
+    {
+      "text": "chịu",
+      "start_sec": 2.153583,
+      "end_sec": 2.365624
+    },
+    {
+      "text": "nhất",
+      "start_sec": 2.365625,
+      "end_sec": 2.588833
+    },
+    {
+      "text": "Khi",
+      "start_sec": 3.33125,
+      "end_sec": 3.587958
+    },
+    {
+      "text": "khóa",
+      "start_sec": 3.587958,
+      "end_sec": 3.8334989999999998
+    },
+    {
+      "text": "30",
+      "start_sec": 3.8335,
+      "end_sec": 4.1459579
+    },
+    {
+      "text": "FPS",
+      "start_sec": 4.146,
+      "end_sec": 4.748666
+    },
+    {
+      "text": "như",
+      "start_sec": 4.748666,
+      "end_sec": 4.916082
+    },
+    {
+      "text": "trong",
+      "start_sec": 4.916083,
+      "end_sec": 5.139291
+    },
+    {
+      "text": "Breath",
+      "start_sec": 5.139291,
+      "end_sec": 5.407124
+    },
+    {
+      "text": "of",
+      "start_sec": 5.407125,
+      "end_sec": 5.541041
+    },
+    {
+      "text": "the",
+      "start_sec": 5.541083,
+      "end_sec": 5.630374000000001
+    },
+    {
+      "text": "Wild",
+      "start_sec": 5.630375,
+      "end_sec": 5.976375
+    },
+    {
+      "text": "âm",
+      "start_sec": 6.14375,
+      "end_sec": 6.344625
+    },
+    {
+      "text": "thanh",
+      "start_sec": 6.344625,
+      "end_sec": 6.556666
+    },
+    {
+      "text": "giữ",
+      "start_sec": 6.556708,
+      "end_sec": 6.712958
+    },
+    {
+      "text": "nguyên",
+      "start_sec": 6.712958,
+      "end_sec": 6.947333
+    },
+    {
+      "text": "tốc",
+      "start_sec": 6.947333,
+      "end_sec": 7.1258740000000005
+    },
+    {
+      "text": "độ",
+      "start_sec": 7.125875,
+      "end_sec": 7.282125
+    },
+    {
+      "text": "chuẩn",
+      "start_sec": 7.282125,
+      "end_sec": 7.6169579999999995
+    },
+    {
+      "text": "Lúc",
+      "start_sec": 8.36475,
+      "end_sec": 8.587958
+    },
+    {
+      "text": "build",
+      "start_sec": 8.587958,
+      "end_sec": 8.799999
+    },
+    {
+      "text": "mà",
+      "start_sec": 8.8,
+      "end_sec": 8.945083
+    },
+    {
+      "text": "máy",
+      "start_sec": 8.945083,
+      "end_sec": 9.123666
+    },
+    {
+      "text": "nóng",
+      "start_sec": 9.123666,
+      "end_sec": 9.413832
+    },
+    {
+      "text": "app",
+      "start_sec": 9.58125,
+      "end_sec": 9.759833
+    },
+    {
+      "text": "tự",
+      "start_sec": 9.759833,
+      "end_sec": 9.938374
+    },
+    {
+      "text": "tạm",
+      "start_sec": 9.938375,
+      "end_sec": 10.183916
+    },
+    {
+      "text": "dừng",
+      "start_sec": 10.183916,
+      "end_sec": 10.373666
+    },
+    {
+      "text": "chờ",
+      "start_sec": 10.373666,
+      "end_sec": 10.563374
+    },
+    {
+      "text": "nguội",
+      "start_sec": 10.563375,
+      "end_sec": 10.83125
+    },
+    {
+      "text": "rồi",
+      "start_sec": 10.83125,
+      "end_sec": 10.998666
+    },
+    {
+      "text": "chạy",
+      "start_sec": 10.998666,
+      "end_sec": 11.199541
+    },
+    {
+      "text": "tiếp",
+      "start_sec": 11.199541,
+      "end_sec": 11.445082
+    },
+    {
+      "text": "Android",
+      "start_sec": 12.192875,
+      "end_sec": 12.67275
+    },
+    {
+      "text": "12",
+      "start_sec": 12.67275,
+      "end_sec": 13.074541
+    },
+    {
+      "text": "cũng",
+      "start_sec": 13.074541,
+      "end_sec": 13.264291
+    },
+    {
+      "text": "cài",
+      "start_sec": 13.264291,
+      "end_sec": 13.420541
+    },
+    {
+      "text": "được",
+      "start_sec": 13.420541,
+      "end_sec": 13.610249
+    },
+    {
+      "text": "app",
+      "start_sec": 13.61025,
+      "end_sec": 13.788833
+    },
+    {
+      "text": "dù",
+      "start_sec": 13.978583,
+      "end_sec": 14.201791
+    },
+    {
+      "text": "vào",
+      "start_sec": 14.201791,
+      "end_sec": 14.335707
+    },
+    {
+      "text": "game",
+      "start_sec": 14.335708,
+      "end_sec": 14.581249
+    },
+    {
+      "text": "vẫn",
+      "start_sec": 14.58125,
+      "end_sec": 14.771
+    },
+    {
+      "text": "cần",
+      "start_sec": 14.771,
+      "end_sec": 15.027666
+    },
+    {
+      "text": "Android",
+      "start_sec": 15.027666,
+      "end_sec": 15.418291
+    },
+    {
+      "text": "13",
+      "start_sec": 15.418291,
+      "end_sec": 15.887041
+    }
+  ],
+  "sentence_cues": []
+}

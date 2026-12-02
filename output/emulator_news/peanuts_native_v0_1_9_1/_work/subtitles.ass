@@ -1,0 +1,52 @@
+﻿[Script Info]
+Title: Emulator News TikTok Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SafeYellow,Arial,54,&H0000D7FF,&H0000D7FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4.5,2.5,2,56,210,745,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.78,SafeYellow,,0,0,0,,Peanuts Native 0.1.9 vừa ra mắt,
+Dialogue: 0,0:00:01.80,0:00:03.16,SafeYellow,,0,0,0,,kéo tới 87 game
+Dialogue: 0,0:00:03.18,0:00:04.21,SafeYellow,,0,0,0,,Switch chạy thẳng trên Android!
+Dialogue: 0,0:00:04.23,0:00:06.78,SafeYellow,,0,0,0,,Đáng chú ý nhất là 11 tựa
+Dialogue: 0,0:00:06.80,0:00:07.54,SafeYellow,,0,0,0,,game mới như One
+Dialogue: 0,0:00:07.56,0:00:09.08,SafeYellow,,0,0,0,,Piece Pirate Warriors 4,
+Dialogue: 0,0:00:09.10,0:00:10.39,SafeYellow,,0,0,0,,Batman Arkham Knight và
+Dialogue: 0,0:00:10.41,0:00:12.50,SafeYellow,,0,0,0,,hai phần Final Fantasy.
+Dialogue: 0,0:00:12.62,0:00:13.64,SafeYellow,,0,0,0,,Bản 0.1.9 sửa thẳng
+Dialogue: 0,0:00:13.66,0:00:14.66,SafeYellow,,0,0,0,,những lỗi khó chịu nhất.
+Dialogue: 0,0:00:14.68,0:00:17.64,SafeYellow,,0,0,0,,Khi khóa 30 FPS như trong Breath
+Dialogue: 0,0:00:17.66,0:00:18.13,SafeYellow,,0,0,0,,of the Wild,
+Dialogue: 0,0:00:18.15,0:00:19.79,SafeYellow,,0,0,0,,âm thanh giữ nguyên tốc độ chuẩn.
+Dialogue: 0,0:00:19.81,0:00:21.63,SafeYellow,,0,0,0,,Lúc build mà máy nóng,
+Dialogue: 0,0:00:21.65,0:00:22.69,SafeYellow,,0,0,0,,app tự tạm dừng
+Dialogue: 0,0:00:22.71,0:00:24.70,SafeYellow,,0,0,0,,chờ nguội rồi chạy tiếp.
+Dialogue: 0,0:00:24.72,0:00:26.48,SafeYellow,,0,0,0,,Android 12 cũng cài được app,
+Dialogue: 0,0:00:26.50,0:00:29.16,SafeYellow,,0,0,0,,dù vào game vẫn cần Android 13.
+Dialogue: 0,0:00:29.28,0:00:30.53,SafeYellow,,0,0,0,,Trong changelog mới,
+Dialogue: 0,0:00:30.55,0:00:32.12,SafeYellow,,0,0,0,,One Piece Pirate Warriors 4,
+Dialogue: 0,0:00:32.14,0:00:34.06,SafeYellow,,0,0,0,,Sea of Stars và Final Fantasy Pixel
+Dialogue: 0,0:00:34.08,0:00:36.91,SafeYellow,,0,0,0,,Remaster đều chạy 60 FPS với Turnip.
+Dialogue: 0,0:00:36.93,0:00:38.22,SafeYellow,,0,0,0,,Mario Odyssey,
+Dialogue: 0,0:00:38.24,0:00:39.38,SafeYellow,,0,0,0,,Hogwarts Legacy,
+Dialogue: 0,0:00:39.40,0:00:41.33,SafeYellow,,0,0,0,,NieR Automata và Zelda Breath of the
+Dialogue: 0,0:00:41.35,0:00:42.94,SafeYellow,,0,0,0,,Wild cũng được vá tụt khung hình,
+Dialogue: 0,0:00:42.96,0:00:45.45,SafeYellow,,0,0,0,,chớp sáng và tối ưu cho Adreno.
+Dialogue: 0,0:00:45.57,0:00:46.63,SafeYellow,,0,0,0,,Lưu ý quan trọng:
+Dialogue: 0,0:00:46.65,0:00:48.18,SafeYellow,,0,0,0,,bản 0.1.9 đổi cách dịch shader.
+Dialogue: 0,0:00:48.20,0:00:50.38,SafeYellow,,0,0,0,,Game cũ vẫn mở được ngay,
+Dialogue: 0,0:00:50.40,0:00:51.36,SafeYellow,,0,0,0,,nhưng để nhận đủ
+Dialogue: 0,0:00:51.38,0:00:52.18,SafeYellow,,0,0,0,,bản vá đồ họa mới,
+Dialogue: 0,0:00:52.20,0:00:54.16,SafeYellow,,0,0,0,,bạn hãy vào trang game bấm Shader
+Dialogue: 0,0:00:54.18,0:00:56.68,SafeYellow,,0,0,0,,update rồi Rebuild một lần nhé.
+Dialogue: 0,0:00:56.80,0:00:59.45,SafeYellow,,0,0,0,,Máy bạn dùng chip Snapdragon hay Dimensity,
+Dialogue: 0,0:00:59.47,0:01:00.81,SafeYellow,,0,0,0,,muốn test game nào đầu tiên trong
+Dialogue: 0,0:01:00.82,0:01:02.21,SafeYellow,,0,0,0,,bản Peanuts Native 0.1.9 này?
+Dialogue: 0,0:01:02.23,0:01:05.53,SafeYellow,,0,0,0,,Bình luận tên máy bên dưới nhé!

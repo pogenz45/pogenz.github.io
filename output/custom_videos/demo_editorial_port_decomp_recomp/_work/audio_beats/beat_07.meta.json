@@ -1,0 +1,123 @@
+{
+  "fingerprint": "5c95228e6176134e",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.272,
+  "word_timings": [
+    {
+      "text": "Theo",
+      "start_sec": 0.1,
+      "end_sec": 0.286416
+    },
+    {
+      "text": "bạn",
+      "start_sec": 0.286416,
+      "end_sec": 0.472791
+    },
+    {
+      "text": "cách",
+      "start_sec": 0.472791,
+      "end_sec": 0.637249
+    },
+    {
+      "text": "nào",
+      "start_sec": 0.637291,
+      "end_sec": 0.8127070000000001
+    },
+    {
+      "text": "tối",
+      "start_sec": 0.812708,
+      "end_sec": 1.0319989999999999
+    },
+    {
+      "text": "ưu",
+      "start_sec": 1.032,
+      "end_sec": 1.1855
+    },
+    {
+      "text": "nhất",
+      "start_sec": 1.185541,
+      "end_sec": 1.426749
+    },
+    {
+      "text": "Port",
+      "start_sec": 1.646041,
+      "end_sec": 1.942082
+    },
+    {
+      "text": "Decomp",
+      "start_sec": 2.106583,
+      "end_sec": 2.589041
+    },
+    {
+      "text": "hay",
+      "start_sec": 2.589041,
+      "end_sec": 2.742541
+    },
+    {
+      "text": "Recomp",
+      "start_sec": 2.742541,
+      "end_sec": 3.1592070000000003
+    },
+    {
+      "text": "Lưu",
+      "start_sec": 3.887708,
+      "end_sec": 4.150874
+    },
+    {
+      "text": "video",
+      "start_sec": 4.150875,
+      "end_sec": 4.5894580000000005
+    },
+    {
+      "text": "và",
+      "start_sec": 4.589458,
+      "end_sec": 4.710083
+    },
+    {
+      "text": "bình",
+      "start_sec": 4.710083,
+      "end_sec": 4.907458
+    },
+    {
+      "text": "luận",
+      "start_sec": 4.907458,
+      "end_sec": 5.115791
+    },
+    {
+      "text": "tên",
+      "start_sec": 5.115791,
+      "end_sec": 5.291207
+    },
+    {
+      "text": "chip",
+      "start_sec": 5.291208,
+      "end_sec": 5.521458
+    },
+    {
+      "text": "máy",
+      "start_sec": 5.5215,
+      "end_sec": 5.675
+    },
+    {
+      "text": "bạn",
+      "start_sec": 5.675,
+      "end_sec": 5.90525
+    },
+    {
+      "text": "bên",
+      "start_sec": 5.90525,
+      "end_sec": 6.091666
+    },
+    {
+      "text": "dưới",
+      "start_sec": 6.091666,
+      "end_sec": 6.256124
+    },
+    {
+      "text": "nhé",
+      "start_sec": 6.256125,
+      "end_sec": 6.519291
+    }
+  ],
+  "sentence_cues": []
+}

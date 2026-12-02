@@ -1,0 +1,308 @@
+{
+  "fingerprint": "b8df4621a12a7c33",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 18.024,
+  "word_timings": [
+    {
+      "text": "Bước",
+      "start_sec": 0.1,
+      "end_sec": 0.345541
+    },
+    {
+      "text": "một",
+      "start_sec": 0.345541,
+      "end_sec": 0.602249
+    },
+    {
+      "text": "tải",
+      "start_sec": 0.7585,
+      "end_sec": 0.959375
+    },
+    {
+      "text": "APK",
+      "start_sec": 0.959375,
+      "end_sec": 1.4392909999999999
+    },
+    {
+      "text": "Peanuts",
+      "start_sec": 1.439291,
+      "end_sec": 1.807582
+    },
+    {
+      "text": "Native",
+      "start_sec": 1.807583,
+      "end_sec": 2.187041
+    },
+    {
+      "text": "bản",
+      "start_sec": 2.187041,
+      "end_sec": 2.421416
+    },
+    {
+      "text": "0",
+      "start_sec": 2.421416,
+      "end_sec": 2.655791
+    },
+    {
+      "text": "1",
+      "start_sec": 2.655791,
+      "end_sec": 2.945957
+    },
+    {
+      "text": "9",
+      "start_sec": 2.946,
+      "end_sec": 3.1915
+    },
+    {
+      "text": "tại",
+      "start_sec": 3.1915,
+      "end_sec": 3.370083
+    },
+    {
+      "text": "GitHub",
+      "start_sec": 3.370083,
+      "end_sec": 3.7160830000000002
+    },
+    {
+      "text": "chính",
+      "start_sec": 3.716083,
+      "end_sec": 3.9616239999999996
+    },
+    {
+      "text": "chủ",
+      "start_sec": 3.961625,
+      "end_sec": 4.184833
+    },
+    {
+      "text": "igawa6",
+      "start_sec": 4.184833,
+      "end_sec": 4.9102500000000004
+    },
+    {
+      "text": "gạch",
+      "start_sec": 4.91025,
+      "end_sec": 5.1
+    },
+    {
+      "text": "chéo",
+      "start_sec": 5.1,
+      "end_sec": 5.334375
+    },
+    {
+      "text": "peanuts",
+      "start_sec": 5.334375,
+      "end_sec": 5.6915
+    },
+    {
+      "text": "gạch",
+      "start_sec": 5.6915,
+      "end_sec": 5.8923749999999995
+    },
+    {
+      "text": "ngang",
+      "start_sec": 5.892416,
+      "end_sec": 6.1156239999999995
+    },
+    {
+      "text": "native",
+      "start_sec": 6.115625,
+      "end_sec": 6.483916
+    },
+    {
+      "text": "Tiếp",
+      "start_sec": 7.226333,
+      "end_sec": 7.494208
+    },
+    {
+      "text": "theo",
+      "start_sec": 7.494208,
+      "end_sec": 7.795541
+    },
+    {
+      "text": "tự",
+      "start_sec": 7.929458,
+      "end_sec": 8.085708
+    },
+    {
+      "text": "dump",
+      "start_sec": 8.085708,
+      "end_sec": 8.275458
+    },
+    {
+      "text": "hợp",
+      "start_sec": 8.275458,
+      "end_sec": 8.409374
+    },
+    {
+      "text": "pháp",
+      "start_sec": 8.409375,
+      "end_sec": 8.632583
+    },
+    {
+      "text": "từ",
+      "start_sec": 8.632583,
+      "end_sec": 8.788833
+    },
+    {
+      "text": "máy",
+      "start_sec": 8.788833,
+      "end_sec": 8.945083
+    },
+    {
+      "text": "Switch",
+      "start_sec": 8.945083,
+      "end_sec": 9.123666
+    },
+    {
+      "text": "gốc",
+      "start_sec": 9.123666,
+      "end_sec": 9.291082
+    },
+    {
+      "text": "của",
+      "start_sec": 9.291083,
+      "end_sec": 9.402666
+    },
+    {
+      "text": "bạn",
+      "start_sec": 9.402666,
+      "end_sec": 9.625874
+    },
+    {
+      "text": "bốn",
+      "start_sec": 9.625875,
+      "end_sec": 9.82675
+    },
+    {
+      "text": "tệp",
+      "start_sec": 9.826791,
+      "end_sec": 10.083499
+    },
+    {
+      "text": "game",
+      "start_sec": 10.262041,
+      "end_sec": 10.541041
+    },
+    {
+      "text": "gốc",
+      "start_sec": 10.541083,
+      "end_sec": 10.764291
+    },
+    {
+      "text": "NSP",
+      "start_sec": 10.764291,
+      "end_sec": 11.199541
+    },
+    {
+      "text": "hoặc",
+      "start_sec": 11.199541,
+      "end_sec": 11.523207
+    },
+    {
+      "text": "XCI",
+      "start_sec": 11.523208,
+      "end_sec": 12.047749
+    },
+    {
+      "text": "bản",
+      "start_sec": 12.192875,
+      "end_sec": 12.416083
+    },
+    {
+      "text": "cập",
+      "start_sec": 12.416083,
+      "end_sec": 12.572333
+    },
+    {
+      "text": "nhật",
+      "start_sec": 12.572333,
+      "end_sec": 12.739749
+    },
+    {
+      "text": "đúng",
+      "start_sec": 12.73975,
+      "end_sec": 12.929458
+    },
+    {
+      "text": "1",
+      "start_sec": 12.929458,
+      "end_sec": 13.230791
+    },
+    {
+      "text": "4",
+      "start_sec": 13.230791,
+      "end_sec": 13.509791
+    },
+    {
+      "text": "3",
+      "start_sec": 13.509833,
+      "end_sec": 13.733041
+    },
+    {
+      "text": "để",
+      "start_sec": 13.733041,
+      "end_sec": 13.844624
+    },
+    {
+      "text": "tránh",
+      "start_sec": 13.844625,
+      "end_sec": 14.056666
+    },
+    {
+      "text": "lỗi",
+      "start_sec": 14.056708,
+      "end_sec": 14.235249
+    },
+    {
+      "text": "Wrong",
+      "start_sec": 14.23525,
+      "end_sec": 14.570083
+    },
+    {
+      "text": "version",
+      "start_sec": 14.570083,
+      "end_sec": 15.049999
+    },
+    {
+      "text": "cùng",
+      "start_sec": 15.217416,
+      "end_sec": 15.451791
+    },
+    {
+      "text": "prod",
+      "start_sec": 15.451791,
+      "end_sec": 15.719624
+    },
+    {
+      "text": "keys",
+      "start_sec": 15.719625,
+      "end_sec": 15.9875
+    },
+    {
+      "text": "và",
+      "start_sec": 15.9875,
+      "end_sec": 16.210708
+    },
+    {
+      "text": "Firmware",
+      "start_sec": 16.210708,
+      "end_sec": 16.578999
+    },
+    {
+      "text": "khớp",
+      "start_sec": 16.579,
+      "end_sec": 16.779875
+    },
+    {
+      "text": "đời",
+      "start_sec": 16.779916,
+      "end_sec": 16.936166
+    },
+    {
+      "text": "máy",
+      "start_sec": 16.936166,
+      "end_sec": 17.259832
+    }
+  ],
+  "sentence_cues": []
+}

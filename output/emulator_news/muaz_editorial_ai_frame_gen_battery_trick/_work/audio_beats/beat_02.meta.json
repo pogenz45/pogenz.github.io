@@ -1,0 +1,143 @@
+{
+  "fingerprint": "27eaaa258cdc61cc",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.184,
+  "word_timings": [
+    {
+      "text": "Bước",
+      "start_sec": 0.1,
+      "end_sec": 0.341208
+    },
+    {
+      "text": "một",
+      "start_sec": 0.341208,
+      "end_sec": 0.5934159999999999
+    },
+    {
+      "text": "mở",
+      "start_sec": 0.746916,
+      "end_sec": 0.911374
+    },
+    {
+      "text": "mục",
+      "start_sec": 0.911416,
+      "end_sec": 1.108791
+    },
+    {
+      "text": "Performance",
+      "start_sec": 1.108791,
+      "end_sec": 1.7008740000000002
+    },
+    {
+      "text": "và",
+      "start_sec": 1.700875,
+      "end_sec": 1.832458
+    },
+    {
+      "text": "khóa",
+      "start_sec": 1.832458,
+      "end_sec": 2.029833
+    },
+    {
+      "text": "cứng",
+      "start_sec": 2.029833,
+      "end_sec": 2.260083
+    },
+    {
+      "text": "giới",
+      "start_sec": 2.260083,
+      "end_sec": 2.4355409999999997
+    },
+    {
+      "text": "hạn",
+      "start_sec": 2.435541,
+      "end_sec": 2.676749
+    },
+    {
+      "text": "ba",
+      "start_sec": 2.67675,
+      "end_sec": 2.8741250000000003
+    },
+    {
+      "text": "mươi",
+      "start_sec": 2.874125,
+      "end_sec": 2.9837909999999996
+    },
+    {
+      "text": "khung",
+      "start_sec": 2.983791,
+      "end_sec": 3.181124
+    },
+    {
+      "text": "hình",
+      "start_sec": 3.181125,
+      "end_sec": 3.4004160000000003
+    },
+    {
+      "text": "Bước",
+      "start_sec": 4.128958,
+      "end_sec": 4.348249
+    },
+    {
+      "text": "hai",
+      "start_sec": 4.34825,
+      "end_sec": 4.6552500000000006
+    },
+    {
+      "text": "lúc",
+      "start_sec": 4.786833,
+      "end_sec": 4.984208
+    },
+    {
+      "text": "này",
+      "start_sec": 4.984208,
+      "end_sec": 5.159666
+    },
+    {
+      "text": "mới",
+      "start_sec": 5.159666,
+      "end_sec": 5.356999
+    },
+    {
+      "text": "gạt",
+      "start_sec": 5.357,
+      "end_sec": 5.5105
+    },
+    {
+      "text": "bật",
+      "start_sec": 5.510541,
+      "end_sec": 5.740791
+    },
+    {
+      "text": "AI",
+      "start_sec": 5.740791,
+      "end_sec": 5.927207
+    },
+    {
+      "text": "Frame",
+      "start_sec": 5.927208,
+      "end_sec": 6.168416000000001
+    },
+    {
+      "text": "Generation",
+      "start_sec": 6.168416,
+      "end_sec": 6.804373999999999
+    },
+    {
+      "text": "lên",
+      "start_sec": 6.804375,
+      "end_sec": 6.990791000000001
+    },
+    {
+      "text": "sáu",
+      "start_sec": 6.990791,
+      "end_sec": 7.177207
+    },
+    {
+      "text": "mươi",
+      "start_sec": 7.177208,
+      "end_sec": 7.451333
+    }
+  ],
+  "sentence_cues": []
+}

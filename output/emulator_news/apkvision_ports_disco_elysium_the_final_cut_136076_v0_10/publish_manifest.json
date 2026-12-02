@@ -1,0 +1,54 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\apkvision_ports_disco_elysium_the_final_cut_136076_v0_10\\apkvision_ports_disco_elysium_the_final_cut_136076_v0_10.mp4",
+  "title": "APKVision v0.10: Cập nhật mới cực hot cho mobile #shorts",
+  "description": "Tổng hợp nhanh bản cập nhật Disco Elysium – The Final Cut Full v0.10 (Android Port) (Android (Port)).\nNguồn chính thức đã xác minh: https://apkvision.org/games/role-playing/disco-elysium-the-final-cut-136076/\n\n#apkvision #gameportandroid #gamemobile #androidgaming #gamepcandroid",
+  "caption": "APKVision v0.10 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+  "hashtags": [
+    "apkvision",
+    "gameportandroid",
+    "gamemobile",
+    "androidgaming",
+    "gamepcandroid"
+  ],
+  "tags": [
+    "apkvision",
+    "gameportandroid",
+    "gamemobile",
+    "androidgaming",
+    "gamepcandroid",
+    "shorts",
+    "emulator"
+  ],
+  "scheduled_at": "2026-11-28T11:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "APKVision v0.10 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+      "hashtags": [
+        "apkvision",
+        "gameportandroid",
+        "gamemobile",
+        "androidgaming",
+        "gamepcandroid"
+      ],
+      "scheduled_at": "2026-11-28T11:00:00"
+    },
+    "tiktok_2": {
+      "caption": "APKVision — Android Ports & New Releases: Port Android mới trên APKVision!",
+      "hashtags": [
+        "apkvision",
+        "gameportandroid",
+        "gamemobile",
+        "androidgaming",
+        "gamepcandroid"
+      ],
+      "scheduled_at": "2026-11-28T12:30:00"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_port_vs_decomp_vs_recomp\\muaz_editorial_port_vs_decomp_vs_recomp.mp4",
+  "title": "Port vs Decomp vs Recomp: 3 cách chơi game cũ KHÔNG CẦN GIẢ LẬP #shorts",
+  "description": "Port vs Decomp vs Recomp: 3 cách chơi game cũ không cần giả lập\n\n#recomp #decomp #emulation #retrogaming #androidgaming",
+  "caption": "Port, Decomp và Recomp khác nhau thế nào? Lưu lại bảng này và comment cách bạn thích nhất nhé!",
+  "hashtags": [
+    "recomp",
+    "decomp",
+    "emulation",
+    "retrogaming",
+    "androidgaming"
+  ],
+  "tags": [
+    "recomp",
+    "decomp",
+    "emulation",
+    "retrogaming",
+    "androidgaming",
+    "shorts",
+    "emulator"
+  ],
+  "scheduled_at": "2026-12-01T05:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Port, Decomp và Recomp khác nhau thế nào? Lưu lại bảng này và comment cách bạn thích nhất nhé!",
+      "hashtags": [
+        "recomp",
+        "decomp",
+        "emulation",
+        "retrogaming",
+        "androidgaming"
+      ],
+      "scheduled_at": "2026-12-01T05:00:00"
+    },
+    "tiktok_2": {
+      "caption": "Port vs Decomp vs Recomp: 3 cách chơi game cũ nhưng 90% gọi nhầm làm một",
+      "hashtags": [
+        "recomp",
+        "decomp",
+        "emulation",
+        "retrogaming",
+        "androidgaming"
+      ],
+      "scheduled_at": "2026-12-01T06:30:00"
+    }
+  }
+}

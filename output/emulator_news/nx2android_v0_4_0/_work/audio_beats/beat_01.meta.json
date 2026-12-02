@@ -1,0 +1,123 @@
+{
+  "fingerprint": "9a9e6700640139e5",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 9.552,
+  "word_timings": [
+    {
+      "text": "nx2android",
+      "start_sec": 0.1,
+      "end_sec": 1.249541
+    },
+    {
+      "text": "vừa",
+      "start_sec": 1.249541,
+      "end_sec": 1.405791
+    },
+    {
+      "text": "tung",
+      "start_sec": 1.405791,
+      "end_sec": 1.606666
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.606708,
+      "end_sec": 1.807583
+    },
+    {
+      "text": "cập",
+      "start_sec": 1.807583,
+      "end_sec": 1.963833
+    },
+    {
+      "text": "nhật",
+      "start_sec": 1.963833,
+      "end_sec": 2.142416
+    },
+    {
+      "text": "v0",
+      "start_sec": 2.142416,
+      "end_sec": 2.4883739
+    },
+    {
+      "text": "4",
+      "start_sec": 2.488375,
+      "end_sec": 2.789708
+    },
+    {
+      "text": "0",
+      "start_sec": 2.78975,
+      "end_sec": 3.10225
+    },
+    {
+      "text": "dành",
+      "start_sec": 3.10225,
+      "end_sec": 3.291958
+    },
+    {
+      "text": "cho",
+      "start_sec": 3.291958,
+      "end_sec": 3.4705410000000003
+    },
+    {
+      "text": "Android",
+      "start_sec": 3.470541,
+      "end_sec": 3.950457
+    },
+    {
+      "text": "Điểm",
+      "start_sec": 4.692875,
+      "end_sec": 4.960708
+    },
+    {
+      "text": "đáng",
+      "start_sec": 4.960708,
+      "end_sec": 5.139291
+    },
+    {
+      "text": "chú",
+      "start_sec": 5.139291,
+      "end_sec": 5.328999
+    },
+    {
+      "text": "ý",
+      "start_sec": 5.329,
+      "end_sec": 5.496416
+    },
+    {
+      "text": "nhất",
+      "start_sec": 5.496416,
+      "end_sec": 5.730791
+    },
+    {
+      "text": "là",
+      "start_sec": 5.730791,
+      "end_sec": 5.920541
+    },
+    {
+      "text": "13",
+      "start_sec": 5.920541,
+      "end_sec": 6.2664999
+    },
+    {
+      "text": "Sentinels",
+      "start_sec": 6.2665,
+      "end_sec": 6.791041
+    },
+    {
+      "text": "Aegis",
+      "start_sec": 6.980791,
+      "end_sec": 7.505332
+    },
+    {
+      "text": "Rim",
+      "start_sec": 7.505375,
+      "end_sec": 7.829041
+    },
+    {
+      "text": "1.10",
+      "start_sec": 7.962958,
+      "end_sec": 8.788875
+    }
+  ],
+  "sentence_cues": []
+}

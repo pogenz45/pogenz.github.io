@@ -1,0 +1,343 @@
+{
+  "fingerprint": "98180d8c6e4b3fa0",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 18.408,
+  "word_timings": [
+    {
+      "text": "Bước",
+      "start_sec": 0.1,
+      "end_sec": 0.345541
+    },
+    {
+      "text": "ba",
+      "start_sec": 0.345541,
+      "end_sec": 0.557582
+    },
+    {
+      "text": "là",
+      "start_sec": 0.557583,
+      "end_sec": 0.669208
+    },
+    {
+      "text": "cài",
+      "start_sec": 0.669208,
+      "end_sec": 0.914749
+    },
+    {
+      "text": "Việt",
+      "start_sec": 0.91475,
+      "end_sec": 1.104458
+    },
+    {
+      "text": "hóa",
+      "start_sec": 1.104458,
+      "end_sec": 1.338833
+    },
+    {
+      "text": "siêu",
+      "start_sec": 1.338833,
+      "end_sec": 1.528583
+    },
+    {
+      "text": "nhanh",
+      "start_sec": 1.528583,
+      "end_sec": 1.829916
+    },
+    {
+      "text": "Tải",
+      "start_sec": 2.572333,
+      "end_sec": 2.8178739999999998
+    },
+    {
+      "text": "gói",
+      "start_sec": 2.817875,
+      "end_sec": 2.974125
+    },
+    {
+      "text": "Việt",
+      "start_sec": 2.974125,
+      "end_sec": 3.119208
+    },
+    {
+      "text": "hóa",
+      "start_sec": 3.119208,
+      "end_sec": 3.375874
+    },
+    {
+      "text": "Zelda",
+      "start_sec": 3.375875,
+      "end_sec": 3.7441660000000003
+    },
+    {
+      "text": "tương",
+      "start_sec": 3.744208,
+      "end_sec": 3.956249
+    },
+    {
+      "text": "thích",
+      "start_sec": 3.95625,
+      "end_sec": 4.090166
+    },
+    {
+      "text": "bản",
+      "start_sec": 4.090166,
+      "end_sec": 4.302207
+    },
+    {
+      "text": "1",
+      "start_sec": 4.30225,
+      "end_sec": 4.570083
+    },
+    {
+      "text": "4",
+      "start_sec": 4.570083,
+      "end_sec": 4.837958
+    },
+    {
+      "text": "3",
+      "start_sec": 4.837958,
+      "end_sec": 5.049999000000001
+    },
+    {
+      "text": "từ",
+      "start_sec": 5.05,
+      "end_sec": 5.250875
+    },
+    {
+      "text": "nhóm",
+      "start_sec": 5.250875,
+      "end_sec": 5.5075829999999995
+    },
+    {
+      "text": "dịch",
+      "start_sec": 5.507583,
+      "end_sec": 5.663833
+    },
+    {
+      "text": "cộng",
+      "start_sec": 5.663833,
+      "end_sec": 5.853583
+    },
+    {
+      "text": "đồng",
+      "start_sec": 5.853583,
+      "end_sec": 6.110291
+    },
+    {
+      "text": "bên",
+      "start_sec": 6.2665,
+      "end_sec": 6.534375
+    },
+    {
+      "text": "trong",
+      "start_sec": 6.534375,
+      "end_sec": 6.701791
+    },
+    {
+      "text": "có",
+      "start_sec": 6.701791,
+      "end_sec": 6.802249
+    },
+    {
+      "text": "thư",
+      "start_sec": 6.80225,
+      "end_sec": 6.9473329999999995
+    },
+    {
+      "text": "mục",
+      "start_sec": 6.947333,
+      "end_sec": 7.1258740000000005
+    },
+    {
+      "text": "romfs",
+      "start_sec": 7.125875,
+      "end_sec": 7.427207999999999
+    },
+    {
+      "text": "Sau",
+      "start_sec": 8.175,
+      "end_sec": 8.409375
+    },
+    {
+      "text": "khi",
+      "start_sec": 8.409375,
+      "end_sec": 8.587958
+    },
+    {
+      "text": "Build",
+      "start_sec": 8.587958,
+      "end_sec": 8.766499
+    },
+    {
+      "text": "game",
+      "start_sec": 8.7665,
+      "end_sec": 8.95625
+    },
+    {
+      "text": "xong",
+      "start_sec": 8.95625,
+      "end_sec": 9.291083
+    },
+    {
+      "text": "nhấn",
+      "start_sec": 9.436166,
+      "end_sec": 9.692874
+    },
+    {
+      "text": "giữ",
+      "start_sec": 9.692875,
+      "end_sec": 9.871416
+    },
+    {
+      "text": "bìa",
+      "start_sec": 9.871416,
+      "end_sec": 10.049999
+    },
+    {
+      "text": "game",
+      "start_sec": 10.05,
+      "end_sec": 10.373666
+    },
+    {
+      "text": "vào",
+      "start_sec": 10.507583,
+      "end_sec": 10.719624
+    },
+    {
+      "text": "tab",
+      "start_sec": 10.719625,
+      "end_sec": 10.931666
+    },
+    {
+      "text": "Game",
+      "start_sec": 10.931708,
+      "end_sec": 11.255374
+    },
+    {
+      "text": "mục",
+      "start_sec": 11.400458,
+      "end_sec": 11.590166
+    },
+    {
+      "text": "Mods",
+      "start_sec": 11.590166,
+      "end_sec": 11.757582
+    },
+    {
+      "text": "bấm",
+      "start_sec": 11.757583,
+      "end_sec": 11.991958
+    },
+    {
+      "text": "Install",
+      "start_sec": 11.991958,
+      "end_sec": 12.371416
+    },
+    {
+      "text": "mod",
+      "start_sec": 12.371416,
+      "end_sec": 12.605791
+    },
+    {
+      "text": "rồi",
+      "start_sec": 12.605791,
+      "end_sec": 12.784374
+    },
+    {
+      "text": "chọn",
+      "start_sec": 12.784375,
+      "end_sec": 13.01875
+    },
+    {
+      "text": "thư",
+      "start_sec": 13.01875,
+      "end_sec": 13.152666
+    },
+    {
+      "text": "mục",
+      "start_sec": 13.152666,
+      "end_sec": 13.342416
+    },
+    {
+      "text": "hoặc",
+      "start_sec": 13.342416,
+      "end_sec": 13.543291
+    },
+    {
+      "text": "file",
+      "start_sec": 13.543291,
+      "end_sec": 13.733041
+    },
+    {
+      "text": "zip",
+      "start_sec": 13.733041,
+      "end_sec": 13.945082
+    },
+    {
+      "text": "Bật",
+      "start_sec": 14.692875,
+      "end_sec": 14.938375
+    },
+    {
+      "text": "công",
+      "start_sec": 14.938375,
+      "end_sec": 15.083458
+    },
+    {
+      "text": "tắc",
+      "start_sec": 15.0835,
+      "end_sec": 15.284375
+    },
+    {
+      "text": "lên",
+      "start_sec": 15.284375,
+      "end_sec": 15.51875
+    },
+    {
+      "text": "là",
+      "start_sec": 15.51875,
+      "end_sec": 15.730791
+    },
+    {
+      "text": "ăn",
+      "start_sec": 15.730791,
+      "end_sec": 15.887041
+    },
+    {
+      "text": "tiếng",
+      "start_sec": 15.887041,
+      "end_sec": 16.132582
+    },
+    {
+      "text": "Việt",
+      "start_sec": 16.132583,
+      "end_sec": 16.299999
+    },
+    {
+      "text": "ngay",
+      "start_sec": 16.3,
+      "end_sec": 16.590166
+    },
+    {
+      "text": "không",
+      "start_sec": 16.724125,
+      "end_sec": 16.947333
+    },
+    {
+      "text": "cần",
+      "start_sec": 16.947333,
+      "end_sec": 17.159374
+    },
+    {
+      "text": "Build",
+      "start_sec": 17.159375,
+      "end_sec": 17.337958
+    },
+    {
+      "text": "lại",
+      "start_sec": 17.337958,
+      "end_sec": 17.661624
+    }
+  ],
+  "sentence_cues": []
+}

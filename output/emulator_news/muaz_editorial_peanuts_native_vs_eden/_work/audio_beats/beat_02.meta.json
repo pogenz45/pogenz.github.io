@@ -1,0 +1,178 @@
+{
+  "fingerprint": "d743e8c162f9961a",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.896,
+  "word_timings": [
+    {
+      "text": "Peanuts",
+      "start_sec": 0.1,
+      "end_sec": 0.527625
+    },
+    {
+      "text": "Native",
+      "start_sec": 0.527625,
+      "end_sec": 0.944291
+    },
+    {
+      "text": "thắng",
+      "start_sec": 0.944291,
+      "end_sec": 1.185499
+    },
+    {
+      "text": "áp",
+      "start_sec": 1.185541,
+      "end_sec": 1.306124
+    },
+    {
+      "text": "đảo",
+      "start_sec": 1.306125,
+      "end_sec": 1.536375
+    },
+    {
+      "text": "về",
+      "start_sec": 1.536416,
+      "end_sec": 1.635082
+    },
+    {
+      "text": "độ",
+      "start_sec": 1.635083,
+      "end_sec": 1.799541
+    },
+    {
+      "text": "mượt",
+      "start_sec": 1.799541,
+      "end_sec": 2.062707
+    },
+    {
+      "text": "ổn",
+      "start_sec": 2.062708,
+      "end_sec": 2.2271660000000004
+    },
+    {
+      "text": "định",
+      "start_sec": 2.227208,
+      "end_sec": 2.457458
+    },
+    {
+      "text": "ở",
+      "start_sec": 2.457458,
+      "end_sec": 2.523249
+    },
+    {
+      "text": "những",
+      "start_sec": 2.52325,
+      "end_sec": 2.709666
+    },
+    {
+      "text": "tựa",
+      "start_sec": 2.709666,
+      "end_sec": 2.896041
+    },
+    {
+      "text": "game",
+      "start_sec": 2.896041,
+      "end_sec": 3.115332
+    },
+    {
+      "text": "được",
+      "start_sec": 3.115333,
+      "end_sec": 3.224999
+    },
+    {
+      "text": "hỗ",
+      "start_sec": 3.225,
+      "end_sec": 3.3785000000000003
+    },
+    {
+      "text": "trợ",
+      "start_sec": 3.3785,
+      "end_sec": 3.7293749999999997
+    },
+    {
+      "text": "còn",
+      "start_sec": 3.904833,
+      "end_sec": 4.146041
+    },
+    {
+      "text": "Eden",
+      "start_sec": 4.146041,
+      "end_sec": 4.409207
+    },
+    {
+      "text": "thắng",
+      "start_sec": 4.409208,
+      "end_sec": 4.606583
+    },
+    {
+      "text": "lớn",
+      "start_sec": 4.606583,
+      "end_sec": 4.869749
+    },
+    {
+      "text": "về",
+      "start_sec": 4.86975,
+      "end_sec": 4.9684159999999995
+    },
+    {
+      "text": "kho",
+      "start_sec": 4.968416,
+      "end_sec": 5.132874
+    },
+    {
+      "text": "game",
+      "start_sec": 5.132875,
+      "end_sec": 5.33025
+    },
+    {
+      "text": "khổng",
+      "start_sec": 5.33025,
+      "end_sec": 5.571458000000001
+    },
+    {
+      "text": "lồ",
+      "start_sec": 5.5715,
+      "end_sec": 5.779833
+    },
+    {
+      "text": "và",
+      "start_sec": 5.779833,
+      "end_sec": 5.878499
+    },
+    {
+      "text": "cứ",
+      "start_sec": 5.8785,
+      "end_sec": 6.042958
+    },
+    {
+      "text": "thêm",
+      "start_sec": 6.043,
+      "end_sec": 6.229375
+    },
+    {
+      "text": "file",
+      "start_sec": 6.229375,
+      "end_sec": 6.459625
+    },
+    {
+      "text": "là",
+      "start_sec": 6.459666,
+      "end_sec": 6.5473740000000005
+    },
+    {
+      "text": "bấm",
+      "start_sec": 6.547375,
+      "end_sec": 6.74475
+    },
+    {
+      "text": "chơi",
+      "start_sec": 6.74475,
+      "end_sec": 6.909208
+    },
+    {
+      "text": "ngay",
+      "start_sec": 6.909208,
+      "end_sec": 7.161415999999999
+    }
+  ],
+  "sentence_cues": []
+}

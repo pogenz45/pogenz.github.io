@@ -1,0 +1,54 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\nx2android_x_v0_4_1_alpha05\\nx2android_x_v0_4_1_alpha05.mp4",
+  "title": "nx2androidX v0.4.1-alpha05: Cập nhật mới cực hot cho mobile #shorts",
+  "description": "Tổng hợp nhanh bản cập nhật v0.4.1-alpha05 (Android (Switch AOT / Port Fork)).\nNguồn chính thức đã xác minh: https://github.com/zFitness/nx2androidX/releases/tag/v0.4.1-alpha05\n\n#nx2android #switchandroid #gialapswitch #androidport #gamemobile",
+  "caption": "nx2androidX v0.4.1-alpha05 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+  "hashtags": [
+    "nx2android",
+    "switchandroid",
+    "gialapswitch",
+    "androidport",
+    "gamemobile"
+  ],
+  "tags": [
+    "nx2android",
+    "switchandroid",
+    "gialapswitch",
+    "androidport",
+    "gamemobile",
+    "shorts",
+    "emulator"
+  ],
+  "scheduled_at": "2026-12-02T11:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "nx2androidX v0.4.1-alpha05 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+      "hashtags": [
+        "nx2android",
+        "switchandroid",
+        "gialapswitch",
+        "androidport",
+        "gamemobile"
+      ],
+      "scheduled_at": "2026-12-02T11:00:00"
+    },
+    "tiktok_2": {
+      "caption": "nx2androidX: Cập nhật mới trên Android",
+      "hashtags": [
+        "nx2android",
+        "switchandroid",
+        "gialapswitch",
+        "androidport",
+        "gamemobile"
+      ],
+      "scheduled_at": "2026-12-02T12:30:00"
+    }
+  }
+}

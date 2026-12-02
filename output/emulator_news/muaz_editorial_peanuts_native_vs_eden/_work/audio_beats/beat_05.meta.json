@@ -1,0 +1,133 @@
+{
+  "fingerprint": "05e0414384caf79a",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.056,
+  "word_timings": [
+    {
+      "text": "Bạn",
+      "start_sec": 0.1,
+      "end_sec": 0.37412500000000004
+    },
+    {
+      "text": "đang",
+      "start_sec": 0.374125,
+      "end_sec": 0.538583
+    },
+    {
+      "text": "chấm",
+      "start_sec": 0.538583,
+      "end_sec": 0.746916
+    },
+    {
+      "text": "điểm",
+      "start_sec": 0.746916,
+      "end_sec": 0.944291
+    },
+    {
+      "text": "cao",
+      "start_sec": 0.944291,
+      "end_sec": 1.141666
+    },
+    {
+      "text": "hơn",
+      "start_sec": 1.141666,
+      "end_sec": 1.349999
+    },
+    {
+      "text": "cho",
+      "start_sec": 1.35,
+      "end_sec": 1.481583
+    },
+    {
+      "text": "Peanuts",
+      "start_sec": 1.481583,
+      "end_sec": 1.8434160000000002
+    },
+    {
+      "text": "Native",
+      "start_sec": 1.843416,
+      "end_sec": 2.238166
+    },
+    {
+      "text": "hay",
+      "start_sec": 2.238166,
+      "end_sec": 2.413582
+    },
+    {
+      "text": "Eden",
+      "start_sec": 2.413583,
+      "end_sec": 2.786374
+    },
+    {
+      "text": "Comment",
+      "start_sec": 3.514916,
+      "end_sec": 3.942541
+    },
+    {
+      "text": "lựa",
+      "start_sec": 3.942541,
+      "end_sec": 4.106999
+    },
+    {
+      "text": "chọn",
+      "start_sec": 4.107,
+      "end_sec": 4.33725
+    },
+    {
+      "text": "của",
+      "start_sec": 4.337291,
+      "end_sec": 4.435956999999999
+    },
+    {
+      "text": "bạn",
+      "start_sec": 4.435958,
+      "end_sec": 4.688166000000001
+    },
+    {
+      "text": "và",
+      "start_sec": 4.688166,
+      "end_sec": 4.7868319999999995
+    },
+    {
+      "text": "kèo",
+      "start_sec": 4.786833,
+      "end_sec": 5.028041
+    },
+    {
+      "text": "so",
+      "start_sec": 5.028083,
+      "end_sec": 5.159666
+    },
+    {
+      "text": "sánh",
+      "start_sec": 5.159666,
+      "end_sec": 5.335082
+    },
+    {
+      "text": "tiếp",
+      "start_sec": 5.335083,
+      "end_sec": 5.521499
+    },
+    {
+      "text": "theo",
+      "start_sec": 5.5215,
+      "end_sec": 5.685957999999999
+    },
+    {
+      "text": "bên",
+      "start_sec": 5.685958,
+      "end_sec": 5.872374000000001
+    },
+    {
+      "text": "dưới",
+      "start_sec": 5.872375,
+      "end_sec": 6.047791
+    },
+    {
+      "text": "nhé",
+      "start_sec": 6.047791,
+      "end_sec": 6.310957
+    }
+  ],
+  "sentence_cues": []
+}

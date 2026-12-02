@@ -1,0 +1,133 @@
+{
+  "fingerprint": "d424a3c2404308b0",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 5.976,
+  "word_timings": [
+    {
+      "text": "Lưu",
+      "start_sec": 0.1,
+      "end_sec": 0.319291
+    },
+    {
+      "text": "bảng",
+      "start_sec": 0.319291,
+      "end_sec": 0.494749
+    },
+    {
+      "text": "phân",
+      "start_sec": 0.49475,
+      "end_sec": 0.659208
+    },
+    {
+      "text": "loại",
+      "start_sec": 0.659208,
+      "end_sec": 0.812708
+    },
+    {
+      "text": "này",
+      "start_sec": 0.812708,
+      "end_sec": 1.010083
+    },
+    {
+      "text": "lại",
+      "start_sec": 1.010083,
+      "end_sec": 1.152624
+    },
+    {
+      "text": "để",
+      "start_sec": 1.152625,
+      "end_sec": 1.251291
+    },
+    {
+      "text": "khỏi",
+      "start_sec": 1.251333,
+      "end_sec": 1.437708
+    },
+    {
+      "text": "chọn",
+      "start_sec": 1.437708,
+      "end_sec": 1.6460409999999999
+    },
+    {
+      "text": "nhầm",
+      "start_sec": 1.646041,
+      "end_sec": 1.898249
+    },
+    {
+      "text": "và",
+      "start_sec": 2.05175,
+      "end_sec": 2.2491250000000003
+    },
+    {
+      "text": "comment",
+      "start_sec": 2.249125,
+      "end_sec": 2.567125
+    },
+    {
+      "text": "xem",
+      "start_sec": 2.567125,
+      "end_sec": 2.7535
+    },
+    {
+      "text": "máy",
+      "start_sec": 2.7535,
+      "end_sec": 2.907
+    },
+    {
+      "text": "bạn",
+      "start_sec": 2.907,
+      "end_sec": 3.126291
+    },
+    {
+      "text": "đang",
+      "start_sec": 3.126333,
+      "end_sec": 3.279833
+    },
+    {
+      "text": "chiến",
+      "start_sec": 3.279833,
+      "end_sec": 3.499124
+    },
+    {
+      "text": "game",
+      "start_sec": 3.499125,
+      "end_sec": 3.6855409999999997
+    },
+    {
+      "text": "PC",
+      "start_sec": 3.685541,
+      "end_sec": 4.102207
+    },
+    {
+      "text": "bằng",
+      "start_sec": 4.102208,
+      "end_sec": 4.321499
+    },
+    {
+      "text": "app",
+      "start_sec": 4.3215,
+      "end_sec": 4.464041
+    },
+    {
+      "text": "nào",
+      "start_sec": 4.464041,
+      "end_sec": 4.650457
+    },
+    {
+      "text": "mượt",
+      "start_sec": 4.650458,
+      "end_sec": 4.825874000000001
+    },
+    {
+      "text": "nhất",
+      "start_sec": 4.825875,
+      "end_sec": 5.001333
+    },
+    {
+      "text": "nhé",
+      "start_sec": 5.001333,
+      "end_sec": 5.242541
+    }
+  ],
+  "sentence_cues": []
+}

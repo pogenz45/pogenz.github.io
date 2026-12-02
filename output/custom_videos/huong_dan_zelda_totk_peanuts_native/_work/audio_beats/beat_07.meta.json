@@ -1,0 +1,203 @@
+{
+  "fingerprint": "264f13b6cfa720fb",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 11.616,
+  "word_timings": [
+    {
+      "text": "Nhớ",
+      "start_sec": 0.1,
+      "end_sec": 0.40133300000000005
+    },
+    {
+      "text": "lưu",
+      "start_sec": 0.401333,
+      "end_sec": 0.535249
+    },
+    {
+      "text": "video",
+      "start_sec": 0.53525,
+      "end_sec": 0.959375
+    },
+    {
+      "text": "để",
+      "start_sec": 0.959375,
+      "end_sec": 1.093291
+    },
+    {
+      "text": "làm",
+      "start_sec": 1.093291,
+      "end_sec": 1.316499
+    },
+    {
+      "text": "không",
+      "start_sec": 1.3165,
+      "end_sec": 1.517375
+    },
+    {
+      "text": "sót",
+      "start_sec": 1.517416,
+      "end_sec": 1.707124
+    },
+    {
+      "text": "bước",
+      "start_sec": 1.707125,
+      "end_sec": 1.896875
+    },
+    {
+      "text": "nào",
+      "start_sec": 1.896875,
+      "end_sec": 2.09775
+    },
+    {
+      "text": "nhé",
+      "start_sec": 2.09775,
+      "end_sec": 2.354458
+    },
+    {
+      "text": "Máy",
+      "start_sec": 3.096875,
+      "end_sec": 3.420541
+    },
+    {
+      "text": "bạn",
+      "start_sec": 3.420541,
+      "end_sec": 3.610249
+    },
+    {
+      "text": "dùng",
+      "start_sec": 3.61025,
+      "end_sec": 3.8000000000000003
+    },
+    {
+      "text": "chip",
+      "start_sec": 3.8,
+      "end_sec": 3.98975
+    },
+    {
+      "text": "Snapdragon",
+      "start_sec": 3.98975,
+      "end_sec": 4.637041
+    },
+    {
+      "text": "đời",
+      "start_sec": 4.637041,
+      "end_sec": 4.804457
+    },
+    {
+      "text": "mấy",
+      "start_sec": 4.804458,
+      "end_sec": 5.072333
+    },
+    {
+      "text": "và",
+      "start_sec": 5.072333,
+      "end_sec": 5.195083
+    },
+    {
+      "text": "gặp",
+      "start_sec": 5.195083,
+      "end_sec": 5.362499000000001
+    },
+    {
+      "text": "lỗi",
+      "start_sec": 5.3625,
+      "end_sec": 5.574541
+    },
+    {
+      "text": "gì",
+      "start_sec": 5.574541,
+      "end_sec": 5.797749
+    },
+    {
+      "text": "khi",
+      "start_sec": 5.79775,
+      "end_sec": 5.954
+    },
+    {
+      "text": "cài",
+      "start_sec": 5.954,
+      "end_sec": 6.166041
+    },
+    {
+      "text": "Zelda",
+      "start_sec": 6.166083,
+      "end_sec": 6.5902080000000005
+    },
+    {
+      "text": "Bình",
+      "start_sec": 7.337958,
+      "end_sec": 7.538833
+    },
+    {
+      "text": "luận",
+      "start_sec": 7.538833,
+      "end_sec": 7.739708
+    },
+    {
+      "text": "chữ",
+      "start_sec": 7.73975,
+      "end_sec": 7.907125
+    },
+    {
+      "text": "ZELDA",
+      "start_sec": 7.907125,
+      "end_sec": 8.565624999999999
+    },
+    {
+      "text": "kèm",
+      "start_sec": 8.565625,
+      "end_sec": 8.855791
+    },
+    {
+      "text": "tên",
+      "start_sec": 8.855791,
+      "end_sec": 9.067832
+    },
+    {
+      "text": "máy",
+      "start_sec": 9.067875,
+      "end_sec": 9.279916
+    },
+    {
+      "text": "để",
+      "start_sec": 9.279916,
+      "end_sec": 9.369207
+    },
+    {
+      "text": "mình",
+      "start_sec": 9.369208,
+      "end_sec": 9.558916
+    },
+    {
+      "text": "hỗ",
+      "start_sec": 9.558916,
+      "end_sec": 9.726332
+    },
+    {
+      "text": "trợ",
+      "start_sec": 9.726333,
+      "end_sec": 10.005333
+    },
+    {
+      "text": "ở",
+      "start_sec": 10.005375,
+      "end_sec": 10.116958
+    },
+    {
+      "text": "clip",
+      "start_sec": 10.116958,
+      "end_sec": 10.362499
+    },
+    {
+      "text": "sau",
+      "start_sec": 10.3625,
+      "end_sec": 10.619208
+    },
+    {
+      "text": "nhé",
+      "start_sec": 10.619208,
+      "end_sec": 10.864749
+    }
+  ],
+  "sentence_cues": []
+}

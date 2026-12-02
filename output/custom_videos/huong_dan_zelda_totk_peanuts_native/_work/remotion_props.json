@@ -1,0 +1,772 @@
+{
+  "uid": "custom:huong_dan_zelda_totk_peanuts_native",
+  "channelName": "EMULATOR STUDIO VN",
+  "sourceName": "Hướng dẫn chơi Zelda: Tears of the Kingdom trên Android bằng Peanuts Native (Tải app, File, Việt hóa, Graphics & Lossless)",
+  "version": "BOFU",
+  "sourceUrl": "https://github.com/igawa6/peanuts-native/releases/tag/v0.1.9-1",
+  "sourceDisplay": "github.com/igawa6/peanuts-native/releases",
+  "fps": 30,
+  "totalDurationInFrames": 3854,
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "00:00-00:16 · Hook 3 Lớp & Yêu cầu máy",
+      "cardStyle": "hook_release",
+      "bannerTop": "ZELDA TOTK TRÊN ANDROID",
+      "bannerBottom": "Hướng dẫn Peanuts Native A–Z + Việt hóa + LSFG",
+      "showBanner": true,
+      "cardTitle": "PEANUTS NATIVE 0.1.9 · ZELDA TOTK",
+      "cardSubtitle": "igawa6/peanuts-native · ID 0100F2C0115B6000",
+      "calloutBadge": "AOT NATIVE 60 FPS",
+      "bullets": [
+        "• Chạy Native ARM64 + Vulkan, mượt hơn giả lập",
+        "• Yêu cầu: Android 13+, chip Snapdragon (Adreno)",
+        "• Khuyến nghị: RAM 12 GB+, trống 35 GB khi Build",
+        "• Đủ 5 bước: App, File, Việt hóa, Đồ họa, LSFG"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Chơi Zelda Tears of the Kingdom Việt hóa mượt 60 FPS trên Android cực dễ! Peanuts Native biên dịch thẳng game sang ARM64 chạy trực tiếp trên Android 13 trở lên, chip Snapdragon Adreno, khuyến nghị RAM 12 GB. Lưu ngay video này để cài chuẩn từ A tới Z.",
+      "audioFile": "jobs/custom_huong_dan_zelda_totk_peanuts_native/beat_01.mp3",
+      "speechFrames": 497,
+      "durationInFrames": 503,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 48,
+          "text": "Chơi Zelda Tears of the Kingdom"
+        },
+        {
+          "startFrame": 49,
+          "endFrame": 93,
+          "text": "Việt hóa mượt 60 FPS trên"
+        },
+        {
+          "startFrame": 94,
+          "endFrame": 144,
+          "text": "Android cực dễ!"
+        },
+        {
+          "startFrame": 145,
+          "endFrame": 192,
+          "text": "Peanuts Native biên dịch thẳng game"
+        },
+        {
+          "startFrame": 193,
+          "endFrame": 237,
+          "text": "sang ARM64 chạy trực tiếp trên"
+        },
+        {
+          "startFrame": 238,
+          "endFrame": 272,
+          "text": "Android 13 trở lên,"
+        },
+        {
+          "startFrame": 273,
+          "endFrame": 312,
+          "text": "chip Snapdragon Adreno,"
+        },
+        {
+          "startFrame": 313,
+          "endFrame": 400,
+          "text": "khuyến nghị RAM 12 GB."
+        },
+        {
+          "startFrame": 401,
+          "endFrame": 440,
+          "text": "Lưu ngay video này để cài"
+        },
+        {
+          "startFrame": 441,
+          "endFrame": 497,
+          "text": "chuẩn từ A tới Z."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.14,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.34,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.56,
+          "sound": "pop"
+        }
+      ]
+    },
+    {
+      "beatIndex": 2,
+      "label": "00:16-00:35 · Bước 1: Tải App & File Hợp Pháp",
+      "cardStyle": "steps_guide",
+      "bannerTop": "BƯỚC 1: TẢI APP & FILE",
+      "bannerBottom": "Đúng Update 1.4.3 để không báo Wrong version",
+      "showBanner": true,
+      "cardTitle": "TẢI PEANUTS NATIVE & CHUẨN BỊ FILE",
+      "cardSubtitle": "github.com/igawa6/peanuts-native/releases",
+      "calloutBadge": "BẮT BUỘC UPDATE 1.4.3",
+      "bullets": [
+        "1. Tải APK v0.1.9 từ GitHub chính chủ igawa6/peanuts-native",
+        "2. Tự dump từ Switch gốc: Base NSP/XCI + đúng Update 1.4.3",
+        "3. Chuẩn bị prod.keys và Firmware (.zip/folder) khớp đời máy"
+      ],
+      "highlightIndex": 1,
+      "redFlash": false,
+      "narration": "Bước một, tải APK Peanuts Native bản 0.1.9 tại GitHub chính chủ igawa6 gạch chéo peanuts gạch ngang native. Tiếp theo, tự dump hợp pháp từ máy Switch gốc của bạn bốn tệp: game gốc NSP hoặc XCI, bản cập nhật đúng 1.4.3 để tránh lỗi Wrong version, cùng prod keys và Firmware khớp đời máy.",
+      "audioFile": "jobs/custom_huong_dan_zelda_totk_peanuts_native/beat_02.mp3",
+      "speechFrames": 541,
+      "durationInFrames": 547,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 22,
+          "text": "Bước một,"
+        },
+        {
+          "startFrame": 23,
+          "endFrame": 87,
+          "text": "tải APK Peanuts Native bản 0.1.9"
+        },
+        {
+          "startFrame": 88,
+          "endFrame": 146,
+          "text": "tại GitHub chính chủ igawa6 gạch"
+        },
+        {
+          "startFrame": 147,
+          "endFrame": 182,
+          "text": "chéo peanuts gạch ngang native."
+        },
+        {
+          "startFrame": 183,
+          "endFrame": 224,
+          "text": "Tiếp theo,"
+        },
+        {
+          "startFrame": 225,
+          "endFrame": 267,
+          "text": "tự dump hợp pháp từ máy"
+        },
+        {
+          "startFrame": 268,
+          "endFrame": 307,
+          "text": "Switch gốc của bạn bốn tệp:"
+        },
+        {
+          "startFrame": 308,
+          "endFrame": 371,
+          "text": "game gốc NSP hoặc XCI,"
+        },
+        {
+          "startFrame": 372,
+          "endFrame": 411,
+          "text": "bản cập nhật đúng 1.4.3 để"
+        },
+        {
+          "startFrame": 412,
+          "endFrame": 436,
+          "text": "tránh lỗi Wrong version,"
+        },
+        {
+          "startFrame": 437,
+          "endFrame": 485,
+          "text": "cùng prod keys và"
+        },
+        {
+          "startFrame": 486,
+          "endFrame": 541,
+          "text": "Firmware khớp đời máy."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.12,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.38,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.64,
+          "sound": "ding"
+        }
+      ]
+    },
+    {
+      "beatIndex": 3,
+      "label": "00:35-00:54 · Bước 2: Nạp File & Build Game",
+      "cardStyle": "game_grid",
+      "bannerTop": "BƯỚC 2: NẠP FILE & BUILD",
+      "bannerBottom": "Nạp Keys TRƯỚC Firmware để app đọc được font",
+      "showBanner": true,
+      "cardTitle": "THỨ TỰ SETUP TRÊN MÀN HÌNH ĐẦU",
+      "cardSubtitle": "Set up your games -> Show my games -> Build",
+      "calloutBadge": "LÀM ĐÚNG THỨ TỰ",
+      "bullets": [
+        "1. Keys (prod.keys)|Nạp đầu -> Keys loaded",
+        "2. Game folder|Cấp quyền All files",
+        "3. Updates & DLC|Trỏ folder Update 1.4.3",
+        "4. Firmware (.zip)|Chọn SAU khi đã có Keys",
+        "5. Bấm bìa Zelda|Kiểm tra Base + 1.4.3",
+        "6. Bấm nút Build|Cắm sạc chờ tích xanh"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Bước hai, mở app làm đúng thứ tự thẻ Setup. Nạp prod keys đầu tiên, xong chọn Game folder, cấp quyền truy cập toàn bộ tệp, trỏ thư mục Update 1.4.3 rồi cuối cùng mới nạp Firmware dạng zip hoặc thư mục để lấy font. Bấm bìa Zelda, nhấn Build, cắm sạc chờ tích xanh là xong.",
+      "audioFile": "jobs/custom_huong_dan_zelda_totk_peanuts_native/beat_03.mp3",
+      "speechFrames": 507,
+      "durationInFrames": 513,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 23,
+          "text": "Bước hai,"
+        },
+        {
+          "startFrame": 24,
+          "endFrame": 52,
+          "text": "mở app làm đúng"
+        },
+        {
+          "startFrame": 53,
+          "endFrame": 105,
+          "text": "thứ tự thẻ Setup."
+        },
+        {
+          "startFrame": 106,
+          "endFrame": 154,
+          "text": "Nạp prod keys đầu tiên,"
+        },
+        {
+          "startFrame": 155,
+          "endFrame": 189,
+          "text": "xong chọn Game folder,"
+        },
+        {
+          "startFrame": 190,
+          "endFrame": 206,
+          "text": "cấp quyền truy"
+        },
+        {
+          "startFrame": 207,
+          "endFrame": 234,
+          "text": "cập toàn bộ tệp,"
+        },
+        {
+          "startFrame": 235,
+          "endFrame": 279,
+          "text": "trỏ thư mục Update 1.4.3 rồi"
+        },
+        {
+          "startFrame": 280,
+          "endFrame": 315,
+          "text": "cuối cùng mới nạp Firmware dạng"
+        },
+        {
+          "startFrame": 316,
+          "endFrame": 336,
+          "text": "zip hoặc thư"
+        },
+        {
+          "startFrame": 337,
+          "endFrame": 385,
+          "text": "mục để lấy font."
+        },
+        {
+          "startFrame": 386,
+          "endFrame": 419,
+          "text": "Bấm bìa Zelda,"
+        },
+        {
+          "startFrame": 420,
+          "endFrame": 440,
+          "text": "nhấn Build,"
+        },
+        {
+          "startFrame": 441,
+          "endFrame": 459,
+          "text": "cắm sạc chờ"
+        },
+        {
+          "startFrame": 460,
+          "endFrame": 507,
+          "text": "tích xanh là xong."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.18,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.32,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.46,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.6,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.74,
+          "sound": "pop"
+        }
+      ]
+    },
+    {
+      "beatIndex": 4,
+      "label": "00:54-01:14 · Bước 3: Cài Việt Hóa (Mods RomFS)",
+      "cardStyle": "comparison",
+      "bannerTop": "BƯỚC 3: CÀI VIỆT HÓA",
+      "bannerBottom": "Mod RomFS chuẩn v1.4.3 — không cần Build lại",
+      "showBanner": true,
+      "cardTitle": "CÀI PATCH VIỆT HÓA QUA MODS",
+      "cardSubtitle": "Nhấn giữ bìa Zelda -> Game -> Mods -> Install",
+      "calloutBadge": "KHÔNG CẦN REBUILD",
+      "bullets": [
+        "Chọn bản Việt hóa -> Đúng bản tương thích v1.4.3",
+        "Định dạng gói mod -> Thư mục hoặc .zip có romfs/",
+        "Cách nạp trong app -> Nhấn giữ bìa > Game > Mods",
+        "Bật công tắc Mod -> Ăn tiếng Việt ngay, 0 Rebuild"
+      ],
+      "highlightIndex": 2,
+      "redFlash": false,
+      "narration": "Bước ba là cài Việt hóa siêu nhanh. Tải gói Việt hóa Zelda tương thích bản 1.4.3 từ nhóm dịch cộng đồng, bên trong có thư mục romfs. Sau khi Build game xong, nhấn giữ bìa game, vào tab Game, mục Mods bấm Install mod rồi chọn thư mục hoặc file zip. Bật công tắc lên là ăn tiếng Việt ngay, không cần Build lại.",
+      "audioFile": "jobs/custom_huong_dan_zelda_totk_peanuts_native/beat_04.mp3",
+      "speechFrames": 553,
+      "durationInFrames": 559,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 26,
+          "text": "Bước ba là cài"
+        },
+        {
+          "startFrame": 27,
+          "endFrame": 76,
+          "text": "Việt hóa siêu nhanh."
+        },
+        {
+          "startFrame": 77,
+          "endFrame": 118,
+          "text": "Tải gói Việt hóa Zelda tương"
+        },
+        {
+          "startFrame": 119,
+          "endFrame": 151,
+          "text": "thích bản 1.4.3 từ"
+        },
+        {
+          "startFrame": 152,
+          "endFrame": 175,
+          "text": "nhóm dịch cộng đồng,"
+        },
+        {
+          "startFrame": 176,
+          "endFrame": 213,
+          "text": "bên trong có thư mục romfs."
+        },
+        {
+          "startFrame": 214,
+          "endFrame": 268,
+          "text": "Sau khi Build game xong,"
+        },
+        {
+          "startFrame": 269,
+          "endFrame": 301,
+          "text": "nhấn giữ bìa game,"
+        },
+        {
+          "startFrame": 302,
+          "endFrame": 327,
+          "text": "vào tab Game,"
+        },
+        {
+          "startFrame": 328,
+          "endFrame": 377,
+          "text": "mục Mods bấm Install mod rồi"
+        },
+        {
+          "startFrame": 378,
+          "endFrame": 440,
+          "text": "chọn thư mục hoặc file zip."
+        },
+        {
+          "startFrame": 441,
+          "endFrame": 476,
+          "text": "Bật công tắc lên là ăn"
+        },
+        {
+          "startFrame": 477,
+          "endFrame": 501,
+          "text": "tiếng Việt ngay,"
+        },
+        {
+          "startFrame": 502,
+          "endFrame": 553,
+          "text": "không cần Build lại."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.28,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.52,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.74,
+          "sound": "pop"
+        }
+      ]
+    },
+    {
+      "beatIndex": 5,
+      "label": "01:14-01:33 · Bước 4: Tối Ưu Graphics & Driver",
+      "cardStyle": "game_grid",
+      "bannerTop": "BƯỚC 4: CÀI GRAPHICS",
+      "bannerBottom": "Cài Turnip Vulkan & khóa 30 FPS ổn định trước",
+      "showBanner": true,
+      "cardTitle": "THIẾT LẬP ĐỒ HỌA CHUẨN CHO TOTK",
+      "cardSubtitle": "Settings > Graphics & Tab Performance game",
+      "calloutBadge": "TURNIP + READINESS",
+      "bullets": [
+        "1. GPU Driver|Install Turnip Vulkan",
+        "2. Readiness check|Chạy kiểm tra xanh hết",
+        "3. Resolution|Phone 1080p hoặc 720p",
+        "4. Frame rate cap|Khóa 30 FPS ổn định",
+        "5. Upscaler|SGSR 1 hoặc FSR 1",
+        "6. Background pipe|Luôn Bật giảm giật"
+      ],
+      "highlightIndex": 3,
+      "redFlash": false,
+      "narration": "Bước bốn, tối ưu đồ họa. Vào Settings, Graphics, GPU driver bấm Install để cài Turnip mới nhất, rồi chạy Readiness check kiểm tra xanh hết. Trong tab Performance của Zelda, đặt độ phân giải Phone 1080p hoặc hạ 720p cho mát máy, khóa Frame rate cap ở 30 FPS ổn định trước và giữ bật Background pipelines để đỡ giật shader.",
+      "audioFile": "jobs/custom_huong_dan_zelda_totk_peanuts_native/beat_05.mp3",
+      "speechFrames": 616,
+      "durationInFrames": 622,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 25,
+          "text": "Bước bốn,"
+        },
+        {
+          "startFrame": 26,
+          "endFrame": 77,
+          "text": "tối ưu đồ họa."
+        },
+        {
+          "startFrame": 78,
+          "endFrame": 102,
+          "text": "Vào Settings,"
+        },
+        {
+          "startFrame": 103,
+          "endFrame": 122,
+          "text": "Graphics,"
+        },
+        {
+          "startFrame": 123,
+          "endFrame": 178,
+          "text": "GPU driver bấm Install để cài"
+        },
+        {
+          "startFrame": 179,
+          "endFrame": 208,
+          "text": "Turnip mới nhất,"
+        },
+        {
+          "startFrame": 209,
+          "endFrame": 236,
+          "text": "rồi chạy Readiness check"
+        },
+        {
+          "startFrame": 237,
+          "endFrame": 281,
+          "text": "kiểm tra xanh hết."
+        },
+        {
+          "startFrame": 282,
+          "endFrame": 333,
+          "text": "Trong tab Performance của Zelda,"
+        },
+        {
+          "startFrame": 334,
+          "endFrame": 383,
+          "text": "đặt độ phân giải Phone 1080p"
+        },
+        {
+          "startFrame": 384,
+          "endFrame": 447,
+          "text": "hoặc hạ 720p cho mát máy,"
+        },
+        {
+          "startFrame": 448,
+          "endFrame": 488,
+          "text": "khóa Frame rate cap ở 30"
+        },
+        {
+          "startFrame": 489,
+          "endFrame": 532,
+          "text": "FPS ổn định trước và giữ"
+        },
+        {
+          "startFrame": 533,
+          "endFrame": 566,
+          "text": "bật Background pipelines"
+        },
+        {
+          "startFrame": 567,
+          "endFrame": 616,
+          "text": "để đỡ giật shader."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.18,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.32,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.46,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.6,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.74,
+          "sound": "pop"
+        }
+      ]
+    },
+    {
+      "beatIndex": 6,
+      "label": "01:33-01:55 · Bước 5: Cài Lossless Scaling (LSFG)",
+      "cardStyle": "comparison",
+      "bannerTop": "BƯỚC 5: CÀI LOSSLESS LSFG",
+      "bannerBottom": "Kéo 30 FPS lên 60 FPS bằng file Lossless.dll",
+      "showBanner": true,
+      "cardTitle": "BẬT FRAME GENERATION (LSFG)",
+      "cardSubtitle": "Tab Performance -> Frame generation (Lossless)",
+      "calloutBadge": "NHÂN ĐÔI FPS 2X",
+      "bullets": [
+        "File cần chuẩn bị -> Lossless.dll bản quyền Windows",
+        "Nơi chép trên máy -> Download hay Emulation/bios",
+        "Bật Frame Gen -> Performance > Multiplier 2x",
+        "Motion estimation -> Chọn 50% cho nhẹ GPU, ít lag"
+      ],
+      "highlightIndex": 2,
+      "redFlash": true,
+      "narration": "Bước năm là cài Lossless Scaling ngay trong app. Lấy file Lossless chấm DLL từ phần mềm Lossless Scaling bản quyền trên Windows, chép vào thư mục Download hoặc Documents, Emulation, bios, hay bấm Pick Lossless chấm DLL để chọn tay. Sau đó vào Performance bật Frame generation, chọn Multiplier 2x kéo 30 FPS lên 60 FPS mượt và giữ Motion estimation ở 50 phần trăm cho nhẹ GPU.",
+      "audioFile": "jobs/custom_huong_dan_zelda_totk_peanuts_native/beat_06.mp3",
+      "speechFrames": 715,
+      "durationInFrames": 721,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 54,
+          "text": "Bước năm là cài Lossless Scaling"
+        },
+        {
+          "startFrame": 55,
+          "endFrame": 95,
+          "text": "ngay trong app."
+        },
+        {
+          "startFrame": 96,
+          "endFrame": 149,
+          "text": "Lấy file Lossless chấm DLL từ"
+        },
+        {
+          "startFrame": 150,
+          "endFrame": 184,
+          "text": "phần mềm Lossless Scaling"
+        },
+        {
+          "startFrame": 185,
+          "endFrame": 221,
+          "text": "bản quyền trên Windows,"
+        },
+        {
+          "startFrame": 222,
+          "endFrame": 239,
+          "text": "chép vào thư"
+        },
+        {
+          "startFrame": 240,
+          "endFrame": 286,
+          "text": "mục Download hoặc Documents,"
+        },
+        {
+          "startFrame": 287,
+          "endFrame": 311,
+          "text": "Emulation,"
+        },
+        {
+          "startFrame": 312,
+          "endFrame": 330,
+          "text": "bios,"
+        },
+        {
+          "startFrame": 331,
+          "endFrame": 382,
+          "text": "hay bấm Pick Lossless chấm DLL"
+        },
+        {
+          "startFrame": 383,
+          "endFrame": 424,
+          "text": "để chọn tay."
+        },
+        {
+          "startFrame": 425,
+          "endFrame": 442,
+          "text": "Sau đó vào"
+        },
+        {
+          "startFrame": 443,
+          "endFrame": 494,
+          "text": "Performance bật Frame generation,"
+        },
+        {
+          "startFrame": 495,
+          "endFrame": 558,
+          "text": "chọn Multiplier 2x kéo 30 FPS"
+        },
+        {
+          "startFrame": 559,
+          "endFrame": 606,
+          "text": "lên 60 FPS mượt và giữ"
+        },
+        {
+          "startFrame": 607,
+          "endFrame": 666,
+          "text": "Motion estimation ở 50 phần trăm"
+        },
+        {
+          "startFrame": 667,
+          "endFrame": 715,
+          "text": "cho nhẹ GPU."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.28,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.52,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.74,
+          "sound": "pop"
+        }
+      ]
+    },
+    {
+      "beatIndex": 7,
+      "label": "01:55-02:08 · Comment Loop & CTA",
+      "cardStyle": "comment_cta",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "MÁY BẠN ĐANG DÙNG CHIP NÀO?",
+      "cardSubtitle": "Lưu lại để cài Zelda TOTK không sót bước nào",
+      "calloutBadge": "BÌNH LUẬN ZELDA",
+      "bullets": [
+        "Máy bạn chạy chip Snapdragon đời mấy?",
+        "BÌNH LUẬN 'ZELDA' + tên chip máy bạn!",
+        "Mình sẽ làm clip gỡ lỗi Build, Driver & LSFG."
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Nhớ lưu video để làm không sót bước nào nhé! Máy bạn dùng chip Snapdragon đời mấy và gặp lỗi gì khi cài Zelda? Bình luận chữ ZELDA kèm tên máy để mình hỗ trợ ở clip sau nhé!",
+      "audioFile": "jobs/custom_huong_dan_zelda_totk_peanuts_native/beat_07.mp3",
+      "speechFrames": 349,
+      "durationInFrames": 389,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 45,
+          "text": "Nhớ lưu video để làm không"
+        },
+        {
+          "startFrame": 46,
+          "endFrame": 92,
+          "text": "sót bước nào nhé!"
+        },
+        {
+          "startFrame": 93,
+          "endFrame": 143,
+          "text": "Máy bạn dùng chip Snapdragon đời"
+        },
+        {
+          "startFrame": 144,
+          "endFrame": 166,
+          "text": "mấy và gặp lỗi"
+        },
+        {
+          "startFrame": 167,
+          "endFrame": 219,
+          "text": "gì khi cài Zelda?"
+        },
+        {
+          "startFrame": 220,
+          "endFrame": 271,
+          "text": "Bình luận chữ ZELDA kèm tên"
+        },
+        {
+          "startFrame": 272,
+          "endFrame": 303,
+          "text": "máy để mình hỗ trợ ở"
+        },
+        {
+          "startFrame": 304,
+          "endFrame": 349,
+          "text": "clip sau nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.38,
+          "sound": "chime"
+        }
+      ]
+    }
+  ],
+  "ownerAvatarFile": "jobs/custom_huong_dan_zelda_totk_peanuts_native/owner.png",
+  "releaseScreenshotFile": "jobs/custom_huong_dan_zelda_totk_peanuts_native/release.png"
+}

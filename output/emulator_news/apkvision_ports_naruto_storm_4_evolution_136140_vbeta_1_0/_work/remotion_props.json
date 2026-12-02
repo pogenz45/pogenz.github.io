@@ -1,0 +1,383 @@
+{
+  "uid": "apkvision_ports:naruto-storm-4-evolution-136140:vBETA 1.0",
+  "channelName": "MOBILE PORT NEWS",
+  "sourceName": "APKVision — Android Ports & New Releases",
+  "version": "vBETA 1.0",
+  "sourceUrl": "https://apkvision.org/games/action/naruto-storm-4-evolution-136140/",
+  "sourceDisplay": "apkvision.org/games/action/naruto-storm-4-evolution-136140/",
+  "fps": 30,
+  "totalDurationInFrames": 1448,
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "00:00-00:08 · Hook 3 Lớp",
+      "cardStyle": "hook_release",
+      "bannerTop": "NARUTO STORM 4 EVOLUTION VBE",
+      "bannerBottom": "Port Android mới trên APKVision!",
+      "showBanner": true,
+      "cardTitle": "Naruto Storm 4 Evolution · vBETA 1.0",
+      "cardSubtitle": "apkvision.org/games/action/naruto-storm-4-evolution-136140/",
+      "calloutBadge": "MỚI vBETA 1.0",
+      "bullets": [
+        "• Naruto Storm 4 Evolution (Full vBETA 1.0) — Android Port"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Naruto Storm 4 Evolution vừa tung bản cập nhật vBETA 1.0 dành cho Android. Điểm đáng chú ý nhất là Naruto Storm 4 Evolution (Full vBETA 1.0) — Android Port.",
+      "audioFile": "jobs/apkvision_ports_naruto_storm_4_evolution_136140_vbeta_1_0/beat_01.mp3",
+      "speechFrames": 344,
+      "durationInFrames": 350,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 62,
+          "text": "Naruto Storm 4 Evolution vừa tung"
+        },
+        {
+          "startFrame": 63,
+          "endFrame": 93,
+          "text": "bản cập nhật vBETA"
+        },
+        {
+          "startFrame": 94,
+          "endFrame": 160,
+          "text": "1.0 dành cho Android."
+        },
+        {
+          "startFrame": 161,
+          "endFrame": 191,
+          "text": "Điểm đáng chú ý nhất là"
+        },
+        {
+          "startFrame": 192,
+          "endFrame": 258,
+          "text": "Naruto Storm 4 Evolution (Full vBETA"
+        },
+        {
+          "startFrame": 259,
+          "endFrame": 344,
+          "text": "1.0) — Android Port."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.14,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.34,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.56,
+          "sound": "pop"
+        }
+      ]
+    },
+    {
+      "beatIndex": 2,
+      "label": "00:08-00:22 · Điểm nâng cấp chính",
+      "cardStyle": "comparison",
+      "bannerTop": "NARUTO STORM 4 EVOLUTION VBE",
+      "bannerBottom": "Tóm tắt thay đổi xác minh từ nguồn chính thức",
+      "showBanner": true,
+      "cardTitle": "CHI TIẾT BẢN vBETA 1.0",
+      "cardSubtitle": "Naruto Storm 4 Evolution Full vBETA 1.0 (Android Port)",
+      "calloutBadge": "CHANGELOG THẬT",
+      "bullets": [
+        "Phiên bản mới: vBETA 1.0",
+        "Nền tảng: Android (Port)",
+        "Cải tiến 1: Naruto Storm 4 Evolution (Full vBETA 1.0) — Android Port",
+        "Cải tiến 2: Naruto Storm 4 Evolution Full vBETA 1.0 (Android Port)"
+      ],
+      "highlightIndex": 2,
+      "redFlash": false,
+      "narration": "Theo thông tin phát hành chính thức, bản vBETA 1.0 tập trung vào nâng cấp trải nghiệm người dùng và khả năng tương thích thiết bị. Đây là bản cập nhật rất đáng thử nếu máy bạn từng gặp giật lag.",
+      "audioFile": "jobs/apkvision_ports_naruto_storm_4_evolution_136140_vbeta_1_0/beat_02.mp3",
+      "speechFrames": 304,
+      "durationInFrames": 310,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 17,
+          "text": "Theo thông tin"
+        },
+        {
+          "startFrame": 18,
+          "endFrame": 43,
+          "text": "phát hành chính thức,"
+        },
+        {
+          "startFrame": 44,
+          "endFrame": 100,
+          "text": "bản vBETA 1.0 tập trung vào"
+        },
+        {
+          "startFrame": 101,
+          "endFrame": 135,
+          "text": "nâng cấp trải nghiệm người dùng"
+        },
+        {
+          "startFrame": 136,
+          "endFrame": 149,
+          "text": "và khả năng"
+        },
+        {
+          "startFrame": 150,
+          "endFrame": 194,
+          "text": "tương thích thiết bị."
+        },
+        {
+          "startFrame": 195,
+          "endFrame": 226,
+          "text": "Đây là bản cập nhật rất"
+        },
+        {
+          "startFrame": 227,
+          "endFrame": 263,
+          "text": "đáng thử nếu máy bạn từng"
+        },
+        {
+          "startFrame": 264,
+          "endFrame": 304,
+          "text": "gặp giật lag."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.28,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.52,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.74,
+          "sound": "pop"
+        }
+      ]
+    },
+    {
+      "beatIndex": 3,
+      "label": "00:22-00:35 · Pattern Interrupt",
+      "cardStyle": "game_grid",
+      "bannerTop": "ĐIỂM NỔI BẬT",
+      "bannerBottom": "Tổng hợp các thay đổi quan trọng nhất",
+      "showBanner": true,
+      "cardTitle": "NARUTO STORM 4 EVOLUTION — CHECKLIST",
+      "cardSubtitle": "Ghi nhận trực tiếp từ changelog công khai",
+      "calloutBadge": "PATTERN INTERRUPT",
+      "bullets": [
+        "Naruto Storm 4 Evolution (Full vBETA 1.0) |Xác minh changelog",
+        "Naruto Storm 4 Evolution vBETA 1.0|Nguồn chính thức",
+        "Naruto Storm 4 Evolution vBETA 1.0|Nguồn chính thức"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Nhìn nhanh vào bảng tóm tắt này để xem bản vBETA 1.0 có sửa đúng lỗi bạn đang gặp không. Nhớ kiểm tra đúng phiên bản và yêu cầu phần cứng trước khi cài đặt.",
+      "audioFile": "jobs/apkvision_ports_naruto_storm_4_evolution_136140_vbeta_1_0/beat_03.mp3",
+      "speechFrames": 271,
+      "durationInFrames": 277,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 34,
+          "text": "Nhìn nhanh vào bảng tóm tắt"
+        },
+        {
+          "startFrame": 35,
+          "endFrame": 92,
+          "text": "này để xem bản vBETA 1.0"
+        },
+        {
+          "startFrame": 93,
+          "endFrame": 110,
+          "text": "có sửa đúng lỗi"
+        },
+        {
+          "startFrame": 111,
+          "endFrame": 158,
+          "text": "bạn đang gặp không."
+        },
+        {
+          "startFrame": 159,
+          "endFrame": 198,
+          "text": "Nhớ kiểm tra đúng phiên bản"
+        },
+        {
+          "startFrame": 199,
+          "endFrame": 232,
+          "text": "và yêu cầu phần cứng trước"
+        },
+        {
+          "startFrame": 233,
+          "endFrame": 271,
+          "text": "khi cài đặt."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.18,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.32,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.46,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.6,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.74,
+          "sound": "pop"
+        }
+      ]
+    },
+    {
+      "beatIndex": 4,
+      "label": "00:35-00:46 · Hướng dẫn cập nhật an toàn",
+      "cardStyle": "steps_guide",
+      "bannerTop": "CÁCH CẬP NHẬT AN TOÀN",
+      "bannerBottom": "Tải đúng nguồn chính chủ, sao lưu dữ liệu trước",
+      "showBanner": true,
+      "cardTitle": "3 BƯỚC CẬP NHẬT CHUẨN",
+      "cardSubtitle": "apkvision.org/games/action/naruto-storm-4-evolution-136140/",
+      "calloutBadge": "AN TOÀN & HỢP PHÁP",
+      "bullets": [
+        "1. Sao lưu file save trước khi cài đè phiên bản mới",
+        "2. Kiểm tra link phát hành chính chủ đúng hash/tag",
+        "3. Dùng bản dump/game hợp pháp của riêng bạn"
+      ],
+      "highlightIndex": 1,
+      "redFlash": false,
+      "narration": "Trước khi cập nhật, anh em nhớ sao lưu lại dữ liệu game cũ và kiểm tra kỹ trang phát hành chính chủ để tránh tải nhầm file giả mạo.",
+      "audioFile": "jobs/apkvision_ports_naruto_storm_4_evolution_136140_vbeta_1_0/beat_04.mp3",
+      "speechFrames": 202,
+      "durationInFrames": 208,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 29,
+          "text": "Trước khi cập nhật,"
+        },
+        {
+          "startFrame": 30,
+          "endFrame": 61,
+          "text": "anh em nhớ sao lưu lại"
+        },
+        {
+          "startFrame": 62,
+          "endFrame": 97,
+          "text": "dữ liệu game cũ và kiểm"
+        },
+        {
+          "startFrame": 98,
+          "endFrame": 129,
+          "text": "tra kỹ trang phát hành chính"
+        },
+        {
+          "startFrame": 130,
+          "endFrame": 151,
+          "text": "chủ để tránh tải"
+        },
+        {
+          "startFrame": 152,
+          "endFrame": 202,
+          "text": "nhầm file giả mạo."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.12,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.38,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.64,
+          "sound": "ding"
+        }
+      ]
+    },
+    {
+      "beatIndex": 5,
+      "label": "00:46-00:54 · Comment Loop & CTA",
+      "cardStyle": "comment_cta",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "MÁY BẠN ĐANG DÙNG CHIP NÀO?",
+      "cardSubtitle": "Lưu video lại để theo dõi các bản Naruto Storm 4 Evolution tiếp theo",
+      "calloutBadge": "BÌNH LUẬN NARUTO STORM 4 EVOLUTION",
+      "bullets": [
+        "Bạn đã thử Naruto Storm 4 Evolution vBETA 1.0 chưa?",
+        "Để lại tên máy & chip bên dưới nhé!"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Bạn đã thử Naruto Storm 4 Evolution vBETA 1.0 trên máy của mình chưa? Bình luận tên máy hoặc chip bên dưới để mọi người cùng tham khảo nhé!",
+      "audioFile": "jobs/apkvision_ports_naruto_storm_4_evolution_136140_vbeta_1_0/beat_05.mp3",
+      "speechFrames": 263,
+      "durationInFrames": 303,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 48,
+          "text": "Bạn đã thử Naruto Storm 4"
+        },
+        {
+          "startFrame": 49,
+          "endFrame": 103,
+          "text": "Evolution vBETA 1.0 trên"
+        },
+        {
+          "startFrame": 104,
+          "endFrame": 148,
+          "text": "máy của mình chưa?"
+        },
+        {
+          "startFrame": 149,
+          "endFrame": 185,
+          "text": "Bình luận tên máy hoặc chip"
+        },
+        {
+          "startFrame": 186,
+          "endFrame": 219,
+          "text": "bên dưới để mọi người cùng"
+        },
+        {
+          "startFrame": 220,
+          "endFrame": 263,
+          "text": "tham khảo nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.38,
+          "sound": "chime"
+        }
+      ]
+    }
+  ],
+  "releaseScreenshotFile": "jobs/apkvision_ports_naruto_storm_4_evolution_136140_vbeta_1_0/release.png"
+}

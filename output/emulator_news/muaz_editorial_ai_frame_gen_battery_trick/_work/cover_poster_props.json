@@ -1,0 +1,16 @@
+{
+  "appBadge": "Mẹo Tối Ưu Frame Gen",
+  "appIcon": "🔋",
+  "headlineLine1": "GIẢM HAO PIN",
+  "headlineLine2": "XUỐNG CÒN 1/3",
+  "headlineLine3": "VẪN MƯỢT 60 FPS",
+  "headlineAccentLine": 2,
+  "ribbonText": "KHÓA FPS TRƯỚC · BẬT AI SAU",
+  "accentColor": "#22C55E",
+  "proofTitle": "Quy trình 2 bước ngược trực giác",
+  "proofLines": [
+    "Bước 1: Enable FPS Limit = 30 FPS",
+    "Bước 2: Bật AI Frame Generation -> 60 FPS",
+    "Kết quả: Giảm mạnh nhiệt độ & tụt xung"
+  ]
+}

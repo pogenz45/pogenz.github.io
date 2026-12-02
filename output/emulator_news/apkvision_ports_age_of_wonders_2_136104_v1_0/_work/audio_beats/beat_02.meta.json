@@ -1,0 +1,213 @@
+{
+  "fingerprint": "4f6357302facfe05",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 9.792,
+  "word_timings": [
+    {
+      "text": "Theo",
+      "start_sec": 0.1,
+      "end_sec": 0.300875
+    },
+    {
+      "text": "thông",
+      "start_sec": 0.300875,
+      "end_sec": 0.479458
+    },
+    {
+      "text": "tin",
+      "start_sec": 0.479458,
+      "end_sec": 0.6357079999999999
+    },
+    {
+      "text": "phát",
+      "start_sec": 0.635708,
+      "end_sec": 0.791958
+    },
+    {
+      "text": "hành",
+      "start_sec": 0.791958,
+      "end_sec": 0.9705410000000001
+    },
+    {
+      "text": "chính",
+      "start_sec": 0.970541,
+      "end_sec": 1.171416
+    },
+    {
+      "text": "thức",
+      "start_sec": 1.171416,
+      "end_sec": 1.361166
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.528583,
+      "end_sec": 1.774124
+    },
+    {
+      "text": "v1",
+      "start_sec": 1.774125,
+      "end_sec": 2.265166
+    },
+    {
+      "text": "0",
+      "start_sec": 2.265166,
+      "end_sec": 2.477207
+    },
+    {
+      "text": "tập",
+      "start_sec": 2.47725,
+      "end_sec": 2.666958
+    },
+    {
+      "text": "trung",
+      "start_sec": 2.666958,
+      "end_sec": 2.867833
+    },
+    {
+      "text": "vào",
+      "start_sec": 2.867875,
+      "end_sec": 3.0017910000000003
+    },
+    {
+      "text": "nâng",
+      "start_sec": 3.001791,
+      "end_sec": 3.180374
+    },
+    {
+      "text": "cấp",
+      "start_sec": 3.180375,
+      "end_sec": 3.336625
+    },
+    {
+      "text": "trải",
+      "start_sec": 3.336625,
+      "end_sec": 3.492875
+    },
+    {
+      "text": "nghiệm",
+      "start_sec": 3.492875,
+      "end_sec": 3.7049160000000003
+    },
+    {
+      "text": "người",
+      "start_sec": 3.704916,
+      "end_sec": 3.905791
+    },
+    {
+      "text": "dùng",
+      "start_sec": 3.905791,
+      "end_sec": 4.173666
+    },
+    {
+      "text": "và",
+      "start_sec": 4.173666,
+      "end_sec": 4.285249
+    },
+    {
+      "text": "khả",
+      "start_sec": 4.28525,
+      "end_sec": 4.463832999999999
+    },
+    {
+      "text": "năng",
+      "start_sec": 4.463833,
+      "end_sec": 4.653583
+    },
+    {
+      "text": "tương",
+      "start_sec": 4.653583,
+      "end_sec": 4.854458
+    },
+    {
+      "text": "thích",
+      "start_sec": 4.854458,
+      "end_sec": 5.021874
+    },
+    {
+      "text": "thiết",
+      "start_sec": 5.021875,
+      "end_sec": 5.178125
+    },
+    {
+      "text": "bị",
+      "start_sec": 5.178125,
+      "end_sec": 5.423666
+    },
+    {
+      "text": "Đây",
+      "start_sec": 6.166083,
+      "end_sec": 6.411624000000001
+    },
+    {
+      "text": "là",
+      "start_sec": 6.411625,
+      "end_sec": 6.500875
+    },
+    {
+      "text": "bản",
+      "start_sec": 6.500875,
+      "end_sec": 6.712916
+    },
+    {
+      "text": "cập",
+      "start_sec": 6.712958,
+      "end_sec": 6.880374000000001
+    },
+    {
+      "text": "nhật",
+      "start_sec": 6.880375,
+      "end_sec": 7.08125
+    },
+    {
+      "text": "rất",
+      "start_sec": 7.08125,
+      "end_sec": 7.2375
+    },
+    {
+      "text": "đáng",
+      "start_sec": 7.2375,
+      "end_sec": 7.4607079999999995
+    },
+    {
+      "text": "thử",
+      "start_sec": 7.460708,
+      "end_sec": 7.683916
+    },
+    {
+      "text": "nếu",
+      "start_sec": 7.683916,
+      "end_sec": 7.840166
+    },
+    {
+      "text": "máy",
+      "start_sec": 7.840166,
+      "end_sec": 7.996416
+    },
+    {
+      "text": "bạn",
+      "start_sec": 7.996416,
+      "end_sec": 8.230791
+    },
+    {
+      "text": "từng",
+      "start_sec": 8.230791,
+      "end_sec": 8.465166
+    },
+    {
+      "text": "gặp",
+      "start_sec": 8.465166,
+      "end_sec": 8.621416
+    },
+    {
+      "text": "giật",
+      "start_sec": 8.621416,
+      "end_sec": 8.799999
+    },
+    {
+      "text": "lag",
+      "start_sec": 8.8,
+      "end_sec": 9.034375
+    }
+  ],
+  "sentence_cues": []
+}

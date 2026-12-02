@@ -1,0 +1,208 @@
+{
+  "fingerprint": "4f884315efdc1c21",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 11.208,
+  "word_timings": [
+    {
+      "text": "Lưu",
+      "start_sec": 0.1,
+      "end_sec": 0.36787499999999995
+    },
+    {
+      "text": "ý",
+      "start_sec": 0.367875,
+      "end_sec": 0.53525
+    },
+    {
+      "text": "quan",
+      "start_sec": 0.53525,
+      "end_sec": 0.747291
+    },
+    {
+      "text": "trọng",
+      "start_sec": 0.747333,
+      "end_sec": 1.048666
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.182583,
+      "end_sec": 1.428124
+    },
+    {
+      "text": "0",
+      "start_sec": 1.428125,
+      "end_sec": 1.684833
+    },
+    {
+      "text": "1",
+      "start_sec": 1.684833,
+      "end_sec": 1.952666
+    },
+    {
+      "text": "9",
+      "start_sec": 1.952666,
+      "end_sec": 2.198207
+    },
+    {
+      "text": "đổi",
+      "start_sec": 2.198208,
+      "end_sec": 2.3767910000000003
+    },
+    {
+      "text": "cách",
+      "start_sec": 2.376791,
+      "end_sec": 2.577666
+    },
+    {
+      "text": "dịch",
+      "start_sec": 2.577666,
+      "end_sec": 2.733916
+    },
+    {
+      "text": "shader",
+      "start_sec": 2.733916,
+      "end_sec": 3.180332
+    },
+    {
+      "text": "Game",
+      "start_sec": 3.92275,
+      "end_sec": 4.246416
+    },
+    {
+      "text": "cũ",
+      "start_sec": 4.246416,
+      "end_sec": 4.458457
+    },
+    {
+      "text": "vẫn",
+      "start_sec": 4.4585,
+      "end_sec": 4.6035829999999995
+    },
+    {
+      "text": "mở",
+      "start_sec": 4.603583,
+      "end_sec": 4.770999000000001
+    },
+    {
+      "text": "được",
+      "start_sec": 4.771,
+      "end_sec": 4.92725
+    },
+    {
+      "text": "ngay",
+      "start_sec": 4.92725,
+      "end_sec": 5.20625
+    },
+    {
+      "text": "nhưng",
+      "start_sec": 5.3625,
+      "end_sec": 5.608041
+    },
+    {
+      "text": "để",
+      "start_sec": 5.608041,
+      "end_sec": 5.697332
+    },
+    {
+      "text": "nhận",
+      "start_sec": 5.697333,
+      "end_sec": 5.909374000000001
+    },
+    {
+      "text": "đủ",
+      "start_sec": 5.909375,
+      "end_sec": 6.065625
+    },
+    {
+      "text": "bản",
+      "start_sec": 6.065625,
+      "end_sec": 6.3
+    },
+    {
+      "text": "vá",
+      "start_sec": 6.3,
+      "end_sec": 6.42275
+    },
+    {
+      "text": "đồ",
+      "start_sec": 6.42275,
+      "end_sec": 6.556666
+    },
+    {
+      "text": "họa",
+      "start_sec": 6.556708,
+      "end_sec": 6.7352490000000005
+    },
+    {
+      "text": "mới",
+      "start_sec": 6.73525,
+      "end_sec": 7.0700829999999995
+    },
+    {
+      "text": "bạn",
+      "start_sec": 7.226333,
+      "end_sec": 7.460708
+    },
+    {
+      "text": "hãy",
+      "start_sec": 7.460708,
+      "end_sec": 7.5946240000000005
+    },
+    {
+      "text": "vào",
+      "start_sec": 7.594625,
+      "end_sec": 7.717375
+    },
+    {
+      "text": "trang",
+      "start_sec": 7.717416,
+      "end_sec": 7.918291
+    },
+    {
+      "text": "game",
+      "start_sec": 7.918291,
+      "end_sec": 8.141499
+    },
+    {
+      "text": "bấm",
+      "start_sec": 8.1415,
+      "end_sec": 8.353541
+    },
+    {
+      "text": "Shader",
+      "start_sec": 8.353583,
+      "end_sec": 8.710708
+    },
+    {
+      "text": "update",
+      "start_sec": 8.710708,
+      "end_sec": 9.246416
+    },
+    {
+      "text": "rồi",
+      "start_sec": 9.246416,
+      "end_sec": 9.458457
+    },
+    {
+      "text": "Rebuild",
+      "start_sec": 9.4585,
+      "end_sec": 9.815625
+    },
+    {
+      "text": "một",
+      "start_sec": 9.815625,
+      "end_sec": 10.005375
+    },
+    {
+      "text": "lần",
+      "start_sec": 10.005375,
+      "end_sec": 10.183916
+    },
+    {
+      "text": "nhé",
+      "start_sec": 10.183916,
+      "end_sec": 10.451791
+    }
+  ],
+  "sentence_cues": []
+}

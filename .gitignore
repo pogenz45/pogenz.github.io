@@ -1,16 +1,16 @@
 # ==============================================================================
 # Secrets, Credentials & Local Channel Configs (NEVER commit to Git)
 # ==============================================================================
-.env
-*.env
-!.env.example
-.secrets/
-**/.secrets/
-*client_secret*.json
-*token*.json
-*.pem
-*.key
-publisher/config/channels.json
+# .env
+# *.env
+# !.env.example
+# .secrets/
+# **/.secrets/
+# *client_secret*.json
+# *token*.json
+# *.pem
+# *.key
+# publisher/config/channels.json
 
 # ==============================================================================
 # Runtime State, Local Databases, Logs & Lockfiles
@@ -31,20 +31,20 @@ emulator_bot/data/seen_updates.json
 # ==============================================================================
 # Rendered Media Outputs & Temporary Render Workspaces
 # ==============================================================================
-output/
-publisher/videos/
-publisher/output/
-_work/
-**/_work/
-remotion_renderer/public/jobs/
-*.mp4
-*.mov
-*.mkv
-*.avi
-*.mp3
-*.m4a
-*.wav
-!remotion_renderer/public/sfx/**/*.wav
+# output/
+# publisher/videos/
+# publisher/output/
+# _work/
+# **/_work/
+# remotion_renderer/public/jobs/
+# *.mp4
+# *.mov
+# *.mkv
+# *.avi
+# *.mp3
+# *.m4a
+# *.wav
+# !remotion_renderer/public/sfx/**/*.wav
 
 # ==============================================================================
 # Python Environments & Caches

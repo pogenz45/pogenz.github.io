@@ -1,0 +1,143 @@
+{
+  "fingerprint": "c8db3dbfb06734e8",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 6.408,
+  "word_timings": [
+    {
+      "text": "Còn",
+      "start_sec": 0.1,
+      "end_sec": 0.396041
+    },
+    {
+      "text": "Recomp",
+      "start_sec": 0.396041,
+      "end_sec": 0.801749
+    },
+    {
+      "text": "thì",
+      "start_sec": 0.80175,
+      "end_sec": 0.944291
+    },
+    {
+      "text": "nhanh",
+      "start_sec": 0.944291,
+      "end_sec": 1.119749
+    },
+    {
+      "text": "hơn",
+      "start_sec": 1.11975,
+      "end_sec": 1.306125
+    },
+    {
+      "text": "hẳn",
+      "start_sec": 1.306125,
+      "end_sec": 1.624125
+    },
+    {
+      "text": "một",
+      "start_sec": 1.788583,
+      "end_sec": 1.9859580000000001
+    },
+    {
+      "text": "công",
+      "start_sec": 1.985958,
+      "end_sec": 2.1284989999999997
+    },
+    {
+      "text": "cụ",
+      "start_sec": 2.1285,
+      "end_sec": 2.282
+    },
+    {
+      "text": "tự",
+      "start_sec": 2.282,
+      "end_sec": 2.446458
+    },
+    {
+      "text": "dịch",
+      "start_sec": 2.4465,
+      "end_sec": 2.632875
+    },
+    {
+      "text": "thẳng",
+      "start_sec": 2.632875,
+      "end_sec": 2.852166
+    },
+    {
+      "text": "mã",
+      "start_sec": 2.852208,
+      "end_sec": 3.0057080000000003
+    },
+    {
+      "text": "máy",
+      "start_sec": 3.005708,
+      "end_sec": 3.1811239999999996
+    },
+    {
+      "text": "cũ",
+      "start_sec": 3.181125,
+      "end_sec": 3.3346250000000004
+    },
+    {
+      "text": "sang",
+      "start_sec": 3.334666,
+      "end_sec": 3.553957
+    },
+    {
+      "text": "mã",
+      "start_sec": 3.553958,
+      "end_sec": 3.7513330000000003
+    },
+    {
+      "text": "chạy",
+      "start_sec": 3.751333,
+      "end_sec": 3.948666
+    },
+    {
+      "text": "gốc",
+      "start_sec": 3.948666,
+      "end_sec": 4.1679569999999995
+    },
+    {
+      "text": "mà",
+      "start_sec": 4.168,
+      "end_sec": 4.39825
+    },
+    {
+      "text": "không",
+      "start_sec": 4.39825,
+      "end_sec": 4.584666
+    },
+    {
+      "text": "cần",
+      "start_sec": 4.584666,
+      "end_sec": 4.8039570000000005
+    },
+    {
+      "text": "ai",
+      "start_sec": 4.803958,
+      "end_sec": 4.913583
+    },
+    {
+      "text": "viết",
+      "start_sec": 4.913583,
+      "end_sec": 5.067083
+    },
+    {
+      "text": "tay",
+      "start_sec": 5.067125,
+      "end_sec": 5.231583
+    },
+    {
+      "text": "từng",
+      "start_sec": 5.231583,
+      "end_sec": 5.439915999999999
+    },
+    {
+      "text": "dòng",
+      "start_sec": 5.439916,
+      "end_sec": 5.6811240000000005
+    }
+  ],
+  "sentence_cues": []
+}

@@ -1,0 +1,153 @@
+{
+  "fingerprint": "e5aaa928e7c93807",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 11.448,
+  "word_timings": [
+    {
+      "text": "Naruto",
+      "start_sec": 0.1,
+      "end_sec": 0.646875
+    },
+    {
+      "text": "Storm",
+      "start_sec": 0.646875,
+      "end_sec": 0.9482079999999999
+    },
+    {
+      "text": "4",
+      "start_sec": 0.948208,
+      "end_sec": 1.216083
+    },
+    {
+      "text": "Evolution",
+      "start_sec": 1.216083,
+      "end_sec": 1.7517909999999999
+    },
+    {
+      "text": "vừa",
+      "start_sec": 1.751791,
+      "end_sec": 1.919207
+    },
+    {
+      "text": "tung",
+      "start_sec": 1.919208,
+      "end_sec": 2.097749
+    },
+    {
+      "text": "bản",
+      "start_sec": 2.09775,
+      "end_sec": 2.2875
+    },
+    {
+      "text": "cập",
+      "start_sec": 2.2875,
+      "end_sec": 2.44375
+    },
+    {
+      "text": "nhật",
+      "start_sec": 2.44375,
+      "end_sec": 2.6335
+    },
+    {
+      "text": "vBETA",
+      "start_sec": 2.6335,
+      "end_sec": 3.135708
+    },
+    {
+      "text": "1.0",
+      "start_sec": 3.135708,
+      "end_sec": 3.7829999
+    },
+    {
+      "text": "dành",
+      "start_sec": 3.783041,
+      "end_sec": 3.972749
+    },
+    {
+      "text": "cho",
+      "start_sec": 3.97275,
+      "end_sec": 4.151333
+    },
+    {
+      "text": "Android",
+      "start_sec": 4.151333,
+      "end_sec": 4.631249
+    },
+    {
+      "text": "Điểm",
+      "start_sec": 5.373666,
+      "end_sec": 5.641499
+    },
+    {
+      "text": "đáng",
+      "start_sec": 5.6415,
+      "end_sec": 5.8200829999999995
+    },
+    {
+      "text": "chú",
+      "start_sec": 5.820083,
+      "end_sec": 6.009833
+    },
+    {
+      "text": "ý",
+      "start_sec": 6.009833,
+      "end_sec": 6.166083
+    },
+    {
+      "text": "nhất",
+      "start_sec": 6.166083,
+      "end_sec": 6.411624000000001
+    },
+    {
+      "text": "là",
+      "start_sec": 6.411625,
+      "end_sec": 6.7129579999999995
+    },
+    {
+      "text": "Naruto",
+      "start_sec": 6.712958,
+      "end_sec": 7.070083
+    },
+    {
+      "text": "Storm",
+      "start_sec": 7.070083,
+      "end_sec": 7.3602490000000005
+    },
+    {
+      "text": "4",
+      "start_sec": 7.36025,
+      "end_sec": 7.661582999999999
+    },
+    {
+      "text": "Evolution",
+      "start_sec": 7.661625,
+      "end_sec": 8.230833
+    },
+    {
+      "text": "Full",
+      "start_sec": 8.36475,
+      "end_sec": 8.64375
+    },
+    {
+      "text": "vBETA",
+      "start_sec": 8.64375,
+      "end_sec": 9.146
+    },
+    {
+      "text": "1.0",
+      "start_sec": 9.146,
+      "end_sec": 9.849081900000002
+    },
+    {
+      "text": "Android",
+      "start_sec": 10.0165,
+      "end_sec": 10.407125
+    },
+    {
+      "text": "Port",
+      "start_sec": 10.407125,
+      "end_sec": 10.686125
+    }
+  ],
+  "sentence_cues": []
+}

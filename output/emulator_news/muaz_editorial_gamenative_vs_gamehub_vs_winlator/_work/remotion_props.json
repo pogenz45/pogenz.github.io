@@ -1,0 +1,473 @@
+{
+  "uid": "muaz_editorial:gamenative_vs_gamehub_vs_winlator",
+  "channelName": "EMULATOR NEWS",
+  "sourceName": "PC trên Android · Top 3",
+  "version": "head_to_head",
+  "sourceUrl": "https://www.tiktok.com/@muaz_emulation",
+  "sourceDisplay": "www.tiktok.com/@muaz_emulation",
+  "fps": 30,
+  "totalDurationInFrames": 1308,
+  "visualTheme": "editorial",
+  "coverIntroFrames": 6,
+  "coverPoster": {
+    "appBadge": "Game PC Trên Android",
+    "appIcon": "💻",
+    "headlineLine1": "CHƠI GAME PC",
+    "headlineLine2": "CHỌN APP NÀO",
+    "headlineLine3": "MƯỢT NHẤT?",
+    "headlineAccentLine": 2,
+    "ribbonText": "GAMENATIVE · GAMEHUB · WINLATOR",
+    "accentColor": "#2563EB",
+    "proofTags": [
+      {
+        "tag": "GAMENATIVE",
+        "title": "Mở Steam 1 chạm · Mã mở",
+        "color": "#38BDF8"
+      },
+      {
+        "tag": "GAMEHUB",
+        "title": "Có AI Frame Gen toàn kho",
+        "color": "#FACC15"
+      },
+      {
+        "tag": "WINLATOR",
+        "title": "Tùy chỉnh sâu · FPS đỉnh",
+        "color": "#EC4899"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "Hook 3 App PC",
+      "cardStyle": "editorial_categories",
+      "bannerTop": "CHƠI GAME PC ANDROID",
+      "bannerBottom": "GameNative, GameHub hay Winlator — chọn đúng app cho máy bạn!",
+      "showBanner": true,
+      "cardTitle": "3 ông lớn PC-on-Android",
+      "cardSubtitle": "",
+      "calloutBadge": "TOP 3 APP",
+      "bullets": [
+        "GAMENATIVE | Open-source Steam",
+        "GAMEHUB | AI Frame Gen dễ dùng",
+        "WINLATOR | Tùy chỉnh sâu"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Muốn chơi game PC ngay trên điện thoại Android nhưng phân vân giữa GameNative, GameHub và Winlator? Mỗi app thắng ở một điểm rất rõ.",
+      "audioFile": "jobs/muaz_editorial_gamenative_vs_gamehub_vs_winlator/beat_01.mp3",
+      "speechFrames": 258,
+      "durationInFrames": 264,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 46,
+          "text": "Muốn chơi game PC ngay trên"
+        },
+        {
+          "startFrame": 47,
+          "endFrame": 80,
+          "text": "điện thoại Android nhưng"
+        },
+        {
+          "startFrame": 81,
+          "endFrame": 121,
+          "text": "phân vân giữa GameNative,"
+        },
+        {
+          "startFrame": 122,
+          "endFrame": 180,
+          "text": "GameHub và Winlator?"
+        },
+        {
+          "startFrame": 181,
+          "endFrame": 206,
+          "text": "Mỗi app thắng ở"
+        },
+        {
+          "startFrame": 207,
+          "endFrame": 258,
+          "text": "một điểm rất rõ."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.05,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.25,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.45,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "3 ông lớn chơi game PC",
+        "categories": [
+          {
+            "tag": "GAMENATIVE",
+            "title": "Mã nguồn mở",
+            "subtitle": "Đăng nhập Steam, tự tối ưu cấu hình từng game",
+            "color": "#38BDF8",
+            "badge": "01"
+          },
+          {
+            "tag": "GAMEHUB",
+            "title": "Dễ dùng nhất",
+            "subtitle": "Tích hợp sẵn AI Frame Gen cho cả thư viện",
+            "color": "#FACC15",
+            "badge": "02"
+          },
+          {
+            "tag": "WINLATOR",
+            "title": "Tùy biến sâu",
+            "subtitle": "Các bản fork như Ludashi vắt kiệt FPS tối đa",
+            "color": "#EC4899",
+            "badge": "03"
+          }
+        ]
+      }
+    },
+    {
+      "beatIndex": 2,
+      "label": "So Sánh Trải Nghiệm",
+      "cardStyle": "editorial_split_vs",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Người mới vs Dân vọc",
+      "cardSubtitle": "",
+      "calloutBadge": "CHỌN ĐÚNG TỆP",
+      "bullets": [
+        "Người mới -> GameNative / GameHub",
+        "Dân tinh chỉnh -> Winlator Ludashi"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Nếu bạn thích đăng nhập Steam tải game rồi bấm chơi luôn, GameNative và GameHub cực kỳ thân thiện. Còn thích tự chọn Proton, DXVK để vắt tối đa FPS thì Winlator đứng đầu.",
+      "audioFile": "jobs/muaz_editorial_gamenative_vs_gamehub_vs_winlator/beat_02.mp3",
+      "speechFrames": 319,
+      "durationInFrames": 325,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 41,
+          "text": "Nếu bạn thích đăng nhập Steam"
+        },
+        {
+          "startFrame": 42,
+          "endFrame": 85,
+          "text": "tải game rồi bấm chơi luôn,"
+        },
+        {
+          "startFrame": 86,
+          "endFrame": 118,
+          "text": "GameNative và GameHub"
+        },
+        {
+          "startFrame": 119,
+          "endFrame": 164,
+          "text": "cực kỳ thân thiện."
+        },
+        {
+          "startFrame": 165,
+          "endFrame": 206,
+          "text": "Còn thích tự chọn Proton,"
+        },
+        {
+          "startFrame": 207,
+          "endFrame": 262,
+          "text": "DXVK để vắt tối đa FPS"
+        },
+        {
+          "startFrame": 263,
+          "endFrame": 319,
+          "text": "thì Winlator đứng đầu."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.26,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.48,
+          "sound": "pop"
+        }
+      ],
+      "editorial": {
+        "headline": "Chọn theo gu sử dụng",
+        "splitVs": {
+          "topTitle": "GameNative & GameHub",
+          "topSubtitle": "CÀI LÀ CHƠI · CÓ STEAM",
+          "topMetric": "1 CHẠM TIỆN LỢI",
+          "topAccent": "#38BDF8",
+          "bottomTitle": "Winlator / Ludashi",
+          "bottomSubtitle": "CHỈNH SÂU PROTON + BOX64",
+          "bottomMetric": "FPS TỐI ĐA",
+          "bottomAccent": "#FACC15",
+          "vsLabel": "VS",
+          "bottomNote": "Phù hợp người thích tinh chỉnh kỹ"
+        }
+      }
+    },
+    {
+      "beatIndex": 3,
+      "label": "Strip HUD & Thiết Lập",
+      "cardStyle": "editorial_settings_ui",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Yếu tố quyết định FPS",
+      "cardSubtitle": "",
+      "calloutBadge": "CHUẨN BENCHMARK",
+      "bullets": [
+        "Proton 10/11 + DXVK 2.x",
+        "Driver Turnip mới nhất cho Adreno"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Dù chọn app nào, ba thông số quyết định độ mượt vẫn là bản Proton phù hợp, phiên bản DXVK và driver GPU Turnip khớp với chip máy bạn.",
+      "audioFile": "jobs/muaz_editorial_gamenative_vs_gamehub_vs_winlator/beat_03.mp3",
+      "speechFrames": 240,
+      "durationInFrames": 246,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 33,
+          "text": "Dù chọn app nào,"
+        },
+        {
+          "startFrame": 34,
+          "endFrame": 64,
+          "text": "ba thông số quyết định độ"
+        },
+        {
+          "startFrame": 65,
+          "endFrame": 78,
+          "text": "mượt vẫn là"
+        },
+        {
+          "startFrame": 79,
+          "endFrame": 115,
+          "text": "bản Proton phù hợp,"
+        },
+        {
+          "startFrame": 116,
+          "endFrame": 172,
+          "text": "phiên bản DXVK và driver GPU"
+        },
+        {
+          "startFrame": 173,
+          "endFrame": 240,
+          "text": "Turnip khớp với chip máy bạn."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.12,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.36,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.6,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "3 thứ quyết định độ mượt",
+        "settingsUi": {
+          "panelTitle": "Container → Core Components",
+          "menuPath": "Container → Chọn Proton 10/11 + DXVK 2.x + Turnip Driver",
+          "stripHud": [
+            "PROTON 11",
+            "DXVK 2.7",
+            "FEX / BOX64",
+            "TURNIP"
+          ],
+          "rows": [
+            {
+              "label": "Proton 10 / 11 (arm64ec)",
+              "description": "Lớp tương thích Windows mới và nhẹ hơn",
+              "enabled": true,
+              "animateToggle": true
+            },
+            {
+              "label": "DXVK 2.x (DirectX → Vulkan)",
+              "description": "Tối ưu dựng hình mượt hơn cho game 3D",
+              "enabled": true,
+              "animateToggle": true
+            },
+            {
+              "label": "Shader Cache Pre-warm",
+              "description": "Giảm giật lúc mới vào màn chơi",
+              "enabled": true,
+              "animateToggle": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 4,
+      "label": "The Catch",
+      "cardStyle": "editorial_catch_stamp",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Lưu ý về phần mềm đóng",
+      "cardSubtitle": "",
+      "calloutBadge": "KIỂM TRA NGUỒN TẢI",
+      "bullets": [
+        "GameNative & Winlator là mã nguồn mở trên GitHub",
+        "Một số app thương mại yêu cầu đăng nhập tài khoản"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Lưu ý là GameNative và Winlator mở mã nguồn minh bạch trên GitHub, nên nếu bạn ưu tiên quyền riêng tư hãy ưu tiên tải trực tiếp từ trang phát hành chính chủ.",
+      "audioFile": "jobs/muaz_editorial_gamenative_vs_gamehub_vs_winlator/beat_04.mp3",
+      "speechFrames": 241,
+      "durationInFrames": 247,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 58,
+          "text": "Lưu ý là GameNative và Winlator"
+        },
+        {
+          "startFrame": 59,
+          "endFrame": 72,
+          "text": "mở mã nguồn"
+        },
+        {
+          "startFrame": 73,
+          "endFrame": 106,
+          "text": "minh bạch trên GitHub,"
+        },
+        {
+          "startFrame": 107,
+          "endFrame": 139,
+          "text": "nên nếu bạn ưu tiên quyền"
+        },
+        {
+          "startFrame": 140,
+          "endFrame": 169,
+          "text": "riêng tư hãy ưu tiên tải"
+        },
+        {
+          "startFrame": 170,
+          "endFrame": 191,
+          "text": "trực tiếp từ trang"
+        },
+        {
+          "startFrame": 192,
+          "endFrame": 241,
+          "text": "phát hành chính chủ."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.16,
+          "sound": "mallet"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "tick"
+        }
+      ],
+      "editorial": {
+        "headline": "Điểm cần lưu ý",
+        "accentColor": "#EF4444",
+        "catchStamp": {
+          "cardTitle": "Tải đúng nguồn chính chủ",
+          "cardSubtitle": "GitHub Releases · Tránh APK chỉnh sửa",
+          "stampText": "ƯU TIÊN MÃ NGUỒN MỞ",
+          "caveats": [
+            "Chỉ tải từ GitHub/trang chính thức của tác giả",
+            "Kiểm tra nhiệt độ máy khi chạy game PC nặng kéo dài"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 5,
+      "label": "Outro",
+      "cardStyle": "editorial_outro",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "GameNative · GameHub · Winlator",
+      "cardSubtitle": "app nào hợp máy bạn nhất?",
+      "calloutBadge": "LƯU & COMMENT",
+      "bullets": [
+        "Bạn đang dùng app nào chạy game PC?"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Lưu bảng phân loại này lại để khỏi chọn nhầm, và comment xem máy bạn đang chiến game PC bằng app nào mượt nhất nhé!",
+      "audioFile": "jobs/muaz_editorial_gamenative_vs_gamehub_vs_winlator/beat_05.mp3",
+      "speechFrames": 180,
+      "durationInFrames": 220,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 34,
+          "text": "Lưu bảng phân loại này lại"
+        },
+        {
+          "startFrame": 35,
+          "endFrame": 61,
+          "text": "để khỏi chọn nhầm,"
+        },
+        {
+          "startFrame": 62,
+          "endFrame": 97,
+          "text": "và comment xem máy bạn đang"
+        },
+        {
+          "startFrame": 98,
+          "endFrame": 139,
+          "text": "chiến game PC bằng app nào"
+        },
+        {
+          "startFrame": 140,
+          "endFrame": 180,
+          "text": "mượt nhất nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.35,
+          "sound": "chime"
+        }
+      ],
+      "editorial": {
+        "outro": {
+          "line1": "GameNative · GameHub · Winlator",
+          "line2": "bạn đang dùng app nào?",
+          "ctaPill1": "LƯU BẢNG NÀY 🔖",
+          "ctaPill2": "COMMENT APP 💬",
+          "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+          "deviceFooter": "PC Gaming trên Android · 1080×1920"
+        }
+      }
+    }
+  ],
+  "accentColor": "#2563EB",
+  "topicPill": "PC trên Android · Top 3",
+  "topicIcon": "💻"
+}

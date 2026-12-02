@@ -1,0 +1,16 @@
+{
+  "appBadge": "Homebrew Không Tưởng",
+  "appIcon": "🔥",
+  "headlineLine1": "DARK SOULS",
+  "headlineLine2": "TRÊN PS2 32 MB",
+  "headlineLine3": "CHẠY ĐƯỢC THẬT?",
+  "headlineAccentLine": 2,
+  "ribbonText": "6 GB RAM VS 32 MB RAM",
+  "accentColor": "#2563EB",
+  "proofTitle": "Dự án Demake Homebrew PS2",
+  "proofLines": [
+    "Chênh lệch RAM gần 200 lần",
+    "Dựng được Firelink Shrine ở 30 FPS",
+    "The catch: Vẫn chỉ là bản thử nghiệm sớm"
+  ]
+}

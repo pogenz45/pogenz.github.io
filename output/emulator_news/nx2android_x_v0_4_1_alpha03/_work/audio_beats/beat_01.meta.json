@@ -1,0 +1,168 @@
+{
+  "fingerprint": "c8dc0897f3ded1db",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 11.856,
+  "word_timings": [
+    {
+      "text": "nx2androidX",
+      "start_sec": 0.1,
+      "end_sec": 1.238375
+    },
+    {
+      "text": "vừa",
+      "start_sec": 1.238375,
+      "end_sec": 1.394625
+    },
+    {
+      "text": "tung",
+      "start_sec": 1.394625,
+      "end_sec": 1.573208
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.573208,
+      "end_sec": 1.7740829999999999
+    },
+    {
+      "text": "cập",
+      "start_sec": 1.774125,
+      "end_sec": 1.930375
+    },
+    {
+      "text": "nhật",
+      "start_sec": 1.930375,
+      "end_sec": 2.108916
+    },
+    {
+      "text": "v0",
+      "start_sec": 2.108916,
+      "end_sec": 2.488374
+    },
+    {
+      "text": "4",
+      "start_sec": 2.488375,
+      "end_sec": 2.823208
+    },
+    {
+      "text": "1-alpha03",
+      "start_sec": 2.823208,
+      "end_sec": 3.928125
+    },
+    {
+      "text": "dành",
+      "start_sec": 3.928125,
+      "end_sec": 4.140166
+    },
+    {
+      "text": "cho",
+      "start_sec": 4.140166,
+      "end_sec": 4.307582
+    },
+    {
+      "text": "Android",
+      "start_sec": 4.307583,
+      "end_sec": 4.776333
+    },
+    {
+      "text": "Điểm",
+      "start_sec": 5.51875,
+      "end_sec": 5.764291
+    },
+    {
+      "text": "đáng",
+      "start_sec": 5.764291,
+      "end_sec": 5.931707
+    },
+    {
+      "text": "chú",
+      "start_sec": 5.931708,
+      "end_sec": 6.121416
+    },
+    {
+      "text": "ý",
+      "start_sec": 6.121416,
+      "end_sec": 6.277666
+    },
+    {
+      "text": "nhất",
+      "start_sec": 6.277666,
+      "end_sec": 6.556666
+    },
+    {
+      "text": "là",
+      "start_sec": 6.556708,
+      "end_sec": 6.8914990000000005
+    },
+    {
+      "text": "The",
+      "start_sec": 6.8915,
+      "end_sec": 7.04775
+    },
+    {
+      "text": "pause",
+      "start_sec": 7.04775,
+      "end_sec": 7.3044579999999995
+    },
+    {
+      "text": "menu",
+      "start_sec": 7.304458,
+      "end_sec": 7.605791
+    },
+    {
+      "text": "is",
+      "start_sec": 7.605791,
+      "end_sec": 7.940624
+    },
+    {
+      "text": "rebuilt",
+      "start_sec": 7.940625,
+      "end_sec": 8.230791
+    },
+    {
+      "text": "as",
+      "start_sec": 8.230791,
+      "end_sec": 8.599082
+    },
+    {
+      "text": "one",
+      "start_sec": 8.599125,
+      "end_sec": 8.733041
+    },
+    {
+      "text": "shared",
+      "start_sec": 8.733041,
+      "end_sec": 8.989749
+    },
+    {
+      "text": "menu",
+      "start_sec": 8.98975,
+      "end_sec": 9.313375
+    },
+    {
+      "text": "on",
+      "start_sec": 9.313375,
+      "end_sec": 9.570083
+    },
+    {
+      "text": "every",
+      "start_sec": 9.570083,
+      "end_sec": 9.826791
+    },
+    {
+      "text": "platform",
+      "start_sec": 9.826791,
+      "end_sec": 10.407166
+    },
+    {
+      "text": "and",
+      "start_sec": 10.563375,
+      "end_sec": 10.808916
+    },
+    {
+      "text": "the",
+      "start_sec": 10.808916,
+      "end_sec": 11.099082
+    }
+  ],
+  "sentence_cues": []
+}

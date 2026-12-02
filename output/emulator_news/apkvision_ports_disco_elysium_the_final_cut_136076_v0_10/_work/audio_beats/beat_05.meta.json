@@ -1,0 +1,158 @@
+{
+  "fingerprint": "e9d3725201be7e42",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.208,
+  "word_timings": [
+    {
+      "text": "Bạn",
+      "start_sec": 0.1,
+      "end_sec": 0.379
+    },
+    {
+      "text": "đã",
+      "start_sec": 0.379,
+      "end_sec": 0.468291
+    },
+    {
+      "text": "thử",
+      "start_sec": 0.468291,
+      "end_sec": 0.658041
+    },
+    {
+      "text": "Disco",
+      "start_sec": 0.658041,
+      "end_sec": 1.015166
+    },
+    {
+      "text": "Elysium",
+      "start_sec": 1.015166,
+      "end_sec": 1.6066660000000001
+    },
+    {
+      "text": "The",
+      "start_sec": 1.606708,
+      "end_sec": 1.762958
+    },
+    {
+      "text": "Final",
+      "start_sec": 1.762958,
+      "end_sec": 2.064291
+    },
+    {
+      "text": "Cut",
+      "start_sec": 2.064291,
+      "end_sec": 2.298666
+    },
+    {
+      "text": "v0",
+      "start_sec": 2.298666,
+      "end_sec": 2.5999989
+    },
+    {
+      "text": "10",
+      "start_sec": 2.6,
+      "end_sec": 2.800875
+    },
+    {
+      "text": "trên",
+      "start_sec": 2.800875,
+      "end_sec": 2.968291
+    },
+    {
+      "text": "máy",
+      "start_sec": 2.968291,
+      "end_sec": 3.158041
+    },
+    {
+      "text": "của",
+      "start_sec": 3.158041,
+      "end_sec": 3.2473319999999997
+    },
+    {
+      "text": "mình",
+      "start_sec": 3.247333,
+      "end_sec": 3.437041
+    },
+    {
+      "text": "chưa",
+      "start_sec": 3.437041,
+      "end_sec": 3.738374
+    },
+    {
+      "text": "Bình",
+      "start_sec": 4.480791,
+      "end_sec": 4.692832
+    },
+    {
+      "text": "luận",
+      "start_sec": 4.692875,
+      "end_sec": 4.882583
+    },
+    {
+      "text": "tên",
+      "start_sec": 4.882583,
+      "end_sec": 5.061166
+    },
+    {
+      "text": "máy",
+      "start_sec": 5.061166,
+      "end_sec": 5.273207
+    },
+    {
+      "text": "hoặc",
+      "start_sec": 5.273208,
+      "end_sec": 5.474083
+    },
+    {
+      "text": "chip",
+      "start_sec": 5.474125,
+      "end_sec": 5.6973329999999995
+    },
+    {
+      "text": "bên",
+      "start_sec": 5.697333,
+      "end_sec": 5.909374000000001
+    },
+    {
+      "text": "dưới",
+      "start_sec": 5.909375,
+      "end_sec": 6.14375
+    },
+    {
+      "text": "để",
+      "start_sec": 6.14375,
+      "end_sec": 6.233041
+    },
+    {
+      "text": "mọi",
+      "start_sec": 6.233041,
+      "end_sec": 6.411624
+    },
+    {
+      "text": "người",
+      "start_sec": 6.411625,
+      "end_sec": 6.6348329999999995
+    },
+    {
+      "text": "cùng",
+      "start_sec": 6.634833,
+      "end_sec": 6.835708
+    },
+    {
+      "text": "tham",
+      "start_sec": 6.835708,
+      "end_sec": 7.003124000000001
+    },
+    {
+      "text": "khảo",
+      "start_sec": 7.003125,
+      "end_sec": 7.204
+    },
+    {
+      "text": "nhé",
+      "start_sec": 7.204,
+      "end_sec": 7.449541
+    }
+  ],
+  "sentence_cues": []
+}

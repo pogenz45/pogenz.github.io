@@ -1,0 +1,27 @@
+{
+  "appBadge": "Game PC Trên Android",
+  "appIcon": "💻",
+  "headlineLine1": "CHƠI GAME PC",
+  "headlineLine2": "CHỌN APP NÀO",
+  "headlineLine3": "MƯỢT NHẤT?",
+  "headlineAccentLine": 2,
+  "ribbonText": "GAMENATIVE · GAMEHUB · WINLATOR",
+  "accentColor": "#2563EB",
+  "proofTags": [
+    {
+      "tag": "GAMENATIVE",
+      "title": "Mở Steam 1 chạm · Mã mở",
+      "color": "#38BDF8"
+    },
+    {
+      "tag": "GAMEHUB",
+      "title": "Có AI Frame Gen toàn kho",
+      "color": "#FACC15"
+    },
+    {
+      "tag": "WINLATOR",
+      "title": "Tùy chỉnh sâu · FPS đỉnh",
+      "color": "#EC4899"
+    }
+  ]
+}

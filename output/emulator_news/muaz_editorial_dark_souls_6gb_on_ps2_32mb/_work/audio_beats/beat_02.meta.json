@@ -1,0 +1,193 @@
+{
+  "fingerprint": "75aa4c46fcad02e1",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.808,
+  "word_timings": [
+    {
+      "text": "Thay",
+      "start_sec": 0.1,
+      "end_sec": 0.319291
+    },
+    {
+      "text": "vì",
+      "start_sec": 0.319291,
+      "end_sec": 0.417957
+    },
+    {
+      "text": "nhét",
+      "start_sec": 0.418,
+      "end_sec": 0.626333
+    },
+    {
+      "text": "nguyên",
+      "start_sec": 0.626333,
+      "end_sec": 0.790791
+    },
+    {
+      "text": "bản",
+      "start_sec": 0.790791,
+      "end_sec": 0.988166
+    },
+    {
+      "text": "game",
+      "start_sec": 0.988166,
+      "end_sec": 1.163582
+    },
+    {
+      "text": "gốc",
+      "start_sec": 1.163583,
+      "end_sec": 1.3609580000000001
+    },
+    {
+      "text": "tác",
+      "start_sec": 1.525458,
+      "end_sec": 1.711833
+    },
+    {
+      "text": "giả",
+      "start_sec": 1.711833,
+      "end_sec": 1.865333
+    },
+    {
+      "text": "viết",
+      "start_sec": 1.865333,
+      "end_sec": 2.029791
+    },
+    {
+      "text": "lại",
+      "start_sec": 2.029833,
+      "end_sec": 2.183333
+    },
+    {
+      "text": "một",
+      "start_sec": 2.183333,
+      "end_sec": 2.424541
+    },
+    {
+      "text": "engine",
+      "start_sec": 2.424541,
+      "end_sec": 2.742541
+    },
+    {
+      "text": "homebrew",
+      "start_sec": 2.742541,
+      "end_sec": 3.038582
+    },
+    {
+      "text": "riêng",
+      "start_sec": 3.038583,
+      "end_sec": 3.279791
+    },
+    {
+      "text": "cho",
+      "start_sec": 3.279833,
+      "end_sec": 3.411416
+    },
+    {
+      "text": "PS2",
+      "start_sec": 3.411416,
+      "end_sec": 4.014499
+    },
+    {
+      "text": "nén",
+      "start_sec": 4.189916,
+      "end_sec": 4.398249
+    },
+    {
+      "text": "mạnh",
+      "start_sec": 4.39825,
+      "end_sec": 4.595625
+    },
+    {
+      "text": "texture",
+      "start_sec": 4.595625,
+      "end_sec": 5.012291
+    },
+    {
+      "text": "và",
+      "start_sec": 5.012291,
+      "end_sec": 5.132874
+    },
+    {
+      "text": "tối",
+      "start_sec": 5.132875,
+      "end_sec": 5.341208
+    },
+    {
+      "text": "ưu",
+      "start_sec": 5.341208,
+      "end_sec": 5.472791
+    },
+    {
+      "text": "luồng",
+      "start_sec": 5.472791,
+      "end_sec": 5.670166
+    },
+    {
+      "text": "tải",
+      "start_sec": 5.670166,
+      "end_sec": 5.900416
+    },
+    {
+      "text": "để",
+      "start_sec": 5.900458,
+      "end_sec": 5.9881660000000005
+    },
+    {
+      "text": "dựng",
+      "start_sec": 5.988166,
+      "end_sec": 6.174541
+    },
+    {
+      "text": "được",
+      "start_sec": 6.174541,
+      "end_sec": 6.306124
+    },
+    {
+      "text": "khu",
+      "start_sec": 6.306125,
+      "end_sec": 6.4705829999999995
+    },
+    {
+      "text": "Firelink",
+      "start_sec": 6.470625,
+      "end_sec": 6.788583
+    },
+    {
+      "text": "Shrine",
+      "start_sec": 6.788583,
+      "end_sec": 7.150416
+    },
+    {
+      "text": "ở",
+      "start_sec": 7.150458,
+      "end_sec": 7.200458
+    },
+    {
+      "text": "mức",
+      "start_sec": 7.194291,
+      "end_sec": 7.391666
+    },
+    {
+      "text": "ba",
+      "start_sec": 7.391666,
+      "end_sec": 7.567124
+    },
+    {
+      "text": "mươi",
+      "start_sec": 7.567125,
+      "end_sec": 7.665791
+    },
+    {
+      "text": "khung",
+      "start_sec": 7.665791,
+      "end_sec": 7.852207
+    },
+    {
+      "text": "hình",
+      "start_sec": 7.852208,
+      "end_sec": 8.071499
+    }
+  ],
+  "sentence_cues": []
+}

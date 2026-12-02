@@ -1,0 +1,168 @@
+{
+  "fingerprint": "32de9666210f7679",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.392,
+  "word_timings": [
+    {
+      "text": "Nếu",
+      "start_sec": 0.1,
+      "end_sec": 0.48379099999999997
+    },
+    {
+      "text": "game",
+      "start_sec": 0.483791,
+      "end_sec": 0.703082
+    },
+    {
+      "text": "bạn",
+      "start_sec": 0.703083,
+      "end_sec": 0.8894580000000001
+    },
+    {
+      "text": "thích",
+      "start_sec": 0.889458,
+      "end_sec": 1.053916
+    },
+    {
+      "text": "đã",
+      "start_sec": 1.053958,
+      "end_sec": 1.163583
+    },
+    {
+      "text": "nằm",
+      "start_sec": 1.163583,
+      "end_sec": 1.3719160000000001
+    },
+    {
+      "text": "trong",
+      "start_sec": 1.371916,
+      "end_sec": 1.547374
+    },
+    {
+      "text": "danh",
+      "start_sec": 1.547375,
+      "end_sec": 1.689916
+    },
+    {
+      "text": "sách",
+      "start_sec": 1.689916,
+      "end_sec": 1.865332
+    },
+    {
+      "text": "tám",
+      "start_sec": 1.865333,
+      "end_sec": 2.029791
+    },
+    {
+      "text": "mươi",
+      "start_sec": 2.029833,
+      "end_sec": 2.084666
+    },
+    {
+      "text": "bảy",
+      "start_sec": 2.084666,
+      "end_sec": 2.2600819999999997
+    },
+    {
+      "text": "tựa",
+      "start_sec": 2.260083,
+      "end_sec": 2.468416
+    },
+    {
+      "text": "của",
+      "start_sec": 2.468416,
+      "end_sec": 2.621916
+    },
+    {
+      "text": "Peanuts",
+      "start_sec": 2.621916,
+      "end_sec": 2.983749
+    },
+    {
+      "text": "Native",
+      "start_sec": 2.983791,
+      "end_sec": 3.444332
+    },
+    {
+      "text": "đường",
+      "start_sec": 3.61975,
+      "end_sec": 3.839041
+    },
+    {
+      "text": "frame",
+      "start_sec": 3.839041,
+      "end_sec": 4.080249
+    },
+    {
+      "text": "time",
+      "start_sec": 4.08025,
+      "end_sec": 4.321458000000001
+    },
+    {
+      "text": "sau",
+      "start_sec": 4.3215,
+      "end_sec": 4.4750000000000005
+    },
+    {
+      "text": "khi",
+      "start_sec": 4.475,
+      "end_sec": 4.639457999999999
+    },
+    {
+      "text": "build",
+      "start_sec": 4.639458,
+      "end_sec": 4.803916
+    },
+    {
+      "text": "xong",
+      "start_sec": 4.803958,
+      "end_sec": 5.023249
+    },
+    {
+      "text": "sẽ",
+      "start_sec": 5.02325,
+      "end_sec": 5.187708
+    },
+    {
+      "text": "êm",
+      "start_sec": 5.187708,
+      "end_sec": 5.417958
+    },
+    {
+      "text": "và",
+      "start_sec": 5.418,
+      "end_sec": 5.582458
+    },
+    {
+      "text": "ít",
+      "start_sec": 5.582458,
+      "end_sec": 5.7249989999999995
+    },
+    {
+      "text": "tụt",
+      "start_sec": 5.725,
+      "end_sec": 5.867540999999999
+    },
+    {
+      "text": "xung",
+      "start_sec": 5.867541,
+      "end_sec": 6.075874
+    },
+    {
+      "text": "hơn",
+      "start_sec": 6.075875,
+      "end_sec": 6.27325
+    },
+    {
+      "text": "rõ",
+      "start_sec": 6.27325,
+      "end_sec": 6.459666
+    },
+    {
+      "text": "rệt",
+      "start_sec": 6.459666,
+      "end_sec": 6.657041
+    }
+  ],
+  "sentence_cues": []
+}

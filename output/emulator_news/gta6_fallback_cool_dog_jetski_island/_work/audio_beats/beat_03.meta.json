@@ -1,0 +1,253 @@
+{
+  "fingerprint": "dbfa9f7236b8074d",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 11.76,
+  "word_timings": [
+    {
+      "text": "Cực",
+      "start_sec": 0.1,
+      "end_sec": 0.312041
+    },
+    {
+      "text": "kỳ",
+      "start_sec": 0.312041,
+      "end_sec": 0.457124
+    },
+    {
+      "text": "dễ",
+      "start_sec": 0.457125,
+      "end_sec": 0.624541
+    },
+    {
+      "text": "kích",
+      "start_sec": 0.624541,
+      "end_sec": 0.814291
+    },
+    {
+      "text": "hoạt",
+      "start_sec": 0.814291,
+      "end_sec": 1.115624
+    },
+    {
+      "text": "chỉ",
+      "start_sec": 1.249541,
+      "end_sec": 1.416957
+    },
+    {
+      "text": "cần",
+      "start_sec": 1.416958,
+      "end_sec": 1.6289989999999999
+    },
+    {
+      "text": "ra",
+      "start_sec": 1.629,
+      "end_sec": 1.774083
+    },
+    {
+      "text": "khu",
+      "start_sec": 1.774125,
+      "end_sec": 1.9415
+    },
+    {
+      "text": "Gambit",
+      "start_sec": 1.9415,
+      "end_sec": 2.309791
+    },
+    {
+      "text": "Bay",
+      "start_sec": 2.309833,
+      "end_sec": 2.499541
+    },
+    {
+      "text": "hoặc",
+      "start_sec": 2.499541,
+      "end_sec": 2.722749
+    },
+    {
+      "text": "Key",
+      "start_sec": 2.72275,
+      "end_sec": 2.890166
+    },
+    {
+      "text": "Lento",
+      "start_sec": 2.890166,
+      "end_sec": 3.370082
+    },
+    {
+      "text": "bỏ",
+      "start_sec": 3.515166,
+      "end_sec": 3.682582
+    },
+    {
+      "text": "thuyền",
+      "start_sec": 3.682583,
+      "end_sec": 3.9392910000000003
+    },
+    {
+      "text": "rồi",
+      "start_sec": 3.939291,
+      "end_sec": 4.073207
+    },
+    {
+      "text": "bơi",
+      "start_sec": 4.073208,
+      "end_sec": 4.240624
+    },
+    {
+      "text": "cách",
+      "start_sec": 4.240625,
+      "end_sec": 4.374541
+    },
+    {
+      "text": "xa",
+      "start_sec": 4.374541,
+      "end_sec": 4.608916
+    },
+    {
+      "text": "bờ",
+      "start_sec": 4.608916,
+      "end_sec": 4.742832
+    },
+    {
+      "text": "một",
+      "start_sec": 4.742875,
+      "end_sec": 4.899125
+    },
+    {
+      "text": "đoạn",
+      "start_sec": 4.899125,
+      "end_sec": 5.245125
+    },
+    {
+      "text": "Vài",
+      "start_sec": 5.9875,
+      "end_sec": 6.233041
+    },
+    {
+      "text": "giây",
+      "start_sec": 6.233041,
+      "end_sec": 6.411624
+    },
+    {
+      "text": "sau",
+      "start_sec": 6.411625,
+      "end_sec": 6.567875
+    },
+    {
+      "text": "bạn",
+      "start_sec": 6.567875,
+      "end_sec": 6.76875
+    },
+    {
+      "text": "sẽ",
+      "start_sec": 6.76875,
+      "end_sec": 6.880375
+    },
+    {
+      "text": "nghe",
+      "start_sec": 6.880375,
+      "end_sec": 7.036625
+    },
+    {
+      "text": "tiếng",
+      "start_sec": 7.036625,
+      "end_sec": 7.2598329999999995
+    },
+    {
+      "text": "máy",
+      "start_sec": 7.259833,
+      "end_sec": 7.393749000000001
+    },
+    {
+      "text": "mô",
+      "start_sec": 7.39375,
+      "end_sec": 7.55
+    },
+    {
+      "text": "tô",
+      "start_sec": 7.55,
+      "end_sec": 7.750875
+    },
+    {
+      "text": "nước",
+      "start_sec": 7.750875,
+      "end_sec": 7.9294579999999995
+    },
+    {
+      "text": "lao",
+      "start_sec": 7.929458,
+      "end_sec": 8.074541
+    },
+    {
+      "text": "tới",
+      "start_sec": 8.074541,
+      "end_sec": 8.409374
+    },
+    {
+      "text": "và",
+      "start_sec": 8.565625,
+      "end_sec": 8.733041
+    },
+    {
+      "text": "trên",
+      "start_sec": 8.733041,
+      "end_sec": 8.911624
+    },
+    {
+      "text": "đảo",
+      "start_sec": 8.911625,
+      "end_sec": 9.146
+    },
+    {
+      "text": "còn",
+      "start_sec": 9.146,
+      "end_sec": 9.324541
+    },
+    {
+      "text": "có",
+      "start_sec": 9.324541,
+      "end_sec": 9.413832
+    },
+    {
+      "text": "thể",
+      "start_sec": 9.413833,
+      "end_sec": 9.570083
+    },
+    {
+      "text": "chơi",
+      "start_sec": 9.570083,
+      "end_sec": 9.782124
+    },
+    {
+      "text": "ném",
+      "start_sec": 9.782125,
+      "end_sec": 10.005333
+    },
+    {
+      "text": "bóng",
+      "start_sec": 10.005375,
+      "end_sec": 10.217416
+    },
+    {
+      "text": "với",
+      "start_sec": 10.217416,
+      "end_sec": 10.317874
+    },
+    {
+      "text": "cả",
+      "start_sec": 10.317875,
+      "end_sec": 10.496416
+    },
+    {
+      "text": "đàn",
+      "start_sec": 10.496416,
+      "end_sec": 10.674999
+    },
+    {
+      "text": "chó",
+      "start_sec": 10.675,
+      "end_sec": 10.998666
+    }
+  ],
+  "sentence_cues": []
+}

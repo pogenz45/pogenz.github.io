@@ -1,0 +1,54 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\apkvision_ports_age_of_wonders_2_136104_v1_0\\apkvision_ports_age_of_wonders_2_136104_v1_0.mp4",
+  "title": "APKVision v1.0: Cập nhật mới cực hot cho mobile #shorts",
+  "description": "Tổng hợp nhanh bản cập nhật Age of Wonders II Full v1.0 (Android Port) (Android (Port)).\nNguồn chính thức đã xác minh: https://apkvision.org/games/strategy/age-of-wonders-2-136104/\n\n#apkvision #gameportandroid #gamemobile #androidgaming #gamepcandroid",
+  "caption": "APKVision v1.0 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+  "hashtags": [
+    "apkvision",
+    "gameportandroid",
+    "gamemobile",
+    "androidgaming",
+    "gamepcandroid"
+  ],
+  "tags": [
+    "apkvision",
+    "gameportandroid",
+    "gamemobile",
+    "androidgaming",
+    "gamepcandroid",
+    "shorts",
+    "emulator"
+  ],
+  "scheduled_at": "2026-11-29T05:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "APKVision v1.0 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+      "hashtags": [
+        "apkvision",
+        "gameportandroid",
+        "gamemobile",
+        "androidgaming",
+        "gamepcandroid"
+      ],
+      "scheduled_at": "2026-11-29T05:00:00"
+    },
+    "tiktok_2": {
+      "caption": "APKVision — Android Ports & New Releases: Port Android mới trên APKVision!",
+      "hashtags": [
+        "apkvision",
+        "gameportandroid",
+        "gamemobile",
+        "androidgaming",
+        "gamepcandroid"
+      ],
+      "scheduled_at": "2026-11-29T06:30:00"
+    }
+  }
+}

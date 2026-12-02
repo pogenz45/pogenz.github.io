@@ -1,0 +1,42 @@
+{
+  "total_score": 100,
+  "passed": true,
+  "criteria": [
+    {
+      "name": "Hook 0–3s & Xung đột Mở đầu",
+      "score": 25,
+      "max_score": 25
+    },
+    {
+      "name": "Cấu trúc Leo thang, Cú Twist & Series",
+      "score": 20,
+      "max_score": 20
+    },
+    {
+      "name": "Nhịp Cắt Cảnh & Đa dạng Chuyển động Stickman",
+      "score": 20,
+      "max_score": 20
+    },
+    {
+      "name": "Hiển thị Font Tiếng Việt/Anh & Safe Zone",
+      "score": 20,
+      "max_score": 20
+    },
+    {
+      "name": "Đóng gói Thumbnail, Tiêu đề & Hashtag Sạch",
+      "score": 15,
+      "max_score": 15
+    }
+  ],
+  "fatal_errors": [],
+  "warnings": [],
+  "metrics": {
+    "shot_count": 6,
+    "estimated_total_sec": 35.8,
+    "avg_shot_sec": 5.97,
+    "unique_poses": 6,
+    "unique_props": 6,
+    "voice": "vi-VN-NamMinhNeural",
+    "ratio": "9:16"
+  }
+}

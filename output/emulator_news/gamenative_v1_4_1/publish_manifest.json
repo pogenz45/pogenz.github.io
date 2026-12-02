@@ -1,0 +1,54 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\gamenative_v1_4_1\\gamenative_v1_4_1.mp4",
+  "title": "GameNative v1.4.1: Cập nhật mới cực hot cho mobile #shorts",
+  "description": "Tổng hợp nhanh bản cập nhật v1.4.1 (Android (Windows/Steam/Epic/GOG)).\nNguồn chính thức đã xác minh: https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.1\n\n#gamenative #gamepcandroid #winlator #steamandroid #gamemobile",
+  "caption": "GameNative v1.4.1 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+  "hashtags": [
+    "gamenative",
+    "gamepcandroid",
+    "winlator",
+    "steamandroid",
+    "gamemobile"
+  ],
+  "tags": [
+    "gamenative",
+    "gamepcandroid",
+    "winlator",
+    "steamandroid",
+    "gamemobile",
+    "shorts",
+    "emulator"
+  ],
+  "scheduled_at": "2026-11-27T14:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "GameNative v1.4.1 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+      "hashtags": [
+        "gamenative",
+        "gamepcandroid",
+        "winlator",
+        "steamandroid",
+        "gamemobile"
+      ],
+      "scheduled_at": "2026-11-27T14:00:00"
+    },
+    "tiktok_2": {
+      "caption": "GameNative: Cập nhật mới trên Android",
+      "hashtags": [
+        "gamenative",
+        "gamepcandroid",
+        "winlator",
+        "steamandroid",
+        "gamemobile"
+      ],
+      "scheduled_at": "2026-11-27T15:30:00"
+    }
+  }
+}

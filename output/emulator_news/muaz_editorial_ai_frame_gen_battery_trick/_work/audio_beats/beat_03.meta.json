@@ -1,0 +1,148 @@
+{
+  "fingerprint": "e9387556233befb6",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 6.624,
+  "word_timings": [
+    {
+      "text": "Khi",
+      "start_sec": 0.1,
+      "end_sec": 0.37412500000000004
+    },
+    {
+      "text": "GPU",
+      "start_sec": 0.374125,
+      "end_sec": 0.867541
+    },
+    {
+      "text": "không",
+      "start_sec": 0.867541,
+      "end_sec": 1.064916
+    },
+    {
+      "text": "bị",
+      "start_sec": 1.064916,
+      "end_sec": 1.196499
+    },
+    {
+      "text": "ép",
+      "start_sec": 1.1965,
+      "end_sec": 1.360958
+    },
+    {
+      "text": "chạy",
+      "start_sec": 1.360958,
+      "end_sec": 1.5144579999999999
+    },
+    {
+      "text": "tối",
+      "start_sec": 1.514458,
+      "end_sec": 1.7118330000000002
+    },
+    {
+      "text": "đa",
+      "start_sec": 1.711833,
+      "end_sec": 1.832458
+    },
+    {
+      "text": "công",
+      "start_sec": 1.832458,
+      "end_sec": 1.996916
+    },
+    {
+      "text": "suất",
+      "start_sec": 1.996916,
+      "end_sec": 2.227166
+    },
+    {
+      "text": "nhiệt",
+      "start_sec": 2.413583,
+      "end_sec": 2.610958
+    },
+    {
+      "text": "độ",
+      "start_sec": 2.610958,
+      "end_sec": 2.797374
+    },
+    {
+      "text": "hạ",
+      "start_sec": 2.797375,
+      "end_sec": 2.9618330000000004
+    },
+    {
+      "text": "hẳn",
+      "start_sec": 2.961833,
+      "end_sec": 3.214041
+    },
+    {
+      "text": "và",
+      "start_sec": 3.214041,
+      "end_sec": 3.323666
+    },
+    {
+      "text": "đường",
+      "start_sec": 3.323666,
+      "end_sec": 3.5100819999999997
+    },
+    {
+      "text": "frame",
+      "start_sec": 3.510083,
+      "end_sec": 3.762291
+    },
+    {
+      "text": "time",
+      "start_sec": 3.762291,
+      "end_sec": 4.003499
+    },
+    {
+      "text": "giữ",
+      "start_sec": 4.0035,
+      "end_sec": 4.146040999999999
+    },
+    {
+      "text": "phẳng",
+      "start_sec": 4.146041,
+      "end_sec": 4.409207
+    },
+    {
+      "text": "đều",
+      "start_sec": 4.409208,
+      "end_sec": 4.595624
+    },
+    {
+      "text": "thay",
+      "start_sec": 4.595625,
+      "end_sec": 4.771041
+    },
+    {
+      "text": "vì",
+      "start_sec": 4.771041,
+      "end_sec": 4.891666000000001
+    },
+    {
+      "text": "giật",
+      "start_sec": 4.891666,
+      "end_sec": 5.045166
+    },
+    {
+      "text": "khựng",
+      "start_sec": 5.045166,
+      "end_sec": 5.308332
+    },
+    {
+      "text": "vì",
+      "start_sec": 5.308333,
+      "end_sec": 5.439916
+    },
+    {
+      "text": "quá",
+      "start_sec": 5.439916,
+      "end_sec": 5.6263320000000006
+    },
+    {
+      "text": "nhiệt",
+      "start_sec": 5.626333,
+      "end_sec": 5.878541
+    }
+  ],
+  "sentence_cues": []
+}

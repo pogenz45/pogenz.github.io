@@ -1,0 +1,213 @@
+{
+  "fingerprint": "083d742ae516bff5",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 9.648,
+  "word_timings": [
+    {
+      "text": "Theo",
+      "start_sec": 0.1,
+      "end_sec": 0.28975
+    },
+    {
+      "text": "thông",
+      "start_sec": 0.28975,
+      "end_sec": 0.468291
+    },
+    {
+      "text": "tin",
+      "start_sec": 0.468291,
+      "end_sec": 0.624541
+    },
+    {
+      "text": "phát",
+      "start_sec": 0.624541,
+      "end_sec": 0.780791
+    },
+    {
+      "text": "hành",
+      "start_sec": 0.780791,
+      "end_sec": 0.948207
+    },
+    {
+      "text": "chính",
+      "start_sec": 0.948208,
+      "end_sec": 1.137958
+    },
+    {
+      "text": "thức",
+      "start_sec": 1.137958,
+      "end_sec": 1.327708
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.50625,
+      "end_sec": 1.751791
+    },
+    {
+      "text": "v0",
+      "start_sec": 1.751791,
+      "end_sec": 2.120082
+    },
+    {
+      "text": "10",
+      "start_sec": 2.120083,
+      "end_sec": 2.320958
+    },
+    {
+      "text": "tập",
+      "start_sec": 2.321,
+      "end_sec": 2.5442080000000002
+    },
+    {
+      "text": "trung",
+      "start_sec": 2.544208,
+      "end_sec": 2.756249
+    },
+    {
+      "text": "vào",
+      "start_sec": 2.75625,
+      "end_sec": 2.8901660000000002
+    },
+    {
+      "text": "nâng",
+      "start_sec": 2.890166,
+      "end_sec": 3.068749
+    },
+    {
+      "text": "cấp",
+      "start_sec": 3.06875,
+      "end_sec": 3.225
+    },
+    {
+      "text": "trải",
+      "start_sec": 3.225,
+      "end_sec": 3.38125
+    },
+    {
+      "text": "nghiệm",
+      "start_sec": 3.38125,
+      "end_sec": 3.5932910000000002
+    },
+    {
+      "text": "người",
+      "start_sec": 3.593291,
+      "end_sec": 3.7941659999999997
+    },
+    {
+      "text": "dùng",
+      "start_sec": 3.794208,
+      "end_sec": 4.062041
+    },
+    {
+      "text": "và",
+      "start_sec": 4.062041,
+      "end_sec": 4.173666
+    },
+    {
+      "text": "khả",
+      "start_sec": 4.173666,
+      "end_sec": 4.352249
+    },
+    {
+      "text": "năng",
+      "start_sec": 4.35225,
+      "end_sec": 4.541957999999999
+    },
+    {
+      "text": "tương",
+      "start_sec": 4.541958,
+      "end_sec": 4.731708
+    },
+    {
+      "text": "thích",
+      "start_sec": 4.731708,
+      "end_sec": 4.887958
+    },
+    {
+      "text": "thiết",
+      "start_sec": 4.887958,
+      "end_sec": 5.044208
+    },
+    {
+      "text": "bị",
+      "start_sec": 5.044208,
+      "end_sec": 5.2897490000000005
+    },
+    {
+      "text": "Đây",
+      "start_sec": 6.032125,
+      "end_sec": 6.277666
+    },
+    {
+      "text": "là",
+      "start_sec": 6.277666,
+      "end_sec": 6.366957
+    },
+    {
+      "text": "bản",
+      "start_sec": 6.366958,
+      "end_sec": 6.5789990000000005
+    },
+    {
+      "text": "cập",
+      "start_sec": 6.579,
+      "end_sec": 6.746416
+    },
+    {
+      "text": "nhật",
+      "start_sec": 6.746416,
+      "end_sec": 6.947291
+    },
+    {
+      "text": "rất",
+      "start_sec": 6.947333,
+      "end_sec": 7.103583
+    },
+    {
+      "text": "đáng",
+      "start_sec": 7.103583,
+      "end_sec": 7.326791
+    },
+    {
+      "text": "thử",
+      "start_sec": 7.326791,
+      "end_sec": 7.549999
+    },
+    {
+      "text": "nếu",
+      "start_sec": 7.55,
+      "end_sec": 7.70625
+    },
+    {
+      "text": "máy",
+      "start_sec": 7.70625,
+      "end_sec": 7.8625
+    },
+    {
+      "text": "bạn",
+      "start_sec": 7.8625,
+      "end_sec": 8.096875
+    },
+    {
+      "text": "từng",
+      "start_sec": 8.096875,
+      "end_sec": 8.33125
+    },
+    {
+      "text": "gặp",
+      "start_sec": 8.33125,
+      "end_sec": 8.4875
+    },
+    {
+      "text": "giật",
+      "start_sec": 8.4875,
+      "end_sec": 8.666083
+    },
+    {
+      "text": "lag",
+      "start_sec": 8.666083,
+      "end_sec": 8.900458
+    }
+  ],
+  "sentence_cues": []
+}

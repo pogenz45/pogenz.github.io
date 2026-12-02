@@ -1,0 +1,218 @@
+{
+  "fingerprint": "00b971186fe5efe1",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 10.056,
+  "word_timings": [
+    {
+      "text": "Theo",
+      "start_sec": 0.1,
+      "end_sec": 0.28975
+    },
+    {
+      "text": "thông",
+      "start_sec": 0.28975,
+      "end_sec": 0.468291
+    },
+    {
+      "text": "tin",
+      "start_sec": 0.468291,
+      "end_sec": 0.624541
+    },
+    {
+      "text": "phát",
+      "start_sec": 0.624541,
+      "end_sec": 0.780791
+    },
+    {
+      "text": "hành",
+      "start_sec": 0.780791,
+      "end_sec": 0.948207
+    },
+    {
+      "text": "chính",
+      "start_sec": 0.948208,
+      "end_sec": 1.137958
+    },
+    {
+      "text": "thức",
+      "start_sec": 1.137958,
+      "end_sec": 1.327708
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.495083,
+      "end_sec": 1.740624
+    },
+    {
+      "text": "v0",
+      "start_sec": 1.740625,
+      "end_sec": 2.0865819
+    },
+    {
+      "text": "4",
+      "start_sec": 2.086625,
+      "end_sec": 2.3879580000000002
+    },
+    {
+      "text": "0",
+      "start_sec": 2.544208,
+      "end_sec": 2.7897489999999996
+    },
+    {
+      "text": "tập",
+      "start_sec": 2.78975,
+      "end_sec": 2.979458
+    },
+    {
+      "text": "trung",
+      "start_sec": 2.979458,
+      "end_sec": 3.180333
+    },
+    {
+      "text": "vào",
+      "start_sec": 3.180375,
+      "end_sec": 3.3142910000000003
+    },
+    {
+      "text": "nâng",
+      "start_sec": 3.314291,
+      "end_sec": 3.481707
+    },
+    {
+      "text": "cấp",
+      "start_sec": 3.481708,
+      "end_sec": 3.637958
+    },
+    {
+      "text": "trải",
+      "start_sec": 3.637958,
+      "end_sec": 3.794208
+    },
+    {
+      "text": "nghiệm",
+      "start_sec": 3.794208,
+      "end_sec": 4.0062489999999995
+    },
+    {
+      "text": "người",
+      "start_sec": 4.00625,
+      "end_sec": 4.207125
+    },
+    {
+      "text": "dùng",
+      "start_sec": 4.207125,
+      "end_sec": 4.463832999999999
+    },
+    {
+      "text": "và",
+      "start_sec": 4.463833,
+      "end_sec": 4.575458
+    },
+    {
+      "text": "khả",
+      "start_sec": 4.575458,
+      "end_sec": 4.753999
+    },
+    {
+      "text": "năng",
+      "start_sec": 4.754,
+      "end_sec": 4.94375
+    },
+    {
+      "text": "tương",
+      "start_sec": 4.94375,
+      "end_sec": 5.144625
+    },
+    {
+      "text": "thích",
+      "start_sec": 5.144625,
+      "end_sec": 5.300875
+    },
+    {
+      "text": "thiết",
+      "start_sec": 5.300875,
+      "end_sec": 5.445957999999999
+    },
+    {
+      "text": "bị",
+      "start_sec": 5.446,
+      "end_sec": 5.691541
+    },
+    {
+      "text": "Đây",
+      "start_sec": 6.433916,
+      "end_sec": 6.679457
+    },
+    {
+      "text": "là",
+      "start_sec": 6.679458,
+      "end_sec": 6.768749000000001
+    },
+    {
+      "text": "bản",
+      "start_sec": 6.76875,
+      "end_sec": 6.980791
+    },
+    {
+      "text": "cập",
+      "start_sec": 6.980791,
+      "end_sec": 7.148207
+    },
+    {
+      "text": "nhật",
+      "start_sec": 7.148208,
+      "end_sec": 7.349083
+    },
+    {
+      "text": "rất",
+      "start_sec": 7.349125,
+      "end_sec": 7.505375
+    },
+    {
+      "text": "đáng",
+      "start_sec": 7.505375,
+      "end_sec": 7.7285829999999995
+    },
+    {
+      "text": "thử",
+      "start_sec": 7.728583,
+      "end_sec": 7.951791
+    },
+    {
+      "text": "nếu",
+      "start_sec": 7.951791,
+      "end_sec": 8.108041
+    },
+    {
+      "text": "máy",
+      "start_sec": 8.108041,
+      "end_sec": 8.264291
+    },
+    {
+      "text": "bạn",
+      "start_sec": 8.264291,
+      "end_sec": 8.498666
+    },
+    {
+      "text": "từng",
+      "start_sec": 8.498666,
+      "end_sec": 8.733041
+    },
+    {
+      "text": "gặp",
+      "start_sec": 8.733041,
+      "end_sec": 8.889291
+    },
+    {
+      "text": "giật",
+      "start_sec": 8.889291,
+      "end_sec": 9.067874
+    },
+    {
+      "text": "lag",
+      "start_sec": 9.067875,
+      "end_sec": 9.30225
+    }
+  ],
+  "sentence_cues": []
+}

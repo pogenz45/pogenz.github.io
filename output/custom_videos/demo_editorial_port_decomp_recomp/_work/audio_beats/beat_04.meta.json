@@ -1,0 +1,143 @@
+{
+  "fingerprint": "eecb0a1dd2c78a1a",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 6.432,
+  "word_timings": [
+    {
+      "text": "Vì",
+      "start_sec": 0.1,
+      "end_sec": 0.363166
+    },
+    {
+      "text": "bỏ",
+      "start_sec": 0.363166,
+      "end_sec": 0.560541
+    },
+    {
+      "text": "qua",
+      "start_sec": 0.560541,
+      "end_sec": 0.7469159999999999
+    },
+    {
+      "text": "lớp",
+      "start_sec": 0.746916,
+      "end_sec": 0.933332
+    },
+    {
+      "text": "giả",
+      "start_sec": 0.933333,
+      "end_sec": 1.097791
+    },
+    {
+      "text": "lập",
+      "start_sec": 1.097791,
+      "end_sec": 1.2732489999999999
+    },
+    {
+      "text": "dịch",
+      "start_sec": 1.27325,
+      "end_sec": 1.42675
+    },
+    {
+      "text": "lại",
+      "start_sec": 1.42675,
+      "end_sec": 1.6460409999999999
+    },
+    {
+      "text": "liên",
+      "start_sec": 1.646041,
+      "end_sec": 1.8434160000000002
+    },
+    {
+      "text": "tục",
+      "start_sec": 1.843416,
+      "end_sec": 2.084624
+    },
+    {
+      "text": "game",
+      "start_sec": 2.260083,
+      "end_sec": 2.534208
+    },
+    {
+      "text": "chạy",
+      "start_sec": 2.534208,
+      "end_sec": 2.742541
+    },
+    {
+      "text": "native",
+      "start_sec": 2.742541,
+      "end_sec": 3.126332
+    },
+    {
+      "text": "thường",
+      "start_sec": 3.126333,
+      "end_sec": 3.3565829999999997
+    },
+    {
+      "text": "đạt",
+      "start_sec": 3.356583,
+      "end_sec": 3.488166
+    },
+    {
+      "text": "sáu",
+      "start_sec": 3.488166,
+      "end_sec": 3.674541
+    },
+    {
+      "text": "mươi",
+      "start_sec": 3.674541,
+      "end_sec": 3.773207
+    },
+    {
+      "text": "khung",
+      "start_sec": 3.77325,
+      "end_sec": 3.9377079999999998
+    },
+    {
+      "text": "hình",
+      "start_sec": 3.937708,
+      "end_sec": 4.080249
+    },
+    {
+      "text": "mượt",
+      "start_sec": 4.08025,
+      "end_sec": 4.354375
+    },
+    {
+      "text": "mà",
+      "start_sec": 4.354375,
+      "end_sec": 4.55175
+    },
+    {
+      "text": "ngay",
+      "start_sec": 4.55175,
+      "end_sec": 4.716208
+    },
+    {
+      "text": "trên",
+      "start_sec": 4.716208,
+      "end_sec": 4.880666
+    },
+    {
+      "text": "điện",
+      "start_sec": 4.880708,
+      "end_sec": 5.045166
+    },
+    {
+      "text": "thoại",
+      "start_sec": 5.045166,
+      "end_sec": 5.231582
+    },
+    {
+      "text": "tầm",
+      "start_sec": 5.231583,
+      "end_sec": 5.428958
+    },
+    {
+      "text": "trung",
+      "start_sec": 5.428958,
+      "end_sec": 5.692124
+    }
+  ],
+  "sentence_cues": []
+}

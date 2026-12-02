@@ -1,0 +1,353 @@
+{
+  "fingerprint": "e0f010c6a82625ba",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 23.832,
+  "word_timings": [
+    {
+      "text": "Bước",
+      "start_sec": 0.1,
+      "end_sec": 0.356708
+    },
+    {
+      "text": "năm",
+      "start_sec": 0.356708,
+      "end_sec": 0.6133740000000001
+    },
+    {
+      "text": "là",
+      "start_sec": 0.613375,
+      "end_sec": 0.780791
+    },
+    {
+      "text": "cài",
+      "start_sec": 0.780791,
+      "end_sec": 1.015166
+    },
+    {
+      "text": "Lossless",
+      "start_sec": 1.015166,
+      "end_sec": 1.383457
+    },
+    {
+      "text": "Scaling",
+      "start_sec": 1.3835,
+      "end_sec": 1.841083
+    },
+    {
+      "text": "ngay",
+      "start_sec": 1.841083,
+      "end_sec": 2.041958
+    },
+    {
+      "text": "trong",
+      "start_sec": 2.041958,
+      "end_sec": 2.2874990000000004
+    },
+    {
+      "text": "app",
+      "start_sec": 2.2875,
+      "end_sec": 2.454916
+    },
+    {
+      "text": "Lấy",
+      "start_sec": 3.197333,
+      "end_sec": 3.453999
+    },
+    {
+      "text": "file",
+      "start_sec": 3.454,
+      "end_sec": 3.6772080000000003
+    },
+    {
+      "text": "Lossless",
+      "start_sec": 3.67725,
+      "end_sec": 4.034375
+    },
+    {
+      "text": "chấm",
+      "start_sec": 4.034375,
+      "end_sec": 4.30225
+    },
+    {
+      "text": "DLL",
+      "start_sec": 4.30225,
+      "end_sec": 4.826791
+    },
+    {
+      "text": "từ",
+      "start_sec": 4.826791,
+      "end_sec": 5.005374
+    },
+    {
+      "text": "phần",
+      "start_sec": 5.005375,
+      "end_sec": 5.20625
+    },
+    {
+      "text": "mềm",
+      "start_sec": 5.20625,
+      "end_sec": 5.407125
+    },
+    {
+      "text": "Lossless",
+      "start_sec": 5.407125,
+      "end_sec": 5.76425
+    },
+    {
+      "text": "Scaling",
+      "start_sec": 5.764291,
+      "end_sec": 6.177249
+    },
+    {
+      "text": "bản",
+      "start_sec": 6.17725,
+      "end_sec": 6.389291
+    },
+    {
+      "text": "quyền",
+      "start_sec": 6.389291,
+      "end_sec": 6.601332
+    },
+    {
+      "text": "trên",
+      "start_sec": 6.601333,
+      "end_sec": 6.779916
+    },
+    {
+      "text": "Windows",
+      "start_sec": 6.779916,
+      "end_sec": 7.226332
+    },
+    {
+      "text": "chép",
+      "start_sec": 7.404916,
+      "end_sec": 7.661624
+    },
+    {
+      "text": "vào",
+      "start_sec": 7.661625,
+      "end_sec": 7.851333
+    },
+    {
+      "text": "thư",
+      "start_sec": 7.851333,
+      "end_sec": 8.007583
+    },
+    {
+      "text": "mục",
+      "start_sec": 8.007583,
+      "end_sec": 8.174999
+    },
+    {
+      "text": "Download",
+      "start_sec": 8.175,
+      "end_sec": 8.599125
+    },
+    {
+      "text": "hoặc",
+      "start_sec": 8.599125,
+      "end_sec": 8.8
+    },
+    {
+      "text": "Documents",
+      "start_sec": 8.8,
+      "end_sec": 9.3915
+    },
+    {
+      "text": "Emulation",
+      "start_sec": 9.558916,
+      "end_sec": 10.228541
+    },
+    {
+      "text": "bios",
+      "start_sec": 10.384833,
+      "end_sec": 10.853583
+    },
+    {
+      "text": "hay",
+      "start_sec": 11.032125,
+      "end_sec": 11.210708
+    },
+    {
+      "text": "bấm",
+      "start_sec": 11.210708,
+      "end_sec": 11.400458
+    },
+    {
+      "text": "Pick",
+      "start_sec": 11.400458,
+      "end_sec": 11.612499
+    },
+    {
+      "text": "Lossless",
+      "start_sec": 11.6125,
+      "end_sec": 11.9585
+    },
+    {
+      "text": "chấm",
+      "start_sec": 11.9585,
+      "end_sec": 12.215166
+    },
+    {
+      "text": "DLL",
+      "start_sec": 12.215166,
+      "end_sec": 12.750874
+    },
+    {
+      "text": "để",
+      "start_sec": 12.750875,
+      "end_sec": 12.918291
+    },
+    {
+      "text": "chọn",
+      "start_sec": 12.918291,
+      "end_sec": 13.174999
+    },
+    {
+      "text": "tay",
+      "start_sec": 13.175,
+      "end_sec": 13.420541
+    },
+    {
+      "text": "Sau",
+      "start_sec": 14.168291,
+      "end_sec": 14.424999
+    },
+    {
+      "text": "đó",
+      "start_sec": 14.425,
+      "end_sec": 14.625875
+    },
+    {
+      "text": "vào",
+      "start_sec": 14.625875,
+      "end_sec": 14.770958
+    },
+    {
+      "text": "Performance",
+      "start_sec": 14.771,
+      "end_sec": 15.340166
+    },
+    {
+      "text": "bật",
+      "start_sec": 15.340166,
+      "end_sec": 15.485249
+    },
+    {
+      "text": "Frame",
+      "start_sec": 15.48525,
+      "end_sec": 15.719625
+    },
+    {
+      "text": "generation",
+      "start_sec": 15.719625,
+      "end_sec": 16.355791
+    },
+    {
+      "text": "chọn",
+      "start_sec": 16.48975,
+      "end_sec": 16.746416
+    },
+    {
+      "text": "Multiplier",
+      "start_sec": 16.746416,
+      "end_sec": 17.226332
+    },
+    {
+      "text": "2x",
+      "start_sec": 17.226333,
+      "end_sec": 17.616957
+    },
+    {
+      "text": "kéo",
+      "start_sec": 17.616958,
+      "end_sec": 17.862499
+    },
+    {
+      "text": "30",
+      "start_sec": 17.8625,
+      "end_sec": 18.186165900000002
+    },
+    {
+      "text": "FPS",
+      "start_sec": 18.186166,
+      "end_sec": 18.643749
+    },
+    {
+      "text": "lên",
+      "start_sec": 18.64375,
+      "end_sec": 18.822333
+    },
+    {
+      "text": "60",
+      "start_sec": 18.822333,
+      "end_sec": 19.179458
+    },
+    {
+      "text": "FPS",
+      "start_sec": 19.179458,
+      "end_sec": 19.614708
+    },
+    {
+      "text": "mượt",
+      "start_sec": 19.61475,
+      "end_sec": 19.89375
+    },
+    {
+      "text": "và",
+      "start_sec": 19.89375,
+      "end_sec": 20.05
+    },
+    {
+      "text": "giữ",
+      "start_sec": 20.05,
+      "end_sec": 20.217416
+    },
+    {
+      "text": "Motion",
+      "start_sec": 20.217416,
+      "end_sec": 20.619207
+    },
+    {
+      "text": "estimation",
+      "start_sec": 20.619208,
+      "end_sec": 21.456249
+    },
+    {
+      "text": "ở",
+      "start_sec": 21.45625,
+      "end_sec": 21.534375
+    },
+    {
+      "text": "50",
+      "start_sec": 21.534375,
+      "end_sec": 21.835707
+    },
+    {
+      "text": "phần",
+      "start_sec": 21.835708,
+      "end_sec": 22.047749
+    },
+    {
+      "text": "trăm",
+      "start_sec": 22.04775,
+      "end_sec": 22.2375
+    },
+    {
+      "text": "cho",
+      "start_sec": 22.2375,
+      "end_sec": 22.36025
+    },
+    {
+      "text": "nhẹ",
+      "start_sec": 22.36025,
+      "end_sec": 22.572291
+    },
+    {
+      "text": "GPU",
+      "start_sec": 22.572333,
+      "end_sec": 23.074583
+    }
+  ],
+  "sentence_cues": []
+}

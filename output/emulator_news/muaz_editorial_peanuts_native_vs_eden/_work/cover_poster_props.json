@@ -1,0 +1,22 @@
+{
+  "appBadge": "So Sánh Đối Đầu",
+  "appIcon": "⚔️",
+  "headlineLine1": "PEANUTS NATIVE",
+  "headlineLine2": "VS EDEN",
+  "headlineLine3": "CHỌN APP NÀO?",
+  "headlineAccentLine": 2,
+  "ribbonText": "AOT CHẠY THẲNG VS GIẢ LẬP",
+  "accentColor": "#F59E0B",
+  "proofTags": [
+    {
+      "tag": "PEANUTS",
+      "title": "87 game · Chạy thẳng AOT",
+      "color": "#FACC15"
+    },
+    {
+      "tag": "EDEN",
+      "title": "Đa game · Cài phát chơi ngay",
+      "color": "#38BDF8"
+    }
+  ]
+}

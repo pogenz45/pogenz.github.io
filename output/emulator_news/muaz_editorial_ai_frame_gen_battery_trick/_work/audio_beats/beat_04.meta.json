@@ -1,0 +1,158 @@
+{
+  "fingerprint": "8da84fb07dc5899f",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 6.936,
+  "word_timings": [
+    {
+      "text": "Lưu",
+      "start_sec": 0.1,
+      "end_sec": 0.35220799999999997
+    },
+    {
+      "text": "ý",
+      "start_sec": 0.352208,
+      "end_sec": 0.5166660000000001
+    },
+    {
+      "text": "nhỏ",
+      "start_sec": 0.516666,
+      "end_sec": 0.7578739999999999
+    },
+    {
+      "text": "là",
+      "start_sec": 0.757875,
+      "end_sec": 0.867541
+    },
+    {
+      "text": "Frame",
+      "start_sec": 0.867541,
+      "end_sec": 1.163582
+    },
+    {
+      "text": "Gen",
+      "start_sec": 1.163583,
+      "end_sec": 1.3828740000000002
+    },
+    {
+      "text": "từ",
+      "start_sec": 1.382875,
+      "end_sec": 1.536375
+    },
+    {
+      "text": "ba",
+      "start_sec": 1.536416,
+      "end_sec": 1.700874
+    },
+    {
+      "text": "mươi",
+      "start_sec": 1.700875,
+      "end_sec": 1.8215
+    },
+    {
+      "text": "khung",
+      "start_sec": 1.8215,
+      "end_sec": 2.0517499999999997
+    },
+    {
+      "text": "sẽ",
+      "start_sec": 2.05175,
+      "end_sec": 2.216208
+    },
+    {
+      "text": "tăng",
+      "start_sec": 2.216208,
+      "end_sec": 2.369708
+    },
+    {
+      "text": "nhẹ",
+      "start_sec": 2.36975,
+      "end_sec": 2.567125
+    },
+    {
+      "text": "độ",
+      "start_sec": 2.567125,
+      "end_sec": 2.7425409999999997
+    },
+    {
+      "text": "trễ",
+      "start_sec": 2.742541,
+      "end_sec": 2.885082
+    },
+    {
+      "text": "nút",
+      "start_sec": 2.885083,
+      "end_sec": 3.0605409999999997
+    },
+    {
+      "text": "bấm",
+      "start_sec": 3.060541,
+      "end_sec": 3.3346660000000004
+    },
+    {
+      "text": "nên",
+      "start_sec": 3.521041,
+      "end_sec": 3.7622489999999997
+    },
+    {
+      "text": "hợp",
+      "start_sec": 3.762291,
+      "end_sec": 3.970624
+    },
+    {
+      "text": "game",
+      "start_sec": 3.970625,
+      "end_sec": 4.189916
+    },
+    {
+      "text": "cốt",
+      "start_sec": 4.189916,
+      "end_sec": 4.387291
+    },
+    {
+      "text": "truyện",
+      "start_sec": 4.387291,
+      "end_sec": 4.573666
+    },
+    {
+      "text": "hơn",
+      "start_sec": 4.573666,
+      "end_sec": 4.825874000000001
+    },
+    {
+      "text": "là",
+      "start_sec": 4.825875,
+      "end_sec": 5.045166
+    },
+    {
+      "text": "game",
+      "start_sec": 5.045166,
+      "end_sec": 5.286374
+    },
+    {
+      "text": "đối",
+      "start_sec": 5.286416,
+      "end_sec": 5.406999
+    },
+    {
+      "text": "kháng",
+      "start_sec": 5.407,
+      "end_sec": 5.615333
+    },
+    {
+      "text": "tốc",
+      "start_sec": 5.615333,
+      "end_sec": 5.768833
+    },
+    {
+      "text": "độ",
+      "start_sec": 5.768875,
+      "end_sec": 5.922375000000001
+    },
+    {
+      "text": "cao",
+      "start_sec": 5.922375,
+      "end_sec": 6.1964999999999995
+    }
+  ],
+  "sentence_cues": []
+}

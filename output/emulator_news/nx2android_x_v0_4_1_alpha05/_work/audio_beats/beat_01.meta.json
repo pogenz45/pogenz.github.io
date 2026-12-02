@@ -1,0 +1,158 @@
+{
+  "fingerprint": "0bd40fe9288f4f14",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 11.712,
+  "word_timings": [
+    {
+      "text": "nx2androidX",
+      "start_sec": 0.1,
+      "end_sec": 1.196458
+    },
+    {
+      "text": "vừa",
+      "start_sec": 1.1965,
+      "end_sec": 1.3499999999999999
+    },
+    {
+      "text": "tung",
+      "start_sec": 1.35,
+      "end_sec": 1.525458
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.525458,
+      "end_sec": 1.722791
+    },
+    {
+      "text": "cập",
+      "start_sec": 1.722791,
+      "end_sec": 1.876291
+    },
+    {
+      "text": "nhật",
+      "start_sec": 1.876333,
+      "end_sec": 2.051749
+    },
+    {
+      "text": "v0",
+      "start_sec": 2.05175,
+      "end_sec": 2.380707
+    },
+    {
+      "text": "4",
+      "start_sec": 2.380708,
+      "end_sec": 2.6877079999999998
+    },
+    {
+      "text": "1-alpha05",
+      "start_sec": 2.687708,
+      "end_sec": 3.8280410000000002
+    },
+    {
+      "text": "dành",
+      "start_sec": 3.828083,
+      "end_sec": 4.0254579999999995
+    },
+    {
+      "text": "cho",
+      "start_sec": 4.025458,
+      "end_sec": 4.200874000000001
+    },
+    {
+      "text": "Android",
+      "start_sec": 4.200875,
+      "end_sec": 4.672375
+    },
+    {
+      "text": "Điểm",
+      "start_sec": 5.400875,
+      "end_sec": 5.642083
+    },
+    {
+      "text": "đáng",
+      "start_sec": 5.642125,
+      "end_sec": 5.806583
+    },
+    {
+      "text": "chú",
+      "start_sec": 5.806583,
+      "end_sec": 6.003958
+    },
+    {
+      "text": "ý",
+      "start_sec": 6.003958,
+      "end_sec": 6.157458
+    },
+    {
+      "text": "nhất",
+      "start_sec": 6.157458,
+      "end_sec": 6.387708
+    },
+    {
+      "text": "là",
+      "start_sec": 6.387708,
+      "end_sec": 6.683749
+    },
+    {
+      "text": "Frame",
+      "start_sec": 6.683791,
+      "end_sec": 6.979832
+    },
+    {
+      "text": "generation",
+      "start_sec": 6.979833,
+      "end_sec": 7.582874
+    },
+    {
+      "text": "is",
+      "start_sec": 7.582875,
+      "end_sec": 7.856999999999999
+    },
+    {
+      "text": "optional",
+      "start_sec": 7.857,
+      "end_sec": 8.350416000000001
+    },
+    {
+      "text": "and",
+      "start_sec": 8.350458,
+      "end_sec": 8.525874
+    },
+    {
+      "text": "off",
+      "start_sec": 8.525875,
+      "end_sec": 8.778082999999999
+    },
+    {
+      "text": "by",
+      "start_sec": 8.778083,
+      "end_sec": 8.942541
+    },
+    {
+      "text": "default",
+      "start_sec": 8.942541,
+      "end_sec": 9.337291
+    },
+    {
+      "text": "It",
+      "start_sec": 10.071916,
+      "end_sec": 10.324124
+    },
+    {
+      "text": "needs",
+      "start_sec": 10.324125,
+      "end_sec": 10.5215
+    },
+    {
+      "text": "your",
+      "start_sec": 10.5215,
+      "end_sec": 10.685958
+    },
+    {
+      "text": "own",
+      "start_sec": 10.685958,
+      "end_sec": 10.960083
+    }
+  ],
+  "sentence_cues": []
+}

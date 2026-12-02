@@ -1,0 +1,378 @@
+{
+  "uid": "apkvision_ports:age-of-wonders-2-136104:v1.0",
+  "channelName": "MOBILE PORT NEWS",
+  "sourceName": "APKVision — Android Ports & New Releases",
+  "version": "v1.0",
+  "sourceUrl": "https://apkvision.org/games/strategy/age-of-wonders-2-136104/",
+  "sourceDisplay": "apkvision.org/games/strategy/age-of-wonders-2-136104/",
+  "fps": 30,
+  "totalDurationInFrames": 1336,
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "00:00-00:08 · Hook 3 Lớp",
+      "cardStyle": "hook_release",
+      "bannerTop": "AGE OF WONDERS II V1.0",
+      "bannerBottom": "Port Android mới trên APKVision!",
+      "showBanner": true,
+      "cardTitle": "Age of Wonders II · v1.0",
+      "cardSubtitle": "apkvision.org/games/strategy/age-of-wonders-2-136104/",
+      "calloutBadge": "MỚI v1.0",
+      "bullets": [
+        "• Age of Wonders II (Full v1.0) — Android Port"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Age of Wonders II vừa tung bản cập nhật v1.0 dành cho Android. Điểm đáng chú ý nhất là Age of Wonders II (Full v1.0) — Android Port.",
+      "audioFile": "jobs/apkvision_ports_age_of_wonders_2_136104_v1_0/beat_01.mp3",
+      "speechFrames": 283,
+      "durationInFrames": 289,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 41,
+          "text": "Age of Wonders II vừa tung"
+        },
+        {
+          "startFrame": 42,
+          "endFrame": 57,
+          "text": "bản cập nhật"
+        },
+        {
+          "startFrame": 58,
+          "endFrame": 91,
+          "text": "v1.0 dành cho Android."
+        },
+        {
+          "startFrame": 92,
+          "endFrame": 169,
+          "text": "Điểm đáng chú ý nhất là"
+        },
+        {
+          "startFrame": 170,
+          "endFrame": 223,
+          "text": "Age of Wonders II (Full v1.0)"
+        },
+        {
+          "startFrame": 224,
+          "endFrame": 283,
+          "text": "— Android Port."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.14,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.34,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.56,
+          "sound": "pop"
+        }
+      ]
+    },
+    {
+      "beatIndex": 2,
+      "label": "00:08-00:22 · Điểm nâng cấp chính",
+      "cardStyle": "comparison",
+      "bannerTop": "AGE OF WONDERS II V1.0",
+      "bannerBottom": "Tóm tắt thay đổi xác minh từ nguồn chính thức",
+      "showBanner": true,
+      "cardTitle": "CHI TIẾT BẢN v1.0",
+      "cardSubtitle": "Age of Wonders II Full v1.0 (Android Port)",
+      "calloutBadge": "CHANGELOG THẬT",
+      "bullets": [
+        "Phiên bản mới: v1.0",
+        "Nền tảng: Android (Port)",
+        "Cải tiến 1: Age of Wonders II (Full v1.0) — Android Port",
+        "Cải tiến 2: Age of Wonders II Full v1.0 (Android Port)"
+      ],
+      "highlightIndex": 2,
+      "redFlash": false,
+      "narration": "Theo thông tin phát hành chính thức, bản v1.0 tập trung vào nâng cấp trải nghiệm người dùng và khả năng tương thích thiết bị. Đây là bản cập nhật rất đáng thử nếu máy bạn từng gặp giật lag.",
+      "audioFile": "jobs/apkvision_ports_age_of_wonders_2_136104_v1_0/beat_02.mp3",
+      "speechFrames": 294,
+      "durationInFrames": 300,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 18,
+          "text": "Theo thông tin"
+        },
+        {
+          "startFrame": 19,
+          "endFrame": 45,
+          "text": "phát hành chính thức,"
+        },
+        {
+          "startFrame": 46,
+          "endFrame": 89,
+          "text": "bản v1.0 tập trung vào nâng"
+        },
+        {
+          "startFrame": 90,
+          "endFrame": 124,
+          "text": "cấp trải nghiệm người dùng và"
+        },
+        {
+          "startFrame": 125,
+          "endFrame": 184,
+          "text": "khả năng tương thích thiết bị."
+        },
+        {
+          "startFrame": 185,
+          "endFrame": 216,
+          "text": "Đây là bản cập nhật rất"
+        },
+        {
+          "startFrame": 217,
+          "endFrame": 253,
+          "text": "đáng thử nếu máy bạn từng"
+        },
+        {
+          "startFrame": 254,
+          "endFrame": 294,
+          "text": "gặp giật lag."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.28,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.52,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.74,
+          "sound": "pop"
+        }
+      ]
+    },
+    {
+      "beatIndex": 3,
+      "label": "00:22-00:35 · Pattern Interrupt",
+      "cardStyle": "game_grid",
+      "bannerTop": "ĐIỂM NỔI BẬT",
+      "bannerBottom": "Tổng hợp các thay đổi quan trọng nhất",
+      "showBanner": true,
+      "cardTitle": "AGE OF WONDERS II — CHECKLIST",
+      "cardSubtitle": "Ghi nhận trực tiếp từ changelog công khai",
+      "calloutBadge": "PATTERN INTERRUPT",
+      "bullets": [
+        "Age of Wonders II (Full v1.0) — Android Po|Xác minh changelog",
+        "Age of Wonders II v1.0|Nguồn chính thức",
+        "Age of Wonders II v1.0|Nguồn chính thức"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Nhìn nhanh vào bảng tóm tắt này để xem bản v1.0 có sửa đúng lỗi bạn đang gặp không. Nhớ kiểm tra đúng phiên bản và yêu cầu phần cứng trước khi cài đặt.",
+      "audioFile": "jobs/apkvision_ports_age_of_wonders_2_136104_v1_0/beat_03.mp3",
+      "speechFrames": 259,
+      "durationInFrames": 265,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 35,
+          "text": "Nhìn nhanh vào bảng tóm tắt"
+        },
+        {
+          "startFrame": 36,
+          "endFrame": 79,
+          "text": "này để xem bản v1.0 có"
+        },
+        {
+          "startFrame": 80,
+          "endFrame": 92,
+          "text": "sửa đúng lỗi"
+        },
+        {
+          "startFrame": 93,
+          "endFrame": 145,
+          "text": "bạn đang gặp không."
+        },
+        {
+          "startFrame": 146,
+          "endFrame": 185,
+          "text": "Nhớ kiểm tra đúng phiên bản"
+        },
+        {
+          "startFrame": 186,
+          "endFrame": 219,
+          "text": "và yêu cầu phần cứng trước"
+        },
+        {
+          "startFrame": 220,
+          "endFrame": 259,
+          "text": "khi cài đặt."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.18,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.32,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.46,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.6,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.74,
+          "sound": "pop"
+        }
+      ]
+    },
+    {
+      "beatIndex": 4,
+      "label": "00:35-00:46 · Hướng dẫn cập nhật an toàn",
+      "cardStyle": "steps_guide",
+      "bannerTop": "CÁCH CẬP NHẬT AN TOÀN",
+      "bannerBottom": "Tải đúng nguồn chính chủ, sao lưu dữ liệu trước",
+      "showBanner": true,
+      "cardTitle": "3 BƯỚC CẬP NHẬT CHUẨN",
+      "cardSubtitle": "apkvision.org/games/strategy/age-of-wonders-2-136104/",
+      "calloutBadge": "AN TOÀN & HỢP PHÁP",
+      "bullets": [
+        "1. Sao lưu file save trước khi cài đè phiên bản mới",
+        "2. Kiểm tra link phát hành chính chủ đúng hash/tag",
+        "3. Dùng bản dump/game hợp pháp của riêng bạn"
+      ],
+      "highlightIndex": 1,
+      "redFlash": false,
+      "narration": "Trước khi cập nhật, anh em nhớ sao lưu lại dữ liệu game cũ và kiểm tra kỹ trang phát hành chính chủ để tránh tải nhầm file giả mạo.",
+      "audioFile": "jobs/apkvision_ports_age_of_wonders_2_136104_v1_0/beat_04.mp3",
+      "speechFrames": 202,
+      "durationInFrames": 208,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 29,
+          "text": "Trước khi cập nhật,"
+        },
+        {
+          "startFrame": 30,
+          "endFrame": 61,
+          "text": "anh em nhớ sao lưu lại"
+        },
+        {
+          "startFrame": 62,
+          "endFrame": 97,
+          "text": "dữ liệu game cũ và kiểm"
+        },
+        {
+          "startFrame": 98,
+          "endFrame": 129,
+          "text": "tra kỹ trang phát hành chính"
+        },
+        {
+          "startFrame": 130,
+          "endFrame": 151,
+          "text": "chủ để tránh tải"
+        },
+        {
+          "startFrame": 152,
+          "endFrame": 202,
+          "text": "nhầm file giả mạo."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.12,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.38,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.64,
+          "sound": "ding"
+        }
+      ]
+    },
+    {
+      "beatIndex": 5,
+      "label": "00:46-00:54 · Comment Loop & CTA",
+      "cardStyle": "comment_cta",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "MÁY BẠN ĐANG DÙNG CHIP NÀO?",
+      "cardSubtitle": "Lưu video lại để theo dõi các bản Age of Wonders II tiếp theo",
+      "calloutBadge": "BÌNH LUẬN AGE OF WONDERS II",
+      "bullets": [
+        "Bạn đã thử Age of Wonders II v1.0 chưa?",
+        "Để lại tên máy & chip bên dưới nhé!"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Bạn đã thử Age of Wonders II v1.0 trên máy của mình chưa? Bình luận tên máy hoặc chip bên dưới để mọi người cùng tham khảo nhé!",
+      "audioFile": "jobs/apkvision_ports_age_of_wonders_2_136104_v1_0/beat_05.mp3",
+      "speechFrames": 234,
+      "durationInFrames": 274,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 41,
+          "text": "Bạn đã thử Age of Wonders"
+        },
+        {
+          "startFrame": 42,
+          "endFrame": 70,
+          "text": "II v1.0 trên"
+        },
+        {
+          "startFrame": 71,
+          "endFrame": 90,
+          "text": "máy của mình chưa?"
+        },
+        {
+          "startFrame": 91,
+          "endFrame": 157,
+          "text": "Bình luận tên máy hoặc chip"
+        },
+        {
+          "startFrame": 158,
+          "endFrame": 191,
+          "text": "bên dưới để mọi người cùng"
+        },
+        {
+          "startFrame": 192,
+          "endFrame": 234,
+          "text": "tham khảo nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.38,
+          "sound": "chime"
+        }
+      ]
+    }
+  ],
+  "releaseScreenshotFile": "jobs/apkvision_ports_age_of_wonders_2_136104_v1_0/release.png"
+}

@@ -1,0 +1,213 @@
+{
+  "fingerprint": "ce7112e22a40e812",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 9.672,
+  "word_timings": [
+    {
+      "text": "Theo",
+      "start_sec": 0.1,
+      "end_sec": 0.28975
+    },
+    {
+      "text": "thông",
+      "start_sec": 0.28975,
+      "end_sec": 0.468291
+    },
+    {
+      "text": "tin",
+      "start_sec": 0.468291,
+      "end_sec": 0.624541
+    },
+    {
+      "text": "phát",
+      "start_sec": 0.624541,
+      "end_sec": 0.780791
+    },
+    {
+      "text": "hành",
+      "start_sec": 0.780791,
+      "end_sec": 0.948207
+    },
+    {
+      "text": "chính",
+      "start_sec": 0.948208,
+      "end_sec": 1.137958
+    },
+    {
+      "text": "thức",
+      "start_sec": 1.137958,
+      "end_sec": 1.327708
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.495083,
+      "end_sec": 1.740624
+    },
+    {
+      "text": "v0",
+      "start_sec": 1.740625,
+      "end_sec": 2.1870410000000002
+    },
+    {
+      "text": "2",
+      "start_sec": 2.187041,
+      "end_sec": 2.365624
+    },
+    {
+      "text": "tập",
+      "start_sec": 2.365625,
+      "end_sec": 2.5776660000000002
+    },
+    {
+      "text": "trung",
+      "start_sec": 2.577666,
+      "end_sec": 2.767416
+    },
+    {
+      "text": "vào",
+      "start_sec": 2.767416,
+      "end_sec": 2.901332
+    },
+    {
+      "text": "nâng",
+      "start_sec": 2.901333,
+      "end_sec": 3.0799160000000003
+    },
+    {
+      "text": "cấp",
+      "start_sec": 3.079916,
+      "end_sec": 3.236166
+    },
+    {
+      "text": "trải",
+      "start_sec": 3.236166,
+      "end_sec": 3.392416
+    },
+    {
+      "text": "nghiệm",
+      "start_sec": 3.392416,
+      "end_sec": 3.604457
+    },
+    {
+      "text": "người",
+      "start_sec": 3.604458,
+      "end_sec": 3.805333
+    },
+    {
+      "text": "dùng",
+      "start_sec": 3.805375,
+      "end_sec": 4.073208
+    },
+    {
+      "text": "và",
+      "start_sec": 4.073208,
+      "end_sec": 4.184833
+    },
+    {
+      "text": "khả",
+      "start_sec": 4.184833,
+      "end_sec": 4.363374
+    },
+    {
+      "text": "năng",
+      "start_sec": 4.363375,
+      "end_sec": 4.553125
+    },
+    {
+      "text": "tương",
+      "start_sec": 4.553125,
+      "end_sec": 4.742875
+    },
+    {
+      "text": "thích",
+      "start_sec": 4.742875,
+      "end_sec": 4.899125
+    },
+    {
+      "text": "thiết",
+      "start_sec": 4.899125,
+      "end_sec": 5.055375
+    },
+    {
+      "text": "bị",
+      "start_sec": 5.055375,
+      "end_sec": 5.300916
+    },
+    {
+      "text": "Đây",
+      "start_sec": 6.043291,
+      "end_sec": 6.288832
+    },
+    {
+      "text": "là",
+      "start_sec": 6.288833,
+      "end_sec": 6.378124000000001
+    },
+    {
+      "text": "bản",
+      "start_sec": 6.378125,
+      "end_sec": 6.590166
+    },
+    {
+      "text": "cập",
+      "start_sec": 6.590166,
+      "end_sec": 6.757582
+    },
+    {
+      "text": "nhật",
+      "start_sec": 6.757583,
+      "end_sec": 6.958458
+    },
+    {
+      "text": "rất",
+      "start_sec": 6.9585,
+      "end_sec": 7.11475
+    },
+    {
+      "text": "đáng",
+      "start_sec": 7.11475,
+      "end_sec": 7.3379579999999995
+    },
+    {
+      "text": "thử",
+      "start_sec": 7.337958,
+      "end_sec": 7.561166
+    },
+    {
+      "text": "nếu",
+      "start_sec": 7.561166,
+      "end_sec": 7.717416
+    },
+    {
+      "text": "máy",
+      "start_sec": 7.717416,
+      "end_sec": 7.873666
+    },
+    {
+      "text": "bạn",
+      "start_sec": 7.873666,
+      "end_sec": 8.108041
+    },
+    {
+      "text": "từng",
+      "start_sec": 8.108041,
+      "end_sec": 8.342416
+    },
+    {
+      "text": "gặp",
+      "start_sec": 8.342416,
+      "end_sec": 8.498666
+    },
+    {
+      "text": "giật",
+      "start_sec": 8.498666,
+      "end_sec": 8.677249
+    },
+    {
+      "text": "lag",
+      "start_sec": 8.67725,
+      "end_sec": 8.911625
+    }
+  ],
+  "sentence_cues": []
+}

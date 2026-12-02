@@ -1,0 +1,54 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\azahar_2127_0_1\\azahar_2127_0_1.mp4",
+  "title": "Azahar 2127.0.1: Cập nhật mới cực hot cho mobile #shorts",
+  "description": "Tổng hợp nhanh bản cập nhật Azahar 2127.0.1 (Android / iOS (libretro) / PC (3DS)).\nNguồn chính thức đã xác minh: https://github.com/azahar-emu/azahar/releases/tag/2127.0.1\n\n#azahar #gialap3ds #gialapandroid #gialapios #gamemobile",
+  "caption": "Azahar 2127.0.1 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+  "hashtags": [
+    "azahar",
+    "gialap3ds",
+    "gialapandroid",
+    "gialapios",
+    "gamemobile"
+  ],
+  "tags": [
+    "azahar",
+    "gialap3ds",
+    "gialapandroid",
+    "gialapios",
+    "gamemobile",
+    "shorts",
+    "emulator"
+  ],
+  "scheduled_at": "2026-11-27T17:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Azahar 2127.0.1 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+      "hashtags": [
+        "azahar",
+        "gialap3ds",
+        "gialapandroid",
+        "gialapios",
+        "gamemobile"
+      ],
+      "scheduled_at": "2026-11-27T17:00:00"
+    },
+    "tiktok_2": {
+      "caption": "Azahar: Cập nhật mới trên Android / iOS",
+      "hashtags": [
+        "azahar",
+        "gialap3ds",
+        "gialapandroid",
+        "gialapios",
+        "gamemobile"
+      ],
+      "scheduled_at": "2026-11-27T18:30:00"
+    }
+  }
+}

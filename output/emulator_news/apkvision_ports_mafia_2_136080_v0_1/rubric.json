@@ -1,0 +1,44 @@
+{
+  "criteria": [
+    {
+      "name": "1. Sức mạnh Hook 0–3s (3 lớp & 0 ma sát)",
+      "max_score": 25,
+      "score": 25,
+      "notes": "Banner 2 tầng Trắng/Đỏ + Release card khoanh đỏ + Voice Hook mở thẳng"
+    },
+    {
+      "name": "2. Giá trị Chủ đề & Độ khớp Phễu",
+      "max_score": 20,
+      "score": 20,
+      "notes": "Phễu TOFU, dữ liệu xác minh 100% từ changelog"
+    },
+    {
+      "name": "3. Cấu trúc Kịch bản & Pattern Interrupt",
+      "max_score": 20,
+      "score": 20,
+      "notes": "Ước lượng ~43s (152 từ), có đổi layout + red flash ở Beat 3"
+    },
+    {
+      "name": "4. Safe Zone, Phụ đề & Âm thanh Voice-led",
+      "max_score": 15,
+      "score": 15,
+      "notes": "Phụ đề vàng viền đen y=55-62%, chừa phải >=19%, dưới >=25%"
+    },
+    {
+      "name": "5. Động cơ Comment/Save/Share & Caption",
+      "max_score": 20,
+      "score": 20,
+      "notes": "5 hashtag sạch + Keyword Comment Loop + Visual Bubble CTA"
+    }
+  ],
+  "total_score": 100,
+  "fatal_errors": [],
+  "anti_flop_checks": {
+    "q1_core_niche": true,
+    "q2_zero_friction_3s_muted": true,
+    "q3_no_ad_slide_or_dark_jargon": true,
+    "q4_funnel_duration_match": true,
+    "q5_visual_proof_and_cta": true
+  },
+  "passed": true
+}

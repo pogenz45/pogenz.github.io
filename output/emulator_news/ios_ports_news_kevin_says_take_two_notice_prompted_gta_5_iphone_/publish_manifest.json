@@ -1,0 +1,54 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\ios_ports_news_kevin_says_take_two_notice_prompted_gta_5_iphone_\\ios_ports_news_kevin_says_take_two_notice_prompted_gta_5_iphone_.mp4",
+  "title": "iOS Port Mới: Kevin says Take-Two notice prompted GTA 5 iPhone port shutdown #shorts",
+  "description": "Tin mới về iOS Port: Kevin says Take-Two notice prompted GTA 5 iPhone port shutdown (iOS / iPadOS (Port)).\nNguồn tin công khai: https://news.google.com/rss/articles/CBMikgFBVV95cUxNR2k1aWRzZGpOckg1Z3VJVFRtc05OMFRTSHdYYzVHeFpMWFg0U3lTYVJSWVdSdC04NFd4ajJiVnJHM3FJSkRiV01OWTVodXRzaGJoT3B3VTJNZGU0SUEwVTAxMG5VU3pWMlhCLVBPU1VNSzJ6ckZNOUY3RnlrcjB6U3N6WGNkMHQxVmN3ZVhPcEk0dw?oc=5\n\n#iosport #iphonegaming #gameportios #appstore #gamemobile",
+  "caption": "Tin nóng iOS Port: bạn đã thử tựa game này trên điện thoại chưa?",
+  "hashtags": [
+    "iosport",
+    "iphonegaming",
+    "gameportios",
+    "appstore",
+    "gamemobile"
+  ],
+  "tags": [
+    "iosport",
+    "iphonegaming",
+    "gameportios",
+    "appstore",
+    "gamemobile",
+    "shorts",
+    "emulator"
+  ],
+  "scheduled_at": "2026-11-28T23:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Tin nóng iOS Port: bạn đã thử tựa game này trên điện thoại chưa?",
+      "hashtags": [
+        "iosport",
+        "iphonegaming",
+        "gameportios",
+        "appstore",
+        "gamemobile"
+      ],
+      "scheduled_at": "2026-11-28T23:00:00"
+    },
+    "tiktok_2": {
+      "caption": "iOS / iPhone Game Ports News (Google News RSS): Cập nhật mới trên iOS / iPadOS",
+      "hashtags": [
+        "iosport",
+        "iphonegaming",
+        "gameportios",
+        "appstore",
+        "gamemobile"
+      ],
+      "scheduled_at": "2026-11-29T00:30:00"
+    }
+  }
+}

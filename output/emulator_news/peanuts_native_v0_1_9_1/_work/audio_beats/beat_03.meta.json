@@ -1,0 +1,243 @@
+{
+  "fingerprint": "32fe2a39387e7520",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 16.272,
+  "word_timings": [
+    {
+      "text": "Trong",
+      "start_sec": 0.1,
+      "end_sec": 0.4125
+    },
+    {
+      "text": "changelog",
+      "start_sec": 0.4125,
+      "end_sec": 0.91475
+    },
+    {
+      "text": "mới",
+      "start_sec": 0.91475,
+      "end_sec": 1.22725
+    },
+    {
+      "text": "One",
+      "start_sec": 1.372333,
+      "end_sec": 1.595541
+    },
+    {
+      "text": "Piece",
+      "start_sec": 1.595541,
+      "end_sec": 1.852249
+    },
+    {
+      "text": "Pirate",
+      "start_sec": 1.85225,
+      "end_sec": 2.153583
+    },
+    {
+      "text": "Warriors",
+      "start_sec": 2.153583,
+      "end_sec": 2.499541
+    },
+    {
+      "text": "4",
+      "start_sec": 2.499541,
+      "end_sec": 2.834374
+    },
+    {
+      "text": "Sea",
+      "start_sec": 2.968291,
+      "end_sec": 3.213832
+    },
+    {
+      "text": "of",
+      "start_sec": 3.213833,
+      "end_sec": 3.3924160000000003
+    },
+    {
+      "text": "Stars",
+      "start_sec": 3.392416,
+      "end_sec": 3.626791
+    },
+    {
+      "text": "và",
+      "start_sec": 3.626791,
+      "end_sec": 3.727249
+    },
+    {
+      "text": "Final",
+      "start_sec": 3.72725,
+      "end_sec": 4.062041
+    },
+    {
+      "text": "Fantasy",
+      "start_sec": 4.062041,
+      "end_sec": 4.5531239999999995
+    },
+    {
+      "text": "Pixel",
+      "start_sec": 4.553125,
+      "end_sec": 4.899125
+    },
+    {
+      "text": "Remaster",
+      "start_sec": 4.899125,
+      "end_sec": 5.356707999999999
+    },
+    {
+      "text": "đều",
+      "start_sec": 5.356708,
+      "end_sec": 5.5241240000000005
+    },
+    {
+      "text": "chạy",
+      "start_sec": 5.524125,
+      "end_sec": 5.713832999999999
+    },
+    {
+      "text": "60",
+      "start_sec": 5.713833,
+      "end_sec": 6.0821250000000004
+    },
+    {
+      "text": "FPS",
+      "start_sec": 6.082125,
+      "end_sec": 6.50625
+    },
+    {
+      "text": "với",
+      "start_sec": 6.50625,
+      "end_sec": 6.617875
+    },
+    {
+      "text": "Turnip",
+      "start_sec": 6.617875,
+      "end_sec": 7.0085
+    },
+    {
+      "text": "Mario",
+      "start_sec": 7.750875,
+      "end_sec": 8.308916
+    },
+    {
+      "text": "Odyssey",
+      "start_sec": 8.308916,
+      "end_sec": 8.900416
+    },
+    {
+      "text": "Hogwarts",
+      "start_sec": 9.067875,
+      "end_sec": 9.436166
+    },
+    {
+      "text": "Legacy",
+      "start_sec": 9.436166,
+      "end_sec": 10.027666
+    },
+    {
+      "text": "NieR",
+      "start_sec": 10.228583,
+      "end_sec": 10.596874
+    },
+    {
+      "text": "Automata",
+      "start_sec": 10.596875,
+      "end_sec": 11.221875
+    },
+    {
+      "text": "và",
+      "start_sec": 11.221875,
+      "end_sec": 11.355791
+    },
+    {
+      "text": "Zelda",
+      "start_sec": 11.355791,
+      "end_sec": 11.634791
+    },
+    {
+      "text": "Breath",
+      "start_sec": 11.634833,
+      "end_sec": 11.913833
+    },
+    {
+      "text": "of",
+      "start_sec": 11.913833,
+      "end_sec": 12.070083
+    },
+    {
+      "text": "the",
+      "start_sec": 12.070083,
+      "end_sec": 12.170541
+    },
+    {
+      "text": "Wild",
+      "start_sec": 12.170541,
+      "end_sec": 12.438374
+    },
+    {
+      "text": "cũng",
+      "start_sec": 12.438375,
+      "end_sec": 12.717375
+    },
+    {
+      "text": "được",
+      "start_sec": 12.717416,
+      "end_sec": 12.851332
+    },
+    {
+      "text": "vá",
+      "start_sec": 12.851333,
+      "end_sec": 13.007583
+    },
+    {
+      "text": "tụt",
+      "start_sec": 13.007583,
+      "end_sec": 13.186166
+    },
+    {
+      "text": "khung",
+      "start_sec": 13.186166,
+      "end_sec": 13.375874
+    },
+    {
+      "text": "hình",
+      "start_sec": 13.375875,
+      "end_sec": 13.621416
+    },
+    {
+      "text": "chớp",
+      "start_sec": 13.788833,
+      "end_sec": 13.967416
+    },
+    {
+      "text": "sáng",
+      "start_sec": 13.967416,
+      "end_sec": 14.268749
+    },
+    {
+      "text": "và",
+      "start_sec": 14.26875,
+      "end_sec": 14.380375
+    },
+    {
+      "text": "tối",
+      "start_sec": 14.380375,
+      "end_sec": 14.625875
+    },
+    {
+      "text": "ưu",
+      "start_sec": 14.625875,
+      "end_sec": 14.804458
+    },
+    {
+      "text": "cho",
+      "start_sec": 14.804458,
+      "end_sec": 14.994208
+    },
+    {
+      "text": "Adreno",
+      "start_sec": 14.994208,
+      "end_sec": 15.518749
+    }
+  ],
+  "sentence_cues": []
+}

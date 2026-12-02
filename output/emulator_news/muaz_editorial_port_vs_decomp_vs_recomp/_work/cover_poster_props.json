@@ -1,0 +1,27 @@
+{
+  "appBadge": "Port · Decomp · Recomp",
+  "appIcon": "🎮",
+  "headlineLine1": "KHÔNG CẦN GIẢ LẬP",
+  "headlineLine2": "3 CÁCH CHƠI",
+  "headlineLine3": "GAME CŨ CỰC MƯỢT",
+  "headlineAccentLine": 2,
+  "ribbonText": "PORT · DECOMP · RECOMP",
+  "accentColor": "#8B5CF6",
+  "proofTags": [
+    {
+      "tag": "PORT",
+      "title": "Từ mã nguồn gốc",
+      "color": "#38BDF8"
+    },
+    {
+      "tag": "DECOMP",
+      "title": "Fan viết lại tay",
+      "color": "#FACC15"
+    },
+    {
+      "tag": "RECOMP",
+      "title": "Tool tự dịch mã",
+      "color": "#EC4899"
+    }
+  ]
+}

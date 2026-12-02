@@ -1,0 +1,143 @@
+{
+  "fingerprint": "6c6f02428f29a8b8",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 9.576,
+  "word_timings": [
+    {
+      "text": "Mafia",
+      "start_sec": 0.1,
+      "end_sec": 0.725
+    },
+    {
+      "text": "II",
+      "start_sec": 0.725,
+      "end_sec": 0.959375
+    },
+    {
+      "text": "vừa",
+      "start_sec": 0.959375,
+      "end_sec": 1.104458
+    },
+    {
+      "text": "tung",
+      "start_sec": 1.104458,
+      "end_sec": 1.3164989999999999
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.3165,
+      "end_sec": 1.528541
+    },
+    {
+      "text": "cập",
+      "start_sec": 1.528583,
+      "end_sec": 1.684833
+    },
+    {
+      "text": "nhật",
+      "start_sec": 1.684833,
+      "end_sec": 1.874541
+    },
+    {
+      "text": "v0",
+      "start_sec": 1.874541,
+      "end_sec": 2.2093739
+    },
+    {
+      "text": "1",
+      "start_sec": 2.209375,
+      "end_sec": 2.611166
+    },
+    {
+      "text": "1",
+      "start_sec": 2.611166,
+      "end_sec": 2.823207
+    },
+    {
+      "text": "dành",
+      "start_sec": 2.823208,
+      "end_sec": 3.0464160000000002
+    },
+    {
+      "text": "cho",
+      "start_sec": 3.046416,
+      "end_sec": 3.224999
+    },
+    {
+      "text": "Android",
+      "start_sec": 3.225,
+      "end_sec": 3.72725
+    },
+    {
+      "text": "Điểm",
+      "start_sec": 4.469625,
+      "end_sec": 4.7375
+    },
+    {
+      "text": "đáng",
+      "start_sec": 4.7375,
+      "end_sec": 4.9160829999999995
+    },
+    {
+      "text": "chú",
+      "start_sec": 4.916083,
+      "end_sec": 5.105791
+    },
+    {
+      "text": "ý",
+      "start_sec": 5.105791,
+      "end_sec": 5.273207
+    },
+    {
+      "text": "nhất",
+      "start_sec": 5.273208,
+      "end_sec": 5.518749000000001
+    },
+    {
+      "text": "là",
+      "start_sec": 5.51875,
+      "end_sec": 5.808916
+    },
+    {
+      "text": "Mafia",
+      "start_sec": 5.808916,
+      "end_sec": 6.277666
+    },
+    {
+      "text": "II",
+      "start_sec": 6.277666,
+      "end_sec": 6.634791
+    },
+    {
+      "text": "Full",
+      "start_sec": 6.779916,
+      "end_sec": 7.047749
+    },
+    {
+      "text": "v0",
+      "start_sec": 7.04775,
+      "end_sec": 7.393748899999999
+    },
+    {
+      "text": "1",
+      "start_sec": 7.39375,
+      "end_sec": 7.683916
+    },
+    {
+      "text": "1",
+      "start_sec": 7.683916,
+      "end_sec": 7.962916
+    },
+    {
+      "text": "Android",
+      "start_sec": 8.152666,
+      "end_sec": 8.554457
+    },
+    {
+      "text": "Port",
+      "start_sec": 8.554458,
+      "end_sec": 8.822333
+    }
+  ],
+  "sentence_cues": []
+}

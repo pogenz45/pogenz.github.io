@@ -1,0 +1,153 @@
+{
+  "fingerprint": "e757b5b0535e6db6",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 9.432,
+  "word_timings": [
+    {
+      "text": "Age",
+      "start_sec": 0.1,
+      "end_sec": 0.323208
+    },
+    {
+      "text": "of",
+      "start_sec": 0.323208,
+      "end_sec": 0.524083
+    },
+    {
+      "text": "Wonders",
+      "start_sec": 0.524125,
+      "end_sec": 0.836625
+    },
+    {
+      "text": "II",
+      "start_sec": 0.836625,
+      "end_sec": 1.0374999999999999
+    },
+    {
+      "text": "vừa",
+      "start_sec": 1.0375,
+      "end_sec": 1.171416
+    },
+    {
+      "text": "tung",
+      "start_sec": 1.171416,
+      "end_sec": 1.383457
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.3835,
+      "end_sec": 1.5955409999999999
+    },
+    {
+      "text": "cập",
+      "start_sec": 1.595541,
+      "end_sec": 1.751791
+    },
+    {
+      "text": "nhật",
+      "start_sec": 1.751791,
+      "end_sec": 1.941499
+    },
+    {
+      "text": "v1",
+      "start_sec": 1.9415,
+      "end_sec": 2.421416
+    },
+    {
+      "text": "0",
+      "start_sec": 2.421416,
+      "end_sec": 2.666957
+    },
+    {
+      "text": "dành",
+      "start_sec": 2.666958,
+      "end_sec": 2.867833
+    },
+    {
+      "text": "cho",
+      "start_sec": 2.867875,
+      "end_sec": 3.057583
+    },
+    {
+      "text": "Android",
+      "start_sec": 3.057583,
+      "end_sec": 3.5598330000000002
+    },
+    {
+      "text": "Điểm",
+      "start_sec": 4.30225,
+      "end_sec": 4.570083
+    },
+    {
+      "text": "đáng",
+      "start_sec": 4.570083,
+      "end_sec": 4.748666
+    },
+    {
+      "text": "chú",
+      "start_sec": 4.748666,
+      "end_sec": 4.949541
+    },
+    {
+      "text": "ý",
+      "start_sec": 4.949541,
+      "end_sec": 5.116957
+    },
+    {
+      "text": "nhất",
+      "start_sec": 5.116958,
+      "end_sec": 5.362499000000001
+    },
+    {
+      "text": "là",
+      "start_sec": 5.3625,
+      "end_sec": 5.675
+    },
+    {
+      "text": "Age",
+      "start_sec": 5.675,
+      "end_sec": 5.842416
+    },
+    {
+      "text": "of",
+      "start_sec": 5.842416,
+      "end_sec": 6.054457
+    },
+    {
+      "text": "Wonders",
+      "start_sec": 6.054458,
+      "end_sec": 6.333458
+    },
+    {
+      "text": "II",
+      "start_sec": 6.3335,
+      "end_sec": 6.6795
+    },
+    {
+      "text": "Full",
+      "start_sec": 6.824541,
+      "end_sec": 7.103541
+    },
+    {
+      "text": "v1",
+      "start_sec": 7.103583,
+      "end_sec": 7.471874000000001
+    },
+    {
+      "text": "0",
+      "start_sec": 7.471875,
+      "end_sec": 7.829
+    },
+    {
+      "text": "Android",
+      "start_sec": 7.996416,
+      "end_sec": 8.387041
+    },
+    {
+      "text": "Port",
+      "start_sec": 8.387041,
+      "end_sec": 8.677207
+    }
+  ],
+  "sentence_cues": []
+}

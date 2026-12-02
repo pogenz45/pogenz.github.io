@@ -1,0 +1,163 @@
+{
+  "fingerprint": "4818dbdb69ed29a5",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 10.632,
+  "word_timings": [
+    {
+      "text": "Disco",
+      "start_sec": 0.1,
+      "end_sec": 0.53525
+    },
+    {
+      "text": "Elysium",
+      "start_sec": 0.53525,
+      "end_sec": 1.082125
+    },
+    {
+      "text": "The",
+      "start_sec": 1.082125,
+      "end_sec": 1.249541
+    },
+    {
+      "text": "Final",
+      "start_sec": 1.249541,
+      "end_sec": 1.539707
+    },
+    {
+      "text": "Cut",
+      "start_sec": 1.53975,
+      "end_sec": 1.796416
+    },
+    {
+      "text": "vừa",
+      "start_sec": 1.796416,
+      "end_sec": 1.963832
+    },
+    {
+      "text": "tung",
+      "start_sec": 1.963833,
+      "end_sec": 2.153583
+    },
+    {
+      "text": "bản",
+      "start_sec": 2.153583,
+      "end_sec": 2.3544579999999997
+    },
+    {
+      "text": "cập",
+      "start_sec": 2.354458,
+      "end_sec": 2.510708
+    },
+    {
+      "text": "nhật",
+      "start_sec": 2.510708,
+      "end_sec": 2.7004580000000002
+    },
+    {
+      "text": "v0",
+      "start_sec": 2.700458,
+      "end_sec": 3.0129159
+    },
+    {
+      "text": "10",
+      "start_sec": 3.012958,
+      "end_sec": 3.2138329999999997
+    },
+    {
+      "text": "dành",
+      "start_sec": 3.213833,
+      "end_sec": 3.4370410000000002
+    },
+    {
+      "text": "cho",
+      "start_sec": 3.437041,
+      "end_sec": 3.604457
+    },
+    {
+      "text": "Android",
+      "start_sec": 3.604458,
+      "end_sec": 4.084374
+    },
+    {
+      "text": "Điểm",
+      "start_sec": 4.826791,
+      "end_sec": 5.072332
+    },
+    {
+      "text": "đáng",
+      "start_sec": 5.072333,
+      "end_sec": 5.2508740000000005
+    },
+    {
+      "text": "chú",
+      "start_sec": 5.250875,
+      "end_sec": 5.440625
+    },
+    {
+      "text": "ý",
+      "start_sec": 5.440625,
+      "end_sec": 5.596875
+    },
+    {
+      "text": "nhất",
+      "start_sec": 5.596875,
+      "end_sec": 5.83125
+    },
+    {
+      "text": "là",
+      "start_sec": 5.83125,
+      "end_sec": 6.121416
+    },
+    {
+      "text": "Disco",
+      "start_sec": 6.121416,
+      "end_sec": 6.489707
+    },
+    {
+      "text": "Elysium",
+      "start_sec": 6.48975,
+      "end_sec": 7.1035829999999995
+    },
+    {
+      "text": "The",
+      "start_sec": 7.103583,
+      "end_sec": 7.293291
+    },
+    {
+      "text": "Final",
+      "start_sec": 7.293291,
+      "end_sec": 7.639291
+    },
+    {
+      "text": "Cut",
+      "start_sec": 7.639291,
+      "end_sec": 7.951791
+    },
+    {
+      "text": "Full",
+      "start_sec": 8.108041,
+      "end_sec": 8.375874
+    },
+    {
+      "text": "v0",
+      "start_sec": 8.375875,
+      "end_sec": 8.721875
+    },
+    {
+      "text": "10",
+      "start_sec": 8.721875,
+      "end_sec": 9.023208
+    },
+    {
+      "text": "Android",
+      "start_sec": 9.201791,
+      "end_sec": 9.592416
+    },
+    {
+      "text": "Port",
+      "start_sec": 9.592416,
+      "end_sec": 9.871416
+    }
+  ],
+  "sentence_cues": []
+}

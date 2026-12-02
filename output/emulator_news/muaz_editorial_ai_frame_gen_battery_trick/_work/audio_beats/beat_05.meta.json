@@ -1,0 +1,123 @@
+{
+  "fingerprint": "f7533a45bca4e7dc",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 5.328,
+  "word_timings": [
+    {
+      "text": "Lưu",
+      "start_sec": 0.1,
+      "end_sec": 0.341208
+    },
+    {
+      "text": "video",
+      "start_sec": 0.341208,
+      "end_sec": 0.692083
+    },
+    {
+      "text": "này",
+      "start_sec": 0.692125,
+      "end_sec": 0.900458
+    },
+    {
+      "text": "lại",
+      "start_sec": 0.900458,
+      "end_sec": 1.053958
+    },
+    {
+      "text": "để",
+      "start_sec": 1.053958,
+      "end_sec": 1.163583
+    },
+    {
+      "text": "tối",
+      "start_sec": 1.163583,
+      "end_sec": 1.3609580000000001
+    },
+    {
+      "text": "ưu",
+      "start_sec": 1.360958,
+      "end_sec": 1.492541
+    },
+    {
+      "text": "máy",
+      "start_sec": 1.492541,
+      "end_sec": 1.6789569999999998
+    },
+    {
+      "text": "ngay",
+      "start_sec": 1.678958,
+      "end_sec": 1.821499
+    },
+    {
+      "text": "hôm",
+      "start_sec": 1.8215,
+      "end_sec": 1.9749999999999999
+    },
+    {
+      "text": "nay",
+      "start_sec": 1.975,
+      "end_sec": 2.227208
+    },
+    {
+      "text": "và",
+      "start_sec": 2.380708,
+      "end_sec": 2.534208
+    },
+    {
+      "text": "bình",
+      "start_sec": 2.534208,
+      "end_sec": 2.687708
+    },
+    {
+      "text": "luận",
+      "start_sec": 2.687708,
+      "end_sec": 2.8850830000000003
+    },
+    {
+      "text": "tên",
+      "start_sec": 2.885083,
+      "end_sec": 3.0714989999999998
+    },
+    {
+      "text": "chip",
+      "start_sec": 3.0715,
+      "end_sec": 3.279833
+    },
+    {
+      "text": "máy",
+      "start_sec": 3.279833,
+      "end_sec": 3.422374
+    },
+    {
+      "text": "bạn",
+      "start_sec": 3.422375,
+      "end_sec": 3.6307080000000003
+    },
+    {
+      "text": "đang",
+      "start_sec": 3.630708,
+      "end_sec": 3.795166
+    },
+    {
+      "text": "dùng",
+      "start_sec": 3.795166,
+      "end_sec": 3.992541
+    },
+    {
+      "text": "bên",
+      "start_sec": 3.992541,
+      "end_sec": 4.167999
+    },
+    {
+      "text": "dưới",
+      "start_sec": 4.168,
+      "end_sec": 4.3215
+    },
+    {
+      "text": "nhé",
+      "start_sec": 4.3215,
+      "end_sec": 4.584666
+    }
+  ],
+  "sentence_cues": []
+}

@@ -1,0 +1,447 @@
+{
+  "uid": "muaz_editorial:ai_frame_gen_battery_trick",
+  "channelName": "EMULATOR NEWS",
+  "sourceName": "Mẹo AI Frame Gen",
+  "version": "explainer_tip",
+  "sourceUrl": "https://www.tiktok.com/@muaz_emulation",
+  "sourceDisplay": "www.tiktok.com/@muaz_emulation",
+  "fps": 30,
+  "totalDurationInFrames": 1078,
+  "visualTheme": "editorial",
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "Hook Nghịch Lý Pin",
+      "cardStyle": "editorial_split_vs",
+      "bannerTop": "GIẢM PIN CÒN 1/3",
+      "bannerBottom": "Đổi đúng 1 thứ tự bật Frame Gen: mát máy, mượt 60 FPS!",
+      "showBanner": true,
+      "cardTitle": "Bật Frame Gen đúng cách",
+      "cardSubtitle": "",
+      "calloutBadge": "TIẾT KIỆM PIN",
+      "bullets": [
+        "Thả ga FPS -> Nóng máy 85°C",
+        "Khóa 30 + AI -> 60 FPS mát rượi"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "AI Frame Gen không phải phép màu. Nhưng đổi đúng một thứ tự cài đặt này, điện thoại đỡ hao pin gấp ba lần.",
+      "audioFile": "jobs/muaz_editorial_ai_frame_gen_battery_trick/beat_01.mp3",
+      "speechFrames": 200,
+      "durationInFrames": 206,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 26,
+          "text": "AI Frame Gen"
+        },
+        {
+          "startFrame": 27,
+          "endFrame": 73,
+          "text": "không phải phép màu."
+        },
+        {
+          "startFrame": 74,
+          "endFrame": 106,
+          "text": "Nhưng đổi đúng một thứ tự"
+        },
+        {
+          "startFrame": 107,
+          "endFrame": 127,
+          "text": "cài đặt này,"
+        },
+        {
+          "startFrame": 128,
+          "endFrame": 151,
+          "text": "điện thoại đỡ hao"
+        },
+        {
+          "startFrame": 152,
+          "endFrame": 200,
+          "text": "pin gấp ba lần."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.26,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.48,
+          "sound": "pop"
+        }
+      ],
+      "editorial": {
+        "headline": "Sai thứ tự là tụt pin",
+        "splitVs": {
+          "topTitle": "Bật AI khi thả ga FPS",
+          "topSubtitle": "GPU CHẠY 99% LIÊN TỤC",
+          "topMetric": "85°C · HAO PIN",
+          "topAccent": "#EF4444",
+          "bottomTitle": "Khóa 30 FPS trước -> Bật AI",
+          "bottomSubtitle": "CÙNG ĐỘ MƯỢT 60 FPS",
+          "bottomMetric": "1/3 CÔNG SUẤT",
+          "bottomAccent": "#4ADE80",
+          "vsLabel": "VS",
+          "bottomNote": "Giảm nóng máy · Chống tụt xung"
+        }
+      }
+    },
+    {
+      "beatIndex": 2,
+      "label": "Cài Đặt 2 Bước",
+      "cardStyle": "editorial_settings_ui",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Performance Settings",
+      "cardSubtitle": "",
+      "calloutBadge": "LƯU ĐƯỜNG DẪN",
+      "bullets": [
+        "Enable FPS limit: 30 FPS",
+        "AI Frame Generation: Enabled"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Bước một, mở mục Performance và khóa cứng giới hạn ba mươi khung hình. Bước hai, lúc này mới gạt bật AI Frame Generation lên sáu mươi.",
+      "audioFile": "jobs/muaz_editorial_ai_frame_gen_battery_trick/beat_02.mp3",
+      "speechFrames": 246,
+      "durationInFrames": 252,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 21,
+          "text": "Bước một,"
+        },
+        {
+          "startFrame": 22,
+          "endFrame": 67,
+          "text": "mở mục Performance và khóa cứng"
+        },
+        {
+          "startFrame": 68,
+          "endFrame": 123,
+          "text": "giới hạn ba mươi khung hình."
+        },
+        {
+          "startFrame": 124,
+          "endFrame": 143,
+          "text": "Bước hai,"
+        },
+        {
+          "startFrame": 144,
+          "endFrame": 177,
+          "text": "lúc này mới gạt bật AI"
+        },
+        {
+          "startFrame": 178,
+          "endFrame": 246,
+          "text": "Frame Generation lên sáu mươi."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.12,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.36,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.6,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Làm đúng 2 bước này",
+        "settingsUi": {
+          "panelTitle": "Performance → Frame Pacing",
+          "menuPath": "Performance → Enable FPS Limit (30) → Frame Gen ON",
+          "stripHud": [
+            "BASE 30 FPS",
+            "AI OUT 60 FPS",
+            "GPU 48%",
+            "BAT MÁT HƠN"
+          ],
+          "rows": [
+            {
+              "label": "Enable FPS Limit (30 FPS)",
+              "description": "Khóa khung hình gốc để GPU nghỉ bớt",
+              "enabled": true,
+              "animateToggle": true
+            },
+            {
+              "label": "AI Frame Generation",
+              "description": "Nội suy mượt lên 60 FPS từ nền 30 FPS",
+              "enabled": true,
+              "animateToggle": true
+            },
+            {
+              "label": "Uncapped Turbo Mode",
+              "description": "Tắt để tránh ép xung gây quá nhiệt",
+              "enabled": false,
+              "animateToggle": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 3,
+      "label": "Biểu Đồ Frame Time",
+      "cardStyle": "editorial_frame_chart",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Khung hình ổn định",
+      "cardSubtitle": "",
+      "calloutBadge": "16.6 MS",
+      "bullets": [
+        "Giảm trồi sụt nhiệt độ",
+        "Khung hình đều 16.6 ms"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Khi GPU không bị ép chạy tối đa công suất, nhiệt độ hạ hẳn và đường frame time giữ phẳng đều thay vì giật khựng vì quá nhiệt.",
+      "audioFile": "jobs/muaz_editorial_ai_frame_gen_battery_trick/beat_03.mp3",
+      "speechFrames": 199,
+      "durationInFrames": 205,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 44,
+          "text": "Khi GPU không bị ép chạy"
+        },
+        {
+          "startFrame": 45,
+          "endFrame": 71,
+          "text": "tối đa công suất,"
+        },
+        {
+          "startFrame": 72,
+          "endFrame": 104,
+          "text": "nhiệt độ hạ hẳn và đường"
+        },
+        {
+          "startFrame": 105,
+          "endFrame": 142,
+          "text": "frame time giữ phẳng đều thay"
+        },
+        {
+          "startFrame": 143,
+          "endFrame": 199,
+          "text": "vì giật khựng vì quá nhiệt."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.1,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Hết tụt xung vì nóng",
+        "frameChart": {
+          "chartTitle": "Frame time khi chơi 20 phút",
+          "targetLabel": "16.6 ms",
+          "beforeLabel": "Thả ga FPS: quá nhiệt tụt xung giật khựng",
+          "afterLabel": "Khóa 30 + AI: đều 60 FPS & mát máy",
+          "beforePoints": [
+            18,
+            22,
+            29,
+            36,
+            25,
+            41,
+            33,
+            44,
+            38,
+            42
+          ],
+          "afterPoints": [
+            16.8,
+            16.6,
+            16.7,
+            16.5,
+            16.6,
+            16.7,
+            16.5,
+            16.6,
+            16.6,
+            16.5
+          ],
+          "mode": "ram_bar",
+          "ramBeforeLabel": "Tải nhiệt GPU",
+          "ramAfterLabel": "Giảm tải rõ rệt",
+          "ramFreedPct": 62
+        }
+      }
+    },
+    {
+      "beatIndex": 4,
+      "label": "The Catch Độ Trễ",
+      "cardStyle": "editorial_catch_stamp",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Lưu ý độ trễ bấm",
+      "cardSubtitle": "",
+      "calloutBadge": "CHỈ HỢP GAME ĐƠN",
+      "bullets": [
+        "Tăng nhẹ input lag",
+        "Không nên bật cho game bắn súng đối kháng"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Lưu ý nhỏ là Frame Gen từ ba mươi khung sẽ tăng nhẹ độ trễ nút bấm, nên hợp game cốt truyện hơn là game đối kháng tốc độ cao.",
+      "audioFile": "jobs/muaz_editorial_ai_frame_gen_battery_trick/beat_04.mp3",
+      "speechFrames": 209,
+      "durationInFrames": 215,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 40,
+          "text": "Lưu ý nhỏ là Frame Gen"
+        },
+        {
+          "startFrame": 41,
+          "endFrame": 70,
+          "text": "từ ba mươi khung sẽ tăng"
+        },
+        {
+          "startFrame": 71,
+          "endFrame": 105,
+          "text": "nhẹ độ trễ nút bấm,"
+        },
+        {
+          "startFrame": 106,
+          "endFrame": 144,
+          "text": "nên hợp game cốt truyện hơn"
+        },
+        {
+          "startFrame": 145,
+          "endFrame": 161,
+          "text": "là game đối"
+        },
+        {
+          "startFrame": 162,
+          "endFrame": 209,
+          "text": "kháng tốc độ cao."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.16,
+          "sound": "mallet"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "tick"
+        }
+      ],
+      "editorial": {
+        "headline": "Điểm cần lưu ý",
+        "accentColor": "#EF4444",
+        "catchStamp": {
+          "cardTitle": "Giới hạn của nội suy khung hình",
+          "cardSubtitle": "GameHub · GameNative · Lemon · Cemu Plus",
+          "stampText": "TĂNG NHẸ INPUT LAG",
+          "caveats": [
+            "Rất hợp game phiêu lưu, RPG, thế giới mở",
+            "Nên tắt với game nhịp điệu hoặc bắn súng PvP"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 5,
+      "label": "Outro",
+      "cardStyle": "editorial_outro",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Khóa FPS trước · Bật AI sau",
+      "cardSubtitle": "mát máy, mượt 60 FPS!",
+      "calloutBadge": "LƯU & THỬ NGAY",
+      "bullets": [
+        "Máy bạn chạy game gì?"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Lưu video này lại để tối ưu máy ngay hôm nay, và bình luận tên chip máy bạn đang dùng bên dưới nhé!",
+      "audioFile": "jobs/muaz_editorial_ai_frame_gen_battery_trick/beat_05.mp3",
+      "speechFrames": 160,
+      "durationInFrames": 200,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 40,
+          "text": "Lưu video này lại để tối"
+        },
+        {
+          "startFrame": 41,
+          "endFrame": 70,
+          "text": "ưu máy ngay hôm nay,"
+        },
+        {
+          "startFrame": 71,
+          "endFrame": 102,
+          "text": "và bình luận tên chip máy"
+        },
+        {
+          "startFrame": 103,
+          "endFrame": 160,
+          "text": "bạn đang dùng bên dưới nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.35,
+          "sound": "chime"
+        }
+      ],
+      "editorial": {
+        "outro": {
+          "line1": "Khóa 30 FPS · Bật AI sau",
+          "line2": "mát máy & mượt gấp đôi!",
+          "ctaPill1": "LƯU MẸO NÀY 🔖",
+          "ctaPill2": "COMMENT CHIP 💬",
+          "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+          "deviceFooter": "Áp dụng cho GameHub · GameNative · Lemon"
+        }
+      }
+    }
+  ],
+  "accentColor": "#22C55E",
+  "topicPill": "Mẹo AI Frame Gen",
+  "topicIcon": "🔋",
+  "coverPoster": {
+    "appBadge": "Mẹo Tối Ưu Frame Gen",
+    "appIcon": "🔋",
+    "headlineLine1": "GIẢM HAO PIN",
+    "headlineLine2": "XUỐNG CÒN 1/3",
+    "headlineLine3": "VẪN MƯỢT 60 FPS",
+    "headlineAccentLine": 2,
+    "ribbonText": "KHÓA FPS TRƯỚC · BẬT AI SAU",
+    "accentColor": "#22C55E",
+    "proofTitle": "Quy trình 2 bước ngược trực giác",
+    "proofLines": [
+      "Bước 1: Enable FPS Limit = 30 FPS",
+      "Bước 2: Bật AI Frame Generation -> 60 FPS",
+      "Kết quả: Giảm mạnh nhiệt độ & tụt xung"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\banana_native_v0_3_54\\banana_native_v0_3_54.mp4",
+  "title": "BananaNative (Official Forgejo) v0.3.54: Cập nhật mới cực hot cho mobile #shorts",
+  "description": "Tổng hợp nhanh bản cập nhật v0.3.54 (Android (Switch / Switch 2 AOT)).\nNguồn chính thức đã xác minh: https://git.eden-emu.dev/moceure/BananaNative/releases/tag/v0.3.54\n\n#banananative #gialapandroid #switchandroid #snapdragon #gamemobile",
+  "caption": "BananaNative (Official Forgejo) v0.3.54 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+  "hashtags": [
+    "banananative",
+    "gialapandroid",
+    "switchandroid",
+    "snapdragon",
+    "gamemobile"
+  ],
+  "tags": [
+    "banananative",
+    "gialapandroid",
+    "switchandroid",
+    "snapdragon",
+    "gamemobile",
+    "shorts",
+    "emulator"
+  ],
+  "scheduled_at": "2026-11-29T11:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "BananaNative (Official Forgejo) v0.3.54 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+      "hashtags": [
+        "banananative",
+        "gialapandroid",
+        "switchandroid",
+        "snapdragon",
+        "gamemobile"
+      ],
+      "scheduled_at": "2026-11-29T11:00:00"
+    },
+    "tiktok_2": {
+      "caption": "BananaNative (Official Forgejo): Cập nhật mới trên Android",
+      "hashtags": [
+        "banananative",
+        "gialapandroid",
+        "switchandroid",
+        "snapdragon",
+        "gamemobile"
+      ],
+      "scheduled_at": "2026-11-29T12:30:00"
+    }
+  }
+}

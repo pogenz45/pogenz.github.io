@@ -1,0 +1,173 @@
+{
+  "fingerprint": "3d131cc4832ee44c",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.016,
+  "word_timings": [
+    {
+      "text": "Lưu",
+      "start_sec": 0.1,
+      "end_sec": 0.363166
+    },
+    {
+      "text": "ý",
+      "start_sec": 0.363166,
+      "end_sec": 0.5495410000000001
+    },
+    {
+      "text": "là",
+      "start_sec": 0.549541,
+      "end_sec": 0.692082
+    },
+    {
+      "text": "GameNative",
+      "start_sec": 0.692125,
+      "end_sec": 1.27325
+    },
+    {
+      "text": "và",
+      "start_sec": 1.27325,
+      "end_sec": 1.415791
+    },
+    {
+      "text": "Winlator",
+      "start_sec": 1.415791,
+      "end_sec": 1.953082
+    },
+    {
+      "text": "mở",
+      "start_sec": 1.953083,
+      "end_sec": 2.117541
+    },
+    {
+      "text": "mã",
+      "start_sec": 2.117541,
+      "end_sec": 2.260082
+    },
+    {
+      "text": "nguồn",
+      "start_sec": 2.260083,
+      "end_sec": 2.4464989999999998
+    },
+    {
+      "text": "minh",
+      "start_sec": 2.4465,
+      "end_sec": 2.632875
+    },
+    {
+      "text": "bạch",
+      "start_sec": 2.632875,
+      "end_sec": 2.775416
+    },
+    {
+      "text": "trên",
+      "start_sec": 2.775458,
+      "end_sec": 2.994749
+    },
+    {
+      "text": "GitHub",
+      "start_sec": 2.99475,
+      "end_sec": 3.3895
+    },
+    {
+      "text": "nên",
+      "start_sec": 3.575875,
+      "end_sec": 3.77325
+    },
+    {
+      "text": "nếu",
+      "start_sec": 3.77325,
+      "end_sec": 3.904833
+    },
+    {
+      "text": "bạn",
+      "start_sec": 3.904833,
+      "end_sec": 4.124124
+    },
+    {
+      "text": "ưu",
+      "start_sec": 4.124125,
+      "end_sec": 4.244750000000001
+    },
+    {
+      "text": "tiên",
+      "start_sec": 4.24475,
+      "end_sec": 4.4530829999999995
+    },
+    {
+      "text": "quyền",
+      "start_sec": 4.453083,
+      "end_sec": 4.661416
+    },
+    {
+      "text": "riêng",
+      "start_sec": 4.661416,
+      "end_sec": 4.825874
+    },
+    {
+      "text": "tư",
+      "start_sec": 4.825875,
+      "end_sec": 4.990333
+    },
+    {
+      "text": "hãy",
+      "start_sec": 4.990333,
+      "end_sec": 5.1547909999999995
+    },
+    {
+      "text": "ưu",
+      "start_sec": 5.154833,
+      "end_sec": 5.286416
+    },
+    {
+      "text": "tiên",
+      "start_sec": 5.286416,
+      "end_sec": 5.505707
+    },
+    {
+      "text": "tải",
+      "start_sec": 5.505708,
+      "end_sec": 5.670166
+    },
+    {
+      "text": "trực",
+      "start_sec": 5.670166,
+      "end_sec": 5.823666
+    },
+    {
+      "text": "tiếp",
+      "start_sec": 5.823666,
+      "end_sec": 6.021041
+    },
+    {
+      "text": "từ",
+      "start_sec": 6.021041,
+      "end_sec": 6.196499
+    },
+    {
+      "text": "trang",
+      "start_sec": 6.1965,
+      "end_sec": 6.393875
+    },
+    {
+      "text": "phát",
+      "start_sec": 6.393875,
+      "end_sec": 6.547375000000001
+    },
+    {
+      "text": "hành",
+      "start_sec": 6.547375,
+      "end_sec": 6.733791
+    },
+    {
+      "text": "chính",
+      "start_sec": 6.733791,
+      "end_sec": 6.909207
+    },
+    {
+      "text": "chủ",
+      "start_sec": 6.909208,
+      "end_sec": 7.271040999999999
+    }
+  ],
+  "sentence_cues": []
+}

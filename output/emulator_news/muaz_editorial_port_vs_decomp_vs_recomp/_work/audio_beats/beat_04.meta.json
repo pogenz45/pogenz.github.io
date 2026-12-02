@@ -1,0 +1,143 @@
+{
+  "fingerprint": "7cd09f470c20e2a3",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 6.792,
+  "word_timings": [
+    {
+      "text": "Điểm",
+      "start_sec": 0.1,
+      "end_sec": 0.363166
+    },
+    {
+      "text": "chung",
+      "start_sec": 0.363166,
+      "end_sec": 0.538582
+    },
+    {
+      "text": "cần",
+      "start_sec": 0.538583,
+      "end_sec": 0.703041
+    },
+    {
+      "text": "lưu",
+      "start_sec": 0.703083,
+      "end_sec": 0.856583
+    },
+    {
+      "text": "ý",
+      "start_sec": 0.856583,
+      "end_sec": 1.053958
+    },
+    {
+      "text": "là",
+      "start_sec": 1.053958,
+      "end_sec": 1.163583
+    },
+    {
+      "text": "cả",
+      "start_sec": 1.163583,
+      "end_sec": 1.3609580000000001
+    },
+    {
+      "text": "Decomp",
+      "start_sec": 1.360958,
+      "end_sec": 1.7885829999999998
+    },
+    {
+      "text": "lẫn",
+      "start_sec": 1.788583,
+      "end_sec": 2.007874
+    },
+    {
+      "text": "Recomp",
+      "start_sec": 2.007875,
+      "end_sec": 2.6219159999999997
+    },
+    {
+      "text": "đều",
+      "start_sec": 2.621916,
+      "end_sec": 2.808332
+    },
+    {
+      "text": "không",
+      "start_sec": 2.808333,
+      "end_sec": 2.994749
+    },
+    {
+      "text": "kèm",
+      "start_sec": 2.99475,
+      "end_sec": 3.1811249999999998
+    },
+    {
+      "text": "file",
+      "start_sec": 3.181125,
+      "end_sec": 3.3455830000000004
+    },
+    {
+      "text": "game",
+      "start_sec": 3.345625,
+      "end_sec": 3.521041
+    },
+    {
+      "text": "sẵn",
+      "start_sec": 3.521041,
+      "end_sec": 3.8828739999999997
+    },
+    {
+      "text": "bạn",
+      "start_sec": 4.047375,
+      "end_sec": 4.277625
+    },
+    {
+      "text": "vẫn",
+      "start_sec": 4.277625,
+      "end_sec": 4.420165999999999
+    },
+    {
+      "text": "phải",
+      "start_sec": 4.420166,
+      "end_sec": 4.551749
+    },
+    {
+      "text": "dùng",
+      "start_sec": 4.55175,
+      "end_sec": 4.749125
+    },
+    {
+      "text": "bản",
+      "start_sec": 4.749125,
+      "end_sec": 4.9465
+    },
+    {
+      "text": "sao",
+      "start_sec": 4.9465,
+      "end_sec": 5.121916000000001
+    },
+    {
+      "text": "hợp",
+      "start_sec": 5.121916,
+      "end_sec": 5.264456999999999
+    },
+    {
+      "text": "pháp",
+      "start_sec": 5.264458,
+      "end_sec": 5.505666000000001
+    },
+    {
+      "text": "của",
+      "start_sec": 5.505708,
+      "end_sec": 5.626333000000001
+    },
+    {
+      "text": "chính",
+      "start_sec": 5.626333,
+      "end_sec": 5.801749
+    },
+    {
+      "text": "mình",
+      "start_sec": 5.80175,
+      "end_sec": 6.0429580000000005
+    }
+  ],
+  "sentence_cues": []
+}

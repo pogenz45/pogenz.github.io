@@ -1,0 +1,148 @@
+{
+  "fingerprint": "798509b8b18ffa8f",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.832,
+  "word_timings": [
+    {
+      "text": "Máy",
+      "start_sec": 0.1,
+      "end_sec": 0.4125
+    },
+    {
+      "text": "bạn",
+      "start_sec": 0.4125,
+      "end_sec": 0.591083
+    },
+    {
+      "text": "dùng",
+      "start_sec": 0.591083,
+      "end_sec": 0.780791
+    },
+    {
+      "text": "chip",
+      "start_sec": 0.780791,
+      "end_sec": 0.970541
+    },
+    {
+      "text": "Snapdragon",
+      "start_sec": 0.970541,
+      "end_sec": 1.606707
+    },
+    {
+      "text": "hay",
+      "start_sec": 1.606708,
+      "end_sec": 1.762958
+    },
+    {
+      "text": "Dimensity",
+      "start_sec": 1.762958,
+      "end_sec": 2.376791
+    },
+    {
+      "text": "muốn",
+      "start_sec": 2.555375,
+      "end_sec": 2.7785830000000002
+    },
+    {
+      "text": "test",
+      "start_sec": 2.778583,
+      "end_sec": 2.968291
+    },
+    {
+      "text": "game",
+      "start_sec": 2.968291,
+      "end_sec": 3.213832
+    },
+    {
+      "text": "nào",
+      "start_sec": 3.213833,
+      "end_sec": 3.370083
+    },
+    {
+      "text": "đầu",
+      "start_sec": 3.370083,
+      "end_sec": 3.526333
+    },
+    {
+      "text": "tiên",
+      "start_sec": 3.526333,
+      "end_sec": 3.7718740000000004
+    },
+    {
+      "text": "trong",
+      "start_sec": 3.771875,
+      "end_sec": 3.928125
+    },
+    {
+      "text": "bản",
+      "start_sec": 3.928125,
+      "end_sec": 4.1290000000000004
+    },
+    {
+      "text": "Peanuts",
+      "start_sec": 4.129,
+      "end_sec": 4.463832999999999
+    },
+    {
+      "text": "Native",
+      "start_sec": 4.463833,
+      "end_sec": 4.798666
+    },
+    {
+      "text": "0",
+      "start_sec": 4.798666,
+      "end_sec": 5.0999989999999995
+    },
+    {
+      "text": "1",
+      "start_sec": 5.1,
+      "end_sec": 5.345541
+    },
+    {
+      "text": "9",
+      "start_sec": 5.345541,
+      "end_sec": 5.535249
+    },
+    {
+      "text": "này",
+      "start_sec": 5.53525,
+      "end_sec": 5.780791
+    },
+    {
+      "text": "Bình",
+      "start_sec": 6.523208,
+      "end_sec": 6.791083
+    },
+    {
+      "text": "luận",
+      "start_sec": 6.791083,
+      "end_sec": 7.003124000000001
+    },
+    {
+      "text": "tên",
+      "start_sec": 7.003125,
+      "end_sec": 7.204
+    },
+    {
+      "text": "máy",
+      "start_sec": 7.204,
+      "end_sec": 7.416041
+    },
+    {
+      "text": "bên",
+      "start_sec": 7.416083,
+      "end_sec": 7.628124000000001
+    },
+    {
+      "text": "dưới",
+      "start_sec": 7.628125,
+      "end_sec": 7.8067079999999995
+    },
+    {
+      "text": "nhé",
+      "start_sec": 7.806708,
+      "end_sec": 8.063416
+    }
+  ],
+  "sentence_cues": []
+}

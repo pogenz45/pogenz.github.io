@@ -1,0 +1,453 @@
+{
+  "uid": "muaz_editorial:peanuts_native_vs_eden",
+  "channelName": "EMULATOR NEWS",
+  "sourceName": "Peanuts Native vs Eden",
+  "version": "head_to_head",
+  "sourceUrl": "https://www.tiktok.com/@muaz_emulation",
+  "sourceDisplay": "www.tiktok.com/@muaz_emulation",
+  "fps": 30,
+  "totalDurationInFrames": 1213,
+  "visualTheme": "editorial",
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "Hook Kèo Đối Đầu",
+      "cardStyle": "editorial_split_vs",
+      "bannerTop": "PEANUTS VS EDEN",
+      "bannerBottom": "Đọ sức AOT chạy thẳng với giả lập Switch mạnh nhất Android!",
+      "showBanner": true,
+      "cardTitle": "Kèo đọ sức 2 trường phái",
+      "cardSubtitle": "",
+      "calloutBadge": "AOT VS GIẢ LẬP",
+      "bullets": [
+        "Peanuts Native -> 87 game AOT",
+        "Eden -> Hàng trăm game JIT"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Rất nhiều bạn hỏi kèo Peanuts Native đấu với Eden thì chọn bên nào. Hai app này thực chất đại diện cho hai trường phái hoàn toàn khác nhau.",
+      "audioFile": "jobs/muaz_editorial_peanuts_native_vs_eden/beat_01.mp3",
+      "speechFrames": 228,
+      "durationInFrames": 234,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 41,
+          "text": "Rất nhiều bạn hỏi kèo Peanuts"
+        },
+        {
+          "startFrame": 42,
+          "endFrame": 75,
+          "text": "Native đấu với Eden"
+        },
+        {
+          "startFrame": 76,
+          "endFrame": 120,
+          "text": "thì chọn bên nào."
+        },
+        {
+          "startFrame": 121,
+          "endFrame": 151,
+          "text": "Hai app này thực chất đại"
+        },
+        {
+          "startFrame": 152,
+          "endFrame": 185,
+          "text": "diện cho hai trường phái hoàn"
+        },
+        {
+          "startFrame": 186,
+          "endFrame": 228,
+          "text": "toàn khác nhau."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.26,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.48,
+          "sound": "pop"
+        }
+      ],
+      "editorial": {
+        "headline": "2 trường phái khác hẳn",
+        "splitVs": {
+          "topTitle": "Eden Emulator",
+          "topSubtitle": "GIẢ LẬP TRUYỀN THỐNG (JIT)",
+          "topMetric": "ĐA GAME NHẤT",
+          "topAccent": "#38BDF8",
+          "bottomTitle": "Peanuts Native",
+          "bottomSubtitle": "BIÊN DỊCH SẴN (AOT NATIVE)",
+          "bottomMetric": "87 GAME · SIÊU MƯỢT",
+          "bottomAccent": "#FACC15",
+          "vsLabel": "VS",
+          "bottomNote": "Không cần giả lập CPU lúc chơi"
+        }
+      }
+    },
+    {
+      "beatIndex": 2,
+      "label": "So Sánh Cơ Chế",
+      "cardStyle": "editorial_categories",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Điểm mạnh từng bên",
+      "cardSubtitle": "",
+      "calloutBadge": "SO SÁNH NHANH",
+      "bullets": [
+        "HIỆU NĂNG | Peanuts thắng nhẹ máy",
+        "THƯ VIỆN | Eden thắng số lượng game",
+        "TỐC ĐỘ VÀO | Eden khỏi đợi build lần đầu"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Peanuts Native thắng áp đảo về độ mượt ổn định ở những tựa game được hỗ trợ, còn Eden thắng lớn về kho game khổng lồ và cứ thêm file là bấm chơi ngay.",
+      "audioFile": "jobs/muaz_editorial_peanuts_native_vs_eden/beat_02.mp3",
+      "speechFrames": 237,
+      "durationInFrames": 243,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 48,
+          "text": "Peanuts Native thắng áp đảo về"
+        },
+        {
+          "startFrame": 49,
+          "endFrame": 80,
+          "text": "độ mượt ổn định ở những"
+        },
+        {
+          "startFrame": 81,
+          "endFrame": 116,
+          "text": "tựa game được hỗ trợ,"
+        },
+        {
+          "startFrame": 117,
+          "endFrame": 153,
+          "text": "còn Eden thắng lớn về kho"
+        },
+        {
+          "startFrame": 154,
+          "endFrame": 186,
+          "text": "game khổng lồ và cứ thêm"
+        },
+        {
+          "startFrame": 187,
+          "endFrame": 237,
+          "text": "file là bấm chơi ngay."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.05,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.25,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.45,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Ai thắng tiêu chí nào?",
+        "categories": [
+          {
+            "tag": "PEANUTS",
+            "title": "Độ mượt & Nhiệt",
+            "subtitle": "Mario Wonder giữ 60 FPS, 1% Low sát 56 FPS",
+            "color": "#FACC15",
+            "badge": "FPS"
+          },
+          {
+            "tag": "EDEN",
+            "title": "Kho game khủng",
+            "subtitle": "Chơi được hàng trăm game không đợi danh sách",
+            "color": "#38BDF8",
+            "badge": "LIB"
+          },
+          {
+            "tag": "CẢ HAI",
+            "title": "Hỗ trợ Turnip",
+            "subtitle": "Đều tối ưu cực tốt cho GPU Adreno Snapdragon",
+            "color": "#4ADE80",
+            "badge": "GPU"
+          }
+        ]
+      }
+    },
+    {
+      "beatIndex": 3,
+      "label": "Biểu Đồ 1% Low",
+      "cardStyle": "editorial_frame_chart",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Độ đều khung hình",
+      "cardSubtitle": "",
+      "calloutBadge": "16.7 MS",
+      "bullets": [
+        "Peanuts giữ frame time phẳng hơn sau khi build xong"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Nếu game bạn thích đã nằm trong danh sách tám mươi bảy tựa của Peanuts Native, đường frame time sau khi build xong sẽ êm và ít tụt xung hơn rõ rệt.",
+      "audioFile": "jobs/muaz_editorial_peanuts_native_vs_eden/beat_03.mp3",
+      "speechFrames": 222,
+      "durationInFrames": 228,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 40,
+          "text": "Nếu game bạn thích đã nằm"
+        },
+        {
+          "startFrame": 41,
+          "endFrame": 67,
+          "text": "trong danh sách tám mươi bảy"
+        },
+        {
+          "startFrame": 68,
+          "endFrame": 108,
+          "text": "tựa của Peanuts Native,"
+        },
+        {
+          "startFrame": 109,
+          "endFrame": 143,
+          "text": "đường frame time sau khi build"
+        },
+        {
+          "startFrame": 144,
+          "endFrame": 175,
+          "text": "xong sẽ êm và ít tụt"
+        },
+        {
+          "startFrame": 176,
+          "endFrame": 222,
+          "text": "xung hơn rõ rệt."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.1,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Độ mượt khi chơi lâu",
+        "frameChart": {
+          "chartTitle": "Frame time (Game có trong list hỗ trợ)",
+          "targetLabel": "16.7 ms",
+          "beforeLabel": "Giả lập JIT: thỉnh thoảng nhấp nhô biên dịch",
+          "afterLabel": "Peanuts AOT: phẳng đều sát 60 FPS",
+          "beforePoints": [
+            18,
+            28,
+            17,
+            25,
+            21,
+            30,
+            18,
+            24,
+            19,
+            26
+          ],
+          "afterPoints": [
+            16.8,
+            16.6,
+            16.7,
+            16.6,
+            16.7,
+            16.6,
+            16.6,
+            16.7,
+            16.6,
+            16.6
+          ],
+          "mode": "frame_time"
+        }
+      }
+    },
+    {
+      "beatIndex": 4,
+      "label": "The Catch",
+      "cardStyle": "editorial_catch_stamp",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Cách chọn thông minh nhất",
+      "cardSubtitle": "",
+      "calloutBadge": "CÀI SONG SONG CẢ 2",
+      "bullets": [
+        "Không cần xóa bên nào",
+        "Game có trong list -> Peanuts, game khác -> Eden"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Thật ra bạn không cần chọn một bỏ một đâu: cứ cài song song cả hai, tựa nào có trong danh sách Peanuts thì chạy AOT cho mát, tựa còn lại mở bằng Eden.",
+      "audioFile": "jobs/muaz_editorial_peanuts_native_vs_eden/beat_04.mp3",
+      "speechFrames": 250,
+      "durationInFrames": 256,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 35,
+          "text": "Thật ra bạn không cần chọn"
+        },
+        {
+          "startFrame": 36,
+          "endFrame": 62,
+          "text": "một bỏ một đâu:"
+        },
+        {
+          "startFrame": 63,
+          "endFrame": 102,
+          "text": "cứ cài song song cả hai,"
+        },
+        {
+          "startFrame": 103,
+          "endFrame": 132,
+          "text": "tựa nào có trong danh sách"
+        },
+        {
+          "startFrame": 133,
+          "endFrame": 187,
+          "text": "Peanuts thì chạy AOT cho mát,"
+        },
+        {
+          "startFrame": 188,
+          "endFrame": 250,
+          "text": "tựa còn lại mở bằng Eden."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.16,
+          "sound": "mallet"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "tick"
+        }
+      ],
+      "editorial": {
+        "headline": "Lời khuyên thực tế",
+        "accentColor": "#22C55E",
+        "catchStamp": {
+          "cardTitle": "Chiến lược cho máy Android",
+          "cardSubtitle": "Peanuts Native 0.1.9 + Eden",
+          "stampText": "CÀI SONG SONG CẢ 2",
+          "caveats": [
+            "Peanuts Native cần chờ build lần đầu nhưng chơi lâu mát hơn",
+            "Eden mở ngay mọi game chưa vào danh sách AOT"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 5,
+      "label": "Outro",
+      "cardStyle": "editorial_outro",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Peanuts Native vs Eden",
+      "cardSubtitle": "bạn nghiêng về bên nào?",
+      "calloutBadge": "COMMENT KÈO",
+      "bullets": [
+        "Bình luận Peanuts hay Eden nhé!"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Bạn đang chấm điểm cao hơn cho Peanuts Native hay Eden? Comment lựa chọn của bạn và kèo so sánh tiếp theo bên dưới nhé!",
+      "audioFile": "jobs/muaz_editorial_peanuts_native_vs_eden/beat_05.mp3",
+      "speechFrames": 212,
+      "durationInFrames": 252,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 39,
+          "text": "Bạn đang chấm điểm cao hơn"
+        },
+        {
+          "startFrame": 40,
+          "endFrame": 104,
+          "text": "cho Peanuts Native hay Eden?"
+        },
+        {
+          "startFrame": 105,
+          "endFrame": 143,
+          "text": "Comment lựa chọn của bạn và"
+        },
+        {
+          "startFrame": 144,
+          "endFrame": 165,
+          "text": "kèo so sánh tiếp"
+        },
+        {
+          "startFrame": 166,
+          "endFrame": 212,
+          "text": "theo bên dưới nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.35,
+          "sound": "chime"
+        }
+      ],
+      "editorial": {
+        "outro": {
+          "line1": "Peanuts Native vs Eden",
+          "line2": "bạn chọn phe nào?",
+          "ctaPill1": "LƯU BẢNG CHỌN 🔖",
+          "ctaPill2": "PEANUTS HAY EDEN? 💬",
+          "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+          "deviceFooter": "So sánh Switch Android · 1080×1920"
+        }
+      }
+    }
+  ],
+  "accentColor": "#F59E0B",
+  "topicPill": "Peanuts Native vs Eden",
+  "topicIcon": "⚔️",
+  "coverPoster": {
+    "appBadge": "So Sánh Đối Đầu",
+    "appIcon": "⚔️",
+    "headlineLine1": "PEANUTS NATIVE",
+    "headlineLine2": "VS EDEN",
+    "headlineLine3": "CHỌN APP NÀO?",
+    "headlineAccentLine": 2,
+    "ribbonText": "AOT CHẠY THẲNG VS GIẢ LẬP",
+    "accentColor": "#F59E0B",
+    "proofTags": [
+      {
+        "tag": "PEANUTS",
+        "title": "87 game · Chạy thẳng AOT",
+        "color": "#FACC15"
+      },
+      {
+        "tag": "EDEN",
+        "title": "Đa game · Cài phát chơi ngay",
+        "color": "#38BDF8"
+      }
+    ]
+  }
+}

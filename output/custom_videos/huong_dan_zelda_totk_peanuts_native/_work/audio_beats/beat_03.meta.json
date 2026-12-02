@@ -1,0 +1,303 @@
+{
+  "fingerprint": "7fbcd90caa8e0d57",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 16.896,
+  "word_timings": [
+    {
+      "text": "Bước",
+      "start_sec": 0.1,
+      "end_sec": 0.323208
+    },
+    {
+      "text": "hai",
+      "start_sec": 0.323208,
+      "end_sec": 0.669208
+    },
+    {
+      "text": "mở",
+      "start_sec": 0.803125,
+      "end_sec": 1.0486659999999999
+    },
+    {
+      "text": "app",
+      "start_sec": 1.048666,
+      "end_sec": 1.3499990000000002
+    },
+    {
+      "text": "làm",
+      "start_sec": 1.35,
+      "end_sec": 1.584375
+    },
+    {
+      "text": "đúng",
+      "start_sec": 1.584375,
+      "end_sec": 1.762958
+    },
+    {
+      "text": "thứ",
+      "start_sec": 1.762958,
+      "end_sec": 1.941499
+    },
+    {
+      "text": "tự",
+      "start_sec": 1.9415,
+      "end_sec": 2.13125
+    },
+    {
+      "text": "thẻ",
+      "start_sec": 2.13125,
+      "end_sec": 2.365625
+    },
+    {
+      "text": "Setup",
+      "start_sec": 2.365625,
+      "end_sec": 2.78975
+    },
+    {
+      "text": "Nạp",
+      "start_sec": 3.532125,
+      "end_sec": 3.9004160000000003
+    },
+    {
+      "text": "prod",
+      "start_sec": 3.900458,
+      "end_sec": 4.112499
+    },
+    {
+      "text": "keys",
+      "start_sec": 4.1125,
+      "end_sec": 4.313375
+    },
+    {
+      "text": "đầu",
+      "start_sec": 4.313375,
+      "end_sec": 4.480791
+    },
+    {
+      "text": "tiên",
+      "start_sec": 4.480791,
+      "end_sec": 4.837916
+    },
+    {
+      "text": "xong",
+      "start_sec": 4.916083,
+      "end_sec": 5.150458
+    },
+    {
+      "text": "chọn",
+      "start_sec": 5.150458,
+      "end_sec": 5.373666
+    },
+    {
+      "text": "Game",
+      "start_sec": 5.373666,
+      "end_sec": 5.552249
+    },
+    {
+      "text": "folder",
+      "start_sec": 5.55225,
+      "end_sec": 6.0098329999999995
+    },
+    {
+      "text": "cấp",
+      "start_sec": 6.166083,
+      "end_sec": 6.333499000000001
+    },
+    {
+      "text": "quyền",
+      "start_sec": 6.3335,
+      "end_sec": 6.567875
+    },
+    {
+      "text": "truy",
+      "start_sec": 6.567875,
+      "end_sec": 6.701791
+    },
+    {
+      "text": "cập",
+      "start_sec": 6.701791,
+      "end_sec": 6.891499
+    },
+    {
+      "text": "toàn",
+      "start_sec": 6.8915,
+      "end_sec": 7.08125
+    },
+    {
+      "text": "bộ",
+      "start_sec": 7.08125,
+      "end_sec": 7.2263329999999995
+    },
+    {
+      "text": "tệp",
+      "start_sec": 7.226333,
+      "end_sec": 7.505333
+    },
+    {
+      "text": "trỏ",
+      "start_sec": 7.67275,
+      "end_sec": 7.840166
+    },
+    {
+      "text": "thư",
+      "start_sec": 7.840166,
+      "end_sec": 7.985249
+    },
+    {
+      "text": "mục",
+      "start_sec": 7.98525,
+      "end_sec": 8.208458
+    },
+    {
+      "text": "Update",
+      "start_sec": 8.2085,
+      "end_sec": 8.576791
+    },
+    {
+      "text": "1",
+      "start_sec": 8.576791,
+      "end_sec": 8.811166
+    },
+    {
+      "text": "4",
+      "start_sec": 8.811166,
+      "end_sec": 9.101332
+    },
+    {
+      "text": "3",
+      "start_sec": 9.101333,
+      "end_sec": 9.346874
+    },
+    {
+      "text": "rồi",
+      "start_sec": 9.346875,
+      "end_sec": 9.503125
+    },
+    {
+      "text": "cuối",
+      "start_sec": 9.503125,
+      "end_sec": 9.659375
+    },
+    {
+      "text": "cùng",
+      "start_sec": 9.659375,
+      "end_sec": 9.86025
+    },
+    {
+      "text": "mới",
+      "start_sec": 9.86025,
+      "end_sec": 10.0165
+    },
+    {
+      "text": "nạp",
+      "start_sec": 10.0165,
+      "end_sec": 10.183916
+    },
+    {
+      "text": "Firmware",
+      "start_sec": 10.183916,
+      "end_sec": 10.541041
+    },
+    {
+      "text": "dạng",
+      "start_sec": 10.541083,
+      "end_sec": 10.775458
+    },
+    {
+      "text": "zip",
+      "start_sec": 10.775458,
+      "end_sec": 10.987499
+    },
+    {
+      "text": "hoặc",
+      "start_sec": 10.9875,
+      "end_sec": 11.221875
+    },
+    {
+      "text": "thư",
+      "start_sec": 11.221875,
+      "end_sec": 11.355791
+    },
+    {
+      "text": "mục",
+      "start_sec": 11.355791,
+      "end_sec": 11.545541
+    },
+    {
+      "text": "để",
+      "start_sec": 11.545541,
+      "end_sec": 11.701791
+    },
+    {
+      "text": "lấy",
+      "start_sec": 11.701791,
+      "end_sec": 11.835707
+    },
+    {
+      "text": "font",
+      "start_sec": 11.835708,
+      "end_sec": 12.125874
+    },
+    {
+      "text": "Bấm",
+      "start_sec": 12.873666,
+      "end_sec": 13.152666
+    },
+    {
+      "text": "bìa",
+      "start_sec": 13.152666,
+      "end_sec": 13.308916
+    },
+    {
+      "text": "Zelda",
+      "start_sec": 13.308916,
+      "end_sec": 13.822291
+    },
+    {
+      "text": "nhấn",
+      "start_sec": 13.98975,
+      "end_sec": 14.257583
+    },
+    {
+      "text": "Build",
+      "start_sec": 14.257583,
+      "end_sec": 14.558916
+    },
+    {
+      "text": "cắm",
+      "start_sec": 14.704,
+      "end_sec": 14.882583
+    },
+    {
+      "text": "sạc",
+      "start_sec": 14.882583,
+      "end_sec": 15.128124
+    },
+    {
+      "text": "chờ",
+      "start_sec": 15.128125,
+      "end_sec": 15.317875
+    },
+    {
+      "text": "tích",
+      "start_sec": 15.317875,
+      "end_sec": 15.474125
+    },
+    {
+      "text": "xanh",
+      "start_sec": 15.474125,
+      "end_sec": 15.7085
+    },
+    {
+      "text": "là",
+      "start_sec": 15.7085,
+      "end_sec": 15.820083
+    },
+    {
+      "text": "xong",
+      "start_sec": 15.820083,
+      "end_sec": 16.143749
+    }
+  ],
+  "sentence_cues": []
+}

@@ -1,0 +1,153 @@
+{
+  "fingerprint": "c67c308581c8a999",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.992,
+  "word_timings": [
+    {
+      "text": "Dù",
+      "start_sec": 0.1,
+      "end_sec": 0.35220799999999997
+    },
+    {
+      "text": "chọn",
+      "start_sec": 0.352208,
+      "end_sec": 0.604374
+    },
+    {
+      "text": "app",
+      "start_sec": 0.604375,
+      "end_sec": 0.735958
+    },
+    {
+      "text": "nào",
+      "start_sec": 0.735958,
+      "end_sec": 0.999124
+    },
+    {
+      "text": "ba",
+      "start_sec": 1.130708,
+      "end_sec": 1.317124
+    },
+    {
+      "text": "thông",
+      "start_sec": 1.317125,
+      "end_sec": 1.4925410000000001
+    },
+    {
+      "text": "số",
+      "start_sec": 1.492541,
+      "end_sec": 1.667999
+    },
+    {
+      "text": "quyết",
+      "start_sec": 1.668,
+      "end_sec": 1.843416
+    },
+    {
+      "text": "định",
+      "start_sec": 1.843416,
+      "end_sec": 2.018874
+    },
+    {
+      "text": "độ",
+      "start_sec": 2.018875,
+      "end_sec": 2.172375
+    },
+    {
+      "text": "mượt",
+      "start_sec": 2.172375,
+      "end_sec": 2.358791
+    },
+    {
+      "text": "vẫn",
+      "start_sec": 2.358791,
+      "end_sec": 2.556124
+    },
+    {
+      "text": "là",
+      "start_sec": 2.556125,
+      "end_sec": 2.6328750000000003
+    },
+    {
+      "text": "bản",
+      "start_sec": 2.632875,
+      "end_sec": 2.8631249999999997
+    },
+    {
+      "text": "Proton",
+      "start_sec": 2.863166,
+      "end_sec": 3.2688740000000003
+    },
+    {
+      "text": "phù",
+      "start_sec": 3.268875,
+      "end_sec": 3.45525
+    },
+    {
+      "text": "hợp",
+      "start_sec": 3.45525,
+      "end_sec": 3.674541
+    },
+    {
+      "text": "phiên",
+      "start_sec": 3.85,
+      "end_sec": 4.091208
+    },
+    {
+      "text": "bản",
+      "start_sec": 4.091208,
+      "end_sec": 4.299541
+    },
+    {
+      "text": "DXVK",
+      "start_sec": 4.299541,
+      "end_sec": 4.891666
+    },
+    {
+      "text": "và",
+      "start_sec": 4.891666,
+      "end_sec": 5.012291
+    },
+    {
+      "text": "driver",
+      "start_sec": 5.012291,
+      "end_sec": 5.406999
+    },
+    {
+      "text": "GPU",
+      "start_sec": 5.407,
+      "end_sec": 5.779791
+    },
+    {
+      "text": "Turnip",
+      "start_sec": 5.779833,
+      "end_sec": 6.075874
+    },
+    {
+      "text": "khớp",
+      "start_sec": 6.075875,
+      "end_sec": 6.404833
+    },
+    {
+      "text": "với",
+      "start_sec": 6.404833,
+      "end_sec": 6.569291
+    },
+    {
+      "text": "chip",
+      "start_sec": 6.569291,
+      "end_sec": 6.810499
+    },
+    {
+      "text": "máy",
+      "start_sec": 6.810541,
+      "end_sec": 6.964041
+    },
+    {
+      "text": "bạn",
+      "start_sec": 6.964041,
+      "end_sec": 7.260082
+    }
+  ],
+  "sentence_cues": []
+}

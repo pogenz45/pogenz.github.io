@@ -1,0 +1,371 @@
+{
+  "uid": "muaz_editorial:dark_souls_6gb_on_ps2_32mb",
+  "channelName": "EMULATOR NEWS",
+  "sourceName": "DARK SOULS PS2",
+  "version": "impossible_story",
+  "sourceUrl": "https://www.tiktok.com/@muaz_emulation",
+  "sourceDisplay": "www.tiktok.com/@muaz_emulation",
+  "fps": 30,
+  "totalDurationInFrames": 1102,
+  "visualTheme": "editorial",
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "Hook 6GB vs 32MB",
+      "cardStyle": "editorial_split_vs",
+      "bannerTop": "6 GB RAM VS 32 MB RAM",
+      "bannerBottom": "Chênh nhau gần 200 lần nhưng có người vẫn port Dark Souls lên PS2!",
+      "showBanner": true,
+      "cardTitle": "Dark Souls trên PS2?",
+      "cardSubtitle": "",
+      "calloutBadge": "CHÊNH 192 LẦN",
+      "bullets": [
+        "Dark Souls Remastered -> 6 GB RAM",
+        "PlayStation 2 -> 32 MB RAM"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Dark Souls Remastered đòi tới sáu ghi RAM. Một chiếc PlayStation 2 chỉ có đúng ba mươi hai mê RAM. Vậy mà vẫn có người đang port nó xuống PS2.",
+      "audioFile": "jobs/muaz_editorial_dark_souls_6gb_on_ps2_32mb/beat_01.mp3",
+      "speechFrames": 284,
+      "durationInFrames": 290,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 36,
+          "text": "Dark Souls Remastered đòi"
+        },
+        {
+          "startFrame": 37,
+          "endFrame": 85,
+          "text": "tới sáu ghi RAM."
+        },
+        {
+          "startFrame": 86,
+          "endFrame": 133,
+          "text": "Một chiếc PlayStation 2 chỉ có"
+        },
+        {
+          "startFrame": 134,
+          "endFrame": 189,
+          "text": "đúng ba mươi hai mê RAM."
+        },
+        {
+          "startFrame": 190,
+          "endFrame": 223,
+          "text": "Vậy mà vẫn có người đang"
+        },
+        {
+          "startFrame": 224,
+          "endFrame": 284,
+          "text": "port nó xuống PS2."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.26,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.48,
+          "sound": "pop"
+        }
+      ],
+      "editorial": {
+        "headline": "Dark Souls trên máy PS2?",
+        "splitVs": {
+          "topTitle": "Dark Souls Remastered",
+          "topSubtitle": "YÊU CẦU TỐI THIỂU TRÊN PC",
+          "topMetric": "6 GB RAM",
+          "topAccent": "#38BDF8",
+          "bottomTitle": "PlayStation 2 (Năm 2000)",
+          "bottomSubtitle": "CHÊNH LỆCH GẦN 200 LẦN",
+          "bottomMetric": "32 MB RAM",
+          "bottomAccent": "#FACC15",
+          "vsLabel": "VS",
+          "bottomNote": "Dự án homebrew viết lại engine riêng"
+        }
+      }
+    },
+    {
+      "beatIndex": 2,
+      "label": "Cơ Chế Nén Vào 32 MB",
+      "cardStyle": "editorial_code_flow",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Làm sao nhét vừa 32 MB?",
+      "cardSubtitle": "",
+      "calloutBadge": "HAND-WRITTEN ENGINE",
+      "bullets": [
+        "Cắt giảm mạnh độ phân giải texture & đa giác",
+        "Viết lại engine PS2 dựng cảnh Firelink Shrine ở 30 FPS"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Thay vì nhét nguyên bản game gốc, tác giả viết lại một engine homebrew riêng cho PS2, nén mạnh texture và tối ưu luồng tải để dựng được khu Firelink Shrine ở mức ba mươi khung hình.",
+      "audioFile": "jobs/muaz_editorial_dark_souls_6gb_on_ps2_32mb/beat_02.mp3",
+      "speechFrames": 265,
+      "durationInFrames": 271,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 18,
+          "text": "Thay vì nhét"
+        },
+        {
+          "startFrame": 19,
+          "endFrame": 45,
+          "text": "nguyên bản game gốc,"
+        },
+        {
+          "startFrame": 46,
+          "endFrame": 81,
+          "text": "tác giả viết lại một engine"
+        },
+        {
+          "startFrame": 82,
+          "endFrame": 125,
+          "text": "homebrew riêng cho PS2,"
+        },
+        {
+          "startFrame": 126,
+          "endFrame": 163,
+          "text": "nén mạnh texture và tối ưu"
+        },
+        {
+          "startFrame": 164,
+          "endFrame": 193,
+          "text": "luồng tải để dựng được khu"
+        },
+        {
+          "startFrame": 194,
+          "endFrame": 221,
+          "text": "Firelink Shrine ở mức"
+        },
+        {
+          "startFrame": 222,
+          "endFrame": 265,
+          "text": "ba mươi khung hình."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.34,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.64,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Cách nhét vừa 32 MB RAM",
+        "accentColor": "#38BDF8",
+        "bottomCaption": "Dựng cảnh Firelink Shrine trên engine homebrew PS2 ở 30 FPS",
+        "codeFlow": {
+          "modeBadge": "PS2 HOMEBREW",
+          "modeColor": "#38BDF8",
+          "metricBadge": "30 FPS DEMO",
+          "inputLabel": "Tài nguyên Dark Souls bản PC",
+          "inputCode": [
+            "Firelink Shrine · High-Res Mesh",
+            "PC Textures · 6,144 MB Budget"
+          ],
+          "actorIcon": "pencil",
+          "actorLabel": "Engine PS2 + Nén tài nguyên",
+          "outputLabel": "Chạy trên giả lập PCSX2",
+          "outputCode": [
+            "✓ Dựng được cảnh Firelink Shrine",
+            "✓ Tốc độ mục tiêu 30 FPS trong demo"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 3,
+      "label": "The Catch NOT PLAYABLE YET",
+      "cardStyle": "editorial_catch_stamp",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Sự thật cần nói rõ",
+      "cardSubtitle": "",
+      "calloutBadge": "NOT PLAYABLE YET",
+      "bullets": [
+        "Mới là nguyên mẫu rất sớm, chưa chơi phá đảo được",
+        "Chưa kiểm chứng chạy mượt từ ổ đĩa DVD PS2 thật"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Nhưng điểm quan trọng cần nói thẳng: đây mới chỉ là bản nguyên mẫu rất sớm, chưa phải game chơi trọn vẹn được và tốc độ đĩa DVD trên máy PS2 thật vẫn là bài toán cực khó.",
+      "audioFile": "jobs/muaz_editorial_dark_souls_6gb_on_ps2_32mb/beat_03.mp3",
+      "speechFrames": 265,
+      "durationInFrames": 271,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 21,
+          "text": "Nhưng điểm quan"
+        },
+        {
+          "startFrame": 22,
+          "endFrame": 51,
+          "text": "trọng cần nói thẳng:"
+        },
+        {
+          "startFrame": 52,
+          "endFrame": 80,
+          "text": "đây mới chỉ là bản nguyên"
+        },
+        {
+          "startFrame": 81,
+          "endFrame": 103,
+          "text": "mẫu rất sớm,"
+        },
+        {
+          "startFrame": 104,
+          "endFrame": 137,
+          "text": "chưa phải game chơi trọn vẹn"
+        },
+        {
+          "startFrame": 138,
+          "endFrame": 174,
+          "text": "được và tốc độ đĩa DVD"
+        },
+        {
+          "startFrame": 175,
+          "endFrame": 215,
+          "text": "trên máy PS2 thật vẫn là"
+        },
+        {
+          "startFrame": 216,
+          "endFrame": 265,
+          "text": "bài toán cực khó."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.16,
+          "sound": "mallet"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "tick"
+        }
+      ],
+      "editorial": {
+        "headline": "The catch",
+        "accentColor": "#EF4444",
+        "catchStamp": {
+          "cardTitle": "Dark Souls PS2 Prototype",
+          "cardSubtitle": "Cần bản game PC gốc · Chưa test trên PS2 thật",
+          "stampText": "NOT PLAYABLE YET",
+          "caveats": [
+            "Chỉ là bản demo kỹ thuật sớm, chưa chơi hoàn chỉnh",
+            "Băng thông đĩa DVD PS2 thật chậm — có thể phải chạy từ HDD"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 4,
+      "label": "Outro",
+      "cardStyle": "editorial_outro",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "6 GB RAM xuống 32 MB RAM",
+      "cardSubtitle": "bạn tin dự án này đi tới đâu?",
+      "calloutBadge": "COMMENT Ý KIẾN",
+      "bullets": [
+        "Theo bạn PS2 thật có gánh nổi không?"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Theo bạn chiếc PS2 hơn hai mươi năm tuổi có chạy nổi bản hoàn chỉnh qua ổ cứng HDD không? Bình luận góc nhìn của bạn bên dưới nhé!",
+      "audioFile": "jobs/muaz_editorial_dark_souls_6gb_on_ps2_32mb/beat_04.mp3",
+      "speechFrames": 230,
+      "durationInFrames": 270,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 45,
+          "text": "Theo bạn chiếc PS2 hơn hai"
+        },
+        {
+          "startFrame": 46,
+          "endFrame": 74,
+          "text": "mươi năm tuổi có chạy nổi"
+        },
+        {
+          "startFrame": 75,
+          "endFrame": 98,
+          "text": "bản hoàn chỉnh qua"
+        },
+        {
+          "startFrame": 99,
+          "endFrame": 153,
+          "text": "ổ cứng HDD không?"
+        },
+        {
+          "startFrame": 154,
+          "endFrame": 187,
+          "text": "Bình luận góc nhìn của bạn"
+        },
+        {
+          "startFrame": 188,
+          "endFrame": 230,
+          "text": "bên dưới nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.35,
+          "sound": "chime"
+        }
+      ],
+      "editorial": {
+        "outro": {
+          "line1": "Dark Souls 6 GB → PS2 32 MB",
+          "line2": "PS2 thật liệu có gánh nổi?",
+          "ctaPill1": "LƯU THEO DÕI 🔖",
+          "ctaPill2": "COMMENT DỰ ĐOÁN 💬",
+          "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+          "deviceFooter": "Chuyện công nghệ Homebrew · 1080×1920"
+        }
+      }
+    }
+  ],
+  "accentColor": "#2563EB",
+  "topicPill": "DARK SOULS PS2",
+  "topicIcon": "🔥",
+  "coverPoster": {
+    "appBadge": "Homebrew Không Tưởng",
+    "appIcon": "🔥",
+    "headlineLine1": "DARK SOULS",
+    "headlineLine2": "TRÊN PS2 32 MB",
+    "headlineLine3": "CHẠY ĐƯỢC THẬT?",
+    "headlineAccentLine": 2,
+    "ribbonText": "6 GB RAM VS 32 MB RAM",
+    "accentColor": "#2563EB",
+    "proofTitle": "Dự án Demake Homebrew PS2",
+    "proofLines": [
+      "Chênh lệch RAM gần 200 lần",
+      "Dựng được Firelink Shrine ở 30 FPS",
+      "The catch: Vẫn chỉ là bản thử nghiệm sớm"
+    ]
+  }
+}

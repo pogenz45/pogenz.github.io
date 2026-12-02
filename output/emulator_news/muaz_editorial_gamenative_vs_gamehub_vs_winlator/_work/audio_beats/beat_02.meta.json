@@ -1,0 +1,178 @@
+{
+  "fingerprint": "bb85a9c26967ac26",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 10.632,
+  "word_timings": [
+    {
+      "text": "Nếu",
+      "start_sec": 0.1,
+      "end_sec": 0.505708
+    },
+    {
+      "text": "bạn",
+      "start_sec": 0.505708,
+      "end_sec": 0.6921240000000001
+    },
+    {
+      "text": "thích",
+      "start_sec": 0.692125,
+      "end_sec": 0.834666
+    },
+    {
+      "text": "đăng",
+      "start_sec": 0.834666,
+      "end_sec": 0.988166
+    },
+    {
+      "text": "nhập",
+      "start_sec": 0.988166,
+      "end_sec": 1.1526239999999999
+    },
+    {
+      "text": "Steam",
+      "start_sec": 1.152625,
+      "end_sec": 1.415791
+    },
+    {
+      "text": "tải",
+      "start_sec": 1.415791,
+      "end_sec": 1.591207
+    },
+    {
+      "text": "game",
+      "start_sec": 1.591208,
+      "end_sec": 1.854374
+    },
+    {
+      "text": "rồi",
+      "start_sec": 1.854375,
+      "end_sec": 2.0078750000000003
+    },
+    {
+      "text": "bấm",
+      "start_sec": 2.007875,
+      "end_sec": 2.216208
+    },
+    {
+      "text": "chơi",
+      "start_sec": 2.216208,
+      "end_sec": 2.391666
+    },
+    {
+      "text": "luôn",
+      "start_sec": 2.391666,
+      "end_sec": 2.698666
+    },
+    {
+      "text": "GameNative",
+      "start_sec": 2.863166,
+      "end_sec": 3.4552490000000002
+    },
+    {
+      "text": "và",
+      "start_sec": 3.45525,
+      "end_sec": 3.586833
+    },
+    {
+      "text": "GameHub",
+      "start_sec": 3.586833,
+      "end_sec": 3.981583
+    },
+    {
+      "text": "cực",
+      "start_sec": 3.981583,
+      "end_sec": 4.146041
+    },
+    {
+      "text": "kỳ",
+      "start_sec": 4.146041,
+      "end_sec": 4.288582
+    },
+    {
+      "text": "thân",
+      "start_sec": 4.288583,
+      "end_sec": 4.474999
+    },
+    {
+      "text": "thiện",
+      "start_sec": 4.475,
+      "end_sec": 4.771040999999999
+    },
+    {
+      "text": "Còn",
+      "start_sec": 5.499541,
+      "end_sec": 5.718832
+    },
+    {
+      "text": "thích",
+      "start_sec": 5.718875,
+      "end_sec": 5.861415999999999
+    },
+    {
+      "text": "tự",
+      "start_sec": 5.861416,
+      "end_sec": 6.003957
+    },
+    {
+      "text": "chọn",
+      "start_sec": 6.003958,
+      "end_sec": 6.245166
+    },
+    {
+      "text": "Proton",
+      "start_sec": 6.245166,
+      "end_sec": 6.760499
+    },
+    {
+      "text": "DXVK",
+      "start_sec": 6.892125,
+      "end_sec": 7.604833
+    },
+    {
+      "text": "để",
+      "start_sec": 7.604833,
+      "end_sec": 7.747374
+    },
+    {
+      "text": "vắt",
+      "start_sec": 7.747375,
+      "end_sec": 7.911833
+    },
+    {
+      "text": "tối",
+      "start_sec": 7.911833,
+      "end_sec": 8.109207999999999
+    },
+    {
+      "text": "đa",
+      "start_sec": 8.109208,
+      "end_sec": 8.295624
+    },
+    {
+      "text": "FPS",
+      "start_sec": 8.295625,
+      "end_sec": 8.756124999999999
+    },
+    {
+      "text": "thì",
+      "start_sec": 8.756125,
+      "end_sec": 8.931583000000002
+    },
+    {
+      "text": "Winlator",
+      "start_sec": 8.931583,
+      "end_sec": 9.479833
+    },
+    {
+      "text": "đứng",
+      "start_sec": 9.479833,
+      "end_sec": 9.677207999999998
+    },
+    {
+      "text": "đầu",
+      "start_sec": 9.677208,
+      "end_sec": 9.896499
+    }
+  ],
+  "sentence_cues": []
+}

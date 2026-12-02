@@ -1,0 +1,54 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_peanuts_native_vs_eden\\muaz_editorial_peanuts_native_vs_eden.mp4",
+  "title": "Peanuts Native vs Eden: Chọn AOT chạy thẳng hay Giả lập Switch trên Android? #shorts",
+  "description": "Peanuts Native vs Eden: Nên dùng AOT chạy thẳng hay Giả lập Switch trên Android?\n\n#peanutsnative #edenemulator #gialapswitch #androidgaming #switchandroid",
+  "caption": "Kèo anh em hỏi nhiều nhất: Peanuts Native đối đầu Eden! Lưu lại bảng chọn đúng app theo máy của bạn nhé!",
+  "hashtags": [
+    "peanutsnative",
+    "edenemulator",
+    "gialapswitch",
+    "androidgaming",
+    "switchandroid"
+  ],
+  "tags": [
+    "peanutsnative",
+    "edenemulator",
+    "gialapswitch",
+    "androidgaming",
+    "switchandroid",
+    "shorts",
+    "emulator"
+  ],
+  "scheduled_at": "2026-12-01T17:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Kèo anh em hỏi nhiều nhất: Peanuts Native đối đầu Eden! Lưu lại bảng chọn đúng app theo máy của bạn nhé!",
+      "hashtags": [
+        "peanutsnative",
+        "edenemulator",
+        "gialapswitch",
+        "androidgaming",
+        "switchandroid"
+      ],
+      "scheduled_at": "2026-12-01T17:00:00"
+    },
+    "tiktok_2": {
+      "caption": "Peanuts Native vs Eden: Đọ sức AOT chạy thẳng với giả lập Switch mạnh nhất Android!",
+      "hashtags": [
+        "peanutsnative",
+        "edenemulator",
+        "gialapswitch",
+        "androidgaming",
+        "switchandroid"
+      ],
+      "scheduled_at": "2026-12-01T18:30:00"
+    }
+  }
+}

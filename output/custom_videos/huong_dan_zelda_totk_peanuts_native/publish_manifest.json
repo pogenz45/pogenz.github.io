@@ -1,0 +1,53 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\custom_videos\\huong_dan_zelda_totk_peanuts_native\\huong_dan_zelda_totk_peanuts_native.mp4",
+  "title": "Hướng dẫn chơi Zelda TOTK Việt hóa + Lossless 60 FPS trên Peanuts Native Android #shorts",
+  "description": "Hướng dẫn chi tiết A-Z cách chơi The Legend of Zelda: Tears of the Kingdom trên Android bằng Peanuts Native (v0.1.9):\n1. Tải APK chính chủ từ GitHub igawa6/peanuts-native (Android 13+, Snapdragon Adreno, RAM 12GB+).\n2. Tự dump hợp pháp từ máy Switch gốc: Base NSP/XCI + Update 1.4.3 (Title ID 0100F2C0115B6000) + prod.keys + Firmware (.zip/folder) và nạp đúng thứ tự trước khi Build.\n3. Cài Mod Việt hóa RomFS tương thích v1.4.3 qua mục Mods → Install mod (không cần Rebuild).\n4. Tối ưu Graphics với Turnip Vulkan driver, Readiness check, 1080p/720p, khóa 30 FPS ổn định & Background pipelines.\n5. Cài Lossless Scaling (LSFG) với file Lossless.dll bản quyền của bạn, bật Multiplier 2x & Flow Scale 50%.\n\nNguồn xác minh: https://github.com/igawa6/peanuts-native/releases/tag/v0.1.9-1\n\n#peanutsnative #zeldatotk #gialapandroid #switchandroid #losslessscaling",
+  "caption": "Lưu ngay hướng dẫn cài Zelda TOTK Việt hóa + Lossless 60 FPS trên Peanuts Native!",
+  "hashtags": [
+    "peanutsnative",
+    "zeldatotk",
+    "gialapandroid",
+    "switchandroid",
+    "losslessscaling"
+  ],
+  "tags": [
+    "peanutsnative",
+    "zeldatotk",
+    "gialapandroid",
+    "switchandroid",
+    "losslessscaling",
+    "shorts"
+  ],
+  "scheduled_at": "2026-11-27T16:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Lưu ngay hướng dẫn cài Zelda TOTK Việt hóa + Lossless 60 FPS trên Peanuts Native!",
+      "hashtags": [
+        "peanutsnative",
+        "zeldatotk",
+        "gialapandroid",
+        "switchandroid",
+        "losslessscaling"
+      ],
+      "scheduled_at": "2026-11-27T16:00:00"
+    },
+    "tiktok_2": {
+      "caption": "ZELDA TOTK TRÊN ANDROID: Hướng dẫn Peanuts Native A–Z + Việt hóa + LSFG",
+      "hashtags": [
+        "peanutsnative",
+        "zeldatotk",
+        "gialapandroid",
+        "switchandroid",
+        "losslessscaling"
+      ],
+      "scheduled_at": "2026-11-27T17:30:00"
+    }
+  }
+}

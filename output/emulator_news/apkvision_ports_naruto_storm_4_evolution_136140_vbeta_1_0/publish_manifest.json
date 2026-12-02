@@ -1,0 +1,54 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\apkvision_ports_naruto_storm_4_evolution_136140_vbeta_1_0\\apkvision_ports_naruto_storm_4_evolution_136140_vbeta_1_0.mp4",
+  "title": "APKVision vBETA 1.0: Cập nhật mới cực hot cho mobile #shorts",
+  "description": "Tổng hợp nhanh bản cập nhật Naruto Storm 4 Evolution Full vBETA 1.0 (Android Port) (Android (Port)).\nNguồn chính thức đã xác minh: https://apkvision.org/games/action/naruto-storm-4-evolution-136140/\n\n#apkvision #gameportandroid #gamemobile #androidgaming #gamepcandroid",
+  "caption": "APKVision vBETA 1.0 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+  "hashtags": [
+    "apkvision",
+    "gameportandroid",
+    "gamemobile",
+    "androidgaming",
+    "gamepcandroid"
+  ],
+  "tags": [
+    "apkvision",
+    "gameportandroid",
+    "gamemobile",
+    "androidgaming",
+    "gamepcandroid",
+    "shorts",
+    "emulator"
+  ],
+  "scheduled_at": "2026-11-30T11:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "APKVision vBETA 1.0 vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+      "hashtags": [
+        "apkvision",
+        "gameportandroid",
+        "gamemobile",
+        "androidgaming",
+        "gamepcandroid"
+      ],
+      "scheduled_at": "2026-11-30T11:00:00"
+    },
+    "tiktok_2": {
+      "caption": "APKVision — Android Ports & New Releases: Port Android mới trên APKVision!",
+      "hashtags": [
+        "apkvision",
+        "gameportandroid",
+        "gamemobile",
+        "androidgaming",
+        "gamepcandroid"
+      ],
+      "scheduled_at": "2026-11-30T12:30:00"
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "fingerprint": "3f94abd2fbec9489",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.056,
+  "word_timings": [
+    {
+      "text": "Bạn",
+      "start_sec": 0.1,
+      "end_sec": 0.390166
+    },
+    {
+      "text": "đã",
+      "start_sec": 0.390166,
+      "end_sec": 0.479457
+    },
+    {
+      "text": "thử",
+      "start_sec": 0.479458,
+      "end_sec": 0.658041
+    },
+    {
+      "text": "NieR",
+      "start_sec": 0.658041,
+      "end_sec": 0.959374
+    },
+    {
+      "text": "v0",
+      "start_sec": 0.959375,
+      "end_sec": 1.450416
+    },
+    {
+      "text": "2",
+      "start_sec": 1.450458,
+      "end_sec": 1.662499
+    },
+    {
+      "text": "trên",
+      "start_sec": 1.6625,
+      "end_sec": 1.829916
+    },
+    {
+      "text": "máy",
+      "start_sec": 1.829916,
+      "end_sec": 2.0307910000000002
+    },
+    {
+      "text": "của",
+      "start_sec": 2.030791,
+      "end_sec": 2.1200819999999996
+    },
+    {
+      "text": "mình",
+      "start_sec": 2.120083,
+      "end_sec": 2.3098330000000002
+    },
+    {
+      "text": "chưa",
+      "start_sec": 2.309833,
+      "end_sec": 2.611166
+    },
+    {
+      "text": "Bình",
+      "start_sec": 3.353583,
+      "end_sec": 3.565624
+    },
+    {
+      "text": "luận",
+      "start_sec": 3.565625,
+      "end_sec": 3.744208
+    },
+    {
+      "text": "tên",
+      "start_sec": 3.744208,
+      "end_sec": 3.922749
+    },
+    {
+      "text": "máy",
+      "start_sec": 3.92275,
+      "end_sec": 4.1236250000000005
+    },
+    {
+      "text": "hoặc",
+      "start_sec": 4.123666,
+      "end_sec": 4.324541
+    },
+    {
+      "text": "chip",
+      "start_sec": 4.324541,
+      "end_sec": 4.547749
+    },
+    {
+      "text": "bên",
+      "start_sec": 4.54775,
+      "end_sec": 4.759791
+    },
+    {
+      "text": "dưới",
+      "start_sec": 4.759833,
+      "end_sec": 4.994208
+    },
+    {
+      "text": "để",
+      "start_sec": 4.994208,
+      "end_sec": 5.083499000000001
+    },
+    {
+      "text": "mọi",
+      "start_sec": 5.0835,
+      "end_sec": 5.262041
+    },
+    {
+      "text": "người",
+      "start_sec": 5.262041,
+      "end_sec": 5.485249
+    },
+    {
+      "text": "cùng",
+      "start_sec": 5.48525,
+      "end_sec": 5.686125
+    },
+    {
+      "text": "tham",
+      "start_sec": 5.686166,
+      "end_sec": 5.853582
+    },
+    {
+      "text": "khảo",
+      "start_sec": 5.853583,
+      "end_sec": 6.054458
+    },
+    {
+      "text": "nhé",
+      "start_sec": 6.054458,
+      "end_sec": 6.299999000000001
+    }
+  ],
+  "sentence_cues": []
+}

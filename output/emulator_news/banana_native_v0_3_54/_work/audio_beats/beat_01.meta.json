@@ -1,0 +1,168 @@
+{
+  "fingerprint": "16aca5f9c326bc27",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 11.712,
+  "word_timings": [
+    {
+      "text": "BananaNative",
+      "start_sec": 0.1,
+      "end_sec": 0.892416
+    },
+    {
+      "text": "Official",
+      "start_sec": 1.015166,
+      "end_sec": 1.5955409999999999
+    },
+    {
+      "text": "Forgejo",
+      "start_sec": 1.595541,
+      "end_sec": 2.220541
+    },
+    {
+      "text": "vừa",
+      "start_sec": 2.376791,
+      "end_sec": 2.588832
+    },
+    {
+      "text": "tung",
+      "start_sec": 2.588833,
+      "end_sec": 2.7785830000000002
+    },
+    {
+      "text": "bản",
+      "start_sec": 2.778583,
+      "end_sec": 2.990624
+    },
+    {
+      "text": "cập",
+      "start_sec": 2.990625,
+      "end_sec": 3.158041
+    },
+    {
+      "text": "nhật",
+      "start_sec": 3.158041,
+      "end_sec": 3.347749
+    },
+    {
+      "text": "v0",
+      "start_sec": 3.34775,
+      "end_sec": 3.671416
+    },
+    {
+      "text": "3",
+      "start_sec": 3.671416,
+      "end_sec": 4.028541
+    },
+    {
+      "text": "54",
+      "start_sec": 4.028583,
+      "end_sec": 4.5307909
+    },
+    {
+      "text": "dành",
+      "start_sec": 4.530791,
+      "end_sec": 4.765166
+    },
+    {
+      "text": "cho",
+      "start_sec": 4.765166,
+      "end_sec": 4.932582
+    },
+    {
+      "text": "Android",
+      "start_sec": 4.932583,
+      "end_sec": 5.412499
+    },
+    {
+      "text": "Điểm",
+      "start_sec": 6.154916,
+      "end_sec": 6.411624
+    },
+    {
+      "text": "đáng",
+      "start_sec": 6.411625,
+      "end_sec": 6.567875
+    },
+    {
+      "text": "chú",
+      "start_sec": 6.567875,
+      "end_sec": 6.757583
+    },
+    {
+      "text": "ý",
+      "start_sec": 6.757583,
+      "end_sec": 6.913833
+    },
+    {
+      "text": "nhất",
+      "start_sec": 6.913833,
+      "end_sec": 7.159374000000001
+    },
+    {
+      "text": "là",
+      "start_sec": 7.159375,
+      "end_sec": 7.438375
+    },
+    {
+      "text": "This",
+      "start_sec": 7.438375,
+      "end_sec": 7.67275
+    },
+    {
+      "text": "app",
+      "start_sec": 7.67275,
+      "end_sec": 7.7955
+    },
+    {
+      "text": "keeps",
+      "start_sec": 7.795541,
+      "end_sec": 7.985249
+    },
+    {
+      "text": "working",
+      "start_sec": 7.98525,
+      "end_sec": 8.465166
+    },
+    {
+      "text": "and",
+      "start_sec": 8.621416,
+      "end_sec": 8.811166
+    },
+    {
+      "text": "nothing",
+      "start_sec": 8.811166,
+      "end_sec": 9.179457
+    },
+    {
+      "text": "changes",
+      "start_sec": 9.179458,
+      "end_sec": 9.436166
+    },
+    {
+      "text": "for",
+      "start_sec": 9.436166,
+      "end_sec": 9.592416
+    },
+    {
+      "text": "you",
+      "start_sec": 9.592416,
+      "end_sec": 9.804457
+    },
+    {
+      "text": "on",
+      "start_sec": 9.804458,
+      "end_sec": 10.049999
+    },
+    {
+      "text": "30",
+      "start_sec": 10.05,
+      "end_sec": 10.306707900000001
+    },
+    {
+      "text": "November",
+      "start_sec": 10.306708,
+      "end_sec": 10.842416
+    }
+  ],
+  "sentence_cues": []
+}

@@ -1,0 +1,198 @@
+{
+  "fingerprint": "5d55de6b2272a4f2",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.832,
+  "word_timings": [
+    {
+      "text": "Nhưng",
+      "start_sec": 0.1,
+      "end_sec": 0.37412500000000004
+    },
+    {
+      "text": "điểm",
+      "start_sec": 0.374125,
+      "end_sec": 0.560541
+    },
+    {
+      "text": "quan",
+      "start_sec": 0.560541,
+      "end_sec": 0.735957
+    },
+    {
+      "text": "trọng",
+      "start_sec": 0.735958,
+      "end_sec": 0.933333
+    },
+    {
+      "text": "cần",
+      "start_sec": 0.933333,
+      "end_sec": 1.097791
+    },
+    {
+      "text": "nói",
+      "start_sec": 1.097791,
+      "end_sec": 1.229374
+    },
+    {
+      "text": "thẳng",
+      "start_sec": 1.229375,
+      "end_sec": 1.5802500000000002
+    },
+    {
+      "text": "đây",
+      "start_sec": 1.733791,
+      "end_sec": 1.920166
+    },
+    {
+      "text": "mới",
+      "start_sec": 1.920166,
+      "end_sec": 2.084624
+    },
+    {
+      "text": "chỉ",
+      "start_sec": 2.084666,
+      "end_sec": 2.227207
+    },
+    {
+      "text": "là",
+      "start_sec": 2.227208,
+      "end_sec": 2.325874
+    },
+    {
+      "text": "bản",
+      "start_sec": 2.325875,
+      "end_sec": 2.52325
+    },
+    {
+      "text": "nguyên",
+      "start_sec": 2.52325,
+      "end_sec": 2.6877079999999998
+    },
+    {
+      "text": "mẫu",
+      "start_sec": 2.687708,
+      "end_sec": 2.863166
+    },
+    {
+      "text": "rất",
+      "start_sec": 2.863166,
+      "end_sec": 2.972791
+    },
+    {
+      "text": "sớm",
+      "start_sec": 2.972791,
+      "end_sec": 3.312707
+    },
+    {
+      "text": "chưa",
+      "start_sec": 3.466208,
+      "end_sec": 3.718416
+    },
+    {
+      "text": "phải",
+      "start_sec": 3.718416,
+      "end_sec": 3.860957
+    },
+    {
+      "text": "game",
+      "start_sec": 3.860958,
+      "end_sec": 4.069291
+    },
+    {
+      "text": "chơi",
+      "start_sec": 4.069291,
+      "end_sec": 4.222791
+    },
+    {
+      "text": "trọn",
+      "start_sec": 4.222791,
+      "end_sec": 4.431124
+    },
+    {
+      "text": "vẹn",
+      "start_sec": 4.431125,
+      "end_sec": 4.5955829999999995
+    },
+    {
+      "text": "được",
+      "start_sec": 4.595625,
+      "end_sec": 4.760083
+    },
+    {
+      "text": "và",
+      "start_sec": 4.760083,
+      "end_sec": 4.880708
+    },
+    {
+      "text": "tốc",
+      "start_sec": 4.880708,
+      "end_sec": 5.0561240000000005
+    },
+    {
+      "text": "độ",
+      "start_sec": 5.056125,
+      "end_sec": 5.242541
+    },
+    {
+      "text": "đĩa",
+      "start_sec": 5.242541,
+      "end_sec": 5.385082
+    },
+    {
+      "text": "DVD",
+      "start_sec": 5.385083,
+      "end_sec": 5.845624
+    },
+    {
+      "text": "trên",
+      "start_sec": 5.845625,
+      "end_sec": 6.021041
+    },
+    {
+      "text": "máy",
+      "start_sec": 6.021041,
+      "end_sec": 6.1745410000000005
+    },
+    {
+      "text": "PS2",
+      "start_sec": 6.174541,
+      "end_sec": 6.700874
+    },
+    {
+      "text": "thật",
+      "start_sec": 6.700875,
+      "end_sec": 6.931125
+    },
+    {
+      "text": "vẫn",
+      "start_sec": 6.931125,
+      "end_sec": 7.1285
+    },
+    {
+      "text": "là",
+      "start_sec": 7.1285,
+      "end_sec": 7.216208
+    },
+    {
+      "text": "bài",
+      "start_sec": 7.216208,
+      "end_sec": 7.380666
+    },
+    {
+      "text": "toán",
+      "start_sec": 7.380708,
+      "end_sec": 7.610958
+    },
+    {
+      "text": "cực",
+      "start_sec": 7.610958,
+      "end_sec": 7.753499
+    },
+    {
+      "text": "khó",
+      "start_sec": 7.7535,
+      "end_sec": 8.104375
+    }
+  ],
+  "sentence_cues": []
+}

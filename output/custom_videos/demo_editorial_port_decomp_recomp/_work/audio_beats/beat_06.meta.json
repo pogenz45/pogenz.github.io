@@ -1,0 +1,153 @@
+{
+  "fingerprint": "02b79a8d0824345e",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 6.168,
+  "word_timings": [
+    {
+      "text": "Điểm",
+      "start_sec": 0.1,
+      "end_sec": 0.35220799999999997
+    },
+    {
+      "text": "cần",
+      "start_sec": 0.352208,
+      "end_sec": 0.505708
+    },
+    {
+      "text": "lưu",
+      "start_sec": 0.505708,
+      "end_sec": 0.659208
+    },
+    {
+      "text": "ý",
+      "start_sec": 0.659208,
+      "end_sec": 0.867541
+    },
+    {
+      "text": "là",
+      "start_sec": 0.867541,
+      "end_sec": 0.988166
+    },
+    {
+      "text": "bạn",
+      "start_sec": 0.988166,
+      "end_sec": 1.207457
+    },
+    {
+      "text": "vẫn",
+      "start_sec": 1.207458,
+      "end_sec": 1.349999
+    },
+    {
+      "text": "phải",
+      "start_sec": 1.35,
+      "end_sec": 1.4925410000000001
+    },
+    {
+      "text": "tự",
+      "start_sec": 1.492541,
+      "end_sec": 1.667999
+    },
+    {
+      "text": "có",
+      "start_sec": 1.668,
+      "end_sec": 1.777625
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.777625,
+      "end_sec": 1.964041
+    },
+    {
+      "text": "sao",
+      "start_sec": 1.964041,
+      "end_sec": 2.1394569999999997
+    },
+    {
+      "text": "game",
+      "start_sec": 2.139458,
+      "end_sec": 2.347791
+    },
+    {
+      "text": "gốc",
+      "start_sec": 2.347791,
+      "end_sec": 2.490332
+    },
+    {
+      "text": "của",
+      "start_sec": 2.490333,
+      "end_sec": 2.5889990000000003
+    },
+    {
+      "text": "mình",
+      "start_sec": 2.589041,
+      "end_sec": 2.852207
+    },
+    {
+      "text": "và",
+      "start_sec": 3.005708,
+      "end_sec": 3.170166
+    },
+    {
+      "text": "nhiều",
+      "start_sec": 3.170166,
+      "end_sec": 3.356582
+    },
+    {
+      "text": "dự",
+      "start_sec": 3.356583,
+      "end_sec": 3.531999
+    },
+    {
+      "text": "án",
+      "start_sec": 3.532,
+      "end_sec": 3.707458
+    },
+    {
+      "text": "mới",
+      "start_sec": 3.707458,
+      "end_sec": 3.926749
+    },
+    {
+      "text": "vẫn",
+      "start_sec": 3.92675,
+      "end_sec": 4.08025
+    },
+    {
+      "text": "đang",
+      "start_sec": 4.08025,
+      "end_sec": 4.2995410000000005
+    },
+    {
+      "text": "ở",
+      "start_sec": 4.299541,
+      "end_sec": 4.376290999999999
+    },
+    {
+      "text": "giai",
+      "start_sec": 4.376333,
+      "end_sec": 4.540791
+    },
+    {
+      "text": "đoạn",
+      "start_sec": 4.540791,
+      "end_sec": 4.760082
+    },
+    {
+      "text": "thử",
+      "start_sec": 4.760083,
+      "end_sec": 4.880708
+    },
+    {
+      "text": "nghiệm",
+      "start_sec": 4.880708,
+      "end_sec": 5.089041
+    },
+    {
+      "text": "sớm",
+      "start_sec": 5.089041,
+      "end_sec": 5.428957
+    }
+  ],
+  "sentence_cues": []
+}

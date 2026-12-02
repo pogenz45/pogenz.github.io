@@ -1,0 +1,158 @@
+{
+  "fingerprint": "8ec4ed6fd6ab5731",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 9.456,
+  "word_timings": [
+    {
+      "text": "Dark",
+      "start_sec": 0.1,
+      "end_sec": 0.30833299999999997
+    },
+    {
+      "text": "Souls",
+      "start_sec": 0.308333,
+      "end_sec": 0.5934159999999999
+    },
+    {
+      "text": "Remastered",
+      "start_sec": 0.593416,
+      "end_sec": 1.031999
+    },
+    {
+      "text": "đòi",
+      "start_sec": 1.032,
+      "end_sec": 1.2403330000000001
+    },
+    {
+      "text": "tới",
+      "start_sec": 1.240333,
+      "end_sec": 1.4486659999999998
+    },
+    {
+      "text": "sáu",
+      "start_sec": 1.448666,
+      "end_sec": 1.711832
+    },
+    {
+      "text": "ghi",
+      "start_sec": 1.711833,
+      "end_sec": 1.876291
+    },
+    {
+      "text": "RAM",
+      "start_sec": 1.876333,
+      "end_sec": 2.150458
+    },
+    {
+      "text": "Một",
+      "start_sec": 2.878958,
+      "end_sec": 3.218874
+    },
+    {
+      "text": "chiếc",
+      "start_sec": 3.218875,
+      "end_sec": 3.394291
+    },
+    {
+      "text": "PlayStation",
+      "start_sec": 3.394291,
+      "end_sec": 3.986416
+    },
+    {
+      "text": "2",
+      "start_sec": 3.986416,
+      "end_sec": 4.183791
+    },
+    {
+      "text": "chỉ",
+      "start_sec": 4.183791,
+      "end_sec": 4.370166
+    },
+    {
+      "text": "có",
+      "start_sec": 4.370166,
+      "end_sec": 4.479832
+    },
+    {
+      "text": "đúng",
+      "start_sec": 4.479833,
+      "end_sec": 4.699124
+    },
+    {
+      "text": "ba",
+      "start_sec": 4.699125,
+      "end_sec": 4.863583
+    },
+    {
+      "text": "mươi",
+      "start_sec": 4.863583,
+      "end_sec": 4.984208000000001
+    },
+    {
+      "text": "hai",
+      "start_sec": 4.984208,
+      "end_sec": 5.170624
+    },
+    {
+      "text": "mê",
+      "start_sec": 5.170625,
+      "end_sec": 5.335083
+    },
+    {
+      "text": "RAM",
+      "start_sec": 5.335083,
+      "end_sec": 5.609208
+    },
+    {
+      "text": "Vậy",
+      "start_sec": 6.343875,
+      "end_sec": 6.6399159999999995
+    },
+    {
+      "text": "mà",
+      "start_sec": 6.639916,
+      "end_sec": 6.815332000000001
+    },
+    {
+      "text": "vẫn",
+      "start_sec": 6.815333,
+      "end_sec": 6.979791
+    },
+    {
+      "text": "có",
+      "start_sec": 6.979833,
+      "end_sec": 7.078499
+    },
+    {
+      "text": "người",
+      "start_sec": 7.0785,
+      "end_sec": 7.286833
+    },
+    {
+      "text": "đang",
+      "start_sec": 7.286833,
+      "end_sec": 7.462291
+    },
+    {
+      "text": "port",
+      "start_sec": 7.462291,
+      "end_sec": 7.703499
+    },
+    {
+      "text": "nó",
+      "start_sec": 7.7035,
+      "end_sec": 7.857
+    },
+    {
+      "text": "xuống",
+      "start_sec": 7.857,
+      "end_sec": 8.120166000000001
+    },
+    {
+      "text": "PS2",
+      "start_sec": 8.120166,
+      "end_sec": 8.7122909
+    }
+  ],
+  "sentence_cues": []
+}

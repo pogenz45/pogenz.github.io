@@ -1,0 +1,138 @@
+{
+  "fingerprint": "c6d657393e5db270",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 6.336,
+  "word_timings": [
+    {
+      "text": "Biểu",
+      "start_sec": 0.1,
+      "end_sec": 0.341208
+    },
+    {
+      "text": "đồ",
+      "start_sec": 0.341208,
+      "end_sec": 0.49470800000000004
+    },
+    {
+      "text": "frame",
+      "start_sec": 0.49475,
+      "end_sec": 0.7578750000000001
+    },
+    {
+      "text": "time",
+      "start_sec": 0.757875,
+      "end_sec": 0.9881249999999999
+    },
+    {
+      "text": "hạ",
+      "start_sec": 0.988166,
+      "end_sec": 1.163582
+    },
+    {
+      "text": "xuống",
+      "start_sec": 1.163583,
+      "end_sec": 1.3828740000000002
+    },
+    {
+      "text": "phẳng",
+      "start_sec": 1.382875,
+      "end_sec": 1.6240830000000002
+    },
+    {
+      "text": "lì",
+      "start_sec": 1.624125,
+      "end_sec": 1.74475
+    },
+    {
+      "text": "mười",
+      "start_sec": 1.74475,
+      "end_sec": 1.920166
+    },
+    {
+      "text": "sáu",
+      "start_sec": 1.920166,
+      "end_sec": 2.139457
+    },
+    {
+      "text": "mili",
+      "start_sec": 2.139458,
+      "end_sec": 2.402624
+    },
+    {
+      "text": "giây",
+      "start_sec": 2.402625,
+      "end_sec": 2.6877079999999998
+    },
+    {
+      "text": "hết",
+      "start_sec": 2.852208,
+      "end_sec": 3.027624
+    },
+    {
+      "text": "khựng",
+      "start_sec": 3.027625,
+      "end_sec": 3.246916
+    },
+    {
+      "text": "shader",
+      "start_sec": 3.246916,
+      "end_sec": 3.619707
+    },
+    {
+      "text": "và",
+      "start_sec": 3.61975,
+      "end_sec": 3.7403329999999997
+    },
+    {
+      "text": "giải",
+      "start_sec": 3.740333,
+      "end_sec": 3.9047910000000003
+    },
+    {
+      "text": "phóng",
+      "start_sec": 3.904833,
+      "end_sec": 4.124124
+    },
+    {
+      "text": "tới",
+      "start_sec": 4.124125,
+      "end_sec": 4.310541000000001
+    },
+    {
+      "text": "năm",
+      "start_sec": 4.310541,
+      "end_sec": 4.464041
+    },
+    {
+      "text": "mươi",
+      "start_sec": 4.464041,
+      "end_sec": 4.540791
+    },
+    {
+      "text": "lăm",
+      "start_sec": 4.540791,
+      "end_sec": 4.749123999999999
+    },
+    {
+      "text": "phần",
+      "start_sec": 4.749125,
+      "end_sec": 4.935541000000001
+    },
+    {
+      "text": "trăm",
+      "start_sec": 4.935541,
+      "end_sec": 5.110957
+    },
+    {
+      "text": "bộ",
+      "start_sec": 5.110958,
+      "end_sec": 5.264458
+    },
+    {
+      "text": "nhớ",
+      "start_sec": 5.264458,
+      "end_sec": 5.593416
+    }
+  ],
+  "sentence_cues": []
+}

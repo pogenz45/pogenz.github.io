@@ -1,0 +1,108 @@
+{
+  "fingerprint": "c679a3384da1238f",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 6.72,
+  "word_timings": [
+    {
+      "text": "Theo",
+      "start_sec": 0.1,
+      "end_sec": 0.286416
+    },
+    {
+      "text": "bạn",
+      "start_sec": 0.286416,
+      "end_sec": 0.472791
+    },
+    {
+      "text": "cách",
+      "start_sec": 0.472791,
+      "end_sec": 0.637249
+    },
+    {
+      "text": "nào",
+      "start_sec": 0.637291,
+      "end_sec": 0.8127070000000001
+    },
+    {
+      "text": "tối",
+      "start_sec": 0.812708,
+      "end_sec": 1.0319989999999999
+    },
+    {
+      "text": "ưu",
+      "start_sec": 1.032,
+      "end_sec": 1.1855
+    },
+    {
+      "text": "nhất",
+      "start_sec": 1.185541,
+      "end_sec": 1.426749
+    },
+    {
+      "text": "Port",
+      "start_sec": 1.646041,
+      "end_sec": 1.942082
+    },
+    {
+      "text": "Decomp",
+      "start_sec": 2.106583,
+      "end_sec": 2.589041
+    },
+    {
+      "text": "hay",
+      "start_sec": 2.589041,
+      "end_sec": 2.742541
+    },
+    {
+      "text": "Recomp",
+      "start_sec": 2.742541,
+      "end_sec": 3.1592070000000003
+    },
+    {
+      "text": "Lưu",
+      "start_sec": 3.887708,
+      "end_sec": 4.161833
+    },
+    {
+      "text": "video",
+      "start_sec": 4.161833,
+      "end_sec": 4.589458
+    },
+    {
+      "text": "lại",
+      "start_sec": 4.589458,
+      "end_sec": 4.841666
+    },
+    {
+      "text": "và",
+      "start_sec": 4.841666,
+      "end_sec": 4.951332
+    },
+    {
+      "text": "bình",
+      "start_sec": 4.951333,
+      "end_sec": 5.148666
+    },
+    {
+      "text": "luận",
+      "start_sec": 5.148666,
+      "end_sec": 5.3679570000000005
+    },
+    {
+      "text": "bên",
+      "start_sec": 5.368,
+      "end_sec": 5.554375
+    },
+    {
+      "text": "dưới",
+      "start_sec": 5.554375,
+      "end_sec": 5.718833
+    },
+    {
+      "text": "nhé",
+      "start_sec": 5.718875,
+      "end_sec": 5.982041
+    }
+  ],
+  "sentence_cues": []
+}

@@ -1,0 +1,133 @@
+{
+  "fingerprint": "043c951d6d45c537",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.856,
+  "word_timings": [
+    {
+      "text": "Noita",
+      "start_sec": 0.1,
+      "end_sec": 0.6915
+    },
+    {
+      "text": "vừa",
+      "start_sec": 0.6915,
+      "end_sec": 0.836583
+    },
+    {
+      "text": "tung",
+      "start_sec": 0.836625,
+      "end_sec": 1.0486659999999999
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.048666,
+      "end_sec": 1.249541
+    },
+    {
+      "text": "cập",
+      "start_sec": 1.249541,
+      "end_sec": 1.405791
+    },
+    {
+      "text": "nhật",
+      "start_sec": 1.405791,
+      "end_sec": 1.595541
+    },
+    {
+      "text": "v0",
+      "start_sec": 1.595541,
+      "end_sec": 1.9303320000000002
+    },
+    {
+      "text": "3",
+      "start_sec": 1.930375,
+      "end_sec": 2.276333
+    },
+    {
+      "text": "0",
+      "start_sec": 2.276333,
+      "end_sec": 2.555333
+    },
+    {
+      "text": "dành",
+      "start_sec": 2.555375,
+      "end_sec": 2.745083
+    },
+    {
+      "text": "cho",
+      "start_sec": 2.745083,
+      "end_sec": 2.9348330000000002
+    },
+    {
+      "text": "Android",
+      "start_sec": 2.934833,
+      "end_sec": 3.425916
+    },
+    {
+      "text": "Điểm",
+      "start_sec": 4.168291,
+      "end_sec": 4.436166
+    },
+    {
+      "text": "đáng",
+      "start_sec": 4.436166,
+      "end_sec": 4.614749
+    },
+    {
+      "text": "chú",
+      "start_sec": 4.61475,
+      "end_sec": 4.804458
+    },
+    {
+      "text": "ý",
+      "start_sec": 4.804458,
+      "end_sec": 4.960708
+    },
+    {
+      "text": "nhất",
+      "start_sec": 4.960708,
+      "end_sec": 5.206249000000001
+    },
+    {
+      "text": "là",
+      "start_sec": 5.20625,
+      "end_sec": 5.440625
+    },
+    {
+      "text": "Noita",
+      "start_sec": 5.440625,
+      "end_sec": 5.942875
+    },
+    {
+      "text": "Full",
+      "start_sec": 6.065625,
+      "end_sec": 6.3223329999999995
+    },
+    {
+      "text": "v0",
+      "start_sec": 6.322333,
+      "end_sec": 6.668291
+    },
+    {
+      "text": "3",
+      "start_sec": 6.668291,
+      "end_sec": 6.880332
+    },
+    {
+      "text": "0",
+      "start_sec": 6.880375,
+      "end_sec": 7.271
+    },
+    {
+      "text": "Android",
+      "start_sec": 7.438375,
+      "end_sec": 7.829
+    },
+    {
+      "text": "Port",
+      "start_sec": 7.829,
+      "end_sec": 8.108
+    }
+  ],
+  "sentence_cues": []
+}

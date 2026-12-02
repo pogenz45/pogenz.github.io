@@ -1,0 +1,318 @@
+{
+  "fingerprint": "d44218f4abb9ceff",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 20.52,
+  "word_timings": [
+    {
+      "text": "Bước",
+      "start_sec": 0.1,
+      "end_sec": 0.36787499999999995
+    },
+    {
+      "text": "bốn",
+      "start_sec": 0.367875,
+      "end_sec": 0.7250000000000001
+    },
+    {
+      "text": "tối",
+      "start_sec": 0.870083,
+      "end_sec": 1.115624
+    },
+    {
+      "text": "ưu",
+      "start_sec": 1.115625,
+      "end_sec": 1.3165
+    },
+    {
+      "text": "đồ",
+      "start_sec": 1.3165,
+      "end_sec": 1.50625
+    },
+    {
+      "text": "họa",
+      "start_sec": 1.50625,
+      "end_sec": 1.863375
+    },
+    {
+      "text": "Vào",
+      "start_sec": 2.605791,
+      "end_sec": 2.862499
+    },
+    {
+      "text": "Settings",
+      "start_sec": 2.8625,
+      "end_sec": 3.286625
+    },
+    {
+      "text": "Graphics",
+      "start_sec": 3.420541,
+      "end_sec": 3.967416
+    },
+    {
+      "text": "GPU",
+      "start_sec": 4.1125,
+      "end_sec": 4.5700829999999995
+    },
+    {
+      "text": "driver",
+      "start_sec": 4.570083,
+      "end_sec": 4.893749000000001
+    },
+    {
+      "text": "bấm",
+      "start_sec": 4.89375,
+      "end_sec": 5.1504579999999995
+    },
+    {
+      "text": "Install",
+      "start_sec": 5.150458,
+      "end_sec": 5.630374000000001
+    },
+    {
+      "text": "để",
+      "start_sec": 5.630375,
+      "end_sec": 5.764291
+    },
+    {
+      "text": "cài",
+      "start_sec": 5.764291,
+      "end_sec": 5.976332
+    },
+    {
+      "text": "Turnip",
+      "start_sec": 5.976333,
+      "end_sec": 6.355791
+    },
+    {
+      "text": "mới",
+      "start_sec": 6.355791,
+      "end_sec": 6.545541
+    },
+    {
+      "text": "nhất",
+      "start_sec": 6.545541,
+      "end_sec": 6.768749
+    },
+    {
+      "text": "rồi",
+      "start_sec": 6.969625,
+      "end_sec": 7.215166
+    },
+    {
+      "text": "chạy",
+      "start_sec": 7.215166,
+      "end_sec": 7.416041
+    },
+    {
+      "text": "Readiness",
+      "start_sec": 7.416083,
+      "end_sec": 7.706249000000001
+    },
+    {
+      "text": "check",
+      "start_sec": 7.70625,
+      "end_sec": 7.907125
+    },
+    {
+      "text": "kiểm",
+      "start_sec": 7.907125,
+      "end_sec": 8.130333
+    },
+    {
+      "text": "tra",
+      "start_sec": 8.130375,
+      "end_sec": 8.275458
+    },
+    {
+      "text": "xanh",
+      "start_sec": 8.275458,
+      "end_sec": 8.453999
+    },
+    {
+      "text": "hết",
+      "start_sec": 8.454,
+      "end_sec": 8.64375
+    },
+    {
+      "text": "Trong",
+      "start_sec": 9.3915,
+      "end_sec": 9.692833
+    },
+    {
+      "text": "tab",
+      "start_sec": 9.692875,
+      "end_sec": 9.882583
+    },
+    {
+      "text": "Performance",
+      "start_sec": 9.882583,
+      "end_sec": 10.407124
+    },
+    {
+      "text": "của",
+      "start_sec": 10.407125,
+      "end_sec": 10.563375
+    },
+    {
+      "text": "Zelda",
+      "start_sec": 10.563375,
+      "end_sec": 10.998625
+    },
+    {
+      "text": "đặt",
+      "start_sec": 11.132583,
+      "end_sec": 11.311166
+    },
+    {
+      "text": "độ",
+      "start_sec": 11.311166,
+      "end_sec": 11.467416
+    },
+    {
+      "text": "phân",
+      "start_sec": 11.467416,
+      "end_sec": 11.634832
+    },
+    {
+      "text": "giải",
+      "start_sec": 11.634833,
+      "end_sec": 11.802249
+    },
+    {
+      "text": "Phone",
+      "start_sec": 11.80225,
+      "end_sec": 12.003125
+    },
+    {
+      "text": "1080p",
+      "start_sec": 12.003125,
+      "end_sec": 12.7955409
+    },
+    {
+      "text": "hoặc",
+      "start_sec": 12.795541,
+      "end_sec": 13.174999
+    },
+    {
+      "text": "hạ",
+      "start_sec": 13.175,
+      "end_sec": 13.308916
+    },
+    {
+      "text": "720p",
+      "start_sec": 13.308916,
+      "end_sec": 14.157124
+    },
+    {
+      "text": "cho",
+      "start_sec": 14.157125,
+      "end_sec": 14.26875
+    },
+    {
+      "text": "mát",
+      "start_sec": 14.26875,
+      "end_sec": 14.447333
+    },
+    {
+      "text": "máy",
+      "start_sec": 14.447333,
+      "end_sec": 14.737499
+    },
+    {
+      "text": "khóa",
+      "start_sec": 14.92725,
+      "end_sec": 15.161625
+    },
+    {
+      "text": "Frame",
+      "start_sec": 15.161625,
+      "end_sec": 15.429458
+    },
+    {
+      "text": "rate",
+      "start_sec": 15.429458,
+      "end_sec": 15.608041
+    },
+    {
+      "text": "cap",
+      "start_sec": 15.608041,
+      "end_sec": 15.887041
+    },
+    {
+      "text": "ở",
+      "start_sec": 15.887041,
+      "end_sec": 15.998666
+    },
+    {
+      "text": "30",
+      "start_sec": 15.998666,
+      "end_sec": 16.311166
+    },
+    {
+      "text": "FPS",
+      "start_sec": 16.311166,
+      "end_sec": 16.858041
+    },
+    {
+      "text": "ổn",
+      "start_sec": 16.858041,
+      "end_sec": 17.036624
+    },
+    {
+      "text": "định",
+      "start_sec": 17.036625,
+      "end_sec": 17.192875
+    },
+    {
+      "text": "trước",
+      "start_sec": 17.192875,
+      "end_sec": 17.449541
+    },
+    {
+      "text": "và",
+      "start_sec": 17.449541,
+      "end_sec": 17.605791
+    },
+    {
+      "text": "giữ",
+      "start_sec": 17.605791,
+      "end_sec": 17.762041
+    },
+    {
+      "text": "bật",
+      "start_sec": 17.762041,
+      "end_sec": 17.940624
+    },
+    {
+      "text": "Background",
+      "start_sec": 17.940625,
+      "end_sec": 18.308916
+    },
+    {
+      "text": "pipelines",
+      "start_sec": 18.308916,
+      "end_sec": 18.889291
+    },
+    {
+      "text": "để",
+      "start_sec": 18.889291,
+      "end_sec": 19.045541
+    },
+    {
+      "text": "đỡ",
+      "start_sec": 19.045541,
+      "end_sec": 19.212957
+    },
+    {
+      "text": "giật",
+      "start_sec": 19.212958,
+      "end_sec": 19.391499
+    },
+    {
+      "text": "shader",
+      "start_sec": 19.3915,
+      "end_sec": 19.770958
+    }
+  ],
+  "sentence_cues": []
+}

@@ -1,0 +1,186 @@
+{
+  "slug": "huong_dan_zelda_totk_peanuts_native",
+  "topic": "Hướng dẫn chơi Zelda: Tears of the Kingdom trên Android bằng Peanuts Native (Tải app, File, Việt hóa, Graphics & Lossless)",
+  "niche": "Giả lập & Native Android",
+  "channel_name": "EMULATOR STUDIO VN",
+  "source_label": "github.com/igawa6/peanuts-native",
+  "source_url": "https://github.com/igawa6/peanuts-native/releases/tag/v0.1.9-1",
+  "funnel": "BOFU",
+  "template": "C",
+  "hook_top_pill": "ZELDA TOTK TRÊN ANDROID",
+  "hook_bottom_pill": "Hướng dẫn Peanuts Native A–Z + Việt hóa + LSFG",
+  "key_points": [],
+  "comparison_pairs": [],
+  "action_steps": [],
+  "beats": [
+    {
+      "label": "00:00-00:16 · Hook 3 Lớp & Yêu cầu máy",
+      "card_style": "hook_release",
+      "banner_top": "ZELDA TOTK TRÊN ANDROID",
+      "banner_bottom": "Hướng dẫn Peanuts Native A–Z + Việt hóa + LSFG",
+      "show_banner": true,
+      "card_title": "PEANUTS NATIVE 0.1.9 · ZELDA TOTK",
+      "card_subtitle": "igawa6/peanuts-native · ID 0100F2C0115B6000",
+      "callout_badge": "AOT NATIVE 60 FPS",
+      "bullets": [
+        "• Chạy Native ARM64 + Vulkan, mượt hơn giả lập",
+        "• Yêu cầu: Android 13+, chip Snapdragon (Adreno)",
+        "• Khuyến nghị: RAM 12 GB+, trống 35 GB khi Build",
+        "• Đủ 5 bước: App, File, Việt hóa, Đồ họa, LSFG"
+      ],
+      "highlight_index": 0,
+      "red_flash": false,
+      "narration": "Chơi Zelda Tears of the Kingdom Việt hóa mượt 60 FPS trên Android cực dễ! Peanuts Native biên dịch thẳng game sang ARM64 chạy trực tiếp trên Android 13 trở lên, chip Snapdragon Adreno, khuyến nghị RAM 12 GB. Lưu ngay video này để cài chuẩn từ A tới Z.",
+      "sfx_cue": "whoosh_pop"
+    },
+    {
+      "label": "00:16-00:35 · Bước 1: Tải App & File Hợp Pháp",
+      "card_style": "steps_guide",
+      "banner_top": "BƯỚC 1: TẢI APP & FILE",
+      "banner_bottom": "Đúng Update 1.4.3 để không báo Wrong version",
+      "show_banner": true,
+      "card_title": "TẢI PEANUTS NATIVE & CHUẨN BỊ FILE",
+      "card_subtitle": "github.com/igawa6/peanuts-native/releases",
+      "callout_badge": "BẮT BUỘC UPDATE 1.4.3",
+      "bullets": [
+        "1. Tải APK v0.1.9 từ GitHub chính chủ igawa6/peanuts-native",
+        "2. Tự dump từ Switch gốc: Base NSP/XCI + đúng Update 1.4.3",
+        "3. Chuẩn bị prod.keys và Firmware (.zip/folder) khớp đời máy"
+      ],
+      "highlight_index": 1,
+      "red_flash": false,
+      "narration": "Bước một, tải APK Peanuts Native bản 0.1.9 tại GitHub chính chủ igawa6 gạch chéo peanuts gạch ngang native. Tiếp theo, tự dump hợp pháp từ máy Switch gốc của bạn bốn tệp: game gốc NSP hoặc XCI, bản cập nhật đúng 1.4.3 để tránh lỗi Wrong version, cùng prod keys và Firmware khớp đời máy.",
+      "sfx_cue": "step_tick"
+    },
+    {
+      "label": "00:35-00:54 · Bước 2: Nạp File & Build Game",
+      "card_style": "game_grid",
+      "banner_top": "BƯỚC 2: NẠP FILE & BUILD",
+      "banner_bottom": "Nạp Keys TRƯỚC Firmware để app đọc được font",
+      "show_banner": true,
+      "card_title": "THỨ TỰ SETUP TRÊN MÀN HÌNH ĐẦU",
+      "card_subtitle": "Set up your games -> Show my games -> Build",
+      "callout_badge": "LÀM ĐÚNG THỨ TỰ",
+      "bullets": [
+        "1. Keys (prod.keys)|Nạp đầu -> Keys loaded",
+        "2. Game folder|Cấp quyền All files",
+        "3. Updates & DLC|Trỏ folder Update 1.4.3",
+        "4. Firmware (.zip)|Chọn SAU khi đã có Keys",
+        "5. Bấm bìa Zelda|Kiểm tra Base + 1.4.3",
+        "6. Bấm nút Build|Cắm sạc chờ tích xanh"
+      ],
+      "highlight_index": 0,
+      "red_flash": true,
+      "narration": "Bước hai, mở app làm đúng thứ tự thẻ Setup. Nạp prod keys đầu tiên, xong chọn Game folder, cấp quyền truy cập toàn bộ tệp, trỏ thư mục Update 1.4.3 rồi cuối cùng mới nạp Firmware dạng zip hoặc thư mục để lấy font. Bấm bìa Zelda, nhấn Build, cắm sạc chờ tích xanh là xong.",
+      "sfx_cue": "flash_hit"
+    },
+    {
+      "label": "00:54-01:14 · Bước 3: Cài Việt Hóa (Mods RomFS)",
+      "card_style": "comparison",
+      "banner_top": "BƯỚC 3: CÀI VIỆT HÓA",
+      "banner_bottom": "Mod RomFS chuẩn v1.4.3 — không cần Build lại",
+      "show_banner": true,
+      "card_title": "CÀI PATCH VIỆT HÓA QUA MODS",
+      "card_subtitle": "Nhấn giữ bìa Zelda -> Game -> Mods -> Install",
+      "callout_badge": "KHÔNG CẦN REBUILD",
+      "bullets": [
+        "Chọn bản Việt hóa -> Đúng bản tương thích v1.4.3",
+        "Định dạng gói mod -> Thư mục hoặc .zip có romfs/",
+        "Cách nạp trong app -> Nhấn giữ bìa > Game > Mods",
+        "Bật công tắc Mod -> Ăn tiếng Việt ngay, 0 Rebuild"
+      ],
+      "highlight_index": 2,
+      "red_flash": false,
+      "narration": "Bước ba là cài Việt hóa siêu nhanh. Tải gói Việt hóa Zelda tương thích bản 1.4.3 từ nhóm dịch cộng đồng, bên trong có thư mục romfs. Sau khi Build game xong, nhấn giữ bìa game, vào tab Game, mục Mods bấm Install mod rồi chọn thư mục hoặc file zip. Bật công tắc lên là ăn tiếng Việt ngay, không cần Build lại.",
+      "sfx_cue": "chime_soft"
+    },
+    {
+      "label": "01:14-01:33 · Bước 4: Tối Ưu Graphics & Driver",
+      "card_style": "game_grid",
+      "banner_top": "BƯỚC 4: CÀI GRAPHICS",
+      "banner_bottom": "Cài Turnip Vulkan & khóa 30 FPS ổn định trước",
+      "show_banner": true,
+      "card_title": "THIẾT LẬP ĐỒ HỌA CHUẨN CHO TOTK",
+      "card_subtitle": "Settings > Graphics & Tab Performance game",
+      "callout_badge": "TURNIP + READINESS",
+      "bullets": [
+        "1. GPU Driver|Install Turnip Vulkan",
+        "2. Readiness check|Chạy kiểm tra xanh hết",
+        "3. Resolution|Phone 1080p hoặc 720p",
+        "4. Frame rate cap|Khóa 30 FPS ổn định",
+        "5. Upscaler|SGSR 1 hoặc FSR 1",
+        "6. Background pipe|Luôn Bật giảm giật"
+      ],
+      "highlight_index": 3,
+      "red_flash": false,
+      "narration": "Bước bốn, tối ưu đồ họa. Vào Settings, Graphics, GPU driver bấm Install để cài Turnip mới nhất, rồi chạy Readiness check kiểm tra xanh hết. Trong tab Performance của Zelda, đặt độ phân giải Phone 1080p hoặc hạ 720p cho mát máy, khóa Frame rate cap ở 30 FPS ổn định trước và giữ bật Background pipelines để đỡ giật shader.",
+      "sfx_cue": "step_tick"
+    },
+    {
+      "label": "01:33-01:55 · Bước 5: Cài Lossless Scaling (LSFG)",
+      "card_style": "comparison",
+      "banner_top": "BƯỚC 5: CÀI LOSSLESS LSFG",
+      "banner_bottom": "Kéo 30 FPS lên 60 FPS bằng file Lossless.dll",
+      "show_banner": true,
+      "card_title": "BẬT FRAME GENERATION (LSFG)",
+      "card_subtitle": "Tab Performance -> Frame generation (Lossless)",
+      "callout_badge": "NHÂN ĐÔI FPS 2X",
+      "bullets": [
+        "File cần chuẩn bị -> Lossless.dll bản quyền Windows",
+        "Nơi chép trên máy -> Download hay Emulation/bios",
+        "Bật Frame Gen -> Performance > Multiplier 2x",
+        "Motion estimation -> Chọn 50% cho nhẹ GPU, ít lag"
+      ],
+      "highlight_index": 2,
+      "red_flash": true,
+      "narration": "Bước năm là cài Lossless Scaling ngay trong app. Lấy file Lossless chấm DLL từ phần mềm Lossless Scaling bản quyền trên Windows, chép vào thư mục Download hoặc Documents, Emulation, bios, hay bấm Pick Lossless chấm DLL để chọn tay. Sau đó vào Performance bật Frame generation, chọn Multiplier 2x kéo 30 FPS lên 60 FPS mượt và giữ Motion estimation ở 50 phần trăm cho nhẹ GPU.",
+      "sfx_cue": "flash_hit"
+    },
+    {
+      "label": "01:55-02:08 · Comment Loop & CTA",
+      "card_style": "comment_cta",
+      "banner_top": "",
+      "banner_bottom": "",
+      "show_banner": false,
+      "card_title": "MÁY BẠN ĐANG DÙNG CHIP NÀO?",
+      "card_subtitle": "Lưu lại để cài Zelda TOTK không sót bước nào",
+      "callout_badge": "BÌNH LUẬN ZELDA",
+      "bullets": [
+        "Máy bạn chạy chip Snapdragon đời mấy?",
+        "BÌNH LUẬN 'ZELDA' + tên chip máy bạn!",
+        "Mình sẽ làm clip gỡ lỗi Build, Driver & LSFG."
+      ],
+      "highlight_index": 0,
+      "red_flash": false,
+      "narration": "Nhớ lưu video để làm không sót bước nào nhé! Máy bạn dùng chip Snapdragon đời mấy và gặp lỗi gì khi cài Zelda? Bình luận chữ ZELDA kèm tên máy để mình hỗ trợ ở clip sau nhé!",
+      "sfx_cue": "cta_pop"
+    }
+  ],
+  "youtube_title": "Hướng dẫn chơi Zelda TOTK Việt hóa + Lossless 60 FPS trên Peanuts Native Android #shorts",
+  "youtube_description": "Hướng dẫn chi tiết A-Z cách chơi The Legend of Zelda: Tears of the Kingdom trên Android bằng Peanuts Native (v0.1.9):\n1. Tải APK chính chủ từ GitHub igawa6/peanuts-native (Android 13+, Snapdragon Adreno, RAM 12GB+).\n2. Tự dump hợp pháp từ máy Switch gốc: Base NSP/XCI + Update 1.4.3 (Title ID 0100F2C0115B6000) + prod.keys + Firmware (.zip/folder) và nạp đúng thứ tự trước khi Build.\n3. Cài Mod Việt hóa RomFS tương thích v1.4.3 qua mục Mods → Install mod (không cần Rebuild).\n4. Tối ưu Graphics với Turnip Vulkan driver, Readiness check, 1080p/720p, khóa 30 FPS ổn định & Background pipelines.\n5. Cài Lossless Scaling (LSFG) với file Lossless.dll bản quyền của bạn, bật Multiplier 2x & Flow Scale 50%.\n\nNguồn xác minh: https://github.com/igawa6/peanuts-native/releases/tag/v0.1.9-1\n\n#peanutsnative #zeldatotk #gialapandroid #switchandroid #losslessscaling",
+  "tiktok_caption": "Lưu ngay hướng dẫn cài Zelda TOTK Việt hóa + Lossless 60 FPS trên Peanuts Native!",
+  "hashtags": [
+    "peanutsnative",
+    "zeldatotk",
+    "gialapandroid",
+    "switchandroid",
+    "losslessscaling"
+  ],
+  "keyword_comment_prompt": "ZELDA",
+  "seeding_24h_plan": [
+    "Trong 24h đầu: thả tim & phản hồi tất cả bình luận gõ 'ZELDA' kèm tên chip Snapdragon / dòng máy.",
+    "Ghim 1 bình luận tóm tắt đúng phiên bản bắt buộc (Peanuts Native v0.1.9, Zelda TOTK Update 1.4.3, đường dẫn chép Lossless.dll) — không chia sẻ link ROM/key lậu.",
+    "Thu hoạch top lỗi hay gặp nhất từ bình luận (Wrong version, thiếu font Firmware, lỗi Turnip, lag LSFG) để làm video gỡ lỗi tiếp theo theo [R-09]."
+  ],
+  "avatar_image": null,
+  "proof_image": null,
+  "tts_provider": "auto",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+12%",
+  "renderer": "auto",
+  "is_ai_generated": true,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ]
+}

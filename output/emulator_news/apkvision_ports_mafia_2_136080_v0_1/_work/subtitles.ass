@@ -1,0 +1,41 @@
+﻿[Script Info]
+Title: Emulator News TikTok Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SafeYellow,Arial,54,&H0000D7FF,&H0000D7FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4.5,2.5,2,56,210,745,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:02.09,SafeYellow,,0,0,0,,APKVision vừa tung bản cập nhật v0.1
+Dialogue: 0,0:00:02.11,0:00:02.69,SafeYellow,,0,0,0,,dành cho Android.
+Dialogue: 0,0:00:02.71,0:00:05.72,SafeYellow,,0,0,0,,Điểm đáng chú ý nhất là Mafia
+Dialogue: 0,0:00:05.74,0:00:08.78,SafeYellow,,0,0,0,,II (Full v0.1) — Android Port.
+Dialogue: 0,0:00:08.80,0:00:11.22,SafeYellow,,0,0,0,,Theo thông tin phát hành chính thức,
+Dialogue: 0,0:00:11.22,0:00:13.64,SafeYellow,,0,0,0,,bản v0.1 tập trung vào nâng cấp
+Dialogue: 0,0:00:13.64,0:00:16.06,SafeYellow,,0,0,0,,trải nghiệm người dùng và khả năng
+Dialogue: 0,0:00:16.06,0:00:17.44,SafeYellow,,0,0,0,,tương thích thiết bị.
+Dialogue: 0,0:00:17.44,0:00:19.86,SafeYellow,,0,0,0,,Đây là bản cập nhật rất đáng
+Dialogue: 0,0:00:19.86,0:00:21.25,SafeYellow,,0,0,0,,thử nếu máy bạn
+Dialogue: 0,0:00:21.25,0:00:22.72,SafeYellow,,0,0,0,,từng gặp giật lag.
+Dialogue: 0,0:00:22.75,0:00:24.03,SafeYellow,,0,0,0,,Nhìn nhanh vào bảng tóm tắt này
+Dialogue: 0,0:00:24.05,0:00:25.50,SafeYellow,,0,0,0,,để xem bản v0.1 có sửa đúng
+Dialogue: 0,0:00:25.52,0:00:27.43,SafeYellow,,0,0,0,,lỗi bạn đang gặp không.
+Dialogue: 0,0:00:27.45,0:00:28.97,SafeYellow,,0,0,0,,Nhớ kiểm tra đúng phiên bản và
+Dialogue: 0,0:00:28.99,0:00:29.77,SafeYellow,,0,0,0,,yêu cầu phần cứng
+Dialogue: 0,0:00:29.79,0:00:31.19,SafeYellow,,0,0,0,,trước khi cài đặt.
+Dialogue: 0,0:00:31.31,0:00:32.21,SafeYellow,,0,0,0,,Trước khi cập nhật,
+Dialogue: 0,0:00:32.23,0:00:33.42,SafeYellow,,0,0,0,,anh em nhớ sao lưu lại dữ
+Dialogue: 0,0:00:33.44,0:00:34.79,SafeYellow,,0,0,0,,liệu game cũ và kiểm tra kỹ
+Dialogue: 0,0:00:34.81,0:00:36.07,SafeYellow,,0,0,0,,trang phát hành chính chủ để tránh
+Dialogue: 0,0:00:36.09,0:00:37.93,SafeYellow,,0,0,0,,tải nhầm file giả mạo.
+Dialogue: 0,0:00:37.95,0:00:40.83,SafeYellow,,0,0,0,,Bạn đã thử APKVision v0.1 trên máy
+Dialogue: 0,0:00:40.83,0:00:42.07,SafeYellow,,0,0,0,,của mình chưa?
+Dialogue: 0,0:00:42.07,0:00:44.95,SafeYellow,,0,0,0,,Bình luận tên máy hoặc chip bên
+Dialogue: 0,0:00:44.95,0:00:46.60,SafeYellow,,0,0,0,,dưới để mọi người
+Dialogue: 0,0:00:46.60,0:00:48.34,SafeYellow,,0,0,0,,cùng tham khảo nhé!

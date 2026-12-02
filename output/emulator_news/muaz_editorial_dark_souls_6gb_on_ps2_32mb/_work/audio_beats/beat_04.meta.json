@@ -1,0 +1,153 @@
+{
+  "fingerprint": "a9489eb819846e54",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.656,
+  "word_timings": [
+    {
+      "text": "Theo",
+      "start_sec": 0.1,
+      "end_sec": 0.286416
+    },
+    {
+      "text": "bạn",
+      "start_sec": 0.286416,
+      "end_sec": 0.472791
+    },
+    {
+      "text": "chiếc",
+      "start_sec": 0.472791,
+      "end_sec": 0.659207
+    },
+    {
+      "text": "PS2",
+      "start_sec": 0.659208,
+      "end_sec": 1.152625
+    },
+    {
+      "text": "hơn",
+      "start_sec": 1.152625,
+      "end_sec": 1.382875
+    },
+    {
+      "text": "hai",
+      "start_sec": 1.382875,
+      "end_sec": 1.536375
+    },
+    {
+      "text": "mươi",
+      "start_sec": 1.536416,
+      "end_sec": 1.624124
+    },
+    {
+      "text": "năm",
+      "start_sec": 1.624125,
+      "end_sec": 1.799541
+    },
+    {
+      "text": "tuổi",
+      "start_sec": 1.799541,
+      "end_sec": 2.051749
+    },
+    {
+      "text": "có",
+      "start_sec": 2.05175,
+      "end_sec": 2.161416
+    },
+    {
+      "text": "chạy",
+      "start_sec": 2.161416,
+      "end_sec": 2.3258739999999998
+    },
+    {
+      "text": "nổi",
+      "start_sec": 2.325875,
+      "end_sec": 2.512291
+    },
+    {
+      "text": "bản",
+      "start_sec": 2.512291,
+      "end_sec": 2.720624
+    },
+    {
+      "text": "hoàn",
+      "start_sec": 2.720625,
+      "end_sec": 2.918
+    },
+    {
+      "text": "chỉnh",
+      "start_sec": 2.918,
+      "end_sec": 3.115333
+    },
+    {
+      "text": "qua",
+      "start_sec": 3.115333,
+      "end_sec": 3.301749
+    },
+    {
+      "text": "ổ",
+      "start_sec": 3.30175,
+      "end_sec": 3.444291
+    },
+    {
+      "text": "cứng",
+      "start_sec": 3.444291,
+      "end_sec": 3.6526240000000003
+    },
+    {
+      "text": "HDD",
+      "start_sec": 3.652625,
+      "end_sec": 4.124125
+    },
+    {
+      "text": "không",
+      "start_sec": 4.124125,
+      "end_sec": 4.39825
+    },
+    {
+      "text": "Bình",
+      "start_sec": 5.12675,
+      "end_sec": 5.357
+    },
+    {
+      "text": "luận",
+      "start_sec": 5.357,
+      "end_sec": 5.543416000000001
+    },
+    {
+      "text": "góc",
+      "start_sec": 5.543416,
+      "end_sec": 5.718874
+    },
+    {
+      "text": "nhìn",
+      "start_sec": 5.718875,
+      "end_sec": 5.927207999999999
+    },
+    {
+      "text": "của",
+      "start_sec": 5.927208,
+      "end_sec": 6.025874
+    },
+    {
+      "text": "bạn",
+      "start_sec": 6.025875,
+      "end_sec": 6.2780830000000005
+    },
+    {
+      "text": "bên",
+      "start_sec": 6.278083,
+      "end_sec": 6.464458
+    },
+    {
+      "text": "dưới",
+      "start_sec": 6.464458,
+      "end_sec": 6.650874
+    },
+    {
+      "text": "nhé",
+      "start_sec": 6.650875,
+      "end_sec": 6.914041
+    }
+  ],
+  "sentence_cues": []
+}
