@@ -65,6 +65,18 @@ New-Item -ItemType Directory -Force -Path .secrets
 2. Tạo 2 user profiles và kết nối 2 kênh TikTok, lấy API Key điền vào `UPLOAD_POST_API_KEY=...` trong `.env`.
 3. Trong `config/channels.json`, đổi `"provider": "upload_post"` và điền `"upload_post_user"` tương ứng.
 
+#### Mở rộng nhiều kênh TikTok theo nhiều API Key riêng (`api_key_env`)
+Khi muốn chia nhóm kênh TikTok theo nhiều API key khác nhau (Zernio hoặc Upload-Post):
+1. Thêm biến API key mới vào `publisher/.env` (ví dụ `ZERNIO_API_KEY_2=...`, `ZERNIO_API_KEY_3=...` hoặc `UPLOAD_POST_API_KEY_2=...`).
+2. Trong `publisher/config/channels.json`, thêm kênh mới (`tiktok_3`, `tiktok_4`, …) và chỉ định **tên biến môi trường** qua trường `"api_key_env": "ZERNIO_API_KEY_2"` (không ghi giá trị key thật vào `channels.json`).
+3. Lấy `account_id` của key mới bằng lệnh:
+   ```powershell
+   python -m src.cli check-zernio --api-key-env ZERNIO_API_KEY_2
+   # hoặc lấy theo mã kênh đã khai báo trong channels.json:
+   python -m src.cli check-zernio --channel tiktok_3
+   ```
+4. Các kênh không khai báo `api_key_env` sẽ tự động dùng `ZERNIO_API_KEY` / `UPLOAD_POST_API_KEY` mặc định; hệ thống tự gom presign và kiểm tra sức khỏe (`doctor`) tách biệt theo từng API key.
+
 ---
 
 ## 3. Các lệnh sử dụng hằng ngày

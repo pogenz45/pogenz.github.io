@@ -205,34 +205,54 @@ class HybridOrchestrator:
 
         video_sha256 = compute_file_sha256(working_video)
 
-        # Nếu có >= 2 kênh TikTok cùng dùng Zernio và chưa có public URL,
-        # upload presigned 1 lần duy nhất rồi dùng chung cho cả 2 kênh!
-        shared_zernio_url: str | None = request.public_video_url
+        # Nếu có >= 2 kênh TikTok dùng chung 1 Zernio API key và chưa có public URL,
+        # upload presigned 1 lần duy nhất cho từng nhóm key rồi dùng chung cho các kênh trong nhóm đó!
+        shared_zernio_urls: dict[str, str] = {}
         zernio_targets = [ch for ch in target_channels if ch.provider == Provider.ZERNIO]
-        if not request.dry_run and not shared_zernio_url and len(zernio_targets) >= 2:
+        if not request.dry_run and not request.public_video_url and zernio_targets:
             zernio_adapter = self.adapters[Provider.ZERNIO]
             if isinstance(zernio_adapter, ZernioTikTokAdapter):
-                # Chỉ upload trước nếu ít nhất 1 kênh Zernio thực sự cần đăng (chưa bị skip idempotency)
-                needs_upload = False
+                grouped_by_key_env: dict[str, list[ChannelConfig]] = {}
                 for ch in zernio_targets:
-                    p_check = self._resolve_payload(ch, request, working_video)
-                    sched_key = (
-                        to_aware_datetime(p_check.scheduled_at, p_check.timezone).isoformat()
-                        if p_check.scheduled_at
-                        else None
-                    )
-                    idem = build_idempotency_key(video_sha256, ch.key, sched_key)
-                    existing = self.db.get_by_idempotency_key(idem)
-                    if request.force or not existing or existing.get("status") != JobStatus.SUCCESS.value:
-                        needs_upload = True
-                        break
-                if needs_upload:
-                    shared_zernio_url = zernio_adapter.upload_media_presigned(working_video)
+                    key_group = ch.api_key_env or "ZERNIO_API_KEY"
+                    grouped_by_key_env.setdefault(key_group, []).append(ch)
+
+                for key_group, group_channels in grouped_by_key_env.items():
+                    if len(group_channels) < 2:
+                        continue
+                    # Chỉ upload trước nếu ít nhất 1 kênh trong nhóm key này thực sự cần đăng (chưa bị skip idempotency)
+                    needs_upload = False
+                    for ch in group_channels:
+                        p_check = self._resolve_payload(ch, request, working_video)
+                        sched_key = (
+                            to_aware_datetime(p_check.scheduled_at, p_check.timezone).isoformat()
+                            if p_check.scheduled_at
+                            else None
+                        )
+                        idem = build_idempotency_key(video_sha256, ch.key, sched_key)
+                        existing = self.db.get_by_idempotency_key(idem)
+                        if request.force or not existing or existing.get("status") != JobStatus.SUCCESS.value:
+                            needs_upload = True
+                            break
+                    if needs_upload:
+                        try:
+                            shared_zernio_urls[key_group] = zernio_adapter.upload_media_presigned(
+                                working_video,
+                                channel=group_channels[0],
+                            )
+                        except PublishError:
+                            # Không để lỗi presign của 1 nhóm API key chặn các nhóm kênh khác;
+                            # từng kênh trong nhóm này sẽ tự báo lỗi sạch ở vòng lặp chính.
+                            pass
 
         results: list[PublishResult] = []
         for channel in target_channels:
             adapter = self.adapters[channel.provider]
-            shared_url_for_ch = shared_zernio_url if channel.provider == Provider.ZERNIO else request.public_video_url
+            if channel.provider == Provider.ZERNIO:
+                key_group = channel.api_key_env or "ZERNIO_API_KEY"
+                shared_url_for_ch = request.public_video_url or shared_zernio_urls.get(key_group)
+            else:
+                shared_url_for_ch = request.public_video_url
             payload = self._resolve_payload(channel, request, working_video, shared_url_for_ch)
 
             sched_key = (

@@ -7,7 +7,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-from src.models import ChannelConfig
+from src.models import ChannelConfig, Provider
 
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -82,3 +82,35 @@ def load_channels(config_path: Path) -> list[ChannelConfig]:
             raise ValueError(f"Trùng mã kênh '{ch.key}' trong {config_path}")
         seen.add(ch.key)
     return channels
+
+
+def resolve_named_api_key(
+    env_name: str | None,
+    *,
+    default_key: str,
+    default_env_name: str,
+) -> tuple[str, str]:
+    """Lấy (api_key, env_var_name) theo biến môi trường riêng nếu có, ngược lại dùng mặc định."""
+    if env_name and env_name.strip():
+        clean_env = env_name.strip()
+        if clean_env == default_env_name:
+            return (os.getenv(clean_env, "").strip() or default_key.strip()), clean_env
+        return os.getenv(clean_env, "").strip(), clean_env
+    return default_key.strip(), default_env_name
+
+
+def resolve_channel_api_key(channel: ChannelConfig, settings: AppSettings) -> tuple[str, str]:
+    """Giải quyết (api_key, env_var_name) cho từng kênh TikTok (hỗ trợ tách nhiều API key theo `api_key_env`)."""
+    if channel.provider == Provider.ZERNIO:
+        return resolve_named_api_key(
+            channel.api_key_env,
+            default_key=settings.zernio_api_key,
+            default_env_name="ZERNIO_API_KEY",
+        )
+    if channel.provider == Provider.UPLOAD_POST:
+        return resolve_named_api_key(
+            channel.api_key_env,
+            default_key=settings.upload_post_api_key,
+            default_env_name="UPLOAD_POST_API_KEY",
+        )
+    return "", ""

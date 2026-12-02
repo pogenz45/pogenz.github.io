@@ -47,6 +47,7 @@ def channels(
     table.add_column("Platform", style="magenta")
     table.add_column("Provider", style="green")
     table.add_column("Account / Profile ID")
+    table.add_column("Credential / API Key Env")
     table.add_column("Enabled")
 
     for ch in items:
@@ -59,7 +60,23 @@ def channels(
                 else str(ch.youtube_token_file or settings.youtube_token_file.name)
             )
         )
-        table.add_row(ch.key, ch.platform.value, ch.provider.value, str(ident or "-"), str(ch.enabled))
+        cred_label = (
+            (ch.api_key_env or "ZERNIO_API_KEY")
+            if ch.provider.value == "zernio"
+            else (
+                (ch.api_key_env or "UPLOAD_POST_API_KEY")
+                if ch.provider.value == "upload_post"
+                else str(ch.youtube_client_secrets_file or settings.youtube_client_secrets_file.name)
+            )
+        )
+        table.add_row(
+            ch.key,
+            ch.platform.value,
+            ch.provider.value,
+            str(ident or "-"),
+            cred_label,
+            str(ch.enabled),
+        )
 
     console.print(table)
 
@@ -123,13 +140,35 @@ def auth_youtube(
 
 
 @app.command("check-zernio")
-def check_zernio() -> None:
-    """Kiểm tra ZERNIO_API_KEY và lấy danh sách accountId các kênh TikTok đã kết nối."""
+def check_zernio(
+    api_key_env: str | None = typer.Option(
+        None,
+        "--api-key-env",
+        help="Tên biến môi trường Zernio API key trong .env (vd: ZERNIO_API_KEY_2). Bỏ trống dùng ZERNIO_API_KEY.",
+    ),
+    channel: str | None = typer.Option(
+        None,
+        "--channel",
+        help="Hoặc chỉ định mã kênh trong channels.json (vd: tiktok_3) để tự đọc `api_key_env` của kênh đó.",
+    ),
+    config: Path | None = typer.Option(None, "--config", help="Đường dẫn file channels.json"),
+) -> None:
+    """Kiểm tra Zernio API key và lấy danh sách accountId các kênh TikTok đã kết nối."""
     settings = load_settings()
-    adapter = ZernioTikTokAdapter(settings)
-    accounts = adapter.list_accounts()
+    resolved_env = api_key_env
+    if channel and not resolved_env:
+        cfg_path = config or settings.channels_config_path
+        items = load_channels(cfg_path)
+        matched = next((ch for ch in items if ch.key == channel), None)
+        if matched is None:
+            raise typer.BadParameter(f"Không tìm thấy kênh '{channel}' trong {cfg_path}")
+        resolved_env = matched.api_key_env
 
-    table = Table(title="Zernio Connected Accounts")
+    env_label = resolved_env or "ZERNIO_API_KEY"
+    adapter = ZernioTikTokAdapter(settings)
+    accounts = adapter.list_accounts(api_key_env=resolved_env)
+
+    table = Table(title=f"Zernio Connected Accounts ({env_label})")
     table.add_column("Account ID", style="cyan")
     table.add_column("Platform", style="magenta")
     table.add_column("Username / Name", style="green")

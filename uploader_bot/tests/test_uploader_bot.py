@@ -356,3 +356,70 @@ def test_smart_scheduler_respects_cross_run_reserved_slots(tmp_path: Path) -> No
     plan = planner.allocate_for_video(channels=["yt_main", "tiktok_1"], mode="smart")
     assert plan["yt_main"][0].strftime("%Y-%m-%d %H:%M") == "2026-11-27 20:30"
     assert plan["tiktok_1"][0].strftime("%Y-%m-%d %H:%M") == "2026-11-27 20:30"
+
+
+def test_health_check_isolates_multiple_zernio_api_keys(tmp_path: Path, monkeypatch) -> None:
+    from uploader_bot.health import check_all_channels
+
+    monkeypatch.setenv("ZERNIO_API_KEY_2", "key_two_live")
+    monkeypatch.delenv("ZERNIO_API_KEY_3", raising=False)
+    settings = _make_settings(tmp_path)
+
+    channels = [
+        ChannelConfig(
+            key="tiktok_1",
+            platform=Platform.TIKTOK,
+            provider=Provider.ZERNIO,
+            account_id="acc_k1_a",
+        ),
+        ChannelConfig(
+            key="tiktok_2",
+            platform=Platform.TIKTOK,
+            provider=Provider.ZERNIO,
+            account_id="acc_k1_b",
+        ),
+        ChannelConfig(
+            key="tiktok_3",
+            platform=Platform.TIKTOK,
+            provider=Provider.ZERNIO,
+            api_key_env="ZERNIO_API_KEY_2",
+            account_id="acc_k2_a",
+        ),
+        ChannelConfig(
+            key="tiktok_4",
+            platform=Platform.TIKTOK,
+            provider=Provider.ZERNIO,
+            api_key_env="ZERNIO_API_KEY_3",
+            account_id="acc_k3_a",
+        ),
+    ]
+
+    called_envs: list[str] = []
+
+    def fake_list_accounts(self, *, channel=None, api_key=None, api_key_env=None):
+        env_name = api_key_env or (channel.api_key_env if channel else None) or "ZERNIO_API_KEY"
+        called_envs.append(env_name)
+        if env_name == "ZERNIO_API_KEY":
+            return [
+                {"_id": "acc_k1_a", "username": "kenh1", "isActive": True},
+                {"_id": "acc_k1_b", "username": "kenh2", "isActive": True},
+            ]
+        if env_name == "ZERNIO_API_KEY_2":
+            return [{"_id": "acc_k2_a", "username": "kenh3", "isActive": True}]
+        raise RuntimeError("unexpected key")
+
+    monkeypatch.setattr("uploader_bot.health.ZernioTikTokAdapter.list_accounts", fake_list_accounts)
+
+    healths = check_all_channels(channels, settings)
+    by_key = {h.channel_key: h for h in healths}
+
+    # Mỗi API key hợp lệ chỉ gọi list_accounts đúng 1 lần
+    assert called_envs == ["ZERNIO_API_KEY", "ZERNIO_API_KEY_2"]
+    assert by_key["tiktok_1"].ready is True
+    assert by_key["tiktok_1"].account_info["api_key_env"] == "ZERNIO_API_KEY"
+    assert by_key["tiktok_2"].ready is True
+    assert by_key["tiktok_3"].ready is True
+    assert by_key["tiktok_3"].account_info["api_key_env"] == "ZERNIO_API_KEY_2"
+    assert by_key["tiktok_4"].ready is False
+    assert by_key["tiktok_4"].status_code == "MISSING_API_KEY"
+    assert "ZERNIO_API_KEY_3" in by_key["tiktok_4"].detail

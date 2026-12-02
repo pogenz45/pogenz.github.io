@@ -5,7 +5,7 @@ from typing import Any
 import httpx
 
 from src.adapters.base import BasePublisherAdapter, PublishError, to_aware_datetime
-from src.config import AppSettings
+from src.config import AppSettings, resolve_channel_api_key
 from src.models import JobStatus, Platform, Provider, PublishResult, ResolvedTargetPayload
 
 
@@ -77,18 +77,20 @@ class UploadPostTikTokAdapter(BasePublisherAdapter):
 
         return {
             "endpoint": f"POST {self.settings.upload_post_base_url}/api/upload (multipart/form-data)",
+            "api_key_env": payload.channel.api_key_env or "UPLOAD_POST_API_KEY",
             "fields": fields,
         }
 
     def publish(self, payload: ResolvedTargetPayload, idempotency_key: str) -> PublishResult:
-        if not self.settings.upload_post_api_key:
+        api_key, env_name = resolve_channel_api_key(payload.channel, self.settings)
+        if not api_key:
             raise PublishError(
-                "Thiếu `UPLOAD_POST_API_KEY` trong file `.env`.",
+                f"Thiếu `{env_name}` trong file `.env` cho kênh '{payload.channel.key}'.",
                 retryable=False,
             )
 
         fields = self._build_form_fields(payload, idempotency_key)
-        headers = {"Authorization": f"Apikey {self.settings.upload_post_api_key}"}
+        headers = {"Authorization": f"Apikey {api_key}"}
         url = f"{self.settings.upload_post_base_url}/api/upload"
 
         client = self._client()

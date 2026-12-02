@@ -410,3 +410,163 @@ def test_ffmpeg_probe_and_normalize_real_video(tmp_path: Path) -> None:
     assert norm_meta.audio_codec == "aac"
     assert norm_meta.is_youtube_short_eligible is True
     assert validate_video_for_platforms(norm_meta, {Platform.YOUTUBE, Platform.TIKTOK}) == []
+
+
+def test_channel_config_validates_api_key_env_name() -> None:
+    ch = ChannelConfig(
+        key="tiktok_3",
+        platform=Platform.TIKTOK,
+        provider=Provider.ZERNIO,
+        api_key_env="  ZERNIO_API_KEY_2  ",
+        account_id="acc_3",
+    )
+    assert ch.api_key_env == "ZERNIO_API_KEY_2"
+
+    with pytest.raises(ValueError):
+        ChannelConfig(
+            key="tiktok_bad",
+            platform=Platform.TIKTOK,
+            provider=Provider.ZERNIO,
+            api_key_env="sk-live-do-not-put-raw-secret-here",
+            account_id="acc_bad",
+        )
+
+
+def test_zernio_multi_api_key_groups_presign_and_isolates_auth(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setenv("ZERNIO_API_KEY_2", "second_zernio_key")
+    monkeypatch.setenv("ZERNIO_API_KEY_3", "third_zernio_key")
+
+    settings = _make_settings(tmp_path)
+    video = tmp_path / "multi_key.mp4"
+    video.write_bytes(b"multi_key_video_bytes")
+
+    presign_auths: list[str] = []
+    post_records: list[tuple[str, str, str]] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        auth = request.headers.get("authorization", "")
+        if request.url.path.endswith("/media/presign"):
+            presign_auths.append(auth)
+            tag = auth.split()[-1]
+            return httpx.Response(
+                200,
+                json={
+                    "uploadUrl": f"https://r2.storage.example/upload/{tag}",
+                    "publicUrl": f"https://zernio.com/temp/{tag}.mp4",
+                },
+            )
+        if request.method == "PUT":
+            assert "authorization" not in {k.lower() for k in request.headers.keys()}
+            return httpx.Response(200)
+        if request.url.path.endswith("/posts"):
+            body = json.loads(request.content.decode("utf-8"))
+            acc = body["platforms"][0]["accountId"]
+            media_url = body["mediaItems"][0]["url"]
+            post_records.append((auth, acc, media_url))
+            return httpx.Response(200, json={"post": {"_id": f"post_{acc}"}})
+        return httpx.Response(404)
+
+    mock_client = httpx.Client(transport=httpx.MockTransport(handler))
+    channels = [
+        ChannelConfig(
+            key="tiktok_1",
+            platform=Platform.TIKTOK,
+            provider=Provider.ZERNIO,
+            account_id="acc_1",
+        ),
+        ChannelConfig(
+            key="tiktok_2",
+            platform=Platform.TIKTOK,
+            provider=Provider.ZERNIO,
+            account_id="acc_2",
+        ),
+        ChannelConfig(
+            key="tiktok_3",
+            platform=Platform.TIKTOK,
+            provider=Provider.ZERNIO,
+            api_key_env="ZERNIO_API_KEY_2",
+            account_id="acc_3",
+        ),
+        ChannelConfig(
+            key="tiktok_4",
+            platform=Platform.TIKTOK,
+            provider=Provider.ZERNIO,
+            api_key_env="ZERNIO_API_KEY_2",
+            account_id="acc_4",
+        ),
+        ChannelConfig(
+            key="tiktok_5",
+            platform=Platform.TIKTOK,
+            provider=Provider.ZERNIO,
+            api_key_env="ZERNIO_API_KEY_3",
+            account_id="acc_5",
+        ),
+    ]
+
+    db = JobDatabase(settings.database_path)
+    orch = HybridOrchestrator(
+        settings,
+        channels,
+        db,
+        adapters={Provider.ZERNIO: ZernioTikTokAdapter(settings, http_client=mock_client)},
+        sleep_fn=lambda _s: None,
+    )
+
+    results = orch.run(PublishRequest(video_path=video, title="Multi-key broadcast"))
+    assert len(results) == 5
+    assert all(r.status == JobStatus.SUCCESS for r in results)
+
+    # 3 nhóm API key -> đúng 3 lần presign (mỗi nhóm 1 lần, không trộn URL giữa các key khác nhau)
+    assert presign_auths == [
+        "Bearer test_zernio_key",
+        "Bearer second_zernio_key",
+        "Bearer third_zernio_key",
+    ]
+    assert post_records == [
+        ("Bearer test_zernio_key", "acc_1", "https://zernio.com/temp/test_zernio_key.mp4"),
+        ("Bearer test_zernio_key", "acc_2", "https://zernio.com/temp/test_zernio_key.mp4"),
+        ("Bearer second_zernio_key", "acc_3", "https://zernio.com/temp/second_zernio_key.mp4"),
+        ("Bearer second_zernio_key", "acc_4", "https://zernio.com/temp/second_zernio_key.mp4"),
+        ("Bearer third_zernio_key", "acc_5", "https://zernio.com/temp/third_zernio_key.mp4"),
+    ]
+
+
+def test_upload_post_channel_custom_api_key_env(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setenv("UPLOAD_POST_API_KEY_2", "second_upload_post_key")
+    settings = _make_settings(tmp_path)
+    video = tmp_path / "up2.mp4"
+    video.write_bytes(b"mp4data")
+
+    seen_auths: list[str] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen_auths.append(request.headers.get("authorization", ""))
+        return httpx.Response(200, json={"request_id": "req_2", "results": {"tiktok": {"url": "https://tiktok.com/2"}}})
+
+    mock_client = httpx.Client(transport=httpx.MockTransport(handler))
+    ch = ChannelConfig(
+        key="tiktok_up_2",
+        platform=Platform.TIKTOK,
+        provider=Provider.UPLOAD_POST,
+        api_key_env="UPLOAD_POST_API_KEY_2",
+        upload_post_user="profile_2",
+    )
+    adapter = UploadPostTikTokAdapter(settings, http_client=mock_client)
+    payload = ResolvedTargetPayload(
+        channel=ch,
+        video_path=video,
+        title="Custom Upload-Post Key",
+        description="Desc",
+        caption="Caption",
+        privacy="PUBLIC_TO_EVERYONE",
+    )
+    preview = adapter.build_request_preview(payload)
+    assert preview["api_key_env"] == "UPLOAD_POST_API_KEY_2"
+
+    res = adapter.publish(payload, "idem_up_2")
+    assert res.status == JobStatus.SUCCESS
+    assert seen_auths == ["Apikey second_upload_post_key"]

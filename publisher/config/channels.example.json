@@ -49,6 +49,25 @@
         "post_mode": "DIRECT_POST",
         "video_cover_timestamp_ms": 60
       }
+    },
+    {
+      "key": "tiktok_3",
+      "platform": "tiktok",
+      "provider": "zernio",
+      "display_name": "Kênh TikTok #3 (dùng API key riêng)",
+      "enabled": false,
+      "api_key_env": "ZERNIO_API_KEY_2",
+      "account_id": "REPLACE_WITH_ZERNIO_ACCOUNT_ID_3",
+      "upload_post_user": "tiktok_profile_3",
+      "defaults": {
+        "privacy_level": "PUBLIC_TO_EVERYONE",
+        "allow_comment": true,
+        "allow_duet": true,
+        "allow_stitch": true,
+        "is_aigc": false,
+        "post_mode": "DIRECT_POST",
+        "video_cover_timestamp_ms": 60
+      }
     }
   ]
 }

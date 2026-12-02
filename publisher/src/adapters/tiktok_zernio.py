@@ -7,8 +7,8 @@ from typing import Any
 import httpx
 
 from src.adapters.base import BasePublisherAdapter, PublishError, to_aware_datetime
-from src.config import AppSettings
-from src.models import JobStatus, Platform, Provider, PublishResult, ResolvedTargetPayload
+from src.config import AppSettings, resolve_channel_api_key, resolve_named_api_key
+from src.models import ChannelConfig, JobStatus, Platform, Provider, PublishResult, ResolvedTargetPayload
 
 
 def _guess_video_mime(video_path: Path) -> str:
@@ -45,14 +45,44 @@ class ZernioTikTokAdapter(BasePublisherAdapter):
             return self._external_client
         return httpx.Client(timeout=httpx.Timeout(connect=30.0, read=180.0, write=300.0, pool=30.0))
 
-    def _auth_headers(self) -> dict[str, str]:
-        if not self.settings.zernio_api_key:
+    def _resolve_api_key(
+        self,
+        *,
+        channel: ChannelConfig | None = None,
+        api_key: str | None = None,
+        api_key_env: str | None = None,
+    ) -> tuple[str, str]:
+        if api_key is not None and api_key.strip():
+            env_label = api_key_env or (channel.api_key_env if channel else None) or "ZERNIO_API_KEY"
+            return api_key.strip(), env_label
+        if channel is not None:
+            return resolve_channel_api_key(channel, self.settings)
+        return resolve_named_api_key(
+            api_key_env,
+            default_key=self.settings.zernio_api_key,
+            default_env_name="ZERNIO_API_KEY",
+        )
+
+    def _auth_headers(
+        self,
+        *,
+        channel: ChannelConfig | None = None,
+        api_key: str | None = None,
+        api_key_env: str | None = None,
+    ) -> dict[str, str]:
+        resolved_key, env_name = self._resolve_api_key(
+            channel=channel,
+            api_key=api_key,
+            api_key_env=api_key_env,
+        )
+        if not resolved_key:
+            ch_hint = f" cho kênh '{channel.key}'" if channel else ""
             raise PublishError(
-                "Thiếu `ZERNIO_API_KEY` trong file `.env`. Hãy lấy API key từ dashboard Zernio.",
+                f"Thiếu `{env_name}` trong file `.env`{ch_hint}. Hãy lấy API key từ dashboard Zernio.",
                 retryable=False,
             )
         return {
-            "Authorization": f"Bearer {self.settings.zernio_api_key}",
+            "Authorization": f"Bearer {resolved_key}",
             "Content-Type": "application/json",
         }
 
@@ -71,13 +101,22 @@ class ZernioTikTokAdapter(BasePublisherAdapter):
             raw_response=body if isinstance(body, dict) else None,
         )
 
-    def list_accounts(self) -> list[dict[str, Any]]:
+    def list_accounts(
+        self,
+        *,
+        channel: ChannelConfig | None = None,
+        api_key: str | None = None,
+        api_key_env: str | None = None,
+    ) -> list[dict[str, Any]]:
         """Lấy danh sách tài khoản đã kết nối OAuth trên Zernio để lấy `accountId`."""
         url = f"{self.settings.zernio_base_url}/accounts"
         client = self._client()
         should_close = self._external_client is None
         try:
-            resp = client.get(url, headers=self._auth_headers())
+            resp = client.get(
+                url,
+                headers=self._auth_headers(channel=channel, api_key=api_key, api_key_env=api_key_env),
+            )
             self._handle_error_response(resp, "list_accounts")
             data = resp.json()
             if isinstance(data, list):
@@ -89,7 +128,14 @@ class ZernioTikTokAdapter(BasePublisherAdapter):
             if should_close:
                 client.close()
 
-    def upload_media_presigned(self, video_path: Path) -> str:
+    def upload_media_presigned(
+        self,
+        video_path: Path,
+        *,
+        channel: ChannelConfig | None = None,
+        api_key: str | None = None,
+        api_key_env: str | None = None,
+    ) -> str:
         """
         Bước 1: POST /media/presign -> nhận uploadUrl + publicUrl
         Bước 2: PUT uploadUrl với raw file binary (KHÔNG gửi Authorization header)
@@ -109,7 +155,11 @@ class ZernioTikTokAdapter(BasePublisherAdapter):
                 "contentType": content_type,
                 "size": file_size,
             }
-            resp = client.post(presign_url, headers=self._auth_headers(), json=presign_payload)
+            resp = client.post(
+                presign_url,
+                headers=self._auth_headers(channel=channel, api_key=api_key, api_key_env=api_key_env),
+                json=presign_payload,
+            )
             self._handle_error_response(resp, "media/presign")
             data = resp.json()
 
@@ -212,12 +262,16 @@ class ZernioTikTokAdapter(BasePublisherAdapter):
 
         return {
             "endpoint": f"POST {self.settings.zernio_base_url}/posts",
+            "api_key_env": payload.channel.api_key_env or "ZERNIO_API_KEY",
             "needs_presign_upload": payload.public_video_url is None,
             "body": body,
         }
 
     def publish(self, payload: ResolvedTargetPayload, idempotency_key: str) -> PublishResult:
-        media_url = payload.public_video_url or self.upload_media_presigned(payload.video_path)
+        media_url = payload.public_video_url or self.upload_media_presigned(
+            payload.video_path,
+            channel=payload.channel,
+        )
         body = self.build_post_body(payload, media_url)
 
         client = self._client()
@@ -225,7 +279,7 @@ class ZernioTikTokAdapter(BasePublisherAdapter):
         try:
             resp = client.post(
                 f"{self.settings.zernio_base_url}/posts",
-                headers=self._auth_headers(),
+                headers=self._auth_headers(channel=payload.channel),
                 json=body,
             )
             self._handle_error_response(resp, "posts")

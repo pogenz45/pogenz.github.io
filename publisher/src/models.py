@@ -3,9 +3,13 @@ from __future__ import annotations
 from datetime import datetime
 from enum import Enum
 from pathlib import Path
+import re
 from typing import Any, Literal
 
 from pydantic import BaseModel, Field, field_validator
+
+
+_ENV_VAR_NAME_RE = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
 
 
 class Platform(str, Enum):
@@ -40,12 +44,30 @@ class ChannelConfig(BaseModel):
     account_id: str | None = None
     # Dùng cho Upload-Post (tên profile kết nối trên dashboard Upload-Post)
     upload_post_user: str | None = None
+    # Tên biến môi trường chứa API key riêng cho kênh TikTok trong `.env` (vd: ZERNIO_API_KEY_2, UPLOAD_POST_API_KEY_2).
+    # Bỏ trống sẽ dùng key mặc định (ZERNIO_API_KEY / UPLOAD_POST_API_KEY). KHÔNG ghi giá trị secret trực tiếp vào đây.
+    api_key_env: str | None = None
     # Dùng nếu muốn tách token riêng cho nhiều kênh YouTube về sau
     youtube_token_file: str | None = None
     # Dùng nếu muốn tách riêng Google Cloud Project / OAuth client secret cho từng kênh YouTube (tránh chia sẻ quota 10k/ngày)
     youtube_client_secrets_file: str | None = None
 
     defaults: dict[str, Any] = Field(default_factory=dict)
+
+    @field_validator("api_key_env")
+    @classmethod
+    def validate_api_key_env(cls, v: str | None) -> str | None:
+        if v is None:
+            return None
+        cleaned = v.strip()
+        if not cleaned:
+            return None
+        if not _ENV_VAR_NAME_RE.match(cleaned):
+            raise ValueError(
+                f"Trường `api_key_env` phải là tên biến môi trường hợp lệ (vd: 'ZERNIO_API_KEY_2'), "
+                f"không điền trực tiếp API key vào channels.json (nhận: '{cleaned[:24]}')."
+            )
+        return cleaned
 
     @field_validator("provider")
     @classmethod
