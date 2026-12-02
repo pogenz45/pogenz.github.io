@@ -130,6 +130,6 @@ Khác hoàn toàn với `@tam_thefox` (talking-head lộ mặt) và `@muaz_emula
 ## 4. 4 Điểm Yếu của Kênh Gốc Cần "Vá" Ngay Khi Áp dụng Vào Dự án
 Để video do dự án `d:\Project\AI_video_tiktok` sản xuất **vượt trội hơn chính kênh tham chiếu**, Skill mới sẽ kế thừa toàn bộ động cơ thắng cuộc và khắc phục triệt để 4 lỗi sau:
 1. **Vá Safe Zone Đáy:** Đưa toàn bộ chữ/CTA nằm trên mốc `y <= 71%` (chừa trống hoàn toàn `72%–100%` cho Auto-Caption, nhãn Anchor và thanh Caption TikTok) và chừa phải `>= 18%`.
-2. **Minh bạch Công cụ & Số liệu (`[R-13]` & `[R-18]`):** Không lập lờ `"miễn phí 100%"` cho phần mềm bán trả phí và không thổi phồng `"Tiền tỷ"` / doanh thu chưa kiểm chứng — nói thẳng cấu trúc chi phí hoặc demo trên công cụ/workflow thật của chính mình để loại bỏ bình luận tố lừa đảo.
+2. **Minh bạch Công cụ & Số liệu:** Không lập lờ `"miễn phí 100%"` cho phần mềm bán trả phí và không thổi phồng `"Tiền tỷ"` / doanh thu chưa kiểm chứng — nói thẳng cấu trúc chi phí hoặc demo trên công cụ/workflow thật của chính mình để loại bỏ bình luận tố lừa đảo.
 3. **Tối ưu Kết Video + Keyword Comment Loop (`[R-06]`):** Xóa hoàn toàn lỗi màn hình đen cuối clip (`#8` giây `02:08`); thay bằng thẻ CTA khóa hành động bình luận từ khóa cụ thể (`"Comment 'WORKFLOW' để nhận bộ prompt 4 bước"`) hoặc câu hỏi thiết bị/ngách dễ trả lời.
 4. **Dùng Âm thanh Bản địa An toàn & Giọng Dẫn chuẩn:** Khóa nhạc nền royalty-free/bản quyền sạch (tránh lỗi mất tiếng như `#10`) kết hợp giọng dẫn sắc nét chuẩn `-14 LUFS`.

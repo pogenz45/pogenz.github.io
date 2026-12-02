@@ -8,13 +8,12 @@ description: >-
 
 # Quy chuẩn Sản xuất Nội dung TikTok (`tiktok-content-rules`)
 
-> **Phiên bản:** `v1.3` (Cập nhật: `2026-12-02`)  
+> **Phiên bản:** `v1.2` (Cập nhật: `2026-12-02`)  
 > **Nguyên tắc bảo toàn (Additive Only):** Mọi phiên training kênh mới chỉ được **bổ sung quy tắc mới, nối thêm dẫn chứng hoặc mở rộng biến thể** — tuyệt đối KHÔNG tự ý xóa hoặc ghi đè các quy tắc cũ đang hoạt động.  
 > **Nguồn dữ liệu đã tích hợp:**
 > - `@tam_thefox` (*Tâm Thefox*, 495.7K followers, `median_views = 58,000` trên 248 video quét lưới, Đợt 1: 19 video mổ xẻ chi tiết tại `training_data/channels/tam_thefox/`).
 > - `@muaz_emulation` (*MEmulation*, 491 followers, `median_views = 863`, `mean_views = 2,573.3`, 9 Mega Outlier `8.7K–34.8K` trên **109/109 video quét lưới**, Đợt 1: 9 video mổ xẻ 10 trục tại `training_data/channels/muaz_emulation/`).
 > - `@loglee846` (*Minh Vương Creator / LongLEE*, 2 video case-study mổ xẻ kênh YouTube hoạt hình người que `Save/Like = 62.2%` & `40.4%`) & `@marketingthucchien` (*Hoàng Mạnh Cường Marketing*, bộ Photo Carousel 6 slide giới thiệu repo `kaomei/stickman-video-director` `Save/Like = 73.0%`, `100%` bình luận `"Quan tâm"`) tại `training_data/deep_format_analyzer/faceless_stickman_youtube_ecosystem/`.
-> - `@khositainguyengiare` (*🇻🇳Tue - Tài Nguyên, Tools*, `1,471` followers, `median_views = 1,276`, `mean_views = 6,351.6`, `6` Mega Outlier `16.4K–66.9K` trên **38/38 video quét lưới**, `10` video mổ xẻ sâu 10 trục, `Save/Like = 59.1%–82.7%`) tại `training_data/deep_format_analyzer/khositainguyengiare_ai_tool_workflow/`.
 
 ---
 
@@ -129,19 +128,3 @@ Trước khi chốt bất kỳ kịch bản hoặc bản dựng nào, bắt bu�
   - **Khóa cứng Safe Zone đáy `>= 22%` (`y <= 1495px` trên khung `1080×1920`):** Mọi hàng ảnh, thẻ số cuối và dải pill thông số trên Photo Carousel BẮT BUỘC kết thúc trên mốc `y = 78%` để hoàn toàn không bị dải chấm slide (`• • • • • •`), tên tác giả và caption TikTok che khuất.
   - **Vận hành Lead 24h (`[R-09]`):** Bắt buộc chèn CTA từ khóa ở Slide 6, dùng `4–5` hashtag ngách sạch (không chỉ 2 tag thương hiệu) và phản hồi 100% bình luận `"Quan tâm"` trong 2–6 giờ đầu.
 - **Lý do & Bằng chứng (`@marketingthucchien`):** Bài Photo Carousel 6 slide `7704991299694251282` (*Stickman Video Director* — `kaomei/stickman-video-director`) đạt **`1,125` likes · `821` saves (`73.0%` Save/Like!) · `152` shares (`13.5%` Share/Like) · `100%` (6/6) bình luận là `"Quan tâm"`**, caption chuẩn giúp TikTok AI Search lập chỉ mục chính xác 100%, nhưng có lỗi đè đáy ~15–20% trên 5/6 slide và bỏ trống 0/6 phản hồi khách hàng.
-
----
-
-## [R-17] Quy chuẩn Video Demo Công cụ AI / Quy trình Phần mềm Lead-Gen: "Case Study Đại chúng + Chuyển Tab Quy trình" Thay cho Tờ rơi Bảng giá & Bán hàng Lộ liễu
-- **Quy tắc bắt buộc (áp dụng cho nhánh video faceless demo phần mềm, công cụ AI tự động hóa, quy trình làm nội dung hàng loạt & kéo lead MMO — giữ nguyên toàn bộ `[R-01]`–`[R-16]`):**
-  - **Mở đầu bằng Kết quả Đại chúng / Đối lập Chi phí (KHÔNG rao bán sớm):** Mở 0–3s bằng lưới kênh triệu view (`2.9M–14M`), clip AI mẫu siêu thực, hoặc thẻ đối lập **`❌ Công cụ đắt / ✅ Quy trình tối ưu`**; trì hoãn lời giới thiệu công cụ/CTA tới **`75%–85%`** thời lượng clip (**Quy tắc 80% Giá trị — 20% Công cụ**). **Cấm tuyệt đối** dán tờ rơi bảng giá chữ đặc (`> 6` dòng), khẩu hiệu thổi phồng (`"= Tiền tỷ"`) hay câu chào mua ngay giây đầu.
-  - **Chuyển Tab Phần mềm mỗi `12–25s` (`Software-Tab Pattern Interrupt`) + Giọng dẫn POV Thật:** Khi làm video hướng dẫn quy trình (`95–128s`), bắt buộc đổi mạch màn hình rõ rệt qua tối thiểu 4 bước phần mềm (vd: *Kênh mẫu → Lấy dữ liệu → ChatGPT Bảng 10 tập & Prompt → Hàng đợi thanh xanh Batch → Thư mục kết quả*) kèm **giọng dẫn 100%** (tuyệt đối không đăng clip AI thô không lời thoại hoặc video chỉ có nhạc nền).
-  - **Vòng lặp Comment-Reply phá hoài nghi (`[R-09]`):** Dùng trực tiếp câu hỏi nghi ngờ lớn nhất dưới video trước (vd: *"đã bật kiếm tiền chưa?"*, *"điện thoại dùng được không?"*) làm Sticker Reply cho video phần tiếp theo kèm số liệu cập nhật mới hơn.
-- **Lý do & Bằng chứng (`@khositainguyengiare` — 38/38 video, `median = 1,276`):** Chuyển từ Giai đoạn 1 bảng giá không giọng nói (`n = 11`, `median = 489`, đáy `#32` `97` views, `0` comment/save) sang Demo POV màn hình + thanh chạy batch (`n = 16`, `median = 2,995`, đỉnh `#3` **`66.9K`** `52.43x`, `1,140` saves, `229` cmt); và ngay trong Giai đoạn 3 cùng bộ công cụ `ChatGPT + Muse`, nhánh **Case Study đại chúng / Comment-Reply** (`#12` `30.6K` → `#8` `20.1K`, `#2` `22.2K`, `#6` `17.9K`, `median = 20,100`, `Save/Like = 59%–83%`) vượt **gấp `21.9 lần`** nhánh **Affiliate / bán hàng lộ liễu** (`#1`, `#4`, `#5`, `#7`, `#9` `1,039`, `#10` `524`, `median = 918`).
-
-## [R-18] Khóa Cứng Safe Zone Đáy `y <= 71%` cho Video Demo Phần mềm (Chống Đè Auto-Caption/CapCut), Cấm Frame Đen & Minh bạch Cam kết Công cụ
-- **Quy tắc bắt buộc (bổ trợ trực tiếp `[R-05]` & `[R-13]` cho video màn hình phần mềm / SaaS / AI Tool — giữ nguyên toàn bộ `[R-01]`–`[R-17]`):**
-  - **Khóa cứng đáy phụ đề & CTA ở `y <= 71%` (`1363 px`):** Không đặt hộp chữ/pill CTA màu ở dải `72%–85%` vì khi người xem bật Auto-Caption TikTok (`DivVideoClosedCaption`) kết hợp nhãn neo `CapCut · Editing made easy`, vùng này bị đè chồng chéo nặng; đồng thời giữ lề phải `>= 18%`.
-  - **Cấm kết thúc bằng màn hình đen & cấm nhạc ngoài dễ bị gỡ tiếng:** 3 giây cuối bắt buộc là **End Card CTA** (tóm tắt 4 bước + Keyword Comment Loop); luôn dùng nhạc nền bản quyền sạch dưới giọng nói chuẩn `-14 LUFS`.
-  - **Minh bạch chi phí & khả năng thật của công cụ:** Phân định rõ phần miễn phí (credit/quy trình/mã nguồn) vs phần có phí (nếu bán phần mềm/dịch vụ) và thiết bị hỗ trợ thật; tránh lập lờ `"miễn phí 100%"` hoặc thổi phồng thu nhập chưa kiểm chứng gây phản tác dụng trong bình luận.
-- **Lý do & Bằng chứng (`@khositainguyengiare` — 10 video mổ xẻ sâu):** Top #1 toàn kênh `#3` (`66.9K`) đặt chữ ở `y = 15%–40%` nên sạch Safe Zone 100%, trong khi 6 video đặt pill ở `73%–85%` (`#8`, `#12`, `#2`, `#1`, `#9`, `#10`) đều bị Auto-Caption/CapCut đè mất chữ; `#8` bị cắt màn hình đen ở `02:08`; `#10` mất tiếng hoàn toàn (`This sound isn't available.`) và bị gắn `Contains AI-generated media` nên tụt xuống `524` views (`0` cmt); và việc dùng chữ `"miễn phí"` cho tool thu phí ~2tr gây làn sóng comment phản biện (`#8 #1`, `#8 #39`, `#2 #2`).
