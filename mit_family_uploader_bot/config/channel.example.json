@@ -1,0 +1,36 @@
+{
+  "channel_key": "tiktok_mit_family",
+  "platform": "tiktok",
+  "provider": "zernio",
+  "username": "@mit.family.vlog",
+  "display_name": "Mít Family",
+  "account_id": "6b10d28be67d38a932c92614",
+  "profile_id": "6b10cef64f1d39ef45fdefcc",
+  "api_key_env": "ZERNIO_MIT_FAMILY_API_KEY",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "daily_limit": 4,
+  "min_gap_minutes": 120,
+  "schedule_slots": [
+    "07:30",
+    "11:45",
+    "18:15",
+    "20:45"
+  ],
+  "default_privacy": "PUBLIC_TO_EVERYONE",
+  "allow_comment": true,
+  "allow_duet": true,
+  "allow_stitch": true,
+  "is_aigc": false,
+  "video_cover_timestamp_ms": 500,
+  "default_hashtags": [
+    "#giadinhviet",
+    "#doithuong",
+    "#embe",
+    "#haigiadinh",
+    "#mitfamily"
+  ],
+  "inbox_dir": "output/mit_family_videos/inbox",
+  "published_dir": "output/mit_family_videos/published",
+  "logs_dir": "output/mit_family_videos/logs",
+  "move_after_publish": true
+}

@@ -1,0 +1,11 @@
+# Secrets & local credentials (NEVER commit)
+.env
+*.env
+!.env.example
+
+# Runtime state, history & locks
+data/upload_state.json
+data/upload_history.jsonl
+data/*.lock
+__pycache__/
+*.pyc
