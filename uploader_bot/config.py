@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
 
@@ -36,13 +37,36 @@ def ensure_publisher_on_path() -> None:
         sys.path.insert(0, pub_str)
 
 
+def _is_usable_python(exe: Path) -> bool:
+    """Kiểm tra python thực thi được và (nếu là venv) base Python trong pyvenv.cfg truy cập được."""
+    try:
+        if not exe.is_file():
+            return False
+        cfg = exe.parent.parent / "pyvenv.cfg"
+        if cfg.is_file():
+            for line in cfg.read_text(encoding="utf-8", errors="ignore").splitlines():
+                if line.strip().lower().startswith("home"):
+                    _, _, raw_home = line.partition("=")
+                    home_dir = Path(raw_home.strip())
+                    base_bin = home_dir / ("python.exe" if os.name == "nt" else "python")
+                    if not base_bin.is_file():
+                        return False
+                    break
+        return True
+    except OSError:
+        return False
+
+
 def find_publisher_python() -> Path:
-    """Ưu tiên Python trong `publisher/.venv`, fallback sang interpreter hiện tại."""
+    """Ưu tiên Python khả dụng trong `publisher/.venv`, fallback sang interpreter hiện tại."""
+    env_py = os.getenv("PUBLISHER_PYTHON", "").strip()
+    if env_py and _is_usable_python(Path(env_py)):
+        return Path(env_py)
     candidates = [
         PUBLISHER_DIR / ".venv" / "Scripts" / "python.exe",
         PUBLISHER_DIR / ".venv" / "bin" / "python",
     ]
     for cand in candidates:
-        if cand.exists():
+        if _is_usable_python(cand):
             return cand
     return Path(sys.executable)

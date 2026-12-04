@@ -106,14 +106,37 @@ def find_ffprobe() -> Path:
     raise RuntimeError("Không tìm thấy `ffprobe` trong PATH hoặc D:\\App\\ffmpeg.")
 
 
+def _is_usable_python(exe: Path) -> bool:
+    """Return True if exe exists and (if inside a venv) its base home Python is accessible."""
+    try:
+        if not exe.is_file():
+            return False
+        cfg = exe.parent.parent / "pyvenv.cfg"
+        if cfg.is_file():
+            for line in cfg.read_text(encoding="utf-8", errors="ignore").splitlines():
+                if line.strip().lower().startswith("home"):
+                    _, _, raw_home = line.partition("=")
+                    home_dir = Path(raw_home.strip())
+                    base_bin = home_dir / ("python.exe" if os.name == "nt" else "python")
+                    if not base_bin.is_file():
+                        return False
+                    break
+        return True
+    except OSError:
+        return False
+
+
 def find_publisher_python() -> Path:
-    """Resolve python executable inside publisher/.venv if available."""
-    venv_py = PUBLISHER_DIR / ".venv" / "Scripts" / "python.exe"
-    if venv_py.exists():
-        return venv_py
-    unix_py = PUBLISHER_DIR / ".venv" / "bin" / "python"
-    if unix_py.exists():
-        return unix_py
+    """Resolve usable python executable inside publisher/.venv if available."""
+    env_py = os.getenv("PUBLISHER_PYTHON", "").strip()
+    if env_py and _is_usable_python(Path(env_py)):
+        return Path(env_py)
+    for cand in (
+        PUBLISHER_DIR / ".venv" / "Scripts" / "python.exe",
+        PUBLISHER_DIR / ".venv" / "bin" / "python",
+    ):
+        if _is_usable_python(cand):
+            return cand
     return Path(sys.executable)
 
 
