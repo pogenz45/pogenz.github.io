@@ -1,0 +1,153 @@
+{
+  "fingerprint": "0a009e6ef7b44e7a",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.272,
+  "word_timings": [
+    {
+      "text": "Bạn",
+      "start_sec": 0.1,
+      "end_sec": 0.363166
+    },
+    {
+      "text": "chỉ",
+      "start_sec": 0.363166,
+      "end_sec": 0.47279099999999996
+    },
+    {
+      "text": "cần",
+      "start_sec": 0.472791,
+      "end_sec": 0.659207
+    },
+    {
+      "text": "tải",
+      "start_sec": 0.659208,
+      "end_sec": 0.823666
+    },
+    {
+      "text": "file",
+      "start_sec": 0.823666,
+      "end_sec": 0.977166
+    },
+    {
+      "text": "zip",
+      "start_sec": 0.977208,
+      "end_sec": 1.1526239999999999
+    },
+    {
+      "text": "Turnip",
+      "start_sec": 1.152625,
+      "end_sec": 1.536416
+    },
+    {
+      "text": "từ",
+      "start_sec": 1.536416,
+      "end_sec": 1.711832
+    },
+    {
+      "text": "GitHub",
+      "start_sec": 1.711833,
+      "end_sec": 2.040791
+    },
+    {
+      "text": "chính",
+      "start_sec": 2.040791,
+      "end_sec": 2.281999
+    },
+    {
+      "text": "chủ",
+      "start_sec": 2.282,
+      "end_sec": 2.51225
+    },
+    {
+      "text": "rồi",
+      "start_sec": 2.512291,
+      "end_sec": 2.698666
+    },
+    {
+      "text": "chọn",
+      "start_sec": 2.698666,
+      "end_sec": 2.9398739999999997
+    },
+    {
+      "text": "cài",
+      "start_sec": 2.939916,
+      "end_sec": 3.1372910000000003
+    },
+    {
+      "text": "ngay",
+      "start_sec": 3.137291,
+      "end_sec": 3.323666
+    },
+    {
+      "text": "trong",
+      "start_sec": 3.323666,
+      "end_sec": 3.466207
+    },
+    {
+      "text": "mục",
+      "start_sec": 3.466208,
+      "end_sec": 3.6306659999999997
+    },
+    {
+      "text": "GPU",
+      "start_sec": 3.630708,
+      "end_sec": 4.058333
+    },
+    {
+      "text": "Driver",
+      "start_sec": 4.058333,
+      "end_sec": 4.496916000000001
+    },
+    {
+      "text": "của",
+      "start_sec": 4.496916,
+      "end_sec": 4.650416
+    },
+    {
+      "text": "giả",
+      "start_sec": 4.650458,
+      "end_sec": 4.836833
+    },
+    {
+      "text": "lập",
+      "start_sec": 4.836833,
+      "end_sec": 5.078041000000001
+    },
+    {
+      "text": "đổi",
+      "start_sec": 5.264458,
+      "end_sec": 5.461833
+    },
+    {
+      "text": "qua",
+      "start_sec": 5.461833,
+      "end_sec": 5.637291
+    },
+    {
+      "text": "lại",
+      "start_sec": 5.637291,
+      "end_sec": 5.8127070000000005
+    },
+    {
+      "text": "chỉ",
+      "start_sec": 5.812708,
+      "end_sec": 5.944291
+    },
+    {
+      "text": "mất",
+      "start_sec": 5.944291,
+      "end_sec": 6.119749
+    },
+    {
+      "text": "vài",
+      "start_sec": 6.11975,
+      "end_sec": 6.284208
+    },
+    {
+      "text": "giây",
+      "start_sec": 6.284208,
+      "end_sec": 6.536415999999999
+    }
+  ],
+  "sentence_cues": []
+}

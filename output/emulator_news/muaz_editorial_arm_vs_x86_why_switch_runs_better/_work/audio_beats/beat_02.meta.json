@@ -1,0 +1,163 @@
+{
+  "fingerprint": "e3e9e068fd7b5bec",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.712,
+  "word_timings": [
+    {
+      "text": "Khi",
+      "start_sec": 0.1,
+      "end_sec": 0.30833299999999997
+    },
+    {
+      "text": "bạn",
+      "start_sec": 0.308333,
+      "end_sec": 0.494749
+    },
+    {
+      "text": "chạy",
+      "start_sec": 0.49475,
+      "end_sec": 0.64825
+    },
+    {
+      "text": "game",
+      "start_sec": 0.64825,
+      "end_sec": 0.845625
+    },
+    {
+      "text": "PC",
+      "start_sec": 0.845625,
+      "end_sec": 1.2622909999999998
+    },
+    {
+      "text": "bằng",
+      "start_sec": 1.262291,
+      "end_sec": 1.470624
+    },
+    {
+      "text": "Winlator",
+      "start_sec": 1.470625,
+      "end_sec": 1.975
+    },
+    {
+      "text": "hay",
+      "start_sec": 1.975,
+      "end_sec": 2.1285000000000003
+    },
+    {
+      "text": "GameNative",
+      "start_sec": 2.1285,
+      "end_sec": 2.7535
+    },
+    {
+      "text": "điện",
+      "start_sec": 2.918,
+      "end_sec": 3.104375
+    },
+    {
+      "text": "thoại",
+      "start_sec": 3.104375,
+      "end_sec": 3.334625
+    },
+    {
+      "text": "phải",
+      "start_sec": 3.334666,
+      "end_sec": 3.4442909999999998
+    },
+    {
+      "text": "gánh",
+      "start_sec": 3.444291,
+      "end_sec": 3.619749
+    },
+    {
+      "text": "thêm",
+      "start_sec": 3.61975,
+      "end_sec": 3.839041
+    },
+    {
+      "text": "lớp",
+      "start_sec": 3.839041,
+      "end_sec": 3.992541
+    },
+    {
+      "text": "phiên",
+      "start_sec": 3.992541,
+      "end_sec": 4.1789570000000005
+    },
+    {
+      "text": "dịch",
+      "start_sec": 4.178958,
+      "end_sec": 4.310541
+    },
+    {
+      "text": "Box64",
+      "start_sec": 4.310541,
+      "end_sec": 4.990332899999999
+    },
+    {
+      "text": "hoặc",
+      "start_sec": 4.990333,
+      "end_sec": 5.165791
+    },
+    {
+      "text": "FEXCore",
+      "start_sec": 5.165791,
+      "end_sec": 5.626332
+    },
+    {
+      "text": "để",
+      "start_sec": 5.626333,
+      "end_sec": 5.768873999999999
+    },
+    {
+      "text": "đổi",
+      "start_sec": 5.768875,
+      "end_sec": 5.944291000000001
+    },
+    {
+      "text": "từng",
+      "start_sec": 5.944291,
+      "end_sec": 6.141666
+    },
+    {
+      "text": "lệnh",
+      "start_sec": 6.141666,
+      "end_sec": 6.339041
+    },
+    {
+      "text": "x86",
+      "start_sec": 6.339041,
+      "end_sec": 6.9640409
+    },
+    {
+      "text": "sang",
+      "start_sec": 6.964041,
+      "end_sec": 7.194291
+    },
+    {
+      "text": "ARM",
+      "start_sec": 7.194291,
+      "end_sec": 7.369749
+    },
+    {
+      "text": "theo",
+      "start_sec": 7.36975,
+      "end_sec": 7.512290999999999
+    },
+    {
+      "text": "thời",
+      "start_sec": 7.512291,
+      "end_sec": 7.632874
+    },
+    {
+      "text": "gian",
+      "start_sec": 7.632875,
+      "end_sec": 7.819291000000001
+    },
+    {
+      "text": "thực",
+      "start_sec": 7.819291,
+      "end_sec": 7.9837489999999995
+    }
+  ],
+  "sentence_cues": []
+}

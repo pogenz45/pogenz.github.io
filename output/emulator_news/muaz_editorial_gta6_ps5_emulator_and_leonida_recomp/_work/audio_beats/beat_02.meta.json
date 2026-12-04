@@ -1,0 +1,183 @@
+{
+  "fingerprint": "342e8353a87bde39",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.976,
+  "word_timings": [
+    {
+      "text": "Một",
+      "start_sec": 0.1,
+      "end_sec": 0.41800000000000004
+    },
+    {
+      "text": "dự",
+      "start_sec": 0.418,
+      "end_sec": 0.5715
+    },
+    {
+      "text": "án",
+      "start_sec": 0.5715,
+      "end_sec": 0.735958
+    },
+    {
+      "text": "mã",
+      "start_sec": 0.735958,
+      "end_sec": 0.834624
+    },
+    {
+      "text": "nguồn",
+      "start_sec": 0.834666,
+      "end_sec": 1.010082
+    },
+    {
+      "text": "mở",
+      "start_sec": 1.010083,
+      "end_sec": 1.163583
+    },
+    {
+      "text": "tên",
+      "start_sec": 1.163583,
+      "end_sec": 1.3719160000000001
+    },
+    {
+      "text": "Leonida",
+      "start_sec": 1.371916,
+      "end_sec": 1.9530409999999998
+    },
+    {
+      "text": "muốn",
+      "start_sec": 1.953083,
+      "end_sec": 2.150458
+    },
+    {
+      "text": "dịch",
+      "start_sec": 2.150458,
+      "end_sec": 2.303958
+    },
+    {
+      "text": "thẳng",
+      "start_sec": 2.303958,
+      "end_sec": 2.5122910000000003
+    },
+    {
+      "text": "bản",
+      "start_sec": 2.512291,
+      "end_sec": 2.731582
+    },
+    {
+      "text": "Xbox",
+      "start_sec": 2.731583,
+      "end_sec": 3.170166
+    },
+    {
+      "text": "sang",
+      "start_sec": 3.170166,
+      "end_sec": 3.433332
+    },
+    {
+      "text": "PC",
+      "start_sec": 3.433333,
+      "end_sec": 3.871916
+    },
+    {
+      "text": "và",
+      "start_sec": 3.871916,
+      "end_sec": 4.069291
+    },
+    {
+      "text": "hút",
+      "start_sec": 4.069291,
+      "end_sec": 4.244749
+    },
+    {
+      "text": "tới",
+      "start_sec": 4.24475,
+      "end_sec": 4.420166
+    },
+    {
+      "text": "mười",
+      "start_sec": 4.420166,
+      "end_sec": 4.573666
+    },
+    {
+      "text": "bảy",
+      "start_sec": 4.573666,
+      "end_sec": 4.749124
+    },
+    {
+      "text": "nghìn",
+      "start_sec": 4.749125,
+      "end_sec": 4.979375
+    },
+    {
+      "text": "sao",
+      "start_sec": 4.979375,
+      "end_sec": 5.1657910000000005
+    },
+    {
+      "text": "GitHub",
+      "start_sec": 5.165791,
+      "end_sec": 5.505706999999999
+    },
+    {
+      "text": "chỉ",
+      "start_sec": 5.505708,
+      "end_sec": 5.692124000000001
+    },
+    {
+      "text": "trong",
+      "start_sec": 5.692125,
+      "end_sec": 5.867541
+    },
+    {
+      "text": "ba",
+      "start_sec": 5.867541,
+      "end_sec": 5.9881660000000005
+    },
+    {
+      "text": "ngày",
+      "start_sec": 5.988166,
+      "end_sec": 6.240373999999999
+    },
+    {
+      "text": "dịch",
+      "start_sec": 6.393875,
+      "end_sec": 6.58025
+    },
+    {
+      "text": "được",
+      "start_sec": 6.58025,
+      "end_sec": 6.711833
+    },
+    {
+      "text": "hàng",
+      "start_sec": 6.711833,
+      "end_sec": 6.887291
+    },
+    {
+      "text": "chục",
+      "start_sec": 6.887291,
+      "end_sec": 7.0627070000000005
+    },
+    {
+      "text": "nghìn",
+      "start_sec": 7.062708,
+      "end_sec": 7.260083
+    },
+    {
+      "text": "shader",
+      "start_sec": 7.260083,
+      "end_sec": 7.545166
+    },
+    {
+      "text": "sang",
+      "start_sec": 7.545166,
+      "end_sec": 7.808332
+    },
+    {
+      "text": "Vulkan",
+      "start_sec": 7.808333,
+      "end_sec": 8.246916
+    }
+  ],
+  "sentence_cues": []
+}

@@ -1,0 +1,58 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_gta6_ps5_emulator_and_leonida_recomp\\muaz_editorial_gta6_ps5_emulator_and_leonida_recomp.mp4",
+  "title": "GTA 6 trên giả lập PS5 & dự án Leonida Recomp: Bao giờ PC mới chạy được? #shorts",
+  "description": "GTA 6 có chạy được trên giả lập PS5 hay công cụ Recomp PC không? Sự thật kỹ thuật!\n\n#gta6 #ps5emulator #recomp #emulation #gaming",
+  "caption": "Rất nhiều bạn hỏi giả lập PS5 có gánh nổi GTA 6 hay dự án Leonida Recomp đã chạy được chưa — xem ngay sự thật kỹ thuật!",
+  "hashtags": [
+    "gta6",
+    "ps5emulator",
+    "recomp",
+    "emulation",
+    "gaming"
+  ],
+  "tags": [
+    "gta6",
+    "ps5emulator",
+    "recomp",
+    "emulation",
+    "gaming",
+    "shorts",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_gta6_ps5_emulator_and_leonida_recomp\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-02T23:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Rất nhiều bạn hỏi giả lập PS5 có gánh nổi GTA 6 hay dự án Leonida Recomp đã chạy được chưa — xem ngay sự thật kỹ thuật!",
+      "hashtags": [
+        "gta6",
+        "ps5emulator",
+        "recomp",
+        "emulation",
+        "gaming"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-02T23:00:00"
+    },
+    "tiktok_2": {
+      "caption": "GTA 6 & Giả lập: Bức tường firmware & dự án Recomp đang đi tới đâu?",
+      "hashtags": [
+        "gta6",
+        "ps5emulator",
+        "recomp",
+        "emulation",
+        "gaming"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-03T00:30:00"
+    }
+  }
+}

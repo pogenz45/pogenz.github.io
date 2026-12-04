@@ -1,0 +1,64 @@
+{
+  "audio_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_1_sec_equals_10\\_work\\master_audio.m4a",
+  "total_duration": 44.446,
+  "is_preview": false,
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "ambience_profile": "noir_drone",
+  "shot_timings": [
+    {
+      "shot_id": 1,
+      "start": 0.2,
+      "end": 5.988,
+      "duration": 5.788,
+      "voice_duration": 5.568,
+      "sfx": "impact_boom",
+      "clip_path": "D:\\Project\\AI_video_tiktok\\training_data\\stickman_video_bot\\audio_cache\\8143a17ed01f49f9d961.mp3"
+    },
+    {
+      "shot_id": 2,
+      "start": 5.988,
+      "end": 13.624,
+      "duration": 7.636,
+      "voice_duration": 7.416,
+      "sfx": "ding",
+      "clip_path": "D:\\Project\\AI_video_tiktok\\training_data\\stickman_video_bot\\audio_cache\\68d63667b78cde171299.mp3"
+    },
+    {
+      "shot_id": 3,
+      "start": 13.624,
+      "end": 22.124,
+      "duration": 8.5,
+      "voice_duration": 8.28,
+      "sfx": "whoosh",
+      "clip_path": "D:\\Project\\AI_video_tiktok\\training_data\\stickman_video_bot\\audio_cache\\95228f9d3d8e2d474dc6.mp3"
+    },
+    {
+      "shot_id": 4,
+      "start": 22.124,
+      "end": 30.96,
+      "duration": 8.836,
+      "voice_duration": 8.616,
+      "sfx": "riser",
+      "clip_path": "D:\\Project\\AI_video_tiktok\\training_data\\stickman_video_bot\\audio_cache\\b09a3ea04d77ffc0967d.mp3"
+    },
+    {
+      "shot_id": 5,
+      "start": 30.96,
+      "end": 37.348,
+      "duration": 6.388,
+      "voice_duration": 6.168,
+      "sfx": "countdown_tick",
+      "clip_path": "D:\\Project\\AI_video_tiktok\\training_data\\stickman_video_bot\\audio_cache\\838190bf5158130db92b.mp3"
+    },
+    {
+      "shot_id": 6,
+      "start": 37.348,
+      "end": 44.096,
+      "duration": 6.748,
+      "voice_duration": 6.528,
+      "sfx": "impact_boom",
+      "clip_path": "D:\\Project\\AI_video_tiktok\\training_data\\stickman_video_bot\\audio_cache\\1c7bd3f4d14868a22707.mp3"
+    }
+  ]
+}

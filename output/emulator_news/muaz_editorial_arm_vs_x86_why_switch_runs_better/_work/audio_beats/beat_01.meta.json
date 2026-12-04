@@ -1,0 +1,163 @@
+{
+  "fingerprint": "5615a9ab44b41022",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.88,
+  "word_timings": [
+    {
+      "text": "PC",
+      "start_sec": 0.1,
+      "end_sec": 0.582458
+    },
+    {
+      "text": "PS5",
+      "start_sec": 0.746916,
+      "end_sec": 1.3938749000000001
+    },
+    {
+      "text": "Switch",
+      "start_sec": 1.525458,
+      "end_sec": 1.821499
+    },
+    {
+      "text": "và",
+      "start_sec": 1.8215,
+      "end_sec": 1.964041
+    },
+    {
+      "text": "điện",
+      "start_sec": 1.964041,
+      "end_sec": 2.1394569999999997
+    },
+    {
+      "text": "thoại",
+      "start_sec": 2.139458,
+      "end_sec": 2.336833
+    },
+    {
+      "text": "của",
+      "start_sec": 2.336833,
+      "end_sec": 2.4464989999999998
+    },
+    {
+      "text": "bạn",
+      "start_sec": 2.4465,
+      "end_sec": 2.665791
+    },
+    {
+      "text": "thực",
+      "start_sec": 2.665791,
+      "end_sec": 2.808332
+    },
+    {
+      "text": "ra",
+      "start_sec": 2.808333,
+      "end_sec": 2.972791
+    },
+    {
+      "text": "chỉ",
+      "start_sec": 2.972791,
+      "end_sec": 3.126291
+    },
+    {
+      "text": "nói",
+      "start_sec": 3.126333,
+      "end_sec": 3.3017489999999996
+    },
+    {
+      "text": "hai",
+      "start_sec": 3.30175,
+      "end_sec": 3.4552500000000004
+    },
+    {
+      "text": "ngôn",
+      "start_sec": 3.45525,
+      "end_sec": 3.652625
+    },
+    {
+      "text": "ngữ",
+      "start_sec": 3.652625,
+      "end_sec": 3.85
+    },
+    {
+      "text": "CPU",
+      "start_sec": 3.85,
+      "end_sec": 4.354375
+    },
+    {
+      "text": "Và",
+      "start_sec": 5.082875,
+      "end_sec": 5.302166
+    },
+    {
+      "text": "đó",
+      "start_sec": 5.302208,
+      "end_sec": 5.4557080000000004
+    },
+    {
+      "text": "là",
+      "start_sec": 5.455708,
+      "end_sec": 5.554373999999999
+    },
+    {
+      "text": "lý",
+      "start_sec": 5.554375,
+      "end_sec": 5.75175
+    },
+    {
+      "text": "do",
+      "start_sec": 5.75175,
+      "end_sec": 5.883333
+    },
+    {
+      "text": "máy",
+      "start_sec": 5.883333,
+      "end_sec": 6.069749000000001
+    },
+    {
+      "text": "bạn",
+      "start_sec": 6.06975,
+      "end_sec": 6.3
+    },
+    {
+      "text": "chạy",
+      "start_sec": 6.3,
+      "end_sec": 6.475458
+    },
+    {
+      "text": "game",
+      "start_sec": 6.475458,
+      "end_sec": 6.672791
+    },
+    {
+      "text": "Switch",
+      "start_sec": 6.672791,
+      "end_sec": 6.892082
+    },
+    {
+      "text": "nhẹ",
+      "start_sec": 6.892125,
+      "end_sec": 7.0894580000000005
+    },
+    {
+      "text": "hơn",
+      "start_sec": 7.089458,
+      "end_sec": 7.308749
+    },
+    {
+      "text": "hẳn",
+      "start_sec": 7.308791,
+      "end_sec": 7.517124
+    },
+    {
+      "text": "game",
+      "start_sec": 7.517125,
+      "end_sec": 7.7035
+    },
+    {
+      "text": "PC",
+      "start_sec": 7.7035,
+      "end_sec": 8.142083
+    }
+  ],
+  "sentence_cues": []
+}

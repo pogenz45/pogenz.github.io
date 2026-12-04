@@ -1,0 +1,153 @@
+{
+  "fingerprint": "279e8f076231be88",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.824,
+  "word_timings": [
+    {
+      "text": "Tuy",
+      "start_sec": 0.1,
+      "end_sec": 0.286416
+    },
+    {
+      "text": "cùng",
+      "start_sec": 0.286416,
+      "end_sec": 0.472791
+    },
+    {
+      "text": "ngôn",
+      "start_sec": 0.472791,
+      "end_sec": 0.637249
+    },
+    {
+      "text": "ngữ",
+      "start_sec": 0.637291,
+      "end_sec": 0.823666
+    },
+    {
+      "text": "CPU",
+      "start_sec": 0.823666,
+      "end_sec": 1.3719160000000001
+    },
+    {
+      "text": "nhưng",
+      "start_sec": 1.536416,
+      "end_sec": 1.766666
+    },
+    {
+      "text": "Switch",
+      "start_sec": 1.766666,
+      "end_sec": 1.9640410000000001
+    },
+    {
+      "text": "dùng",
+      "start_sec": 1.964041,
+      "end_sec": 2.150457
+    },
+    {
+      "text": "đồ",
+      "start_sec": 2.150458,
+      "end_sec": 2.271041
+    },
+    {
+      "text": "họa",
+      "start_sec": 2.271041,
+      "end_sec": 2.457457
+    },
+    {
+      "text": "Nvidia",
+      "start_sec": 2.457458,
+      "end_sec": 2.9289579999999997
+    },
+    {
+      "text": "còn",
+      "start_sec": 2.928958,
+      "end_sec": 3.1482490000000003
+    },
+    {
+      "text": "điện",
+      "start_sec": 3.14825,
+      "end_sec": 3.3127079999999998
+    },
+    {
+      "text": "thoại",
+      "start_sec": 3.312708,
+      "end_sec": 3.4771660000000004
+    },
+    {
+      "text": "dùng",
+      "start_sec": 3.477208,
+      "end_sec": 3.718416
+    },
+    {
+      "text": "Adreno",
+      "start_sec": 3.718416,
+      "end_sec": 4.069291
+    },
+    {
+      "text": "hoặc",
+      "start_sec": 4.069291,
+      "end_sec": 4.310499
+    },
+    {
+      "text": "Mali",
+      "start_sec": 4.310541,
+      "end_sec": 4.727207
+    },
+    {
+      "text": "nên",
+      "start_sec": 4.913583,
+      "end_sec": 5.176749
+    },
+    {
+      "text": "app",
+      "start_sec": 5.17675,
+      "end_sec": 5.341208
+    },
+    {
+      "text": "vẫn",
+      "start_sec": 5.341208,
+      "end_sec": 5.494708
+    },
+    {
+      "text": "phải",
+      "start_sec": 5.49475,
+      "end_sec": 5.626333
+    },
+    {
+      "text": "biên",
+      "start_sec": 5.626333,
+      "end_sec": 5.812708
+    },
+    {
+      "text": "dịch",
+      "start_sec": 5.812708,
+      "end_sec": 5.944291
+    },
+    {
+      "text": "shader",
+      "start_sec": 5.944291,
+      "end_sec": 6.273249
+    },
+    {
+      "text": "lúc",
+      "start_sec": 6.27325,
+      "end_sec": 6.470625
+    },
+    {
+      "text": "mới",
+      "start_sec": 6.470625,
+      "end_sec": 6.657
+    },
+    {
+      "text": "vào",
+      "start_sec": 6.657,
+      "end_sec": 6.799541
+    },
+    {
+      "text": "game",
+      "start_sec": 6.799541,
+      "end_sec": 7.095581999999999
+    }
+  ],
+  "sentence_cues": []
+}

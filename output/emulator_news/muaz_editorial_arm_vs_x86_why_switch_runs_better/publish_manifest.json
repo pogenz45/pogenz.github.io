@@ -1,0 +1,58 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_arm_vs_x86_why_switch_runs_better\\muaz_editorial_arm_vs_x86_why_switch_runs_better.mp4",
+  "title": "Tại sao điện thoại giả lập Switch mượt hơn PC và PS5? Bí mật 2 ngôn ngữ CPU #shorts",
+  "description": "Vì sao điện thoại giả lập Switch mượt hơn hẳn PC và PS5? (ARM vs x86)\n\n#armvsx86 #gialapswitch #androidgaming #emulation #congnghe",
+  "caption": "Cùng là giả lập trên điện thoại nhưng sao Switch chạy nhẹ hơn PC/PS5 nhiều vậy? Xem sơ đồ 45 giây hiểu ngay!",
+  "hashtags": [
+    "armvsx86",
+    "gialapswitch",
+    "androidgaming",
+    "emulation",
+    "congnghe"
+  ],
+  "tags": [
+    "armvsx86",
+    "gialapswitch",
+    "androidgaming",
+    "emulation",
+    "congnghe",
+    "shorts",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_arm_vs_x86_why_switch_runs_better\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-04T05:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Cùng là giả lập trên điện thoại nhưng sao Switch chạy nhẹ hơn PC/PS5 nhiều vậy? Xem sơ đồ 45 giây hiểu ngay!",
+      "hashtags": [
+        "armvsx86",
+        "gialapswitch",
+        "androidgaming",
+        "emulation",
+        "congnghe"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-04T05:00:00"
+    },
+    "tiktok_2": {
+      "caption": "ARM vs x86 Explained: Lý do điện thoại chạy game Switch mượt gấp nhiều lần game PC!",
+      "hashtags": [
+        "armvsx86",
+        "gialapswitch",
+        "androidgaming",
+        "emulation",
+        "congnghe"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-04T06:30:00"
+    }
+  }
+}

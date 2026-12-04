@@ -1,0 +1,168 @@
+{
+  "fingerprint": "70cf5a80a61338ad",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.248,
+  "word_timings": [
+    {
+      "text": "Theo",
+      "start_sec": 0.1,
+      "end_sec": 0.26445799999999997
+    },
+    {
+      "text": "số",
+      "start_sec": 0.264458,
+      "end_sec": 0.406999
+    },
+    {
+      "text": "liệu",
+      "start_sec": 0.407,
+      "end_sec": 0.571458
+    },
+    {
+      "text": "nhà",
+      "start_sec": 0.5715,
+      "end_sec": 0.746916
+    },
+    {
+      "text": "phát",
+      "start_sec": 0.746916,
+      "end_sec": 0.922374
+    },
+    {
+      "text": "triển",
+      "start_sec": 0.922375,
+      "end_sec": 1.1307079999999998
+    },
+    {
+      "text": "Lemon",
+      "start_sec": 1.130708,
+      "end_sec": 1.481583
+    },
+    {
+      "text": "công",
+      "start_sec": 1.481583,
+      "end_sec": 1.646041
+    },
+    {
+      "text": "bố",
+      "start_sec": 1.646041,
+      "end_sec": 1.832457
+    },
+    {
+      "text": "trên",
+      "start_sec": 1.832458,
+      "end_sec": 2.018874
+    },
+    {
+      "text": "chip",
+      "start_sec": 2.018875,
+      "end_sec": 2.227208
+    },
+    {
+      "text": "Mali",
+      "start_sec": 2.227208,
+      "end_sec": 2.6438740000000003
+    },
+    {
+      "text": "bật",
+      "start_sec": 2.819291,
+      "end_sec": 3.005707
+    },
+    {
+      "text": "Frame",
+      "start_sec": 3.005708,
+      "end_sec": 3.2907909999999996
+    },
+    {
+      "text": "Gen",
+      "start_sec": 3.290791,
+      "end_sec": 3.521041
+    },
+    {
+      "text": "giúp",
+      "start_sec": 3.521041,
+      "end_sec": 3.674541
+    },
+    {
+      "text": "khung",
+      "start_sec": 3.674541,
+      "end_sec": 3.882874
+    },
+    {
+      "text": "hình",
+      "start_sec": 3.882875,
+      "end_sec": 4.036375
+    },
+    {
+      "text": "vọt",
+      "start_sec": 4.036416,
+      "end_sec": 4.244749
+    },
+    {
+      "text": "từ",
+      "start_sec": 4.24475,
+      "end_sec": 4.409208
+    },
+    {
+      "text": "bốn",
+      "start_sec": 4.409208,
+      "end_sec": 4.595624
+    },
+    {
+      "text": "mươi",
+      "start_sec": 4.595625,
+      "end_sec": 4.683333
+    },
+    {
+      "text": "lăm",
+      "start_sec": 4.683333,
+      "end_sec": 4.9245410000000005
+    },
+    {
+      "text": "lên",
+      "start_sec": 4.924541,
+      "end_sec": 5.110957
+    },
+    {
+      "text": "gần",
+      "start_sec": 5.110958,
+      "end_sec": 5.2973740000000005
+    },
+    {
+      "text": "tám",
+      "start_sec": 5.297375,
+      "end_sec": 5.472791
+    },
+    {
+      "text": "mươi",
+      "start_sec": 5.472791,
+      "end_sec": 5.538582
+    },
+    {
+      "text": "chín",
+      "start_sec": 5.538583,
+      "end_sec": 5.757874
+    },
+    {
+      "text": "khung",
+      "start_sec": 5.757875,
+      "end_sec": 5.944291000000001
+    },
+    {
+      "text": "hình",
+      "start_sec": 5.944291,
+      "end_sec": 6.086831999999999
+    },
+    {
+      "text": "mỗi",
+      "start_sec": 6.086833,
+      "end_sec": 6.251291
+    },
+    {
+      "text": "giây",
+      "start_sec": 6.251333,
+      "end_sec": 6.503541
+    }
+  ],
+  "sentence_cues": []
+}

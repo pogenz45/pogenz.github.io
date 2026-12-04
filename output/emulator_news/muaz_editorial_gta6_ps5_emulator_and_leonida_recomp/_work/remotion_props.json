@@ -1,0 +1,372 @@
+{
+  "uid": "muaz_editorial:gta6_ps5_emulator_and_leonida_recomp",
+  "channelName": "EMULATOR NEWS",
+  "sourceName": "GTA 6 & Giả lập",
+  "version": "impossible_story",
+  "sourceUrl": "https://www.tiktok.com/@muaz_emulation",
+  "sourceDisplay": "www.tiktok.com/@muaz_emulation",
+  "fps": 30,
+  "totalDurationInFrames": 1176,
+  "visualTheme": "editorial",
+  "coverIntroFrames": 6,
+  "coverPoster": {
+    "appBadge": "Góc Nhìn Kỹ Thuật",
+    "appIcon": "🌴",
+    "headlineLine1": "GTA 6 CHẠY TRÊN",
+    "headlineLine2": "GIẢ LẬP PS5?",
+    "headlineLine3": "SỰ THẬT KỸ THUẬT",
+    "headlineAccentLine": 2,
+    "ribbonText": "FIRMWARE WALL + LEONIDA RECOMP",
+    "accentColor": "#EC4899",
+    "proofTitle": "3 rào cản kỹ thuật thật sự",
+    "proofLines": [
+      "Rào cản 1: Chưa giải mã được Firmware PS5 mới",
+      "Rào cản 2: Bản dựng fan PC mới ở ~5 FPS",
+      "Leonida Recomp: Dịch shader nhưng CHƯA boot"
+    ]
+  },
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "Hook GTA 6 Giả Lập",
+      "cardStyle": "editorial_split_vs",
+      "bannerTop": "GTA 6 TRÊN GIẢ LẬP?",
+      "bannerBottom": "Bức tường firmware & dự án Recomp đang đi tới đâu?",
+      "showBanner": true,
+      "cardTitle": "Giả lập PS5 đã chạy GTA 5?",
+      "cardSubtitle": "",
+      "calloutBadge": "THỰC TẾ KỸ THUẬT",
+      "bullets": [
+        "GTA 5 trên giả lập PS5 PC -> Lên tới 60 FPS",
+        "GTA 6 -> Vướng tường Firmware & chưa boot"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Giả lập PS5 trên máy tính đã chạy được GTA 5 tới sáu mươi khung hình. Vậy liệu nó có chạy nổi GTA 6 không? Câu trả lời đụng ngay ba bức tường kỹ thuật.",
+      "audioFile": "jobs/muaz_editorial_gta6_ps5_emulator_and_leonida_recomp/beat_01.mp3",
+      "speechFrames": 304,
+      "durationInFrames": 310,
+      "cues": [
+        {
+          "startFrame": 0,
+          "endFrame": 56,
+          "text": "Giả lập PS5 trên máy tính"
+        },
+        {
+          "startFrame": 57,
+          "endFrame": 107,
+          "text": "đã chạy được GTA 5 tới"
+        },
+        {
+          "startFrame": 108,
+          "endFrame": 145,
+          "text": "sáu mươi khung hình."
+        },
+        {
+          "startFrame": 146,
+          "endFrame": 189,
+          "text": "Vậy liệu nó có chạy nổi"
+        },
+        {
+          "startFrame": 190,
+          "endFrame": 221,
+          "text": "GTA 6 không?"
+        },
+        {
+          "startFrame": 222,
+          "endFrame": 267,
+          "text": "Câu trả lời đụng ngay ba"
+        },
+        {
+          "startFrame": 268,
+          "endFrame": 304,
+          "text": "bức tường kỹ thuật."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.26,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.48,
+          "sound": "pop"
+        }
+      ],
+      "editorial": {
+        "headline": "Từ GTA 5 tới GTA 6 còn bao xa?",
+        "splitVs": {
+          "topTitle": "GTA 5 trên giả lập PS5 PC",
+          "topSubtitle": "FIRMWARE CŨ ĐÃ MỞ ĐƯỢC",
+          "topMetric": "60 FPS",
+          "topAccent": "#4ADE80",
+          "bottomTitle": "GTA 6 (Bản fan / Thử nghiệm)",
+          "bottomSubtitle": "VƯỚNG FIRMWARE & HIỆU NĂNG",
+          "bottomMetric": "CHƯA CHƠI ĐƯỢC",
+          "bottomAccent": "#EC4899",
+          "vsLabel": "VS",
+          "bottomNote": "Còn xa mốc 60 FPS ổn định"
+        }
+      }
+    },
+    {
+      "beatIndex": 2,
+      "label": "Dự Án Leonida Recomp",
+      "cardStyle": "editorial_code_flow",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Dự án Leonida Xbox Recomp",
+      "cardSubtitle": "",
+      "calloutBadge": "17K GITHUB STARS",
+      "bullets": [
+        "Dịch thử 26,503 shader sang Vulkan",
+        "Thu hút 17K sao GitHub nhưng vẫn chưa boot"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Một dự án mã nguồn mở tên Leonida muốn dịch thẳng bản Xbox sang PC và hút tới mười bảy nghìn sao GitHub chỉ trong ba ngày, dịch được hàng chục nghìn shader sang Vulkan.",
+      "audioFile": "jobs/muaz_editorial_gta6_ps5_emulator_and_leonida_recomp/beat_02.mp3",
+      "speechFrames": 270,
+      "durationInFrames": 276,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 34,
+          "text": "Một dự án mã nguồn mở"
+        },
+        {
+          "startFrame": 35,
+          "endFrame": 81,
+          "text": "tên Leonida muốn dịch thẳng bản"
+        },
+        {
+          "startFrame": 82,
+          "endFrame": 132,
+          "text": "Xbox sang PC và hút tới"
+        },
+        {
+          "startFrame": 133,
+          "endFrame": 170,
+          "text": "mười bảy nghìn sao GitHub chỉ"
+        },
+        {
+          "startFrame": 171,
+          "endFrame": 191,
+          "text": "trong ba ngày,"
+        },
+        {
+          "startFrame": 192,
+          "endFrame": 211,
+          "text": "dịch được hàng chục"
+        },
+        {
+          "startFrame": 212,
+          "endFrame": 270,
+          "text": "nghìn shader sang Vulkan."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.34,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.64,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Hướng Recomp từ bản Xbox",
+        "accentColor": "#EC4899",
+        "bottomCaption": "Dịch shader sang Vulkan nhưng vẫn còn chặng đường rất dài",
+        "codeFlow": {
+          "modeBadge": "LEONIDA RECOMP",
+          "modeColor": "#EC4899",
+          "metricBadge": "26,503 SHADERS",
+          "inputLabel": "Shader & Mã nhị phân Console",
+          "inputCode": [
+            "Xbox Console Shaders (26,503)",
+            "Native Engine Graphics Calls"
+          ],
+          "actorIcon": "gear",
+          "actorLabel": "Shader Translator → Vulkan",
+          "outputLabel": "Trạng thái hiện tại",
+          "outputCode": [
+            "✓ Shaders đã dịch thử sang Vulkan",
+            "✗ Trò chơi vẫn chưa khởi động (No Boot)"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 3,
+      "label": "The Catch Thực Tế",
+      "cardStyle": "editorial_catch_stamp",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Kết luận thẳng thắn",
+      "cardSubtitle": "",
+      "calloutBadge": "CHƯA CÓ BẢN CHƠI PC",
+      "bullets": [
+        "Mọi trang cho tải 'GTA 6 PC Full' hiện tại đều là giả mạo",
+        "Bản fan-made mạnh nhất mới ở mức ~5 FPS, cách 60 FPS gấp 12 lần"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Kết luận rõ ràng: mọi đường link tải GTA 6 PC trôi nổi hiện tại đều là giả mạo. Cộng đồng kỹ thuật đang đua tiến độ rất nhanh nhưng để chơi mượt trên giả lập vẫn cần chờ khá lâu.",
+      "audioFile": "jobs/muaz_editorial_gta6_ps5_emulator_and_leonida_recomp/beat_03.mp3",
+      "speechFrames": 305,
+      "durationInFrames": 311,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 32,
+          "text": "Kết luận rõ ràng:"
+        },
+        {
+          "startFrame": 33,
+          "endFrame": 75,
+          "text": "mọi đường link tải GTA 6"
+        },
+        {
+          "startFrame": 76,
+          "endFrame": 115,
+          "text": "PC trôi nổi hiện tại đều"
+        },
+        {
+          "startFrame": 116,
+          "endFrame": 156,
+          "text": "là giả mạo."
+        },
+        {
+          "startFrame": 157,
+          "endFrame": 187,
+          "text": "Cộng đồng kỹ thuật đang đua"
+        },
+        {
+          "startFrame": 188,
+          "endFrame": 224,
+          "text": "tiến độ rất nhanh nhưng để"
+        },
+        {
+          "startFrame": 225,
+          "endFrame": 256,
+          "text": "chơi mượt trên giả lập vẫn"
+        },
+        {
+          "startFrame": 257,
+          "endFrame": 305,
+          "text": "cần chờ khá lâu."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.16,
+          "sound": "mallet"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "tick"
+        }
+      ],
+      "editorial": {
+        "headline": "The catch",
+        "accentColor": "#EF4444",
+        "catchStamp": {
+          "cardTitle": "Thực tế tiến độ cộng đồng",
+          "cardSubtitle": "PS5 Emulator · Xbox Recomp",
+          "stampText": "CHƯA BOOT / CHƯA CHƠI ĐƯỢC",
+          "caveats": [
+            "Đụng bức tường Firmware mới nhất trên hệ máy console",
+            "Đừng bấm vào các link tải 'GTA 6 PC miễn phí' trôi nổi"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 4,
+      "label": "Outro",
+      "cardStyle": "editorial_outro",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "GTA 6 trên Giả lập / Recomp",
+      "cardSubtitle": "theo bạn mất bao lâu nữa?",
+      "calloutBadge": "COMMENT DỰ ĐOÁN",
+      "bullets": [
+        "Bao lâu nữa mới chạm mốc 60 FPS?"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Theo bạn cộng đồng giả lập và Recomp sẽ mất bao lâu nữa để chạy mượt GTA 6 trên PC? Comment dự đoán của bạn bên dưới nhé!",
+      "audioFile": "jobs/muaz_editorial_gta6_ps5_emulator_and_leonida_recomp/beat_04.mp3",
+      "speechFrames": 233,
+      "durationInFrames": 273,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 36,
+          "text": "Theo bạn cộng đồng giả lập"
+        },
+        {
+          "startFrame": 37,
+          "endFrame": 71,
+          "text": "và Recomp sẽ mất bao lâu"
+        },
+        {
+          "startFrame": 72,
+          "endFrame": 92,
+          "text": "nữa để chạy mượt"
+        },
+        {
+          "startFrame": 93,
+          "endFrame": 154,
+          "text": "GTA 6 trên PC?"
+        },
+        {
+          "startFrame": 155,
+          "endFrame": 184,
+          "text": "Comment dự đoán của"
+        },
+        {
+          "startFrame": 185,
+          "endFrame": 233,
+          "text": "bạn bên dưới nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.35,
+          "sound": "chime"
+        }
+      ],
+      "editorial": {
+        "outro": {
+          "line1": "GTA 6 · Giả lập & Recomp",
+          "line2": "theo bạn mất bao lâu nữa?",
+          "ctaPill1": "LƯU THEO DÕI 🔖",
+          "ctaPill2": "COMMENT DỰ ĐOÁN 💬",
+          "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+          "deviceFooter": "Phân tích kỹ thuật khách quan · 1080×1920"
+        }
+      }
+    }
+  ],
+  "accentColor": "#EC4899",
+  "topicPill": "GTA 6 & Giả lập",
+  "topicIcon": "🌴"
+}

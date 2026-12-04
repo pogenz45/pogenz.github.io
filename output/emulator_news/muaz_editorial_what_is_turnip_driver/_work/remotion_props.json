@@ -1,0 +1,456 @@
+{
+  "uid": "muaz_editorial:what_is_turnip_driver",
+  "channelName": "EMULATOR NEWS",
+  "sourceName": "Turnip Driver là gì?",
+  "version": "explainer_tip",
+  "sourceUrl": "https://www.tiktok.com/@muaz_emulation",
+  "sourceDisplay": "www.tiktok.com/@muaz_emulation",
+  "fps": 30,
+  "totalDurationInFrames": 1295,
+  "visualTheme": "editorial",
+  "coverIntroFrames": 6,
+  "coverPoster": {
+    "appBadge": "Giải thích Kỹ thuật",
+    "appIcon": "🥬",
+    "headlineLine1": "TURNIP DRIVER",
+    "headlineLine2": "TẠI SAO AI CŨNG",
+    "headlineLine3": "KHUYÊN CÀI?",
+    "headlineAccentLine": 1,
+    "ribbonText": "KHÔNG CẦN ROOT · TĂNG FPS",
+    "accentColor": "#10B981",
+    "proofTitle": "Mesa Turnip · Open-Source Vulkan",
+    "proofLines": [
+      "Thay driver gốc lỗi thời của hãng máy",
+      "Nạp trực tiếp trong app — 0 cần Root",
+      "Chỉ hỗ trợ GPU Adreno (Snapdragon)"
+    ]
+  },
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "Hook Turnip Driver",
+      "cardStyle": "editorial_categories",
+      "bannerTop": "TURNIP DRIVER LÀ GÌ?",
+      "bannerBottom": "Bí mật tăng FPS trên Snapdragon mà không cần Root máy!",
+      "showBanner": true,
+      "cardTitle": "Vì sao phải cài Turnip?",
+      "cardSubtitle": "",
+      "calloutBadge": "OPEN SOURCE VULKAN",
+      "bullets": [
+        "MÃ NGUỒN MỞ | Mesa Freedreno",
+        "KHÔNG CẦN ROOT | Nạp riêng trong app"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Giả lập trên điện thoại lúc nào cũng gợi ý cài driver Turnip. Đây thực chất là driver đồ họa Vulkan mã nguồn mở dành riêng cho chip Snapdragon.",
+      "audioFile": "jobs/muaz_editorial_what_is_turnip_driver/beat_01.mp3",
+      "speechFrames": 247,
+      "durationInFrames": 253,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 35,
+          "text": "Giả lập trên điện thoại lúc"
+        },
+        {
+          "startFrame": 36,
+          "endFrame": 52,
+          "text": "nào cũng gợi"
+        },
+        {
+          "startFrame": 53,
+          "endFrame": 110,
+          "text": "ý cài driver Turnip."
+        },
+        {
+          "startFrame": 111,
+          "endFrame": 151,
+          "text": "Đây thực chất là driver đồ"
+        },
+        {
+          "startFrame": 152,
+          "endFrame": 189,
+          "text": "họa Vulkan mã nguồn mở dành"
+        },
+        {
+          "startFrame": 190,
+          "endFrame": 247,
+          "text": "riêng cho chip Snapdragon."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.05,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.25,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.45,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Turnip làm được gì?",
+        "categories": [
+          {
+            "tag": "VULKAN",
+            "title": "Mesa Turnip",
+            "subtitle": "Viết lại từ dịch ngược cho GPU Adreno",
+            "color": "#10B981",
+            "badge": "01"
+          },
+          {
+            "tag": "NO ROOT",
+            "title": "Nạp trong App",
+            "subtitle": "Chỉ chạy riêng cho game, không chạm hệ thống",
+            "color": "#38BDF8",
+            "badge": "02"
+          },
+          {
+            "tag": "FIX LỖI",
+            "title": "Hết mất hình",
+            "subtitle": "Sửa lỗi vỡ texture, đen màn hình và crash",
+            "color": "#FACC15",
+            "badge": "03"
+          }
+        ]
+      }
+    },
+    {
+      "beatIndex": 2,
+      "label": "Cơ Chế Nạp Driver",
+      "cardStyle": "editorial_code_flow",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Cách Turnip hoạt động",
+      "cardSubtitle": "",
+      "calloutBadge": "KHÔNG CẦN ROOT",
+      "bullets": [
+        "Game Vulkan -> Turnip .so -> GPU Adreno"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Driver mặc định của hãng điện thoại thường ít cập nhật tính năng giả lập. App sẽ nạp file Turnip riêng để nói chuyện trực tiếp với GPU Adreno mà không cần root.",
+      "audioFile": "jobs/muaz_editorial_what_is_turnip_driver/beat_02.mp3",
+      "speechFrames": 269,
+      "durationInFrames": 275,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 44,
+          "text": "Driver mặc định của hãng điện"
+        },
+        {
+          "startFrame": 45,
+          "endFrame": 80,
+          "text": "thoại thường ít cập nhật tính"
+        },
+        {
+          "startFrame": 81,
+          "endFrame": 118,
+          "text": "năng giả lập."
+        },
+        {
+          "startFrame": 119,
+          "endFrame": 157,
+          "text": "App sẽ nạp file Turnip riêng"
+        },
+        {
+          "startFrame": 158,
+          "endFrame": 190,
+          "text": "để nói chuyện trực tiếp với"
+        },
+        {
+          "startFrame": 191,
+          "endFrame": 269,
+          "text": "GPU Adreno mà không cần root."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.34,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.64,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Nạp thẳng không cần Root",
+        "accentColor": "#10B981",
+        "bottomCaption": "App tự nạp libvulkan_freedreno.so cục bộ, an toàn 100%",
+        "codeFlow": {
+          "modeBadge": "ADRENO GPU",
+          "modeColor": "#10B981",
+          "metricBadge": "NO ROOT",
+          "inputLabel": "Lệnh đồ họa từ Game / DXVK",
+          "inputCode": [
+            "vkCmdDrawIndexed(cmdBuf, count);",
+            "vkCreateGraphicsPipelines(dev, ...);"
+          ],
+          "actorIcon": "cpu",
+          "actorLabel": "Mesa Turnip (Vulkan Mở)",
+          "outputLabel": "GPU Adreno xử lý chuẩn xác",
+          "outputCode": [
+            "✓ Đủ mở rộng Vulkan mới nhất",
+            "✓ Hết lỗi mất cỏ / mất bóng / crash"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 3,
+      "label": "Cài Đặt Chọn Driver",
+      "cardStyle": "editorial_settings_ui",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Chọn Driver trong App",
+      "cardSubtitle": "",
+      "calloutBadge": "ĐƯỜNG DẪN CÀI",
+      "bullets": [
+        "GPU Driver Manager -> Install Turnip",
+        "Đổi bản mới nhất khớp dòng Adreno"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Bạn chỉ cần tải file zip Turnip từ GitHub chính chủ rồi chọn cài ngay trong mục GPU Driver của giả lập, đổi qua lại chỉ mất vài giây.",
+      "audioFile": "jobs/muaz_editorial_what_is_turnip_driver/beat_03.mp3",
+      "speechFrames": 219,
+      "durationInFrames": 225,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 34,
+          "text": "Bạn chỉ cần tải file zip"
+        },
+        {
+          "startFrame": 35,
+          "endFrame": 80,
+          "text": "Turnip từ GitHub chính chủ rồi"
+        },
+        {
+          "startFrame": 81,
+          "endFrame": 121,
+          "text": "chọn cài ngay trong mục GPU"
+        },
+        {
+          "startFrame": 122,
+          "endFrame": 157,
+          "text": "Driver của giả lập,"
+        },
+        {
+          "startFrame": 158,
+          "endFrame": 173,
+          "text": "đổi qua lại"
+        },
+        {
+          "startFrame": 174,
+          "endFrame": 219,
+          "text": "chỉ mất vài giây."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.12,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.36,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.6,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Cài trong 10 giây",
+        "settingsUi": {
+          "panelTitle": "Settings → GPU Driver Manager",
+          "menuPath": "Settings → GPU Driver → Install (.zip) → Chọn Turnip mới nhất",
+          "stripHud": [
+            "ADRENO 740",
+            "TURNIP R5",
+            "VULKAN 1.3",
+            "NO ROOT"
+          ],
+          "rows": [
+            {
+              "label": "System Default Driver",
+              "description": "Driver gốc của máy (hay lỗi đồ họa)",
+              "enabled": false,
+              "animateToggle": false
+            },
+            {
+              "label": "Mesa Turnip v26 (Adreno)",
+              "description": "Tối ưu cho Switch, PS2 & Windows",
+              "enabled": true,
+              "animateToggle": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 4,
+      "label": "The Catch Mali/Exynos",
+      "cardStyle": "editorial_catch_stamp",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Ai KHÔNG dùng được?",
+      "cardSubtitle": "",
+      "calloutBadge": "CHỈ CHO SNAPDRAGON",
+      "bullets": [
+        "MediaTek / Mali không chạy được Turnip",
+        "Máy Mali dùng System Driver hoặc PanVK"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Điểm quan trọng cần nhớ là Turnip chỉ dành cho GPU Adreno trên chip Snapdragon. Nếu bạn dùng MediaTek hay Exynos chạy Mali, cài Turnip sẽ bị văng app ngay.",
+      "audioFile": "jobs/muaz_editorial_what_is_turnip_driver/beat_04.mp3",
+      "speechFrames": 301,
+      "durationInFrames": 307,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 37,
+          "text": "Điểm quan trọng cần nhớ là"
+        },
+        {
+          "startFrame": 38,
+          "endFrame": 92,
+          "text": "Turnip chỉ dành cho GPU Adreno"
+        },
+        {
+          "startFrame": 93,
+          "endFrame": 145,
+          "text": "trên chip Snapdragon."
+        },
+        {
+          "startFrame": 146,
+          "endFrame": 185,
+          "text": "Nếu bạn dùng MediaTek"
+        },
+        {
+          "startFrame": 186,
+          "endFrame": 230,
+          "text": "hay Exynos chạy Mali,"
+        },
+        {
+          "startFrame": 231,
+          "endFrame": 255,
+          "text": "cài Turnip sẽ"
+        },
+        {
+          "startFrame": 256,
+          "endFrame": 301,
+          "text": "bị văng app ngay."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.16,
+          "sound": "mallet"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "tick"
+        }
+      ],
+      "editorial": {
+        "headline": "Điểm cần lưu ý",
+        "accentColor": "#EF4444",
+        "catchStamp": {
+          "cardTitle": "Giới hạn phần cứng GPU",
+          "cardSubtitle": "Adreno vs Mali / Xclipse / PowerVR",
+          "stampText": "CHỈ CHO SNAPDRAGON",
+          "caveats": [
+            "Chip Dimensity / Helio (Mali) không tương thích Turnip",
+            "Máy Mali hãy dùng System Driver hoặc bản hỗ trợ PanVK"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 5,
+      "label": "Outro",
+      "cardStyle": "editorial_outro",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Turnip = Vũ khí của Adreno",
+      "cardSubtitle": "cài 1 chạm, không cần Root!",
+      "calloutBadge": "LƯU & COMMENT",
+      "bullets": [
+        "Máy bạn dùng chip gì?"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Lưu video này lại để đỡ cài nhầm driver, và comment tên chip máy bạn bên dưới để mình gợi ý bản phù hợp nhất nhé!",
+      "audioFile": "jobs/muaz_editorial_what_is_turnip_driver/beat_05.mp3",
+      "speechFrames": 189,
+      "durationInFrames": 229,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 38,
+          "text": "Lưu video này lại để đỡ"
+        },
+        {
+          "startFrame": 39,
+          "endFrame": 72,
+          "text": "cài nhầm driver,"
+        },
+        {
+          "startFrame": 73,
+          "endFrame": 109,
+          "text": "và comment tên chip máy bạn"
+        },
+        {
+          "startFrame": 110,
+          "endFrame": 138,
+          "text": "bên dưới để mình gợi ý"
+        },
+        {
+          "startFrame": 139,
+          "endFrame": 189,
+          "text": "bản phù hợp nhất nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.35,
+          "sound": "chime"
+        }
+      ],
+      "editorial": {
+        "outro": {
+          "line1": "Turnip · Vũ khí Snapdragon",
+          "line2": "cài 1 chạm, không cần Root!",
+          "ctaPill1": "LƯU LẠI 🔖",
+          "ctaPill2": "COMMENT TÊN CHIP 💬",
+          "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+          "deviceFooter": "Hỗ trợ Adreno 6xx / 7xx (Snapdragon)"
+        }
+      }
+    }
+  ],
+  "accentColor": "#10B981",
+  "topicPill": "Turnip Driver là gì?",
+  "topicIcon": "🥬"
+}

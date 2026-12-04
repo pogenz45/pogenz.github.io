@@ -1,0 +1,58 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_turn_android_into_steam_deck_and_xr\\muaz_editorial_turn_android_into_steam_deck_and_xr.mp4",
+  "title": "Biến điện thoại Android thành Steam Deck & chơi cả kính XR với DroidDeck #shorts",
+  "description": "Biến điện thoại Android thành Steam Deck + Kính XR + SteamVR không cần PC!\n\n#droiddeck #steamdeck #androidgaming #pcgaming #xrglasses",
+  "caption": "Gom Steam, Epic, GOG, Xbox Cloud và cả chế độ kính XR vào 1 chiếc điện thoại Android — xem ngay sức mạnh của hệ sinh thái mới!",
+  "hashtags": [
+    "droiddeck",
+    "steamdeck",
+    "androidgaming",
+    "pcgaming",
+    "xrglasses"
+  ],
+  "tags": [
+    "droiddeck",
+    "steamdeck",
+    "androidgaming",
+    "pcgaming",
+    "xrglasses",
+    "shorts",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_turn_android_into_steam_deck_and_xr\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-03T23:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Gom Steam, Epic, GOG, Xbox Cloud và cả chế độ kính XR vào 1 chiếc điện thoại Android — xem ngay sức mạnh của hệ sinh thái mới!",
+      "hashtags": [
+        "droiddeck",
+        "steamdeck",
+        "androidgaming",
+        "pcgaming",
+        "xrglasses"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-03T23:00:00"
+    },
+    "tiktok_2": {
+      "caption": "Android thành Steam Deck: Chơi cả SteamVR, kính XR & gom mọi kho game PC vào 1 app!",
+      "hashtags": [
+        "droiddeck",
+        "steamdeck",
+        "androidgaming",
+        "pcgaming",
+        "xrglasses"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-04T00:30:00"
+    }
+  }
+}

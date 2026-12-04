@@ -1,0 +1,168 @@
+{
+  "fingerprint": "7470951b6ecd61dd",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.352,
+  "word_timings": [
+    {
+      "text": "Ngược",
+      "start_sec": 0.1,
+      "end_sec": 0.42895799999999995
+    },
+    {
+      "text": "lại",
+      "start_sec": 0.428958,
+      "end_sec": 0.724999
+    },
+    {
+      "text": "Nintendo",
+      "start_sec": 0.867541,
+      "end_sec": 1.393874
+    },
+    {
+      "text": "Switch",
+      "start_sec": 1.393875,
+      "end_sec": 1.624125
+    },
+    {
+      "text": "dùng",
+      "start_sec": 1.624125,
+      "end_sec": 1.887291
+    },
+    {
+      "text": "sẵn",
+      "start_sec": 1.887291,
+      "end_sec": 2.128499
+    },
+    {
+      "text": "chip",
+      "start_sec": 2.1285,
+      "end_sec": 2.3697079999999997
+    },
+    {
+      "text": "ARM",
+      "start_sec": 2.36975,
+      "end_sec": 2.5451659999999996
+    },
+    {
+      "text": "giống",
+      "start_sec": 2.545166,
+      "end_sec": 2.720624
+    },
+    {
+      "text": "điện",
+      "start_sec": 2.720625,
+      "end_sec": 2.863166
+    },
+    {
+      "text": "thoại",
+      "start_sec": 2.863166,
+      "end_sec": 3.170166
+    },
+    {
+      "text": "nên",
+      "start_sec": 3.345625,
+      "end_sec": 3.564916
+    },
+    {
+      "text": "mã",
+      "start_sec": 3.564916,
+      "end_sec": 3.751332
+    },
+    {
+      "text": "CPU",
+      "start_sec": 3.751333,
+      "end_sec": 4.244749
+    },
+    {
+      "text": "có",
+      "start_sec": 4.24475,
+      "end_sec": 4.365333
+    },
+    {
+      "text": "thể",
+      "start_sec": 4.365333,
+      "end_sec": 4.507873999999999
+    },
+    {
+      "text": "chạy",
+      "start_sec": 4.507875,
+      "end_sec": 4.683333
+    },
+    {
+      "text": "gần",
+      "start_sec": 4.683333,
+      "end_sec": 4.847791
+    },
+    {
+      "text": "như",
+      "start_sec": 4.847791,
+      "end_sec": 5.012249
+    },
+    {
+      "text": "trực",
+      "start_sec": 5.012291,
+      "end_sec": 5.1877070000000005
+    },
+    {
+      "text": "tiếp",
+      "start_sec": 5.187708,
+      "end_sec": 5.450874
+    },
+    {
+      "text": "giữ",
+      "start_sec": 5.626333,
+      "end_sec": 5.812708
+    },
+    {
+      "text": "khung",
+      "start_sec": 5.812708,
+      "end_sec": 5.988166
+    },
+    {
+      "text": "hình",
+      "start_sec": 5.988166,
+      "end_sec": 6.163582
+    },
+    {
+      "text": "ổn",
+      "start_sec": 6.163583,
+      "end_sec": 6.339041
+    },
+    {
+      "text": "định",
+      "start_sec": 6.339041,
+      "end_sec": 6.547374
+    },
+    {
+      "text": "và",
+      "start_sec": 6.547375,
+      "end_sec": 6.657
+    },
+    {
+      "text": "mát",
+      "start_sec": 6.657,
+      "end_sec": 6.865333
+    },
+    {
+      "text": "máy",
+      "start_sec": 6.865333,
+      "end_sec": 7.007873999999999
+    },
+    {
+      "text": "hơn",
+      "start_sec": 7.007875,
+      "end_sec": 7.227166
+    },
+    {
+      "text": "rõ",
+      "start_sec": 7.227208,
+      "end_sec": 7.413583
+    },
+    {
+      "text": "rệt",
+      "start_sec": 7.413583,
+      "end_sec": 7.610958
+    }
+  ],
+  "sentence_cues": []
+}

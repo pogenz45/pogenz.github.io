@@ -1,0 +1,188 @@
+{
+  "fingerprint": "fdb1170f1d25ee1e",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 9.6,
+  "word_timings": [
+    {
+      "text": "Nhưng",
+      "start_sec": 0.1,
+      "end_sec": 0.38508299999999995
+    },
+    {
+      "text": "nói",
+      "start_sec": 0.385083,
+      "end_sec": 0.538583
+    },
+    {
+      "text": "thật",
+      "start_sec": 0.538583,
+      "end_sec": 0.703041
+    },
+    {
+      "text": "lòng",
+      "start_sec": 0.703083,
+      "end_sec": 0.955291
+    },
+    {
+      "text": "hỗ",
+      "start_sec": 1.097791,
+      "end_sec": 1.2732489999999999
+    },
+    {
+      "text": "trợ",
+      "start_sec": 1.27325,
+      "end_sec": 1.448666
+    },
+    {
+      "text": "Mali",
+      "start_sec": 1.448666,
+      "end_sec": 1.821457
+    },
+    {
+      "text": "vẫn",
+      "start_sec": 1.8215,
+      "end_sec": 1.985958
+    },
+    {
+      "text": "đang",
+      "start_sec": 1.985958,
+      "end_sec": 2.172374
+    },
+    {
+      "text": "ở",
+      "start_sec": 2.172375,
+      "end_sec": 2.2491250000000003
+    },
+    {
+      "text": "giai",
+      "start_sec": 2.249125,
+      "end_sec": 2.413583
+    },
+    {
+      "text": "đoạn",
+      "start_sec": 2.413583,
+      "end_sec": 2.599999
+    },
+    {
+      "text": "sớm",
+      "start_sec": 2.6,
+      "end_sec": 2.918
+    },
+    {
+      "text": "và",
+      "start_sec": 2.918,
+      "end_sec": 3.082458
+    },
+    {
+      "text": "hay",
+      "start_sec": 3.082458,
+      "end_sec": 3.235958
+    },
+    {
+      "text": "gặp",
+      "start_sec": 3.235958,
+      "end_sec": 3.411416
+    },
+    {
+      "text": "lỗi",
+      "start_sec": 3.411416,
+      "end_sec": 3.597791
+    },
+    {
+      "text": "hình",
+      "start_sec": 3.597791,
+      "end_sec": 3.806124
+    },
+    {
+      "text": "ở",
+      "start_sec": 3.806125,
+      "end_sec": 3.8938330000000003
+    },
+    {
+      "text": "game",
+      "start_sec": 3.893875,
+      "end_sec": 4.113166
+    },
+    {
+      "text": "nặng",
+      "start_sec": 4.113166,
+      "end_sec": 4.398249
+    },
+    {
+      "text": "Nếu",
+      "start_sec": 5.12675,
+      "end_sec": 5.477625000000001
+    },
+    {
+      "text": "mua",
+      "start_sec": 5.477625,
+      "end_sec": 5.631125
+    },
+    {
+      "text": "máy",
+      "start_sec": 5.631125,
+      "end_sec": 5.806583
+    },
+    {
+      "text": "mới",
+      "start_sec": 5.806583,
+      "end_sec": 6.003958
+    },
+    {
+      "text": "chỉ",
+      "start_sec": 6.003958,
+      "end_sec": 6.212291
+    },
+    {
+      "text": "để",
+      "start_sec": 6.212291,
+      "end_sec": 6.343874
+    },
+    {
+      "text": "giả",
+      "start_sec": 6.343875,
+      "end_sec": 6.552207999999999
+    },
+    {
+      "text": "lập",
+      "start_sec": 6.552208,
+      "end_sec": 6.793416000000001
+    },
+    {
+      "text": "Snapdragon",
+      "start_sec": 6.979833,
+      "end_sec": 7.747374000000001
+    },
+    {
+      "text": "vẫn",
+      "start_sec": 7.747375,
+      "end_sec": 7.911833
+    },
+    {
+      "text": "là",
+      "start_sec": 7.911833,
+      "end_sec": 8.032458
+    },
+    {
+      "text": "lựa",
+      "start_sec": 8.032458,
+      "end_sec": 8.218874
+    },
+    {
+      "text": "chọn",
+      "start_sec": 8.218875,
+      "end_sec": 8.471041000000001
+    },
+    {
+      "text": "nhàn",
+      "start_sec": 8.471041,
+      "end_sec": 8.646499
+    },
+    {
+      "text": "nhất",
+      "start_sec": 8.6465,
+      "end_sec": 8.854833
+    }
+  ],
+  "sentence_cues": []
+}

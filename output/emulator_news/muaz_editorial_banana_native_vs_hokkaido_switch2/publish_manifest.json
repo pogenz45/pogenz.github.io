@@ -1,0 +1,58 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_banana_native_vs_hokkaido_switch2\\muaz_editorial_banana_native_vs_hokkaido_switch2.mp4",
+  "title": "Banana Native vs Hokkaido: Cuộc đua chạy game Switch 2 trên Android có gì hot? #shorts",
+  "description": "Banana Native vs Hokkaido: Cuộc đua chạy game Switch 2 trên điện thoại Android\n\n#banananative #hokkaido #switch2 #androidgaming #emulation",
+  "caption": "Hokkaido tích hợp luôn Banana Native thành 2 engine trong 1 app — xem 45 giây để hiểu rõ cả hai dự án Switch 2 này!",
+  "hashtags": [
+    "banananative",
+    "hokkaido",
+    "switch2",
+    "androidgaming",
+    "emulation"
+  ],
+  "tags": [
+    "banananative",
+    "hokkaido",
+    "switch2",
+    "androidgaming",
+    "emulation",
+    "shorts",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_banana_native_vs_hokkaido_switch2\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-04T14:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Hokkaido tích hợp luôn Banana Native thành 2 engine trong 1 app — xem 45 giây để hiểu rõ cả hai dự án Switch 2 này!",
+      "hashtags": [
+        "banananative",
+        "hokkaido",
+        "switch2",
+        "androidgaming",
+        "emulation"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-04T14:00:00"
+    },
+    "tiktok_2": {
+      "caption": "Switch 2 trên Android: Banana Native và Hokkaido khác nhau gì mà giờ lại gộp làm một?",
+      "hashtags": [
+        "banananative",
+        "hokkaido",
+        "switch2",
+        "androidgaming",
+        "emulation"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-04T15:30:00"
+    }
+  }
+}

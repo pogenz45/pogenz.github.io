@@ -1,0 +1,22 @@
+{
+  "appBadge": "So Sánh Chip Android",
+  "appIcon": "📱",
+  "headlineLine1": "SNAPDRAGON",
+  "headlineLine2": "VS CHIP MALI",
+  "headlineLine3": "KHÔNG CÒN BỊ BỎ RƠI",
+  "headlineAccentLine": 2,
+  "ribbonText": "TIN VUI CHO DIMENSITY & EXYNOS",
+  "accentColor": "#EC4899",
+  "proofTags": [
+    {
+      "tag": "ADRENO",
+      "title": "Có Turnip · Ổn định nhất",
+      "color": "#38BDF8"
+    },
+    {
+      "tag": "MALI",
+      "title": "Lemon & DroidDeck đã hỗ trợ!",
+      "color": "#FACC15"
+    }
+  ]
+}

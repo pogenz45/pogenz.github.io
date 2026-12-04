@@ -1,0 +1,22 @@
+{
+  "appBadge": "Switch 2 · Android",
+  "appIcon": "🍌",
+  "headlineLine1": "2 ENGINE SWITCH 2",
+  "headlineLine2": "TRONG 1 APP",
+  "headlineLine3": "CHỌN BÊN NÀO?",
+  "headlineAccentLine": 1,
+  "ribbonText": "BANANA NATIVE + HOKKAIDO",
+  "accentColor": "#EAB308",
+  "proofTags": [
+    {
+      "tag": "BANANA",
+      "title": "Chạy mã game kiểu Wine/AOT",
+      "color": "#FACC15"
+    },
+    {
+      "tag": "HOKKAIDO",
+      "title": "Tích hợp 2 Engine tự chọn",
+      "color": "#F97316"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "fingerprint": "aa578fce1a0ae5f3",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.584,
+  "word_timings": [
+    {
+      "text": "Máy",
+      "start_sec": 0.1,
+      "end_sec": 0.40700000000000003
+    },
+    {
+      "text": "bạn",
+      "start_sec": 0.407,
+      "end_sec": 0.6153329999999999
+    },
+    {
+      "text": "có",
+      "start_sec": 0.615333,
+      "end_sec": 0.713999
+    },
+    {
+      "text": "đủ",
+      "start_sec": 0.714041,
+      "end_sec": 0.845624
+    },
+    {
+      "text": "mười",
+      "start_sec": 0.845625,
+      "end_sec": 1.043
+    },
+    {
+      "text": "hai",
+      "start_sec": 1.043,
+      "end_sec": 1.2293749999999999
+    },
+    {
+      "text": "ghi",
+      "start_sec": 1.229375,
+      "end_sec": 1.393833
+    },
+    {
+      "text": "RAM",
+      "start_sec": 1.393875,
+      "end_sec": 1.711833
+    },
+    {
+      "text": "để",
+      "start_sec": 1.711833,
+      "end_sec": 1.843416
+    },
+    {
+      "text": "hóng",
+      "start_sec": 1.843416,
+      "end_sec": 2.040791
+    },
+    {
+      "text": "các",
+      "start_sec": 2.040791,
+      "end_sec": 2.194291
+    },
+    {
+      "text": "bản",
+      "start_sec": 2.194291,
+      "end_sec": 2.369749
+    },
+    {
+      "text": "cập",
+      "start_sec": 2.36975,
+      "end_sec": 2.5342079999999996
+    },
+    {
+      "text": "nhật",
+      "start_sec": 2.534208,
+      "end_sec": 2.687708
+    },
+    {
+      "text": "Switch",
+      "start_sec": 2.687708,
+      "end_sec": 2.8850830000000003
+    },
+    {
+      "text": "2",
+      "start_sec": 2.885083,
+      "end_sec": 3.038583
+    },
+    {
+      "text": "tới",
+      "start_sec": 3.038583,
+      "end_sec": 3.235958
+    },
+    {
+      "text": "không",
+      "start_sec": 3.235958,
+      "end_sec": 3.5210410000000003
+    },
+    {
+      "text": "Lưu",
+      "start_sec": 4.249541,
+      "end_sec": 4.512707
+    },
+    {
+      "text": "video",
+      "start_sec": 4.512708,
+      "end_sec": 4.951291
+    },
+    {
+      "text": "và",
+      "start_sec": 4.951333,
+      "end_sec": 5.071916
+    },
+    {
+      "text": "bình",
+      "start_sec": 5.071916,
+      "end_sec": 5.258332
+    },
+    {
+      "text": "luận",
+      "start_sec": 5.258333,
+      "end_sec": 5.466666
+    },
+    {
+      "text": "cấu",
+      "start_sec": 5.466666,
+      "end_sec": 5.653082
+    },
+    {
+      "text": "hình",
+      "start_sec": 5.653083,
+      "end_sec": 5.817540999999999
+    },
+    {
+      "text": "máy",
+      "start_sec": 5.817541,
+      "end_sec": 5.981999
+    },
+    {
+      "text": "bạn",
+      "start_sec": 5.982,
+      "end_sec": 6.21225
+    },
+    {
+      "text": "bên",
+      "start_sec": 6.212291,
+      "end_sec": 6.3986659999999995
+    },
+    {
+      "text": "dưới",
+      "start_sec": 6.398666,
+      "end_sec": 6.574124
+    },
+    {
+      "text": "nhé",
+      "start_sec": 6.574125,
+      "end_sec": 6.8372910000000005
+    }
+  ],
+  "sentence_cues": []
+}

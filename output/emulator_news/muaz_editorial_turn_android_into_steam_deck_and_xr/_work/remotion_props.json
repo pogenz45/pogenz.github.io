@@ -1,0 +1,397 @@
+{
+  "uid": "muaz_editorial:turn_android_into_steam_deck_and_xr",
+  "channelName": "EMULATOR NEWS",
+  "sourceName": "Android thành Steam Deck",
+  "version": "impossible_story",
+  "sourceUrl": "https://www.tiktok.com/@muaz_emulation",
+  "sourceDisplay": "www.tiktok.com/@muaz_emulation",
+  "fps": 30,
+  "totalDurationInFrames": 1068,
+  "visualTheme": "editorial",
+  "coverIntroFrames": 6,
+  "coverPoster": {
+    "appBadge": "Android × Handheld PC",
+    "appIcon": "🥽",
+    "headlineLine1": "BIẾN ĐIỆN THOẠI",
+    "headlineLine2": "THÀNH STEAM DECK",
+    "headlineLine3": "+ KÍNH XR & VR",
+    "headlineAccentLine": 2,
+    "ribbonText": "GOM MỌI KHO GAME VÀO 1 APP",
+    "accentColor": "#3B82F6",
+    "proofTags": [
+      {
+        "tag": "STORES",
+        "title": "Steam · Epic · GOG · Xbox",
+        "color": "#38BDF8"
+      },
+      {
+        "tag": "XR / VR",
+        "title": "Kính XREAL · Meta Quest",
+        "color": "#A78BFA"
+      },
+      {
+        "tag": "HUD",
+        "title": "Thanh Strip HUD 1 dòng",
+        "color": "#4ADE80"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "Hook Gom 6 Kho Game",
+      "cardStyle": "editorial_categories",
+      "bannerTop": "ĐIỆN THOẠI THÀNH STEAM DECK",
+      "bannerBottom": "Chơi cả SteamVR, kính XR & gom mọi kho game PC vào 1 app!",
+      "showBanner": true,
+      "cardTitle": "1 chiếc máy thay Steam Deck?",
+      "cardSubtitle": "",
+      "calloutBadge": "ALL-IN-ONE",
+      "bullets": [
+        "ALL STORES | Steam, Epic, GOG, itch.io, Game Jolt",
+        "XR & VR | Kính XREAL, VITURE, Meta Quest 3",
+        "SYNCTHING | Đồng bộ file save tự động"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Chỉ cần kẹp thêm tay cầm vào điện thoại Android, các giao diện mới như DroidDeck hay Bannerlator đã biến máy bạn gần giống hệt một chiếc Steam Deck thu nhỏ.",
+      "audioFile": "jobs/muaz_editorial_turn_android_into_steam_deck_and_xr/beat_01.mp3",
+      "speechFrames": 228,
+      "durationInFrames": 234,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 37,
+          "text": "Chỉ cần kẹp thêm tay cầm"
+        },
+        {
+          "startFrame": 38,
+          "endFrame": 70,
+          "text": "vào điện thoại Android,"
+        },
+        {
+          "startFrame": 71,
+          "endFrame": 105,
+          "text": "các giao diện mới như DroidDeck"
+        },
+        {
+          "startFrame": 106,
+          "endFrame": 151,
+          "text": "hay Bannerlator đã biến máy bạn"
+        },
+        {
+          "startFrame": 152,
+          "endFrame": 184,
+          "text": "gần giống hệt một chiếc Steam"
+        },
+        {
+          "startFrame": 185,
+          "endFrame": 228,
+          "text": "Deck thu nhỏ."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.05,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.25,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.45,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Điện thoại đã làm được gì?",
+        "categories": [
+          {
+            "tag": "6 STORES",
+            "title": "Một thư viện duy nhất",
+            "subtitle": "Gom Steam, Epic, GOG, Amazon, itch.io, Game Jolt",
+            "color": "#38BDF8",
+            "badge": "01"
+          },
+          {
+            "tag": "XR / VR",
+            "title": "Màn hình ảo khổng lồ",
+            "subtitle": "Hỗ trợ kính VITURE, XREAL và cả SteamVR trên Quest",
+            "color": "#A78BFA",
+            "badge": "02"
+          },
+          {
+            "tag": "SYNC",
+            "title": "Lưu đám mây tự động",
+            "subtitle": "Tích hợp Syncthing đồng bộ file save giữa PC & điện thoại",
+            "color": "#4ADE80",
+            "badge": "03"
+          }
+        ]
+      }
+    },
+    {
+      "beatIndex": 2,
+      "label": "Giao Diện Strip HUD",
+      "cardStyle": "editorial_settings_ui",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Strip HUD & Tay Cầm",
+      "cardSubtitle": "",
+      "calloutBadge": "STRIP HUD 1 DÒNG",
+      "bullets": [
+        "Điều khiển 100% bằng tay cầm telescopic",
+        "Strip HUD gọn 1 dòng trên mép màn hình"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Giao diện mới thiết kế hoàn toàn cho tay cầm nên không cần chạm chuột ảo rườm rà, kèm thanh Strip HUD một dòng hiển thị đầy đủ FPS, 1% Low và nhiệt độ.",
+      "audioFile": "jobs/muaz_editorial_turn_android_into_steam_deck_and_xr/beat_02.mp3",
+      "speechFrames": 265,
+      "durationInFrames": 271,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 36,
+          "text": "Giao diện mới thiết kế hoàn"
+        },
+        {
+          "startFrame": 37,
+          "endFrame": 71,
+          "text": "toàn cho tay cầm nên không"
+        },
+        {
+          "startFrame": 72,
+          "endFrame": 113,
+          "text": "cần chạm chuột ảo rườm rà,"
+        },
+        {
+          "startFrame": 114,
+          "endFrame": 159,
+          "text": "kèm thanh Strip HUD một dòng"
+        },
+        {
+          "startFrame": 160,
+          "endFrame": 202,
+          "text": "hiển thị đầy đủ FPS,"
+        },
+        {
+          "startFrame": 203,
+          "endFrame": 265,
+          "text": "1% Low và nhiệt độ."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.12,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.36,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.6,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Trải nghiệm chuẩn máy cầm tay",
+        "settingsUi": {
+          "panelTitle": "Handheld Mode · Strip HUD",
+          "menuPath": "HUD Overlay → Strip HUD (Single Line) + Controller Shortcuts",
+          "stripHud": [
+            "DXVK 60.0 FPS",
+            "1%L 48.2",
+            "GPU 52%",
+            "CPU 51%",
+            "76°C"
+          ],
+          "rows": [
+            {
+              "label": "Deck-Style Controller UI",
+              "description": "Duyệt thư viện game 100% bằng phím tay cầm",
+              "enabled": true,
+              "animateToggle": true
+            },
+            {
+              "label": "Built-in Syncthing Saves",
+              "description": "Đang chơi PC tắt máy, cầm điện thoại chơi tiếp",
+              "enabled": true,
+              "animateToggle": true
+            },
+            {
+              "label": "Strip HUD (One-Line)",
+              "description": "Gom mọi thông số vào 1 thanh siêu gọn trên đỉnh",
+              "enabled": true,
+              "animateToggle": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 3,
+      "label": "The Catch Pin & Nhiệt",
+      "cardStyle": "editorial_catch_stamp",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Có thay hẳn Steam Deck được chưa?",
+      "cardSubtitle": "",
+      "calloutBadge": "VẪN CẦN QUẠT TẢN NHIỆT",
+      "bullets": [
+        "Điện thoại không có quạt tản nhiệt vật lý như Steam Deck",
+        "Game nặng chơi lâu trên 30 phút nên gắn thêm sò lạnh"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Tuy nhiên điện thoại mỏng nhẹ không có quạt tản nhiệt lớn như Steam Deck. Để chơi game PC nặng trên ba mươi phút không tụt xung, một chiếc quạt sò lạnh gần như là bắt buộc.",
+      "audioFile": "jobs/muaz_editorial_turn_android_into_steam_deck_and_xr/beat_03.mp3",
+      "speechFrames": 274,
+      "durationInFrames": 280,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 40,
+          "text": "Tuy nhiên điện thoại mỏng nhẹ"
+        },
+        {
+          "startFrame": 41,
+          "endFrame": 73,
+          "text": "không có quạt tản nhiệt lớn"
+        },
+        {
+          "startFrame": 74,
+          "endFrame": 113,
+          "text": "như Steam Deck."
+        },
+        {
+          "startFrame": 114,
+          "endFrame": 158,
+          "text": "Để chơi game PC nặng trên"
+        },
+        {
+          "startFrame": 159,
+          "endFrame": 197,
+          "text": "ba mươi phút không tụt xung,"
+        },
+        {
+          "startFrame": 198,
+          "endFrame": 230,
+          "text": "một chiếc quạt sò lạnh gần"
+        },
+        {
+          "startFrame": 231,
+          "endFrame": 274,
+          "text": "như là bắt buộc."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.16,
+          "sound": "mallet"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "tick"
+        }
+      ],
+      "editorial": {
+        "headline": "Điểm cần lưu ý",
+        "accentColor": "#EF4444",
+        "catchStamp": {
+          "cardTitle": "Giới hạn nhiệt độ của smartphone",
+          "cardSubtitle": "Smartphone mỏng vs Steam Deck có quạt lớn",
+          "stampText": "NÊN DÙNG SÒ LẠNH",
+          "caveats": [
+            "Pin tụt nhanh hơn đáng kể khi chạy container Windows",
+            "Gắn quạt sò lạnh giữ xung GPU ổn định hơn nhiều"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 4,
+      "label": "Outro",
+      "cardStyle": "editorial_outro",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Điện thoại thay Steam Deck?",
+      "cardSubtitle": "bạn thấy đã đủ chưa?",
+      "calloutBadge": "COMMENT NGAY",
+      "bullets": [
+        "Bạn chọn kẹp tay cầm điện thoại hay mua Steam Deck?"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Với tầm giá Steam Deck đang tăng cao, bạn sẽ kẹp tay cầm biến điện thoại thành máy chơi game hay vẫn mua máy cầm tay riêng? Comment bên dưới nhé!",
+      "audioFile": "jobs/muaz_editorial_turn_android_into_steam_deck_and_xr/beat_04.mp3",
+      "speechFrames": 237,
+      "durationInFrames": 277,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 28,
+          "text": "Với tầm giá Steam"
+        },
+        {
+          "startFrame": 29,
+          "endFrame": 58,
+          "text": "Deck đang tăng cao,"
+        },
+        {
+          "startFrame": 59,
+          "endFrame": 89,
+          "text": "bạn sẽ kẹp tay cầm biến"
+        },
+        {
+          "startFrame": 90,
+          "endFrame": 121,
+          "text": "điện thoại thành máy chơi game"
+        },
+        {
+          "startFrame": 122,
+          "endFrame": 134,
+          "text": "hay vẫn mua"
+        },
+        {
+          "startFrame": 135,
+          "endFrame": 180,
+          "text": "máy cầm tay riêng?"
+        },
+        {
+          "startFrame": 181,
+          "endFrame": 237,
+          "text": "Comment bên dưới nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.35,
+          "sound": "chime"
+        }
+      ],
+      "editorial": {
+        "outro": {
+          "line1": "Phone + Tay cầm vs Steam Deck",
+          "line2": "bạn chọn phương án nào?",
+          "ctaPill1": "LƯU GỢI Ý 🔖",
+          "ctaPill2": "COMMENT Ý KIẾN 💬",
+          "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+          "deviceFooter": "Android Handheld Ecosystem · 1080×1920"
+        }
+      }
+    }
+  ],
+  "accentColor": "#3B82F6",
+  "topicPill": "Android thành Steam Deck",
+  "topicIcon": "🥽"
+}

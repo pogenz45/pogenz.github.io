@@ -1,0 +1,163 @@
+{
+  "fingerprint": "d066e86ec288fd70",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.68,
+  "word_timings": [
+    {
+      "text": "Giờ",
+      "start_sec": 0.1,
+      "end_sec": 0.38508299999999995
+    },
+    {
+      "text": "bạn",
+      "start_sec": 0.385083,
+      "end_sec": 0.615333
+    },
+    {
+      "text": "đã",
+      "start_sec": 0.615333,
+      "end_sec": 0.713999
+    },
+    {
+      "text": "hiểu",
+      "start_sec": 0.714041,
+      "end_sec": 0.944291
+    },
+    {
+      "text": "vì",
+      "start_sec": 0.944291,
+      "end_sec": 1.086832
+    },
+    {
+      "text": "sao",
+      "start_sec": 1.086833,
+      "end_sec": 1.284208
+    },
+    {
+      "text": "Switch",
+      "start_sec": 1.284208,
+      "end_sec": 1.459666
+    },
+    {
+      "text": "chạy",
+      "start_sec": 1.459666,
+      "end_sec": 1.624124
+    },
+    {
+      "text": "mượt",
+      "start_sec": 1.624125,
+      "end_sec": 1.832458
+    },
+    {
+      "text": "trên",
+      "start_sec": 1.832458,
+      "end_sec": 1.996916
+    },
+    {
+      "text": "điện",
+      "start_sec": 1.996916,
+      "end_sec": 2.161374
+    },
+    {
+      "text": "thoại",
+      "start_sec": 2.161416,
+      "end_sec": 2.380707
+    },
+    {
+      "text": "rồi",
+      "start_sec": 2.380708,
+      "end_sec": 2.534208
+    },
+    {
+      "text": "đúng",
+      "start_sec": 2.534208,
+      "end_sec": 2.720624
+    },
+    {
+      "text": "không",
+      "start_sec": 2.720625,
+      "end_sec": 2.9947500000000002
+    },
+    {
+      "text": "Lưu",
+      "start_sec": 3.72325,
+      "end_sec": 3.975458
+    },
+    {
+      "text": "lại",
+      "start_sec": 3.975458,
+      "end_sec": 4.194749
+    },
+    {
+      "text": "và",
+      "start_sec": 4.19475,
+      "end_sec": 4.293416
+    },
+    {
+      "text": "bình",
+      "start_sec": 4.293416,
+      "end_sec": 4.479832
+    },
+    {
+      "text": "luận",
+      "start_sec": 4.479833,
+      "end_sec": 4.677208
+    },
+    {
+      "text": "xem",
+      "start_sec": 4.677208,
+      "end_sec": 4.918416000000001
+    },
+    {
+      "text": "bạn",
+      "start_sec": 4.918416,
+      "end_sec": 5.104832
+    },
+    {
+      "text": "thích",
+      "start_sec": 5.104833,
+      "end_sec": 5.258333
+    },
+    {
+      "text": "chơi",
+      "start_sec": 5.258333,
+      "end_sec": 5.422791
+    },
+    {
+      "text": "game",
+      "start_sec": 5.422791,
+      "end_sec": 5.631124
+    },
+    {
+      "text": "Switch",
+      "start_sec": 5.631125,
+      "end_sec": 5.850416
+    },
+    {
+      "text": "hay",
+      "start_sec": 5.850458,
+      "end_sec": 6.003958
+    },
+    {
+      "text": "PC",
+      "start_sec": 6.003958,
+      "end_sec": 6.387708
+    },
+    {
+      "text": "trên",
+      "start_sec": 6.387708,
+      "end_sec": 6.552166
+    },
+    {
+      "text": "máy",
+      "start_sec": 6.552208,
+      "end_sec": 6.7057080000000004
+    },
+    {
+      "text": "nhé",
+      "start_sec": 6.705708,
+      "end_sec": 6.935957999999999
+    }
+  ],
+  "sentence_cues": []
+}

@@ -1,0 +1,16 @@
+{
+  "appBadge": "Peanuts Native v0.1.11-1",
+  "appIcon": "🎮",
+  "headlineLine1": "Peanuts Native",
+  "headlineLine2": "Cập nhật mới trên",
+  "headlineAccentLine": 2,
+  "ribbonText": "EMULATOR NEWS",
+  "accentColor": "#EF4444",
+  "proofTitle": "Peanuts Native · v0.1.11-1",
+  "proofLines": [
+    "The setup after updating to 0.1.10: Set up",
+    "Big games ran out of memory while finding",
+    "Xenoblade Chronicles: Definitive Edition"
+  ],
+  "releaseScreenshotFile": "jobs/peanuts_native_v0_1_11_1/release.png"
+}

@@ -1,0 +1,178 @@
+{
+  "fingerprint": "3b70949f83a47a02",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.472,
+  "word_timings": [
+    {
+      "text": "Trong",
+      "start_sec": 0.1,
+      "end_sec": 0.396041
+    },
+    {
+      "text": "Hokkaido",
+      "start_sec": 0.396041,
+      "end_sec": 0.9333319999999999
+    },
+    {
+      "text": "bạn",
+      "start_sec": 1.075875,
+      "end_sec": 1.27325
+    },
+    {
+      "text": "có",
+      "start_sec": 1.27325,
+      "end_sec": 1.371916
+    },
+    {
+      "text": "thể",
+      "start_sec": 1.371916,
+      "end_sec": 1.536374
+    },
+    {
+      "text": "để",
+      "start_sec": 1.536416,
+      "end_sec": 1.635082
+    },
+    {
+      "text": "chế",
+      "start_sec": 1.635083,
+      "end_sec": 1.8324580000000001
+    },
+    {
+      "text": "độ",
+      "start_sec": 1.832458,
+      "end_sec": 2.0078739999999997
+    },
+    {
+      "text": "Auto",
+      "start_sec": 2.007875,
+      "end_sec": 2.347791
+    },
+    {
+      "text": "để",
+      "start_sec": 2.347791,
+      "end_sec": 2.457457
+    },
+    {
+      "text": "app",
+      "start_sec": 2.457458,
+      "end_sec": 2.610958
+    },
+    {
+      "text": "tự",
+      "start_sec": 2.610958,
+      "end_sec": 2.775416
+    },
+    {
+      "text": "chọn",
+      "start_sec": 2.775458,
+      "end_sec": 3.049541
+    },
+    {
+      "text": "Banana",
+      "start_sec": 3.049541,
+      "end_sec": 3.521041
+    },
+    {
+      "text": "Native",
+      "start_sec": 3.521041,
+      "end_sec": 3.948666
+    },
+    {
+      "text": "cho",
+      "start_sec": 3.948666,
+      "end_sec": 4.058332
+    },
+    {
+      "text": "các",
+      "start_sec": 4.058333,
+      "end_sec": 4.211833
+    },
+    {
+      "text": "tựa",
+      "start_sec": 4.211833,
+      "end_sec": 4.387291
+    },
+    {
+      "text": "đã",
+      "start_sec": 4.387291,
+      "end_sec": 4.496916000000001
+    },
+    {
+      "text": "chạy",
+      "start_sec": 4.496916,
+      "end_sec": 4.672374
+    },
+    {
+      "text": "tốt",
+      "start_sec": 4.672375,
+      "end_sec": 4.9464999999999995
+    },
+    {
+      "text": "kèm",
+      "start_sec": 5.132875,
+      "end_sec": 5.363125
+    },
+    {
+      "text": "sẵn",
+      "start_sec": 5.363166,
+      "end_sec": 5.560541
+    },
+    {
+      "text": "nút",
+      "start_sec": 5.560541,
+      "end_sec": 5.703081999999999
+    },
+    {
+      "text": "build",
+      "start_sec": 5.703083,
+      "end_sec": 5.8565830000000005
+    },
+    {
+      "text": "toàn",
+      "start_sec": 5.856583,
+      "end_sec": 6.0868329999999995
+    },
+    {
+      "text": "bộ",
+      "start_sec": 6.086833,
+      "end_sec": 6.240333000000001
+    },
+    {
+      "text": "shader",
+      "start_sec": 6.240333,
+      "end_sec": 6.6021659999999995
+    },
+    {
+      "text": "và",
+      "start_sec": 6.602208,
+      "end_sec": 6.733791
+    },
+    {
+      "text": "chế",
+      "start_sec": 6.733791,
+      "end_sec": 6.942124
+    },
+    {
+      "text": "độ",
+      "start_sec": 6.942125,
+      "end_sec": 7.106583
+    },
+    {
+      "text": "tiết",
+      "start_sec": 7.106583,
+      "end_sec": 7.292999
+    },
+    {
+      "text": "kiệm",
+      "start_sec": 7.293,
+      "end_sec": 7.479375
+    },
+    {
+      "text": "RAM",
+      "start_sec": 7.479375,
+      "end_sec": 7.7315830000000005
+    }
+  ],
+  "sentence_cues": []
+}

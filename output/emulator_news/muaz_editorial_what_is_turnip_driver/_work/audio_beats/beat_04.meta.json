@@ -1,0 +1,158 @@
+{
+  "fingerprint": "660a6ce28ee99fb1",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 10.032,
+  "word_timings": [
+    {
+      "text": "Điểm",
+      "start_sec": 0.1,
+      "end_sec": 0.35220799999999997
+    },
+    {
+      "text": "quan",
+      "start_sec": 0.352208,
+      "end_sec": 0.527624
+    },
+    {
+      "text": "trọng",
+      "start_sec": 0.527625,
+      "end_sec": 0.746916
+    },
+    {
+      "text": "cần",
+      "start_sec": 0.746916,
+      "end_sec": 0.922374
+    },
+    {
+      "text": "nhớ",
+      "start_sec": 0.922375,
+      "end_sec": 1.1416659999999998
+    },
+    {
+      "text": "là",
+      "start_sec": 1.141666,
+      "end_sec": 1.273249
+    },
+    {
+      "text": "Turnip",
+      "start_sec": 1.27325,
+      "end_sec": 1.624125
+    },
+    {
+      "text": "chỉ",
+      "start_sec": 1.624125,
+      "end_sec": 1.799541
+    },
+    {
+      "text": "dành",
+      "start_sec": 1.799541,
+      "end_sec": 2.007874
+    },
+    {
+      "text": "cho",
+      "start_sec": 2.007875,
+      "end_sec": 2.139458
+    },
+    {
+      "text": "GPU",
+      "start_sec": 2.139458,
+      "end_sec": 2.6109579999999997
+    },
+    {
+      "text": "Adreno",
+      "start_sec": 2.610958,
+      "end_sec": 3.115333
+    },
+    {
+      "text": "trên",
+      "start_sec": 3.115333,
+      "end_sec": 3.3346240000000003
+    },
+    {
+      "text": "chip",
+      "start_sec": 3.334666,
+      "end_sec": 3.531999
+    },
+    {
+      "text": "Snapdragon",
+      "start_sec": 3.532,
+      "end_sec": 4.146041
+    },
+    {
+      "text": "Nếu",
+      "start_sec": 4.874541,
+      "end_sec": 5.2144569999999995
+    },
+    {
+      "text": "bạn",
+      "start_sec": 5.214458,
+      "end_sec": 5.3899159999999995
+    },
+    {
+      "text": "dùng",
+      "start_sec": 5.389916,
+      "end_sec": 5.5872910000000005
+    },
+    {
+      "text": "MediaTek",
+      "start_sec": 5.587291,
+      "end_sec": 6.190332
+    },
+    {
+      "text": "hay",
+      "start_sec": 6.190333,
+      "end_sec": 6.387708
+    },
+    {
+      "text": "Exynos",
+      "start_sec": 6.387708,
+      "end_sec": 6.8920829999999995
+    },
+    {
+      "text": "chạy",
+      "start_sec": 6.892125,
+      "end_sec": 7.100458
+    },
+    {
+      "text": "Mali",
+      "start_sec": 7.100458,
+      "end_sec": 7.549999
+    },
+    {
+      "text": "cài",
+      "start_sec": 7.714458,
+      "end_sec": 7.955666
+    },
+    {
+      "text": "Turnip",
+      "start_sec": 7.955708,
+      "end_sec": 8.328498999999999
+    },
+    {
+      "text": "sẽ",
+      "start_sec": 8.3285,
+      "end_sec": 8.536833
+    },
+    {
+      "text": "bị",
+      "start_sec": 8.536833,
+      "end_sec": 8.690332999999999
+    },
+    {
+      "text": "văng",
+      "start_sec": 8.690333,
+      "end_sec": 8.909624
+    },
+    {
+      "text": "app",
+      "start_sec": 8.909666,
+      "end_sec": 9.052207
+    },
+    {
+      "text": "ngay",
+      "start_sec": 9.052208,
+      "end_sec": 9.282458
+    }
+  ],
+  "sentence_cues": []
+}

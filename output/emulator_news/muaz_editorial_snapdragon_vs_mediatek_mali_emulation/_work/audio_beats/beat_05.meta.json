@@ -1,0 +1,153 @@
+{
+  "fingerprint": "0f73f73dc403bb2d",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.856,
+  "word_timings": [
+    {
+      "text": "Máy",
+      "start_sec": 0.1,
+      "end_sec": 0.42895799999999995
+    },
+    {
+      "text": "bạn",
+      "start_sec": 0.428958,
+      "end_sec": 0.626333
+    },
+    {
+      "text": "đang",
+      "start_sec": 0.626333,
+      "end_sec": 0.801749
+    },
+    {
+      "text": "dùng",
+      "start_sec": 0.80175,
+      "end_sec": 0.977208
+    },
+    {
+      "text": "Snapdragon",
+      "start_sec": 0.977208,
+      "end_sec": 1.689916
+    },
+    {
+      "text": "Dimensity",
+      "start_sec": 1.832458,
+      "end_sec": 2.424541
+    },
+    {
+      "text": "hay",
+      "start_sec": 2.424541,
+      "end_sec": 2.621916
+    },
+    {
+      "text": "Exynos",
+      "start_sec": 2.621916,
+      "end_sec": 3.126291
+    },
+    {
+      "text": "Lưu",
+      "start_sec": 3.854833,
+      "end_sec": 4.0960410000000005
+    },
+    {
+      "text": "video",
+      "start_sec": 4.096041,
+      "end_sec": 4.501748999999999
+    },
+    {
+      "text": "và",
+      "start_sec": 4.50175,
+      "end_sec": 4.622375000000001
+    },
+    {
+      "text": "bình",
+      "start_sec": 4.622375,
+      "end_sec": 4.797791
+    },
+    {
+      "text": "luận",
+      "start_sec": 4.797791,
+      "end_sec": 4.9842070000000005
+    },
+    {
+      "text": "tên",
+      "start_sec": 4.984208,
+      "end_sec": 5.159666
+    },
+    {
+      "text": "chip",
+      "start_sec": 5.159666,
+      "end_sec": 5.5214989999999995
+    },
+    {
+      "text": "bên",
+      "start_sec": 5.5215,
+      "end_sec": 5.7517499999999995
+    },
+    {
+      "text": "dưới",
+      "start_sec": 5.75175,
+      "end_sec": 5.982
+    },
+    {
+      "text": "để",
+      "start_sec": 5.982,
+      "end_sec": 6.069708
+    },
+    {
+      "text": "mình",
+      "start_sec": 6.06975,
+      "end_sec": 6.289041
+    },
+    {
+      "text": "làm",
+      "start_sec": 6.289041,
+      "end_sec": 6.508332
+    },
+    {
+      "text": "danh",
+      "start_sec": 6.508333,
+      "end_sec": 6.661833000000001
+    },
+    {
+      "text": "sách",
+      "start_sec": 6.661833,
+      "end_sec": 6.837291
+    },
+    {
+      "text": "giả",
+      "start_sec": 6.837291,
+      "end_sec": 7.001748999999999
+    },
+    {
+      "text": "lập",
+      "start_sec": 7.00175,
+      "end_sec": 7.177208
+    },
+    {
+      "text": "hợp",
+      "start_sec": 7.177208,
+      "end_sec": 7.363583
+    },
+    {
+      "text": "máy",
+      "start_sec": 7.363583,
+      "end_sec": 7.517083
+    },
+    {
+      "text": "bạn",
+      "start_sec": 7.517125,
+      "end_sec": 7.692541
+    },
+    {
+      "text": "nhất",
+      "start_sec": 7.692541,
+      "end_sec": 7.889916
+    },
+    {
+      "text": "nhé",
+      "start_sec": 7.889916,
+      "end_sec": 8.120166000000001
+    }
+  ],
+  "sentence_cues": []
+}

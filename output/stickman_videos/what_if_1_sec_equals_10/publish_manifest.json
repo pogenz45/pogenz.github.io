@@ -1,0 +1,62 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_1_sec_equals_10\\final_video.mp4",
+  "title": "Điều gì xảy ra nếu 1 giây của bạn dài bằng 10 giây? #shorts",
+  "description": "Điều gì xảy ra nếu 1 giây của bạn dài bằng 10 giây?\n\nBạn chọn phương án nào? Bình luận bên dưới để mình dựng ngay Phần 2 nhé!\n#stickmanwhatif #hoathinhnguoique #thoigian #dieugixayraneu #khampha #shorts",
+  "caption": "Điều gì xảy ra nếu 1 giây của bạn dài bằng 10 giây? — Bạn chọn số 1 hay số 2? Bình luận nhiều like nhất mình làm ngay Phần 2!",
+  "hashtags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "thoigian",
+    "dieugixayraneu",
+    "khampha"
+  ],
+  "tags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "thoigian",
+    "dieugixayraneu",
+    "khampha",
+    "stickman",
+    "whatif",
+    "shorts"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_1_sec_equals_10\\cover_9x16.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-04T09:01:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "channel_overrides": {
+    "tiktok_2": {
+      "caption": "Điều gì xảy ra nếu 1 giây của bạn dài bằng 10 giây? — Bạn chọn số 1 hay số 2? Bình luận nhiều like nhất mình làm ngay Phần 2!",
+      "hashtags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "thoigian",
+        "dieugixayraneu",
+        "khampha"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-04T09:01:00"
+    },
+    "yt_stickman": {
+      "title": "Điều gì xảy ra nếu 1 giây của bạn dài bằng 10 giây? #shorts",
+      "description": "Điều gì xảy ra nếu 1 giây của bạn dài bằng 10 giây?\n\nBạn chọn phương án nào? Bình luận bên dưới để mình dựng ngay Phần 2 nhé!\n#stickmanwhatif #hoathinhnguoique #thoigian #dieugixayraneu #khampha #shorts",
+      "tags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "thoigian",
+        "dieugixayraneu",
+        "khampha",
+        "stickman",
+        "whatif",
+        "shorts"
+      ],
+      "scheduled_at": "2026-12-04T09:01:00"
+    }
+  }
+}

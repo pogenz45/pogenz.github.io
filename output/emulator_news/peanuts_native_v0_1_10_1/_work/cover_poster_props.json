@@ -1,0 +1,16 @@
+{
+  "appBadge": "Peanuts Native v0.1.10-1",
+  "appIcon": "🎮",
+  "headlineLine1": "Peanuts Native",
+  "headlineLine2": "Cập nhật mới trên",
+  "headlineAccentLine": 2,
+  "ribbonText": "EMULATOR NEWS",
+  "accentColor": "#EF4444",
+  "proofTitle": "Peanuts Native · v0.1.10-1",
+  "proofLines": [
+    "Open Peanuts Local on the game's page, host a",
+    "The new Players tab in the quick menu shows",
+    "Everyone needs the same game version and the"
+  ],
+  "releaseScreenshotFile": "jobs/peanuts_native_v0_1_10_1/release.png"
+}

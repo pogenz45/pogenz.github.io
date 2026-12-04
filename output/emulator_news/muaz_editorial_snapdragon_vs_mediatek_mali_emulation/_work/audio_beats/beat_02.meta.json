@@ -1,0 +1,188 @@
+{
+  "fingerprint": "9a7ddba1025697fd",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 9.864,
+  "word_timings": [
+    {
+      "text": "Nổi",
+      "start_sec": 0.1,
+      "end_sec": 0.40700000000000003
+    },
+    {
+      "text": "bật",
+      "start_sec": 0.407,
+      "end_sec": 0.5934159999999999
+    },
+    {
+      "text": "nhất",
+      "start_sec": 0.593416,
+      "end_sec": 0.7798320000000001
+    },
+    {
+      "text": "có",
+      "start_sec": 0.779833,
+      "end_sec": 0.988166
+    },
+    {
+      "text": "DroidDeck",
+      "start_sec": 0.988166,
+      "end_sec": 1.339041
+    },
+    {
+      "text": "đã",
+      "start_sec": 1.339041,
+      "end_sec": 1.459666
+    },
+    {
+      "text": "mở",
+      "start_sec": 1.459666,
+      "end_sec": 1.6569989999999999
+    },
+    {
+      "text": "hỗ",
+      "start_sec": 1.657,
+      "end_sec": 1.832458
+    },
+    {
+      "text": "trợ",
+      "start_sec": 1.832458,
+      "end_sec": 2.0078739999999997
+    },
+    {
+      "text": "sớm",
+      "start_sec": 2.007875,
+      "end_sec": 2.282
+    },
+    {
+      "text": "cho",
+      "start_sec": 2.282,
+      "end_sec": 2.424541
+    },
+    {
+      "text": "Mali",
+      "start_sec": 2.424541,
+      "end_sec": 2.841207
+    },
+    {
+      "text": "PowerVR",
+      "start_sec": 3.016666,
+      "end_sec": 3.400457
+    },
+    {
+      "text": "và",
+      "start_sec": 3.400458,
+      "end_sec": 3.542999
+    },
+    {
+      "text": "Xclipse",
+      "start_sec": 3.543,
+      "end_sec": 4.0145
+    },
+    {
+      "text": "Lemon",
+      "start_sec": 4.189916,
+      "end_sec": 4.650457
+    },
+    {
+      "text": "đã",
+      "start_sec": 4.650458,
+      "end_sec": 4.760083000000001
+    },
+    {
+      "text": "bật",
+      "start_sec": 4.760083,
+      "end_sec": 4.902623999999999
+    },
+    {
+      "text": "được",
+      "start_sec": 4.902625,
+      "end_sec": 5.056125
+    },
+    {
+      "text": "Frame",
+      "start_sec": 5.056125,
+      "end_sec": 5.319291
+    },
+    {
+      "text": "Gen",
+      "start_sec": 5.319291,
+      "end_sec": 5.527623999999999
+    },
+    {
+      "text": "gấp",
+      "start_sec": 5.527625,
+      "end_sec": 5.692082999999999
+    },
+    {
+      "text": "đôi",
+      "start_sec": 5.692125,
+      "end_sec": 5.845625
+    },
+    {
+      "text": "khung",
+      "start_sec": 5.845625,
+      "end_sec": 6.021041
+    },
+    {
+      "text": "hình",
+      "start_sec": 6.021041,
+      "end_sec": 6.185499
+    },
+    {
+      "text": "trên",
+      "start_sec": 6.185541,
+      "end_sec": 6.360957
+    },
+    {
+      "text": "Mali",
+      "start_sec": 6.360958,
+      "end_sec": 6.7447490000000005
+    },
+    {
+      "text": "và",
+      "start_sec": 6.920166,
+      "end_sec": 7.128499
+    },
+    {
+      "text": "driver",
+      "start_sec": 7.1285,
+      "end_sec": 7.567083
+    },
+    {
+      "text": "mở",
+      "start_sec": 7.567125,
+      "end_sec": 7.7535
+    },
+    {
+      "text": "PanVK",
+      "start_sec": 7.7535,
+      "end_sec": 8.148249999999999
+    },
+    {
+      "text": "đang",
+      "start_sec": 8.14825,
+      "end_sec": 8.334666
+    },
+    {
+      "text": "phát",
+      "start_sec": 8.334666,
+      "end_sec": 8.488166
+    },
+    {
+      "text": "triển",
+      "start_sec": 8.488166,
+      "end_sec": 8.707457
+    },
+    {
+      "text": "rất",
+      "start_sec": 8.707458,
+      "end_sec": 8.860958
+    },
+    {
+      "text": "nhanh",
+      "start_sec": 8.860958,
+      "end_sec": 9.124124
+    }
+  ],
+  "sentence_cues": []
+}

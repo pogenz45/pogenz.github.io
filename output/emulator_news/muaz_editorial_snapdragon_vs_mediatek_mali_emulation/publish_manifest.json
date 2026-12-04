@@ -1,0 +1,58 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_snapdragon_vs_mediatek_mali_emulation\\muaz_editorial_snapdragon_vs_mediatek_mali_emulation.mp4",
+  "title": "Snapdragon vs MediaTek Mali khi chơi giả lập Android: Tin vui cho máy không dùng Snapdragon! #shorts",
+  "description": "Snapdragon (Adreno) vs MediaTek (Mali) khi chơi giả lập: Khoảng cách đang thu hẹp ra sao?\n\n#mali #snapdragon #dimensity #gialapandroid #androidgaming",
+  "caption": "Dùng Dimensity, Helio hay Exynos chip Mali có chơi giả lập được không? Xem ngay tin vui mới nhất cho anh em Mali!",
+  "hashtags": [
+    "mali",
+    "snapdragon",
+    "dimensity",
+    "gialapandroid",
+    "androidgaming"
+  ],
+  "tags": [
+    "mali",
+    "snapdragon",
+    "dimensity",
+    "gialapandroid",
+    "androidgaming",
+    "shorts",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_snapdragon_vs_mediatek_mali_emulation\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-03T17:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Dùng Dimensity, Helio hay Exynos chip Mali có chơi giả lập được không? Xem ngay tin vui mới nhất cho anh em Mali!",
+      "hashtags": [
+        "mali",
+        "snapdragon",
+        "dimensity",
+        "gialapandroid",
+        "androidgaming"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-03T17:00:00"
+    },
+    "tiktok_2": {
+      "caption": "Snapdragon vs Mali: Chip Dimensity & Exynos giờ đã chạy được những giả lập nào?",
+      "hashtags": [
+        "mali",
+        "snapdragon",
+        "dimensity",
+        "gialapandroid",
+        "androidgaming"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-03T18:30:00"
+    }
+  }
+}

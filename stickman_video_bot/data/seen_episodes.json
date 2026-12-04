@@ -26,6 +26,96 @@
       "target_channels": [
         "tiktok_2"
       ]
+    },
+    "prehistoric_first_job": {
+      "uid": "prehistoric_first_job",
+      "produced_at": "2026-12-02T21:01:51+07:00",
+      "slug": "prehistoric_first_job",
+      "title": "Công việc đầu tiên của loài người và cách sếp đầu tiên ra đời!",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "bank",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_job\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "what_if_infinite_aura": {
+      "uid": "what_if_infinite_aura",
+      "produced_at": "2026-12-03T08:31:46+07:00",
+      "slug": "what_if_infinite_aura",
+      "title": "Điều gì xảy ra nếu bạn có Hào Quang Vô Hạn (Infinite Aura)?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "bank",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_infinite_aura\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_explainer_2_minute_rule": {
+      "uid": "gen_explainer_2_minute_rule",
+      "produced_at": "2026-12-03T12:02:17+07:00",
+      "slug": "explainer_2_minute_rule",
+      "title": "Quy luật 2 phút của não bộ: cách trị dứt điểm bệnh trì hoãn!",
+      "style_id": "S2_MINIMAL_WHITEBOARD",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_2_minute_rule\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_prehistoric_first_monday": {
+      "uid": "gen_prehistoric_first_monday",
+      "produced_at": "2026-12-03T17:32:25+07:00",
+      "slug": "prehistoric_first_monday_meeting",
+      "title": "Cách người tiền sử phát minh ra cuộc họp sáng thứ Hai!",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_monday_meeting\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "survival_death_clock_42y": {
+      "uid": "survival_death_clock_42y",
+      "produced_at": "2026-12-03T21:02:23+07:00",
+      "slug": "survival_death_clock_42y",
+      "title": "Điều gì xảy ra nếu trên đầu mọi người hiện đồng hồ đếm ngược tuổi thọ?",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "bank",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\survival_death_clock_42y\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "what_if_1_sec_equals_10": {
+      "uid": "what_if_1_sec_equals_10",
+      "produced_at": "2026-12-04T08:31:22+07:00",
+      "slug": "what_if_1_sec_equals_10",
+      "title": "Điều gì xảy ra nếu 1 giây của bạn dài bằng 10 giây?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "bank",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_1_sec_equals_10\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
     }
   },
   "history": [
@@ -54,6 +144,96 @@
       "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_pareto_4_percent\\final_video.mp4",
       "target_channels": [
         "tiktok_2"
+      ]
+    },
+    {
+      "uid": "prehistoric_first_job",
+      "produced_at": "2026-12-02T21:01:51+07:00",
+      "slug": "prehistoric_first_job",
+      "title": "Công việc đầu tiên của loài người và cách sếp đầu tiên ra đời!",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "bank",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_job\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "what_if_infinite_aura",
+      "produced_at": "2026-12-03T08:31:46+07:00",
+      "slug": "what_if_infinite_aura",
+      "title": "Điều gì xảy ra nếu bạn có Hào Quang Vô Hạn (Infinite Aura)?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "bank",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_infinite_aura\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_explainer_2_minute_rule",
+      "produced_at": "2026-12-03T12:02:17+07:00",
+      "slug": "explainer_2_minute_rule",
+      "title": "Quy luật 2 phút của não bộ: cách trị dứt điểm bệnh trì hoãn!",
+      "style_id": "S2_MINIMAL_WHITEBOARD",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_2_minute_rule\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_prehistoric_first_monday",
+      "produced_at": "2026-12-03T17:32:25+07:00",
+      "slug": "prehistoric_first_monday_meeting",
+      "title": "Cách người tiền sử phát minh ra cuộc họp sáng thứ Hai!",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_monday_meeting\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "survival_death_clock_42y",
+      "produced_at": "2026-12-03T21:02:23+07:00",
+      "slug": "survival_death_clock_42y",
+      "title": "Điều gì xảy ra nếu trên đầu mọi người hiện đồng hồ đếm ngược tuổi thọ?",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "bank",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\survival_death_clock_42y\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "what_if_1_sec_equals_10",
+      "produced_at": "2026-12-04T08:31:22+07:00",
+      "slug": "what_if_1_sec_equals_10",
+      "title": "Điều gì xảy ra nếu 1 giây của bạn dài bằng 10 giây?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "bank",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_1_sec_equals_10\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
       ]
     }
   ]

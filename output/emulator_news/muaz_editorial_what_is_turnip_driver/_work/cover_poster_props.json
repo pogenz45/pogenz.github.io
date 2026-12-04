@@ -1,0 +1,16 @@
+{
+  "appBadge": "Giải thích Kỹ thuật",
+  "appIcon": "🥬",
+  "headlineLine1": "TURNIP DRIVER",
+  "headlineLine2": "TẠI SAO AI CŨNG",
+  "headlineLine3": "KHUYÊN CÀI?",
+  "headlineAccentLine": 1,
+  "ribbonText": "KHÔNG CẦN ROOT · TĂNG FPS",
+  "accentColor": "#10B981",
+  "proofTitle": "Mesa Turnip · Open-Source Vulkan",
+  "proofLines": [
+    "Thay driver gốc lỗi thời của hãng máy",
+    "Nạp trực tiếp trong app — 0 cần Root",
+    "Chỉ hỗ trợ GPU Adreno (Snapdragon)"
+  ]
+}

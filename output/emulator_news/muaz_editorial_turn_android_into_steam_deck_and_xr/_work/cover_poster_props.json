@@ -1,0 +1,27 @@
+{
+  "appBadge": "Android × Handheld PC",
+  "appIcon": "🥽",
+  "headlineLine1": "BIẾN ĐIỆN THOẠI",
+  "headlineLine2": "THÀNH STEAM DECK",
+  "headlineLine3": "+ KÍNH XR & VR",
+  "headlineAccentLine": 2,
+  "ribbonText": "GOM MỌI KHO GAME VÀO 1 APP",
+  "accentColor": "#3B82F6",
+  "proofTags": [
+    {
+      "tag": "STORES",
+      "title": "Steam · Epic · GOG · Xbox",
+      "color": "#38BDF8"
+    },
+    {
+      "tag": "XR / VR",
+      "title": "Kính XREAL · Meta Quest",
+      "color": "#A78BFA"
+    },
+    {
+      "tag": "HUD",
+      "title": "Thanh Strip HUD 1 dòng",
+      "color": "#4ADE80"
+    }
+  ]
+}

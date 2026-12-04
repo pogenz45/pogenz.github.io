@@ -1,0 +1,153 @@
+{
+  "fingerprint": "484caab5b1e38070",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.208,
+  "word_timings": [
+    {
+      "text": "Giả",
+      "start_sec": 0.1,
+      "end_sec": 0.33025000000000004
+    },
+    {
+      "text": "lập",
+      "start_sec": 0.33025,
+      "end_sec": 0.527625
+    },
+    {
+      "text": "trên",
+      "start_sec": 0.527625,
+      "end_sec": 0.703083
+    },
+    {
+      "text": "điện",
+      "start_sec": 0.703083,
+      "end_sec": 0.867541
+    },
+    {
+      "text": "thoại",
+      "start_sec": 0.867541,
+      "end_sec": 1.042999
+    },
+    {
+      "text": "lúc",
+      "start_sec": 1.043,
+      "end_sec": 1.207458
+    },
+    {
+      "text": "nào",
+      "start_sec": 1.207458,
+      "end_sec": 1.404833
+    },
+    {
+      "text": "cũng",
+      "start_sec": 1.404833,
+      "end_sec": 1.580249
+    },
+    {
+      "text": "gợi",
+      "start_sec": 1.58025,
+      "end_sec": 1.7557079999999998
+    },
+    {
+      "text": "ý",
+      "start_sec": 1.755708,
+      "end_sec": 1.942124
+    },
+    {
+      "text": "cài",
+      "start_sec": 1.942125,
+      "end_sec": 2.161416
+    },
+    {
+      "text": "driver",
+      "start_sec": 2.161416,
+      "end_sec": 2.599999
+    },
+    {
+      "text": "Turnip",
+      "start_sec": 2.6,
+      "end_sec": 2.983791
+    },
+    {
+      "text": "Đây",
+      "start_sec": 3.712291,
+      "end_sec": 3.909666
+    },
+    {
+      "text": "thực",
+      "start_sec": 3.909666,
+      "end_sec": 4.074124
+    },
+    {
+      "text": "chất",
+      "start_sec": 4.074125,
+      "end_sec": 4.2715000000000005
+    },
+    {
+      "text": "là",
+      "start_sec": 4.2715,
+      "end_sec": 4.446916
+    },
+    {
+      "text": "driver",
+      "start_sec": 4.446916,
+      "end_sec": 4.863582
+    },
+    {
+      "text": "đồ",
+      "start_sec": 4.863583,
+      "end_sec": 5.049999000000001
+    },
+    {
+      "text": "họa",
+      "start_sec": 5.05,
+      "end_sec": 5.2583329999999995
+    },
+    {
+      "text": "Vulkan",
+      "start_sec": 5.258333,
+      "end_sec": 5.729833
+    },
+    {
+      "text": "mã",
+      "start_sec": 5.729833,
+      "end_sec": 5.817541
+    },
+    {
+      "text": "nguồn",
+      "start_sec": 5.817541,
+      "end_sec": 5.992999
+    },
+    {
+      "text": "mở",
+      "start_sec": 5.993,
+      "end_sec": 6.1465000000000005
+    },
+    {
+      "text": "dành",
+      "start_sec": 6.1465,
+      "end_sec": 6.332875
+    },
+    {
+      "text": "riêng",
+      "start_sec": 6.332875,
+      "end_sec": 6.541207999999999
+    },
+    {
+      "text": "cho",
+      "start_sec": 6.541208,
+      "end_sec": 6.661833000000001
+    },
+    {
+      "text": "chip",
+      "start_sec": 6.661833,
+      "end_sec": 6.859208
+    },
+    {
+      "text": "Snapdragon",
+      "start_sec": 6.859208,
+      "end_sec": 7.462291
+    }
+  ],
+  "sentence_cues": []
+}

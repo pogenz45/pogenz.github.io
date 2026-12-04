@@ -1,0 +1,213 @@
+{
+  "fingerprint": "fd4733e3abd13780",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 10.152,
+  "word_timings": [
+    {
+      "text": "Kết",
+      "start_sec": 0.1,
+      "end_sec": 0.319291
+    },
+    {
+      "text": "luận",
+      "start_sec": 0.319291,
+      "end_sec": 0.505707
+    },
+    {
+      "text": "rõ",
+      "start_sec": 0.505708,
+      "end_sec": 0.670166
+    },
+    {
+      "text": "ràng",
+      "start_sec": 0.670166,
+      "end_sec": 0.944291
+    },
+    {
+      "text": "mọi",
+      "start_sec": 1.097791,
+      "end_sec": 1.2732489999999999
+    },
+    {
+      "text": "đường",
+      "start_sec": 1.27325,
+      "end_sec": 1.448666
+    },
+    {
+      "text": "link",
+      "start_sec": 1.448666,
+      "end_sec": 1.6241240000000001
+    },
+    {
+      "text": "tải",
+      "start_sec": 1.624125,
+      "end_sec": 1.832458
+    },
+    {
+      "text": "GTA",
+      "start_sec": 1.832458,
+      "end_sec": 2.271041
+    },
+    {
+      "text": "6",
+      "start_sec": 2.271041,
+      "end_sec": 2.523249
+    },
+    {
+      "text": "PC",
+      "start_sec": 2.52325,
+      "end_sec": 2.983791
+    },
+    {
+      "text": "trôi",
+      "start_sec": 2.983791,
+      "end_sec": 3.148249
+    },
+    {
+      "text": "nổi",
+      "start_sec": 3.14825,
+      "end_sec": 3.323666
+    },
+    {
+      "text": "hiện",
+      "start_sec": 3.323666,
+      "end_sec": 3.5539159999999996
+    },
+    {
+      "text": "tại",
+      "start_sec": 3.553958,
+      "end_sec": 3.740333
+    },
+    {
+      "text": "đều",
+      "start_sec": 3.740333,
+      "end_sec": 3.871916
+    },
+    {
+      "text": "là",
+      "start_sec": 3.871916,
+      "end_sec": 4.003499
+    },
+    {
+      "text": "giả",
+      "start_sec": 4.0035,
+      "end_sec": 4.189916
+    },
+    {
+      "text": "mạo",
+      "start_sec": 4.189916,
+      "end_sec": 4.518874
+    },
+    {
+      "text": "Cộng",
+      "start_sec": 5.247375,
+      "end_sec": 5.477625
+    },
+    {
+      "text": "đồng",
+      "start_sec": 5.477625,
+      "end_sec": 5.6420829999999995
+    },
+    {
+      "text": "kỹ",
+      "start_sec": 5.642125,
+      "end_sec": 5.784666
+    },
+    {
+      "text": "thuật",
+      "start_sec": 5.784666,
+      "end_sec": 5.971041
+    },
+    {
+      "text": "đang",
+      "start_sec": 5.971041,
+      "end_sec": 6.1464989999999995
+    },
+    {
+      "text": "đua",
+      "start_sec": 6.1465,
+      "end_sec": 6.267125
+    },
+    {
+      "text": "tiến",
+      "start_sec": 6.267125,
+      "end_sec": 6.497375
+    },
+    {
+      "text": "độ",
+      "start_sec": 6.497375,
+      "end_sec": 6.650875
+    },
+    {
+      "text": "rất",
+      "start_sec": 6.650875,
+      "end_sec": 6.815333
+    },
+    {
+      "text": "nhanh",
+      "start_sec": 6.815333,
+      "end_sec": 7.1552489999999995
+    },
+    {
+      "text": "nhưng",
+      "start_sec": 7.15525,
+      "end_sec": 7.407458
+    },
+    {
+      "text": "để",
+      "start_sec": 7.407458,
+      "end_sec": 7.506124
+    },
+    {
+      "text": "chơi",
+      "start_sec": 7.506125,
+      "end_sec": 7.670583
+    },
+    {
+      "text": "mượt",
+      "start_sec": 7.670625,
+      "end_sec": 7.857
+    },
+    {
+      "text": "trên",
+      "start_sec": 7.857,
+      "end_sec": 8.032458
+    },
+    {
+      "text": "giả",
+      "start_sec": 8.032458,
+      "end_sec": 8.196916
+    },
+    {
+      "text": "lập",
+      "start_sec": 8.196916,
+      "end_sec": 8.394290999999999
+    },
+    {
+      "text": "vẫn",
+      "start_sec": 8.394291,
+      "end_sec": 8.569749000000002
+    },
+    {
+      "text": "cần",
+      "start_sec": 8.56975,
+      "end_sec": 8.756125
+    },
+    {
+      "text": "chờ",
+      "start_sec": 8.756125,
+      "end_sec": 8.9535
+    },
+    {
+      "text": "khá",
+      "start_sec": 8.9535,
+      "end_sec": 9.150875
+    },
+    {
+      "text": "lâu",
+      "start_sec": 9.150875,
+      "end_sec": 9.403082999999999
+    }
+  ],
+  "sentence_cues": []
+}

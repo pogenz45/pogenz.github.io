@@ -1,0 +1,163 @@
+{
+  "fingerprint": "5ebf195b78fe2610",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.896,
+  "word_timings": [
+    {
+      "text": "Với",
+      "start_sec": 0.1,
+      "end_sec": 0.319291
+    },
+    {
+      "text": "tầm",
+      "start_sec": 0.319291,
+      "end_sec": 0.5495410000000001
+    },
+    {
+      "text": "giá",
+      "start_sec": 0.549541,
+      "end_sec": 0.724999
+    },
+    {
+      "text": "Steam",
+      "start_sec": 0.725,
+      "end_sec": 0.977208
+    },
+    {
+      "text": "Deck",
+      "start_sec": 0.977208,
+      "end_sec": 1.1416659999999998
+    },
+    {
+      "text": "đang",
+      "start_sec": 1.141666,
+      "end_sec": 1.328082
+    },
+    {
+      "text": "tăng",
+      "start_sec": 1.328083,
+      "end_sec": 1.5144579999999999
+    },
+    {
+      "text": "cao",
+      "start_sec": 1.514458,
+      "end_sec": 1.821458
+    },
+    {
+      "text": "bạn",
+      "start_sec": 1.964041,
+      "end_sec": 2.1942909999999998
+    },
+    {
+      "text": "sẽ",
+      "start_sec": 2.194291,
+      "end_sec": 2.303957
+    },
+    {
+      "text": "kẹp",
+      "start_sec": 2.303958,
+      "end_sec": 2.5122910000000003
+    },
+    {
+      "text": "tay",
+      "start_sec": 2.512291,
+      "end_sec": 2.665791
+    },
+    {
+      "text": "cầm",
+      "start_sec": 2.665791,
+      "end_sec": 2.852207
+    },
+    {
+      "text": "biến",
+      "start_sec": 2.852208,
+      "end_sec": 3.016666
+    },
+    {
+      "text": "điện",
+      "start_sec": 3.016666,
+      "end_sec": 3.159207
+    },
+    {
+      "text": "thoại",
+      "start_sec": 3.159208,
+      "end_sec": 3.312708
+    },
+    {
+      "text": "thành",
+      "start_sec": 3.312708,
+      "end_sec": 3.4662080000000004
+    },
+    {
+      "text": "máy",
+      "start_sec": 3.466208,
+      "end_sec": 3.608749
+    },
+    {
+      "text": "chơi",
+      "start_sec": 3.608791,
+      "end_sec": 3.795166
+    },
+    {
+      "text": "game",
+      "start_sec": 3.795166,
+      "end_sec": 4.058332
+    },
+    {
+      "text": "hay",
+      "start_sec": 4.058333,
+      "end_sec": 4.211833
+    },
+    {
+      "text": "vẫn",
+      "start_sec": 4.211833,
+      "end_sec": 4.365333000000001
+    },
+    {
+      "text": "mua",
+      "start_sec": 4.365333,
+      "end_sec": 4.496916
+    },
+    {
+      "text": "máy",
+      "start_sec": 4.496916,
+      "end_sec": 4.683332
+    },
+    {
+      "text": "cầm",
+      "start_sec": 4.683333,
+      "end_sec": 4.8697490000000005
+    },
+    {
+      "text": "tay",
+      "start_sec": 4.86975,
+      "end_sec": 5.056125
+    },
+    {
+      "text": "riêng",
+      "start_sec": 5.056125,
+      "end_sec": 5.308332999999999
+    },
+    {
+      "text": "Comment",
+      "start_sec": 6.036833,
+      "end_sec": 6.541207999999999
+    },
+    {
+      "text": "bên",
+      "start_sec": 6.541208,
+      "end_sec": 6.749541
+    },
+    {
+      "text": "dưới",
+      "start_sec": 6.749541,
+      "end_sec": 6.913999
+    },
+    {
+      "text": "nhé",
+      "start_sec": 6.914041,
+      "end_sec": 7.155249
+    }
+  ],
+  "sentence_cues": []
+}

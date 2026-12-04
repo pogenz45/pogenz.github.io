@@ -1,0 +1,173 @@
+{
+  "fingerprint": "91c9f55847723907",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 9.192,
+  "word_timings": [
+    {
+      "text": "Trước",
+      "start_sec": 0.1,
+      "end_sec": 0.37412500000000004
+    },
+    {
+      "text": "đây",
+      "start_sec": 0.374125,
+      "end_sec": 0.516666
+    },
+    {
+      "text": "nói",
+      "start_sec": 0.516666,
+      "end_sec": 0.703082
+    },
+    {
+      "text": "tới",
+      "start_sec": 0.703083,
+      "end_sec": 0.911416
+    },
+    {
+      "text": "giả",
+      "start_sec": 0.911416,
+      "end_sec": 1.075874
+    },
+    {
+      "text": "lập",
+      "start_sec": 1.075875,
+      "end_sec": 1.284208
+    },
+    {
+      "text": "game",
+      "start_sec": 1.284208,
+      "end_sec": 1.4925410000000001
+    },
+    {
+      "text": "nặng",
+      "start_sec": 1.492541,
+      "end_sec": 1.7008739999999998
+    },
+    {
+      "text": "trên",
+      "start_sec": 1.700875,
+      "end_sec": 1.9749999999999999
+    },
+    {
+      "text": "Android",
+      "start_sec": 1.975,
+      "end_sec": 2.5122910000000003
+    },
+    {
+      "text": "là",
+      "start_sec": 2.512291,
+      "end_sec": 2.676749
+    },
+    {
+      "text": "gần",
+      "start_sec": 2.67675,
+      "end_sec": 2.852208
+    },
+    {
+      "text": "như",
+      "start_sec": 2.852208,
+      "end_sec": 3.016666
+    },
+    {
+      "text": "độc",
+      "start_sec": 3.016666,
+      "end_sec": 3.1921239999999997
+    },
+    {
+      "text": "quyền",
+      "start_sec": 3.192125,
+      "end_sec": 3.411416
+    },
+    {
+      "text": "Snapdragon",
+      "start_sec": 3.411416,
+      "end_sec": 4.080291
+    },
+    {
+      "text": "Nhưng",
+      "start_sec": 4.808791,
+      "end_sec": 5.060957
+    },
+    {
+      "text": "hiện",
+      "start_sec": 5.060958,
+      "end_sec": 5.236416
+    },
+    {
+      "text": "tại",
+      "start_sec": 5.236416,
+      "end_sec": 5.521499
+    },
+    {
+      "text": "hàng",
+      "start_sec": 5.685958,
+      "end_sec": 5.894291
+    },
+    {
+      "text": "loạt",
+      "start_sec": 5.894291,
+      "end_sec": 6.025874
+    },
+    {
+      "text": "bản",
+      "start_sec": 6.025875,
+      "end_sec": 6.22325
+    },
+    {
+      "text": "cập",
+      "start_sec": 6.22325,
+      "end_sec": 6.37675
+    },
+    {
+      "text": "nhật",
+      "start_sec": 6.37675,
+      "end_sec": 6.563166000000001
+    },
+    {
+      "text": "mới",
+      "start_sec": 6.563166,
+      "end_sec": 6.793416
+    },
+    {
+      "text": "đã",
+      "start_sec": 6.793416,
+      "end_sec": 6.881124
+    },
+    {
+      "text": "bắt",
+      "start_sec": 6.881125,
+      "end_sec": 7.0236659999999995
+    },
+    {
+      "text": "đầu",
+      "start_sec": 7.023666,
+      "end_sec": 7.210082000000001
+    },
+    {
+      "text": "mở",
+      "start_sec": 7.210083,
+      "end_sec": 7.385541
+    },
+    {
+      "text": "cửa",
+      "start_sec": 7.385541,
+      "end_sec": 7.6486659999999995
+    },
+    {
+      "text": "cho",
+      "start_sec": 7.648666,
+      "end_sec": 7.813124
+    },
+    {
+      "text": "chip",
+      "start_sec": 7.813166,
+      "end_sec": 8.054374
+    },
+    {
+      "text": "Mali",
+      "start_sec": 8.054375,
+      "end_sec": 8.449125
+    }
+  ],
+  "sentence_cues": []
+}

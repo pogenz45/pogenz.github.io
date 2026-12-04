@@ -1,0 +1,138 @@
+{
+  "fingerprint": "67770bbfe9429291",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 6.288,
+  "word_timings": [
+    {
+      "text": "Lưu",
+      "start_sec": 0.1,
+      "end_sec": 0.341208
+    },
+    {
+      "text": "video",
+      "start_sec": 0.341208,
+      "end_sec": 0.703041
+    },
+    {
+      "text": "này",
+      "start_sec": 0.703083,
+      "end_sec": 0.900458
+    },
+    {
+      "text": "lại",
+      "start_sec": 0.900458,
+      "end_sec": 1.0319989999999999
+    },
+    {
+      "text": "để",
+      "start_sec": 1.032,
+      "end_sec": 1.141666
+    },
+    {
+      "text": "đỡ",
+      "start_sec": 1.141666,
+      "end_sec": 1.306124
+    },
+    {
+      "text": "cài",
+      "start_sec": 1.306125,
+      "end_sec": 1.5144579999999999
+    },
+    {
+      "text": "nhầm",
+      "start_sec": 1.514458,
+      "end_sec": 1.7118330000000002
+    },
+    {
+      "text": "driver",
+      "start_sec": 1.711833,
+      "end_sec": 2.271041
+    },
+    {
+      "text": "và",
+      "start_sec": 2.435541,
+      "end_sec": 2.6438740000000003
+    },
+    {
+      "text": "comment",
+      "start_sec": 2.643875,
+      "end_sec": 2.961833
+    },
+    {
+      "text": "tên",
+      "start_sec": 2.961833,
+      "end_sec": 3.137291
+    },
+    {
+      "text": "chip",
+      "start_sec": 3.137291,
+      "end_sec": 3.345624
+    },
+    {
+      "text": "máy",
+      "start_sec": 3.345625,
+      "end_sec": 3.477208
+    },
+    {
+      "text": "bạn",
+      "start_sec": 3.477208,
+      "end_sec": 3.674541
+    },
+    {
+      "text": "bên",
+      "start_sec": 3.674541,
+      "end_sec": 3.8389990000000003
+    },
+    {
+      "text": "dưới",
+      "start_sec": 3.839041,
+      "end_sec": 4.058332
+    },
+    {
+      "text": "để",
+      "start_sec": 4.058333,
+      "end_sec": 4.146041
+    },
+    {
+      "text": "mình",
+      "start_sec": 4.146041,
+      "end_sec": 4.332457000000001
+    },
+    {
+      "text": "gợi",
+      "start_sec": 4.332458,
+      "end_sec": 4.485958
+    },
+    {
+      "text": "ý",
+      "start_sec": 4.485958,
+      "end_sec": 4.628499
+    },
+    {
+      "text": "bản",
+      "start_sec": 4.6285,
+      "end_sec": 4.825875
+    },
+    {
+      "text": "phù",
+      "start_sec": 4.825875,
+      "end_sec": 4.990333
+    },
+    {
+      "text": "hợp",
+      "start_sec": 4.990333,
+      "end_sec": 5.143833
+    },
+    {
+      "text": "nhất",
+      "start_sec": 5.143875,
+      "end_sec": 5.319291000000001
+    },
+    {
+      "text": "nhé",
+      "start_sec": 5.319291,
+      "end_sec": 5.549541
+    }
+  ],
+  "sentence_cues": []
+}

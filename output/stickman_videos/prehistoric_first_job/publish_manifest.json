@@ -1,0 +1,62 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_job\\final_video.mp4",
+  "title": "Công việc đầu tiên của loài người và cách sếp đầu tiên ra đời! #shorts",
+  "description": "Công việc đầu tiên của loài người và cách sếp đầu tiên ra đời!\n\nBạn chọn phương án nào? Bình luận bên dưới để mình dựng ngay Phần 2 nhé!\n#stickmanwhatif #hoathinhnguoique #lichsuhaihuoc #tiensu #kechuyen #shorts",
+  "caption": "Công việc đầu tiên của loài người và cách sếp đầu tiên ra đời! — Bạn chọn số 1 hay số 2? Bình luận nhiều like nhất mình làm ngay Phần 2!",
+  "hashtags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "lichsuhaihuoc",
+    "tiensu",
+    "kechuyen"
+  ],
+  "tags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "lichsuhaihuoc",
+    "tiensu",
+    "kechuyen",
+    "stickman",
+    "whatif",
+    "shorts"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_job\\cover_9x16.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-02T21:31:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "channel_overrides": {
+    "tiktok_2": {
+      "caption": "Công việc đầu tiên của loài người và cách sếp đầu tiên ra đời! — Bạn chọn số 1 hay số 2? Bình luận nhiều like nhất mình làm ngay Phần 2!",
+      "hashtags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "lichsuhaihuoc",
+        "tiensu",
+        "kechuyen"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-02T21:31:00"
+    },
+    "yt_stickman": {
+      "title": "Công việc đầu tiên của loài người và cách sếp đầu tiên ra đời! #shorts",
+      "description": "Công việc đầu tiên của loài người và cách sếp đầu tiên ra đời!\n\nBạn chọn phương án nào? Bình luận bên dưới để mình dựng ngay Phần 2 nhé!\n#stickmanwhatif #hoathinhnguoique #lichsuhaihuoc #tiensu #kechuyen #shorts",
+      "tags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "lichsuhaihuoc",
+        "tiensu",
+        "kechuyen",
+        "stickman",
+        "whatif",
+        "shorts"
+      ],
+      "scheduled_at": "2026-12-02T21:31:00"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_job\\final_video.mp4",
+  "qa_sheet_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_job\\qa_contact_sheet.png",
+  "audio_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_job\\_work\\master_audio.m4a",
+  "duration_sec": 45.862,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "shots_rendered": 6,
+  "cover_intro_frames": 6,
+  "video_cover_timestamp_ms": 60,
+  "preview_only": false,
+  "thumbnail_16x9_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_job\\thumbnail_16x9.png",
+  "cover_9x16_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_job\\cover_9x16.png",
+  "rubric_score": 100,
+  "manifest_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_job\\publish_manifest.json",
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "source": "bank"
+}

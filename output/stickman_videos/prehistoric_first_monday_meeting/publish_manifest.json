@@ -1,0 +1,62 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_monday_meeting\\final_video.mp4",
+  "title": "Cách người tiền sử phát minh ra cuộc họp sáng thứ Hai! #shorts",
+  "description": "Cách người tiền sử phát minh ra cuộc họp sáng thứ Hai!\n\nBạn chọn phương án nào? Bình luận bên dưới để mình dựng ngay Phần 2 nhé!\n#stickmanwhatif #hoathinhnguoique #congso #tiensu #haihuoc #shorts",
+  "caption": "Cách người tiền sử phát minh ra cuộc họp sáng thứ Hai! — Bạn chọn số 1 hay số 2? Bình luận nhiều like nhất mình làm ngay Phần 2!",
+  "hashtags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "congso",
+    "tiensu",
+    "haihuoc"
+  ],
+  "tags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "congso",
+    "tiensu",
+    "haihuoc",
+    "stickman",
+    "whatif",
+    "shorts"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_monday_meeting\\cover_9x16.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-03T18:02:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "channel_overrides": {
+    "tiktok_2": {
+      "caption": "Cách người tiền sử phát minh ra cuộc họp sáng thứ Hai! — Bạn chọn số 1 hay số 2? Bình luận nhiều like nhất mình làm ngay Phần 2!",
+      "hashtags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "congso",
+        "tiensu",
+        "haihuoc"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-03T18:02:00"
+    },
+    "yt_stickman": {
+      "title": "Cách người tiền sử phát minh ra cuộc họp sáng thứ Hai! #shorts",
+      "description": "Cách người tiền sử phát minh ra cuộc họp sáng thứ Hai!\n\nBạn chọn phương án nào? Bình luận bên dưới để mình dựng ngay Phần 2 nhé!\n#stickmanwhatif #hoathinhnguoique #congso #tiensu #haihuoc #shorts",
+      "tags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "congso",
+        "tiensu",
+        "haihuoc",
+        "stickman",
+        "whatif",
+        "shorts"
+      ],
+      "scheduled_at": "2026-12-03T18:02:00"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fingerprint": "ac097cffcd5ff58f",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 10.128,
+  "word_timings": [
+    {
+      "text": "Giả lập PS5 trên máy tính đã chạy được GTA 5 tới sáu mươi khung hình.",
+      "start_sec": 0.1,
+      "end_sec": 4.5627192999999995
+    },
+    {
+      "text": "Vậy liệu nó có chạy nổi GTA 6 không?",
+      "start_sec": 4.5127193,
+      "end_sec": 7.4513158
+    },
+    {
+      "text": "Câu trả lời đụng ngay ba bức tường kỹ thuật.",
+      "start_sec": 7.4513158,
+      "end_sec": 10.1267544
+    }
+  ],
+  "sentence_cues": []
+}

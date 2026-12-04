@@ -1,0 +1,198 @@
+{
+  "fingerprint": "6a871e54c9d1e7d6",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 12.384,
+  "word_timings": [
+    {
+      "text": "Peanuts",
+      "start_sec": 0.1,
+      "end_sec": 0.48379099999999997
+    },
+    {
+      "text": "Native",
+      "start_sec": 0.483791,
+      "end_sec": 0.922374
+    },
+    {
+      "text": "vừa",
+      "start_sec": 0.922375,
+      "end_sec": 1.1087909999999999
+    },
+    {
+      "text": "tung",
+      "start_sec": 1.108791,
+      "end_sec": 1.295166
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.295166,
+      "end_sec": 1.5034990000000001
+    },
+    {
+      "text": "cập",
+      "start_sec": 1.5035,
+      "end_sec": 1.657
+    },
+    {
+      "text": "nhật",
+      "start_sec": 1.657,
+      "end_sec": 1.843416
+    },
+    {
+      "text": "v0",
+      "start_sec": 1.843416,
+      "end_sec": 2.1942909999999998
+    },
+    {
+      "text": "1",
+      "start_sec": 2.194291,
+      "end_sec": 2.567082
+    },
+    {
+      "text": "11-1",
+      "start_sec": 2.567125,
+      "end_sec": 3.214041
+    },
+    {
+      "text": "dành",
+      "start_sec": 3.214041,
+      "end_sec": 3.433332
+    },
+    {
+      "text": "cho",
+      "start_sec": 3.433333,
+      "end_sec": 3.608791
+    },
+    {
+      "text": "Android",
+      "start_sec": 3.608791,
+      "end_sec": 4.102207
+    },
+    {
+      "text": "Điểm",
+      "start_sec": 4.830708,
+      "end_sec": 5.071916
+    },
+    {
+      "text": "đáng",
+      "start_sec": 5.071916,
+      "end_sec": 5.225416
+    },
+    {
+      "text": "chú",
+      "start_sec": 5.225458,
+      "end_sec": 5.400874
+    },
+    {
+      "text": "ý",
+      "start_sec": 5.400875,
+      "end_sec": 5.554375
+    },
+    {
+      "text": "nhất",
+      "start_sec": 5.554375,
+      "end_sec": 5.784625
+    },
+    {
+      "text": "là",
+      "start_sec": 5.784666,
+      "end_sec": 6.058790999999999
+    },
+    {
+      "text": "The",
+      "start_sec": 6.058791,
+      "end_sec": 6.256124000000001
+    },
+    {
+      "text": "setup",
+      "start_sec": 6.256125,
+      "end_sec": 6.694708
+    },
+    {
+      "text": "after",
+      "start_sec": 6.69475,
+      "end_sec": 6.946916
+    },
+    {
+      "text": "updating",
+      "start_sec": 6.946916,
+      "end_sec": 7.539041
+    },
+    {
+      "text": "to",
+      "start_sec": 7.539041,
+      "end_sec": 7.692541
+    },
+    {
+      "text": "0",
+      "start_sec": 7.692541,
+      "end_sec": 7.955707
+    },
+    {
+      "text": "1",
+      "start_sec": 7.955708,
+      "end_sec": 8.317541
+    },
+    {
+      "text": "10",
+      "start_sec": 8.317541,
+      "end_sec": 8.624541
+    },
+    {
+      "text": "Set",
+      "start_sec": 8.767125,
+      "end_sec": 9.096041
+    },
+    {
+      "text": "up",
+      "start_sec": 9.096041,
+      "end_sec": 9.260499
+    },
+    {
+      "text": "works",
+      "start_sec": 9.260541,
+      "end_sec": 9.501749
+    },
+    {
+      "text": "every",
+      "start_sec": 9.50175,
+      "end_sec": 9.764916
+    },
+    {
+      "text": "time",
+      "start_sec": 9.764916,
+      "end_sec": 10.104832
+    },
+    {
+      "text": "and",
+      "start_sec": 10.247375,
+      "end_sec": 10.466666
+    },
+    {
+      "text": "built",
+      "start_sec": 10.466666,
+      "end_sec": 10.620166
+    },
+    {
+      "text": "games",
+      "start_sec": 10.620166,
+      "end_sec": 10.905249
+    },
+    {
+      "text": "are",
+      "start_sec": 10.90525,
+      "end_sec": 11.025875000000001
+    },
+    {
+      "text": "no",
+      "start_sec": 11.025875,
+      "end_sec": 11.212290999999999
+    },
+    {
+      "text": "longer",
+      "start_sec": 11.212291,
+      "end_sec": 11.639916000000001
+    }
+  ],
+  "sentence_cues": []
+}

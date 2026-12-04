@@ -1,0 +1,183 @@
+{
+  "fingerprint": "6c726e515a72644a",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 11.376,
+  "word_timings": [
+    {
+      "text": "Peanuts",
+      "start_sec": 0.1,
+      "end_sec": 0.48379099999999997
+    },
+    {
+      "text": "Native",
+      "start_sec": 0.483791,
+      "end_sec": 0.966207
+    },
+    {
+      "text": "vừa",
+      "start_sec": 0.966208,
+      "end_sec": 1.163583
+    },
+    {
+      "text": "tung",
+      "start_sec": 1.163583,
+      "end_sec": 1.349999
+    },
+    {
+      "text": "bản",
+      "start_sec": 1.35,
+      "end_sec": 1.5473750000000002
+    },
+    {
+      "text": "cập",
+      "start_sec": 1.547375,
+      "end_sec": 1.700875
+    },
+    {
+      "text": "nhật",
+      "start_sec": 1.700875,
+      "end_sec": 1.8872909999999998
+    },
+    {
+      "text": "v0",
+      "start_sec": 1.887291,
+      "end_sec": 2.227166
+    },
+    {
+      "text": "1",
+      "start_sec": 2.227208,
+      "end_sec": 2.578083
+    },
+    {
+      "text": "10-1",
+      "start_sec": 2.578083,
+      "end_sec": 2.9947489999999997
+    },
+    {
+      "text": "dành",
+      "start_sec": 2.99475,
+      "end_sec": 3.214041
+    },
+    {
+      "text": "cho",
+      "start_sec": 3.214041,
+      "end_sec": 3.3784989999999997
+    },
+    {
+      "text": "Android",
+      "start_sec": 3.3785,
+      "end_sec": 3.8609579999999997
+    },
+    {
+      "text": "Điểm",
+      "start_sec": 4.589458,
+      "end_sec": 4.830666
+    },
+    {
+      "text": "đáng",
+      "start_sec": 4.830708,
+      "end_sec": 4.995165999999999
+    },
+    {
+      "text": "chú",
+      "start_sec": 4.995166,
+      "end_sec": 5.181582000000001
+    },
+    {
+      "text": "ý",
+      "start_sec": 5.181583,
+      "end_sec": 5.335083
+    },
+    {
+      "text": "nhất",
+      "start_sec": 5.335083,
+      "end_sec": 5.565333
+    },
+    {
+      "text": "là",
+      "start_sec": 5.565333,
+      "end_sec": 5.8833329999999995
+    },
+    {
+      "text": "Open",
+      "start_sec": 5.883333,
+      "end_sec": 6.234208000000001
+    },
+    {
+      "text": "Peanuts",
+      "start_sec": 6.234208,
+      "end_sec": 6.585083
+    },
+    {
+      "text": "Local",
+      "start_sec": 6.585083,
+      "end_sec": 7.034624
+    },
+    {
+      "text": "on",
+      "start_sec": 7.034666,
+      "end_sec": 7.177206999999999
+    },
+    {
+      "text": "the",
+      "start_sec": 7.177208,
+      "end_sec": 7.253958
+    },
+    {
+      "text": "game's",
+      "start_sec": 7.253958,
+      "end_sec": 7.528083
+    },
+    {
+      "text": "page",
+      "start_sec": 7.528083,
+      "end_sec": 7.846082999999999
+    },
+    {
+      "text": "host",
+      "start_sec": 8.010541,
+      "end_sec": 8.339457
+    },
+    {
+      "text": "a",
+      "start_sec": 8.339458,
+      "end_sec": 8.492958
+    },
+    {
+      "text": "room",
+      "start_sec": 8.493,
+      "end_sec": 8.701333
+    },
+    {
+      "text": "or",
+      "start_sec": 8.701333,
+      "end_sec": 8.799999
+    },
+    {
+      "text": "join",
+      "start_sec": 8.8,
+      "end_sec": 8.964458
+    },
+    {
+      "text": "one",
+      "start_sec": 8.964458,
+      "end_sec": 9.194708
+    },
+    {
+      "text": "nearby",
+      "start_sec": 9.19475,
+      "end_sec": 9.743
+    },
+    {
+      "text": "and",
+      "start_sec": 9.918416,
+      "end_sec": 10.159624
+    },
+    {
+      "text": "play",
+      "start_sec": 10.159666,
+      "end_sec": 10.521499
+    }
+  ],
+  "sentence_cues": []
+}

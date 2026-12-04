@@ -1,0 +1,163 @@
+{
+  "fingerprint": "93095c97e8f5e7ad",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.584,
+  "word_timings": [
+    {
+      "text": "Chỉ",
+      "start_sec": 0.1,
+      "end_sec": 0.319291
+    },
+    {
+      "text": "cần",
+      "start_sec": 0.319291,
+      "end_sec": 0.516666
+    },
+    {
+      "text": "kẹp",
+      "start_sec": 0.516666,
+      "end_sec": 0.703082
+    },
+    {
+      "text": "thêm",
+      "start_sec": 0.703083,
+      "end_sec": 0.878499
+    },
+    {
+      "text": "tay",
+      "start_sec": 0.8785,
+      "end_sec": 1.0210409999999999
+    },
+    {
+      "text": "cầm",
+      "start_sec": 1.021041,
+      "end_sec": 1.2622490000000002
+    },
+    {
+      "text": "vào",
+      "start_sec": 1.262291,
+      "end_sec": 1.360957
+    },
+    {
+      "text": "điện",
+      "start_sec": 1.360958,
+      "end_sec": 1.5144579999999999
+    },
+    {
+      "text": "thoại",
+      "start_sec": 1.514458,
+      "end_sec": 1.722791
+    },
+    {
+      "text": "Android",
+      "start_sec": 1.722791,
+      "end_sec": 2.205249
+    },
+    {
+      "text": "các",
+      "start_sec": 2.358791,
+      "end_sec": 2.523249
+    },
+    {
+      "text": "giao",
+      "start_sec": 2.52325,
+      "end_sec": 2.665791
+    },
+    {
+      "text": "diện",
+      "start_sec": 2.665791,
+      "end_sec": 2.852207
+    },
+    {
+      "text": "mới",
+      "start_sec": 2.852208,
+      "end_sec": 3.049541
+    },
+    {
+      "text": "như",
+      "start_sec": 3.049541,
+      "end_sec": 3.257874
+    },
+    {
+      "text": "DroidDeck",
+      "start_sec": 3.257875,
+      "end_sec": 3.5429579999999996
+    },
+    {
+      "text": "hay",
+      "start_sec": 3.543,
+      "end_sec": 3.6965000000000003
+    },
+    {
+      "text": "Bannerlator",
+      "start_sec": 3.6965,
+      "end_sec": 4.365333
+    },
+    {
+      "text": "đã",
+      "start_sec": 4.365333,
+      "end_sec": 4.496916
+    },
+    {
+      "text": "biến",
+      "start_sec": 4.496916,
+      "end_sec": 4.683332
+    },
+    {
+      "text": "máy",
+      "start_sec": 4.683333,
+      "end_sec": 4.847791
+    },
+    {
+      "text": "bạn",
+      "start_sec": 4.847791,
+      "end_sec": 5.078041
+    },
+    {
+      "text": "gần",
+      "start_sec": 5.078083,
+      "end_sec": 5.275458
+    },
+    {
+      "text": "giống",
+      "start_sec": 5.275458,
+      "end_sec": 5.461833
+    },
+    {
+      "text": "hệt",
+      "start_sec": 5.461833,
+      "end_sec": 5.615333000000001
+    },
+    {
+      "text": "một",
+      "start_sec": 5.615333,
+      "end_sec": 5.757873999999999
+    },
+    {
+      "text": "chiếc",
+      "start_sec": 5.757875,
+      "end_sec": 5.9113750000000005
+    },
+    {
+      "text": "Steam",
+      "start_sec": 5.911416,
+      "end_sec": 6.152624
+    },
+    {
+      "text": "Deck",
+      "start_sec": 6.152625,
+      "end_sec": 6.306125
+    },
+    {
+      "text": "thu",
+      "start_sec": 6.306125,
+      "end_sec": 6.4705829999999995
+    },
+    {
+      "text": "nhỏ",
+      "start_sec": 6.470625,
+      "end_sec": 6.8544160000000005
+    }
+  ],
+  "sentence_cues": []
+}

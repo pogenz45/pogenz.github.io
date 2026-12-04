@@ -1,0 +1,64 @@
+{
+  "audio_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_infinite_aura\\_work\\master_audio.m4a",
+  "total_duration": 47.59,
+  "is_preview": false,
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "ambience_profile": "noir_drone",
+  "shot_timings": [
+    {
+      "shot_id": 1,
+      "start": 0.2,
+      "end": 6.612,
+      "duration": 6.412,
+      "voice_duration": 6.192,
+      "sfx": "aura_hum",
+      "clip_path": "D:\\Project\\AI_video_tiktok\\training_data\\stickman_video_bot\\audio_cache\\f636883a4dbf54d22aff.mp3"
+    },
+    {
+      "shot_id": 2,
+      "start": 6.612,
+      "end": 15.112,
+      "duration": 8.5,
+      "voice_duration": 8.28,
+      "sfx": "ding",
+      "clip_path": "D:\\Project\\AI_video_tiktok\\training_data\\stickman_video_bot\\audio_cache\\9f745ba1e6f4b9bc970b.mp3"
+    },
+    {
+      "shot_id": 3,
+      "start": 15.112,
+      "end": 24.116,
+      "duration": 9.004,
+      "voice_duration": 8.784,
+      "sfx": "whoosh",
+      "clip_path": "D:\\Project\\AI_video_tiktok\\training_data\\stickman_video_bot\\audio_cache\\23ad9a0dc201ca5010ef.mp3"
+    },
+    {
+      "shot_id": 4,
+      "start": 24.116,
+      "end": 32.088,
+      "duration": 7.972,
+      "voice_duration": 7.752,
+      "sfx": "impact_boom",
+      "clip_path": "D:\\Project\\AI_video_tiktok\\training_data\\stickman_video_bot\\audio_cache\\6c9f010742789e0e8222.mp3"
+    },
+    {
+      "shot_id": 5,
+      "start": 32.088,
+      "end": 38.62,
+      "duration": 6.532,
+      "voice_duration": 6.312,
+      "sfx": "riser",
+      "clip_path": "D:\\Project\\AI_video_tiktok\\training_data\\stickman_video_bot\\audio_cache\\51b5af680d05b7fc38d9.mp3"
+    },
+    {
+      "shot_id": 6,
+      "start": 38.62,
+      "end": 47.24,
+      "duration": 8.62,
+      "voice_duration": 8.4,
+      "sfx": "impact_boom",
+      "clip_path": "D:\\Project\\AI_video_tiktok\\training_data\\stickman_video_bot\\audio_cache\\08c08fd0cc7adf1c4f11.mp3"
+    }
+  ]
+}

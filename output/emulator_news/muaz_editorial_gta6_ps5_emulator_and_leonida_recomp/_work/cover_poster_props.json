@@ -1,0 +1,16 @@
+{
+  "appBadge": "Góc Nhìn Kỹ Thuật",
+  "appIcon": "🌴",
+  "headlineLine1": "GTA 6 CHẠY TRÊN",
+  "headlineLine2": "GIẢ LẬP PS5?",
+  "headlineLine3": "SỰ THẬT KỸ THUẬT",
+  "headlineAccentLine": 2,
+  "ribbonText": "FIRMWARE WALL + LEONIDA RECOMP",
+  "accentColor": "#EC4899",
+  "proofTitle": "3 rào cản kỹ thuật thật sự",
+  "proofLines": [
+    "Rào cản 1: Chưa giải mã được Firmware PS5 mới",
+    "Rào cản 2: Bản dựng fan PC mới ở ~5 FPS",
+    "Leonida Recomp: Dịch shader nhưng CHƯA boot"
+  ]
+}

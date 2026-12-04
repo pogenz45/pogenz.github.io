@@ -1,0 +1,148 @@
+{
+  "fingerprint": "ea98a9c48183e41c",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 7.752,
+  "word_timings": [
+    {
+      "text": "Theo",
+      "start_sec": 0.1,
+      "end_sec": 0.286416
+    },
+    {
+      "text": "bạn",
+      "start_sec": 0.286416,
+      "end_sec": 0.494749
+    },
+    {
+      "text": "cộng",
+      "start_sec": 0.49475,
+      "end_sec": 0.703083
+    },
+    {
+      "text": "đồng",
+      "start_sec": 0.703083,
+      "end_sec": 0.878499
+    },
+    {
+      "text": "giả",
+      "start_sec": 0.8785,
+      "end_sec": 1.032
+    },
+    {
+      "text": "lập",
+      "start_sec": 1.032,
+      "end_sec": 1.229375
+    },
+    {
+      "text": "và",
+      "start_sec": 1.229375,
+      "end_sec": 1.3609580000000001
+    },
+    {
+      "text": "Recomp",
+      "start_sec": 1.360958,
+      "end_sec": 1.7776239999999999
+    },
+    {
+      "text": "sẽ",
+      "start_sec": 1.777625,
+      "end_sec": 1.931125
+    },
+    {
+      "text": "mất",
+      "start_sec": 1.931125,
+      "end_sec": 2.084625
+    },
+    {
+      "text": "bao",
+      "start_sec": 2.084666,
+      "end_sec": 2.238166
+    },
+    {
+      "text": "lâu",
+      "start_sec": 2.238166,
+      "end_sec": 2.3916660000000003
+    },
+    {
+      "text": "nữa",
+      "start_sec": 2.391666,
+      "end_sec": 2.6328739999999997
+    },
+    {
+      "text": "để",
+      "start_sec": 2.632875,
+      "end_sec": 2.7425409999999997
+    },
+    {
+      "text": "chạy",
+      "start_sec": 2.742541,
+      "end_sec": 2.917999
+    },
+    {
+      "text": "mượt",
+      "start_sec": 2.918,
+      "end_sec": 3.115333
+    },
+    {
+      "text": "GTA",
+      "start_sec": 3.115333,
+      "end_sec": 3.553916
+    },
+    {
+      "text": "6",
+      "start_sec": 3.553958,
+      "end_sec": 3.817124
+    },
+    {
+      "text": "trên",
+      "start_sec": 3.817125,
+      "end_sec": 3.9925409999999997
+    },
+    {
+      "text": "PC",
+      "start_sec": 3.992541,
+      "end_sec": 4.4311240000000005
+    },
+    {
+      "text": "Comment",
+      "start_sec": 5.159666,
+      "end_sec": 5.664040999999999
+    },
+    {
+      "text": "dự",
+      "start_sec": 5.664041,
+      "end_sec": 5.839457
+    },
+    {
+      "text": "đoán",
+      "start_sec": 5.839458,
+      "end_sec": 6.069707999999999
+    },
+    {
+      "text": "của",
+      "start_sec": 6.06975,
+      "end_sec": 6.157458
+    },
+    {
+      "text": "bạn",
+      "start_sec": 6.157458,
+      "end_sec": 6.398666
+    },
+    {
+      "text": "bên",
+      "start_sec": 6.398666,
+      "end_sec": 6.585082000000001
+    },
+    {
+      "text": "dưới",
+      "start_sec": 6.585083,
+      "end_sec": 6.760541
+    },
+    {
+      "text": "nhé",
+      "start_sec": 6.760541,
+      "end_sec": 7.0127489999999995
+    }
+  ],
+  "sentence_cues": []
+}

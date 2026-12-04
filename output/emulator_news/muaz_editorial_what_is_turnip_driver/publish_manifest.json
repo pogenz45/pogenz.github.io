@@ -1,0 +1,58 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_what_is_turnip_driver\\muaz_editorial_what_is_turnip_driver.mp4",
+  "title": "Turnip Driver là gì? Tại sao giả lập Android nào cũng khuyên cài (Không cần Root) #shorts",
+  "description": "Driver Turnip là gì? Vì sao giả lập Android lúc nào cũng khuyên cài?\n\n#turnipdriver #snapdragon #adreno #gialapandroid #vulkan",
+  "caption": "Giả lập lúc nào cũng hiện mục cài Turnip Driver — xem 45 giây là hiểu ngay vì sao máy Snapdragon cần nó!",
+  "hashtags": [
+    "turnipdriver",
+    "snapdragon",
+    "adreno",
+    "gialapandroid",
+    "vulkan"
+  ],
+  "tags": [
+    "turnipdriver",
+    "snapdragon",
+    "adreno",
+    "gialapandroid",
+    "vulkan",
+    "shorts",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_what_is_turnip_driver\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-03T05:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Giả lập lúc nào cũng hiện mục cài Turnip Driver — xem 45 giây là hiểu ngay vì sao máy Snapdragon cần nó!",
+      "hashtags": [
+        "turnipdriver",
+        "snapdragon",
+        "adreno",
+        "gialapandroid",
+        "vulkan"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-03T05:00:00"
+    },
+    "tiktok_2": {
+      "caption": "Turnip Driver là gì?: Bí mật tăng FPS trên Snapdragon mà không cần Root máy!",
+      "hashtags": [
+        "turnipdriver",
+        "snapdragon",
+        "adreno",
+        "gialapandroid",
+        "vulkan"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-03T06:30:00"
+    }
+  }
+}

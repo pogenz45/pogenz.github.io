@@ -1,0 +1,173 @@
+{
+  "fingerprint": "0e8d2be4cc3c6464",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.952,
+  "word_timings": [
+    {
+      "text": "Driver",
+      "start_sec": 0.1,
+      "end_sec": 0.6701659999999999
+    },
+    {
+      "text": "mặc",
+      "start_sec": 0.670166,
+      "end_sec": 0.845624
+    },
+    {
+      "text": "định",
+      "start_sec": 0.845625,
+      "end_sec": 1.053958
+    },
+    {
+      "text": "của",
+      "start_sec": 1.053958,
+      "end_sec": 1.174541
+    },
+    {
+      "text": "hãng",
+      "start_sec": 1.174541,
+      "end_sec": 1.349999
+    },
+    {
+      "text": "điện",
+      "start_sec": 1.35,
+      "end_sec": 1.514458
+    },
+    {
+      "text": "thoại",
+      "start_sec": 1.514458,
+      "end_sec": 1.7447080000000001
+    },
+    {
+      "text": "thường",
+      "start_sec": 1.74475,
+      "end_sec": 2.018875
+    },
+    {
+      "text": "ít",
+      "start_sec": 2.018875,
+      "end_sec": 2.1285
+    },
+    {
+      "text": "cập",
+      "start_sec": 2.1285,
+      "end_sec": 2.3039579999999997
+    },
+    {
+      "text": "nhật",
+      "start_sec": 2.303958,
+      "end_sec": 2.490333
+    },
+    {
+      "text": "tính",
+      "start_sec": 2.490333,
+      "end_sec": 2.7096240000000003
+    },
+    {
+      "text": "năng",
+      "start_sec": 2.709666,
+      "end_sec": 2.863166
+    },
+    {
+      "text": "giả",
+      "start_sec": 2.863166,
+      "end_sec": 3.049541
+    },
+    {
+      "text": "lập",
+      "start_sec": 3.049541,
+      "end_sec": 3.246916
+    },
+    {
+      "text": "App",
+      "start_sec": 3.975458,
+      "end_sec": 4.139916
+    },
+    {
+      "text": "sẽ",
+      "start_sec": 4.139916,
+      "end_sec": 4.282457
+    },
+    {
+      "text": "nạp",
+      "start_sec": 4.282458,
+      "end_sec": 4.457874
+    },
+    {
+      "text": "file",
+      "start_sec": 4.457875,
+      "end_sec": 4.666207999999999
+    },
+    {
+      "text": "Turnip",
+      "start_sec": 4.666208,
+      "end_sec": 4.995166
+    },
+    {
+      "text": "riêng",
+      "start_sec": 4.995166,
+      "end_sec": 5.280249
+    },
+    {
+      "text": "để",
+      "start_sec": 5.28025,
+      "end_sec": 5.3899159999999995
+    },
+    {
+      "text": "nói",
+      "start_sec": 5.389916,
+      "end_sec": 5.543416000000001
+    },
+    {
+      "text": "chuyện",
+      "start_sec": 5.543416,
+      "end_sec": 5.762707
+    },
+    {
+      "text": "trực",
+      "start_sec": 5.762708,
+      "end_sec": 5.927166
+    },
+    {
+      "text": "tiếp",
+      "start_sec": 5.927208,
+      "end_sec": 6.179374
+    },
+    {
+      "text": "với",
+      "start_sec": 6.179375,
+      "end_sec": 6.37675
+    },
+    {
+      "text": "GPU",
+      "start_sec": 6.37675,
+      "end_sec": 6.881125000000001
+    },
+    {
+      "text": "Adreno",
+      "start_sec": 6.881125,
+      "end_sec": 7.418416
+    },
+    {
+      "text": "mà",
+      "start_sec": 7.418416,
+      "end_sec": 7.604832
+    },
+    {
+      "text": "không",
+      "start_sec": 7.604833,
+      "end_sec": 7.813166
+    },
+    {
+      "text": "cần",
+      "start_sec": 7.813166,
+      "end_sec": 7.999541
+    },
+    {
+      "text": "root",
+      "start_sec": 7.999541,
+      "end_sec": 8.196916
+    }
+  ],
+  "sentence_cues": []
+}

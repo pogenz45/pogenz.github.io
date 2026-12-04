@@ -1,0 +1,479 @@
+{
+  "uid": "muaz_editorial:snapdragon_vs_mediatek_mali_emulation",
+  "channelName": "EMULATOR NEWS",
+  "sourceName": "Snapdragon vs Mali",
+  "version": "head_to_head",
+  "sourceUrl": "https://www.tiktok.com/@muaz_emulation",
+  "sourceDisplay": "www.tiktok.com/@muaz_emulation",
+  "fps": 30,
+  "totalDurationInFrames": 1414,
+  "visualTheme": "editorial",
+  "coverIntroFrames": 6,
+  "coverPoster": {
+    "appBadge": "So Sánh Chip Android",
+    "appIcon": "📱",
+    "headlineLine1": "SNAPDRAGON",
+    "headlineLine2": "VS CHIP MALI",
+    "headlineLine3": "KHÔNG CÒN BỊ BỎ RƠI",
+    "headlineAccentLine": 2,
+    "ribbonText": "TIN VUI CHO DIMENSITY & EXYNOS",
+    "accentColor": "#EC4899",
+    "proofTags": [
+      {
+        "tag": "ADRENO",
+        "title": "Có Turnip · Ổn định nhất",
+        "color": "#38BDF8"
+      },
+      {
+        "tag": "MALI",
+        "title": "Lemon & DroidDeck đã hỗ trợ!",
+        "color": "#FACC15"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "Hook Snapdragon vs Mali",
+      "cardStyle": "editorial_split_vs",
+      "bannerTop": "SNAPDRAGON VS MALI",
+      "bannerBottom": "Chip Dimensity & Exynos giờ đã chạy được những giả lập nào?",
+      "showBanner": true,
+      "cardTitle": "Khoảng cách đang thu hẹp",
+      "cardSubtitle": "",
+      "calloutBadge": "TIN VUI CHO MALI",
+      "bullets": [
+        "Trước: Độc quyền Snapdragon",
+        "Nay: Lemon, DroidDeck, Vita3K+ mở hỗ trợ Mali"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Trước đây nói tới giả lập game nặng trên Android là gần như độc quyền Snapdragon. Nhưng hiện tại, hàng loạt bản cập nhật mới đã bắt đầu mở cửa cho chip Mali.",
+      "audioFile": "jobs/muaz_editorial_snapdragon_vs_mediatek_mali_emulation/beat_01.mp3",
+      "speechFrames": 276,
+      "durationInFrames": 282,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 38,
+          "text": "Trước đây nói tới giả lập"
+        },
+        {
+          "startFrame": 39,
+          "endFrame": 85,
+          "text": "game nặng trên Android là gần"
+        },
+        {
+          "startFrame": 86,
+          "endFrame": 143,
+          "text": "như độc quyền Snapdragon."
+        },
+        {
+          "startFrame": 144,
+          "endFrame": 170,
+          "text": "Nhưng hiện tại,"
+        },
+        {
+          "startFrame": 171,
+          "endFrame": 203,
+          "text": "hàng loạt bản cập nhật mới"
+        },
+        {
+          "startFrame": 204,
+          "endFrame": 221,
+          "text": "đã bắt đầu mở"
+        },
+        {
+          "startFrame": 222,
+          "endFrame": 276,
+          "text": "cửa cho chip Mali."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.26,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.48,
+          "sound": "pop"
+        }
+      ],
+      "editorial": {
+        "headline": "Không còn độc quyền Snapdragon",
+        "splitVs": {
+          "topTitle": "Snapdragon (Adreno GPU)",
+          "topSubtitle": "CÓ DRIVER TURNIP MÃ MỞ",
+          "topMetric": "TƯƠNG THÍCH #1",
+          "topAccent": "#38BDF8",
+          "bottomTitle": "Dimensity / Exynos (Mali · Xclipse)",
+          "bottomSubtitle": "ĐANG ĐƯỢC MỞ RỘNG MẠNH",
+          "bottomMetric": "ĐÃ CÓ FRAME GEN",
+          "bottomAccent": "#FACC15",
+          "vsLabel": "VS",
+          "bottomNote": "DroidDeck · Lemon 1.6 · Hokkaido · PanVK"
+        }
+      }
+    },
+    {
+      "beatIndex": 2,
+      "label": "3 Dự Án Hỗ Trợ Mali",
+      "cardStyle": "editorial_categories",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Các app vừa mở khóa Mali",
+      "cardSubtitle": "",
+      "calloutBadge": "MALI READY",
+      "bullets": [
+        "DROIDDECK | Hỗ trợ Mali & Xclipse",
+        "LEMON 1.6 | Frame Gen chạy trên Mali",
+        "PANVK | Driver mở mới cho Mali"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Nổi bật nhất có DroidDeck đã mở hỗ trợ sớm cho Mali, PowerVR và Xclipse; Lemon đã bật được Frame Gen gấp đôi khung hình trên Mali; và driver mở PanVK đang phát triển rất nhanh.",
+      "audioFile": "jobs/muaz_editorial_snapdragon_vs_mediatek_mali_emulation/beat_02.mp3",
+      "speechFrames": 296,
+      "durationInFrames": 302,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 43,
+          "text": "Nổi bật nhất có DroidDeck đã"
+        },
+        {
+          "startFrame": 44,
+          "endFrame": 89,
+          "text": "mở hỗ trợ sớm cho Mali,"
+        },
+        {
+          "startFrame": 90,
+          "endFrame": 125,
+          "text": "PowerVR và Xclipse;"
+        },
+        {
+          "startFrame": 126,
+          "endFrame": 165,
+          "text": "Lemon đã bật được Frame Gen"
+        },
+        {
+          "startFrame": 166,
+          "endFrame": 207,
+          "text": "gấp đôi khung hình trên Mali;"
+        },
+        {
+          "startFrame": 208,
+          "endFrame": 254,
+          "text": "và driver mở PanVK đang phát"
+        },
+        {
+          "startFrame": 255,
+          "endFrame": 296,
+          "text": "triển rất nhanh."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.05,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.25,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.45,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "3 bước tiến lớn cho Mali",
+        "categories": [
+          {
+            "tag": "DROIDDECK",
+            "title": "Game PC Android",
+            "subtitle": "Mở hỗ trợ sớm cho Mali, PowerVR & Xclipse",
+            "color": "#38BDF8",
+            "badge": "PC"
+          },
+          {
+            "tag": "LEMON 1.6",
+            "title": "Switch Emulator",
+            "subtitle": "Bật được Frame Gen tăng gần gấp đôi FPS trên Mali",
+            "color": "#FACC15",
+            "badge": "2X"
+          },
+          {
+            "tag": "PANVK",
+            "title": "Driver Vulkan mở",
+            "subtitle": "Tương lai thay thế driver gốc cho GPU Mali",
+            "color": "#EC4899",
+            "badge": "DRV"
+          }
+        ]
+      }
+    },
+    {
+      "beatIndex": 3,
+      "label": "Biểu Đồ Bước Nhảy Mali",
+      "cardStyle": "editorial_frame_chart",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Hiệu quả Frame Gen trên Mali",
+      "cardSubtitle": "",
+      "calloutBadge": "45 → 88 FPS",
+      "bullets": [
+        "Số liệu dev Lemon 1.6: 45.8 lên 88.7 FPS"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Theo số liệu nhà phát triển Lemon công bố trên chip Mali, bật Frame Gen giúp khung hình vọt từ bốn mươi lăm lên gần tám mươi chín khung hình mỗi giây.",
+      "audioFile": "jobs/muaz_editorial_snapdragon_vs_mediatek_mali_emulation/beat_03.mp3",
+      "speechFrames": 218,
+      "durationInFrames": 224,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 33,
+          "text": "Theo số liệu nhà phát triển"
+        },
+        {
+          "startFrame": 34,
+          "endFrame": 84,
+          "text": "Lemon công bố trên chip Mali,"
+        },
+        {
+          "startFrame": 85,
+          "endFrame": 120,
+          "text": "bật Frame Gen giúp khung hình"
+        },
+        {
+          "startFrame": 121,
+          "endFrame": 152,
+          "text": "vọt từ bốn mươi lăm lên"
+        },
+        {
+          "startFrame": 153,
+          "endFrame": 172,
+          "text": "gần tám mươi chín"
+        },
+        {
+          "startFrame": 173,
+          "endFrame": 218,
+          "text": "khung hình mỗi giây."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.1,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Bước nhảy trên chip Mali",
+        "frameChart": {
+          "chartTitle": "Frame time trên Mali (Số liệu dev Lemon)",
+          "targetLabel": "16 ms",
+          "beforeLabel": "Chưa bật Frame Gen: ~45.8 FPS",
+          "afterLabel": "Bật Frame Gen trên Mali: ~88.7 FPS",
+          "beforePoints": [
+            23,
+            25,
+            22,
+            27,
+            24,
+            26,
+            23,
+            25,
+            22,
+            24
+          ],
+          "afterPoints": [
+            12.5,
+            11.8,
+            11.5,
+            11.4,
+            11.3,
+            11.6,
+            11.4,
+            11.3,
+            11.5,
+            11.4
+          ],
+          "mode": "frame_time"
+        }
+      }
+    },
+    {
+      "beatIndex": 4,
+      "label": "The Catch Trung Thực",
+      "cardStyle": "editorial_catch_stamp",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Thực tế vẫn cần kiên nhẫn",
+      "cardSubtitle": "",
+      "calloutBadge": "VẪN THUA ADRENO",
+      "bullets": [
+        "Hỗ trợ Mali ở nhiều app vẫn là giai đoạn sớm",
+        "Nếu mua máy chuyên giả lập, Snapdragon vẫn dễ chơi nhất"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Nhưng nói thật lòng, hỗ trợ Mali vẫn đang ở giai đoạn sớm và hay gặp lỗi hình ở game nặng. Nếu mua máy mới chỉ để giả lập, Snapdragon vẫn là lựa chọn nhàn nhất.",
+      "audioFile": "jobs/muaz_editorial_snapdragon_vs_mediatek_mali_emulation/beat_04.mp3",
+      "speechFrames": 288,
+      "durationInFrames": 294,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 32,
+          "text": "Nhưng nói thật lòng,"
+        },
+        {
+          "startFrame": 33,
+          "endFrame": 66,
+          "text": "hỗ trợ Mali vẫn đang ở"
+        },
+        {
+          "startFrame": 67,
+          "endFrame": 101,
+          "text": "giai đoạn sớm và hay gặp"
+        },
+        {
+          "startFrame": 102,
+          "endFrame": 153,
+          "text": "lỗi hình ở game nặng."
+        },
+        {
+          "startFrame": 154,
+          "endFrame": 179,
+          "text": "Nếu mua máy mới"
+        },
+        {
+          "startFrame": 180,
+          "endFrame": 208,
+          "text": "chỉ để giả lập,"
+        },
+        {
+          "startFrame": 209,
+          "endFrame": 240,
+          "text": "Snapdragon vẫn là"
+        },
+        {
+          "startFrame": 241,
+          "endFrame": 288,
+          "text": "lựa chọn nhàn nhất."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.16,
+          "sound": "mallet"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "tick"
+        }
+      ],
+      "editorial": {
+        "headline": "Điểm cần lưu ý",
+        "accentColor": "#EF4444",
+        "catchStamp": {
+          "cardTitle": "Góc nhìn trung thực cho người mua máy",
+          "cardSubtitle": "Adreno (Turnip) vs Mali (Early Support)",
+          "stampText": "HỖ TRỢ CÒN SỚM",
+          "caveats": [
+            "Một số game 3D nặng vẫn còn lỗi đồ họa trên Mali",
+            "Nếu chọn máy chuyên giả lập: ưu tiên Snapdragon 8 Gen"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 5,
+      "label": "Outro",
+      "cardStyle": "editorial_outro",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Mali đang đuổi kịp dần!",
+      "cardSubtitle": "máy bạn đang dùng chip gì?",
+      "calloutBadge": "COMMENT CHIP",
+      "bullets": [
+        "Comment tên chip để mình lọc app phù hợp!"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Máy bạn đang dùng Snapdragon, Dimensity hay Exynos? Lưu video và bình luận tên chip bên dưới để mình làm danh sách giả lập hợp máy bạn nhất nhé!",
+      "audioFile": "jobs/muaz_editorial_snapdragon_vs_mediatek_mali_emulation/beat_05.mp3",
+      "speechFrames": 266,
+      "durationInFrames": 306,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 54,
+          "text": "Máy bạn đang dùng Snapdragon,"
+        },
+        {
+          "startFrame": 55,
+          "endFrame": 115,
+          "text": "Dimensity hay Exynos?"
+        },
+        {
+          "startFrame": 116,
+          "endFrame": 154,
+          "text": "Lưu video và bình luận tên"
+        },
+        {
+          "startFrame": 155,
+          "endFrame": 194,
+          "text": "chip bên dưới để mình làm"
+        },
+        {
+          "startFrame": 195,
+          "endFrame": 225,
+          "text": "danh sách giả lập hợp máy"
+        },
+        {
+          "startFrame": 226,
+          "endFrame": 266,
+          "text": "bạn nhất nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.35,
+          "sound": "chime"
+        }
+      ],
+      "editorial": {
+        "outro": {
+          "line1": "Snapdragon · Dimensity · Exynos",
+          "line2": "máy bạn đang dùng chip gì?",
+          "ctaPill1": "LƯU BẢNG NÀY 🔖",
+          "ctaPill2": "COMMENT TÊN CHIP 💬",
+          "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+          "deviceFooter": "Cập nhật tương thích GPU Android · 1080×1920"
+        }
+      }
+    }
+  ],
+  "accentColor": "#EC4899",
+  "topicPill": "Snapdragon vs Mali",
+  "topicIcon": "📱"
+}

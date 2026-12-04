@@ -5,6 +5,7 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import sys
 from typing import Any
 
 from .config import STICKMAN_OUTPUT_ROOT, TIKTOK_COVER_TIMESTAMP_MS, WORKSPACE_ROOT
@@ -116,10 +117,28 @@ def write_publish_manifest(
     return manifest_path
 
 
+def _python_is_usable(py_path: Path) -> bool:
+    if not py_path.exists():
+        return False
+    try:
+        proc = subprocess.run(
+            [str(py_path), "-c", "import sys"],
+            capture_output=True,
+            timeout=5,
+            check=False,
+        )
+        return proc.returncode == 0
+    except Exception:
+        return False
+
+
 def find_publisher_python() -> Path:
-    if PUBLISHER_PYTHON.exists():
+    if _python_is_usable(PUBLISHER_PYTHON):
         return PUBLISHER_PYTHON
-    raise FileNotFoundError(f"Không tìm thấy publisher .venv Python tại {PUBLISHER_PYTHON}")
+    current_py = Path(sys.executable)
+    if _python_is_usable(current_py):
+        return current_py
+    raise FileNotFoundError(f"Không tìm thấy Python khả dụng tại {PUBLISHER_PYTHON} hoặc {current_py}")
 
 
 def build_stickman_upload_cmd(

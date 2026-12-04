@@ -1,0 +1,469 @@
+{
+  "uid": "muaz_editorial:arm_vs_x86_why_switch_runs_better",
+  "channelName": "EMULATOR NEWS",
+  "sourceName": "ARM vs x86 Explained",
+  "version": "explainer_tip",
+  "sourceUrl": "https://www.tiktok.com/@muaz_emulation",
+  "sourceDisplay": "www.tiktok.com/@muaz_emulation",
+  "fps": 30,
+  "totalDurationInFrames": 1316,
+  "visualTheme": "editorial",
+  "coverIntroFrames": 6,
+  "coverPoster": {
+    "appBadge": "Kiến trúc CPU · Giải thích",
+    "appIcon": "🧠",
+    "headlineLine1": "TẠI SAO SWITCH",
+    "headlineLine2": "MƯỢT HƠN PC",
+    "headlineLine3": "TRÊN ĐIỆN THOẠI?",
+    "headlineAccentLine": 2,
+    "ribbonText": "CÙNG NGÔN NGỮ CPU ARM",
+    "accentColor": "#3B82F6",
+    "proofTags": [
+      {
+        "tag": "ARM64",
+        "title": "Switch & Điện thoại",
+        "color": "#4ADE80"
+      },
+      {
+        "tag": "X86-64",
+        "title": "PC & PS5 (Phải dịch)",
+        "color": "#FACC15"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "Hook 2 Ngôn Ngữ CPU",
+      "cardStyle": "editorial_split_vs",
+      "bannerTop": "ARM VS X86",
+      "bannerBottom": "Lý do điện thoại chạy game Switch mượt gấp nhiều lần game PC!",
+      "showBanner": true,
+      "cardTitle": "2 ngôn ngữ CPU chính",
+      "cardSubtitle": "",
+      "calloutBadge": "ARM VS X86",
+      "bullets": [
+        "Switch + Phone -> Cùng ARM64",
+        "PC + PS5 -> Khác x86-64"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "PC, PS5, Switch và điện thoại của bạn thực ra chỉ nói hai ngôn ngữ CPU. Và đó là lý do máy bạn chạy game Switch nhẹ hơn hẳn game PC.",
+      "audioFile": "jobs/muaz_editorial_arm_vs_x86_why_switch_runs_better/beat_01.mp3",
+      "speechFrames": 267,
+      "durationInFrames": 273,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 21,
+          "text": "PC,"
+        },
+        {
+          "startFrame": 22,
+          "endFrame": 45,
+          "text": "PS5,"
+        },
+        {
+          "startFrame": 46,
+          "endFrame": 79,
+          "text": "Switch và điện thoại của bạn"
+        },
+        {
+          "startFrame": 80,
+          "endFrame": 98,
+          "text": "thực ra chỉ nói"
+        },
+        {
+          "startFrame": 99,
+          "endFrame": 151,
+          "text": "hai ngôn ngữ CPU."
+        },
+        {
+          "startFrame": 152,
+          "endFrame": 181,
+          "text": "Và đó là lý do máy"
+        },
+        {
+          "startFrame": 182,
+          "endFrame": 218,
+          "text": "bạn chạy game Switch nhẹ hơn"
+        },
+        {
+          "startFrame": 219,
+          "endFrame": 267,
+          "text": "hẳn game PC."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.26,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.48,
+          "sound": "pop"
+        }
+      ],
+      "editorial": {
+        "headline": "Chỉ có 2 ngôn ngữ CPU",
+        "splitVs": {
+          "topTitle": "PC & PlayStation 5",
+          "topSubtitle": "KIẾN TRÚC X86-64",
+          "topMetric": "PHẢI DỊCH MÃ",
+          "topAccent": "#FACC15",
+          "bottomTitle": "Switch & Điện thoại",
+          "bottomSubtitle": "CÙNG KIẾN TRÚC ARM64",
+          "bottomMetric": "CHẠY TRỰC TIẾP",
+          "bottomAccent": "#4ADE80",
+          "vsLabel": "VS",
+          "bottomNote": "Không mất sức phiên dịch CPU"
+        }
+      }
+    },
+    {
+      "beatIndex": 2,
+      "label": "Sơ Đồ Dịch x86 Sang ARM",
+      "cardStyle": "editorial_code_flow",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Game PC tốn 3 lớp dịch",
+      "cardSubtitle": "",
+      "calloutBadge": "X86 -> ARM",
+      "bullets": [
+        "Game x86 -> Box64/FEX -> CPU ARM"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Khi bạn chạy game PC bằng Winlator hay GameNative, điện thoại phải gánh thêm lớp phiên dịch Box64 hoặc FEXCore để đổi từng lệnh x86 sang ARM theo thời gian thực.",
+      "audioFile": "jobs/muaz_editorial_arm_vs_x86_why_switch_runs_better/beat_02.mp3",
+      "speechFrames": 262,
+      "durationInFrames": 268,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 43,
+          "text": "Khi bạn chạy game PC bằng"
+        },
+        {
+          "startFrame": 44,
+          "endFrame": 87,
+          "text": "Winlator hay GameNative,"
+        },
+        {
+          "startFrame": 88,
+          "endFrame": 119,
+          "text": "điện thoại phải gánh thêm lớp"
+        },
+        {
+          "startFrame": 120,
+          "endFrame": 172,
+          "text": "phiên dịch Box64 hoặc FEXCore để"
+        },
+        {
+          "startFrame": 173,
+          "endFrame": 220,
+          "text": "đổi từng lệnh x86 sang ARM"
+        },
+        {
+          "startFrame": 221,
+          "endFrame": 262,
+          "text": "theo thời gian thực."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.34,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.64,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Game PC phải qua phiên dịch",
+        "accentColor": "#F59E0B",
+        "bottomCaption": "Mỗi lệnh x86 phải dịch sang ARM bằng Box64/FEX trước khi chạy",
+        "codeFlow": {
+          "modeBadge": "PC / PS5 (X86)",
+          "modeColor": "#F59E0B",
+          "metricBadge": "TỐN CPU",
+          "inputLabel": "Lệnh máy tính x86-64",
+          "inputCode": [
+            "MOV RAX, [RBP-0x10]",
+            "VFMADD231PS YMM0, YMM1"
+          ],
+          "actorIcon": "gear",
+          "actorLabel": "Box64 / FEXCore + DXVK",
+          "outputLabel": "Chuyển thành lệnh ARM64 + Vulkan",
+          "outputCode": [
+            "LDR X0, [X29, #-16]",
+            "FMLA V0.4S, V1.4S, V2.4S"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 3,
+      "label": "Biểu Đồ Chi Phí CPU",
+      "cardStyle": "editorial_frame_chart",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Lợi thế cùng kiến trúc",
+      "cardSubtitle": "",
+      "calloutBadge": "NHẸ MÁY HƠN",
+      "bullets": [
+        "Switch dùng chip ARM giống điện thoại",
+        "Càng ít lớp dịch, frame time càng đều"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Ngược lại, Nintendo Switch dùng sẵn chip ARM giống điện thoại, nên mã CPU có thể chạy gần như trực tiếp, giữ khung hình ổn định và mát máy hơn rõ rệt.",
+      "audioFile": "jobs/muaz_editorial_arm_vs_x86_why_switch_runs_better/beat_03.mp3",
+      "speechFrames": 251,
+      "durationInFrames": 257,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 25,
+          "text": "Ngược lại,"
+        },
+        {
+          "startFrame": 26,
+          "endFrame": 75,
+          "text": "Nintendo Switch dùng sẵn chip ARM"
+        },
+        {
+          "startFrame": 76,
+          "endFrame": 99,
+          "text": "giống điện thoại,"
+        },
+        {
+          "startFrame": 100,
+          "endFrame": 139,
+          "text": "nên mã CPU có thể chạy"
+        },
+        {
+          "startFrame": 140,
+          "endFrame": 168,
+          "text": "gần như trực tiếp,"
+        },
+        {
+          "startFrame": 169,
+          "endFrame": 199,
+          "text": "giữ khung hình ổn định và"
+        },
+        {
+          "startFrame": 200,
+          "endFrame": 251,
+          "text": "mát máy hơn rõ rệt."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.1,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Ít lớp dịch = Ít giật hơn",
+        "frameChart": {
+          "chartTitle": "Độ ổn định Frame time",
+          "targetLabel": "16.6 ms",
+          "beforeLabel": "Dịch x86 → ARM (tốn thêm tải CPU)",
+          "afterLabel": "ARM → ARM (Switch / AOT chạy thẳng)",
+          "beforePoints": [
+            24,
+            38,
+            22,
+            35,
+            28,
+            40,
+            26,
+            34,
+            29,
+            36
+          ],
+          "afterPoints": [
+            16.8,
+            16.5,
+            16.6,
+            16.7,
+            16.5,
+            16.6,
+            16.6,
+            16.5,
+            16.7,
+            16.6
+          ],
+          "mode": "frame_time"
+        }
+      }
+    },
+    {
+      "beatIndex": 4,
+      "label": "The Catch GPU & RAM",
+      "cardStyle": "editorial_catch_stamp",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Nhưng GPU vẫn khác biệt",
+      "cardSubtitle": "",
+      "calloutBadge": "VẪN CẦN DỊCH GPU",
+      "bullets": [
+        "Switch dùng GPU Nvidia Tegra",
+        "Điện thoại dùng Adreno / Mali nên vẫn phải dịch shader"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Tuy cùng ngôn ngữ CPU, nhưng Switch dùng đồ họa Nvidia còn điện thoại dùng Adreno hoặc Mali, nên app vẫn phải biên dịch shader lúc mới vào game.",
+      "audioFile": "jobs/muaz_editorial_arm_vs_x86_why_switch_runs_better/beat_04.mp3",
+      "speechFrames": 235,
+      "durationInFrames": 241,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 45,
+          "text": "Tuy cùng ngôn ngữ CPU,"
+        },
+        {
+          "startFrame": 46,
+          "endFrame": 87,
+          "text": "nhưng Switch dùng đồ họa Nvidia"
+        },
+        {
+          "startFrame": 88,
+          "endFrame": 103,
+          "text": "còn điện thoại"
+        },
+        {
+          "startFrame": 104,
+          "endFrame": 146,
+          "text": "dùng Adreno hoặc Mali,"
+        },
+        {
+          "startFrame": 147,
+          "endFrame": 177,
+          "text": "nên app vẫn phải biên dịch"
+        },
+        {
+          "startFrame": 178,
+          "endFrame": 235,
+          "text": "shader lúc mới vào game."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.16,
+          "sound": "mallet"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "tick"
+        }
+      ],
+      "editorial": {
+        "headline": "Điểm cần lưu ý",
+        "accentColor": "#EF4444",
+        "catchStamp": {
+          "cardTitle": "Không phải cùng ARM là auto 60 FPS",
+          "cardSubtitle": "Nvidia Tegra GPU vs Adreno / Mali",
+          "stampText": "VẪN PHẢI DỊCH SHADER",
+          "caveats": [
+            "Đồ họa vẫn phải chuyển sang Vulkan cho GPU điện thoại",
+            "Đây là lý do driver Turnip & Shader Cache cực quan trọng"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 5,
+      "label": "Outro",
+      "cardStyle": "editorial_outro",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Cùng ARM = Chạy thẳng cực nhẹ",
+      "cardSubtitle": "giờ bạn đã hiểu gốc rễ!",
+      "calloutBadge": "LƯU & COMMENT",
+      "bullets": [
+        "Bạn thích giả lập Switch hay PC hơn?"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Giờ bạn đã hiểu vì sao Switch chạy mượt trên điện thoại rồi đúng không? Lưu lại và bình luận xem bạn thích chơi game Switch hay PC trên máy nhé!",
+      "audioFile": "jobs/muaz_editorial_arm_vs_x86_why_switch_runs_better/beat_05.mp3",
+      "speechFrames": 231,
+      "durationInFrames": 271,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 38,
+          "text": "Giờ bạn đã hiểu vì sao"
+        },
+        {
+          "startFrame": 39,
+          "endFrame": 70,
+          "text": "Switch chạy mượt trên điện thoại"
+        },
+        {
+          "startFrame": 71,
+          "endFrame": 111,
+          "text": "rồi đúng không?"
+        },
+        {
+          "startFrame": 112,
+          "endFrame": 147,
+          "text": "Lưu lại và bình luận xem"
+        },
+        {
+          "startFrame": 148,
+          "endFrame": 179,
+          "text": "bạn thích chơi game Switch hay"
+        },
+        {
+          "startFrame": 180,
+          "endFrame": 231,
+          "text": "PC trên máy nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.35,
+          "sound": "chime"
+        }
+      ],
+      "editorial": {
+        "outro": {
+          "line1": "Switch & Phone · Cùng ARM64",
+          "line2": "bỏ qua lớp phiên dịch CPU!",
+          "ctaPill1": "LƯU KIẾN THỨC 🔖",
+          "ctaPill2": "SWITCH HAY PC? 💬",
+          "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+          "deviceFooter": "Giải mã Kiến trúc Giả lập · 1080×1920"
+        }
+      }
+    }
+  ],
+  "accentColor": "#3B82F6",
+  "topicPill": "ARM vs x86 Explained",
+  "topicIcon": "🧠"
+}

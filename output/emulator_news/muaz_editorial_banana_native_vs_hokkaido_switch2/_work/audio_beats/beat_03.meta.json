@@ -1,0 +1,168 @@
+{
+  "fingerprint": "7b3676c87005200a",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 6.888,
+  "word_timings": [
+    {
+      "text": "Các",
+      "start_sec": 0.1,
+      "end_sec": 0.286416
+    },
+    {
+      "text": "bản",
+      "start_sec": 0.286416,
+      "end_sec": 0.461832
+    },
+    {
+      "text": "cập",
+      "start_sec": 0.461833,
+      "end_sec": 0.604374
+    },
+    {
+      "text": "nhật",
+      "start_sec": 0.604375,
+      "end_sec": 0.779833
+    },
+    {
+      "text": "liên",
+      "start_sec": 0.779833,
+      "end_sec": 0.966208
+    },
+    {
+      "text": "tục",
+      "start_sec": 0.966208,
+      "end_sec": 1.1526239999999999
+    },
+    {
+      "text": "gần",
+      "start_sec": 1.152625,
+      "end_sec": 1.3719160000000001
+    },
+    {
+      "text": "đây",
+      "start_sec": 1.371916,
+      "end_sec": 1.514457
+    },
+    {
+      "text": "còn",
+      "start_sec": 1.514458,
+      "end_sec": 1.7118330000000002
+    },
+    {
+      "text": "cho",
+      "start_sec": 1.711833,
+      "end_sec": 1.8104989999999999
+    },
+    {
+      "text": "phép",
+      "start_sec": 1.810541,
+      "end_sec": 2.018874
+    },
+    {
+      "text": "build",
+      "start_sec": 2.018875,
+      "end_sec": 2.20525
+    },
+    {
+      "text": "shader",
+      "start_sec": 2.20525,
+      "end_sec": 2.589041
+    },
+    {
+      "text": "trong",
+      "start_sec": 2.589041,
+      "end_sec": 2.7644569999999997
+    },
+    {
+      "text": "lúc",
+      "start_sec": 2.764458,
+      "end_sec": 2.896041
+    },
+    {
+      "text": "chơi",
+      "start_sec": 2.896041,
+      "end_sec": 3.093416
+    },
+    {
+      "text": "để",
+      "start_sec": 3.093416,
+      "end_sec": 3.2030819999999998
+    },
+    {
+      "text": "vào",
+      "start_sec": 3.203083,
+      "end_sec": 3.323666
+    },
+    {
+      "text": "game",
+      "start_sec": 3.323666,
+      "end_sec": 3.5539159999999996
+    },
+    {
+      "text": "chỉ",
+      "start_sec": 3.553958,
+      "end_sec": 3.7184160000000004
+    },
+    {
+      "text": "sau",
+      "start_sec": 3.718416,
+      "end_sec": 3.871916
+    },
+    {
+      "text": "vài",
+      "start_sec": 3.871916,
+      "end_sec": 4.003499
+    },
+    {
+      "text": "phút",
+      "start_sec": 4.0035,
+      "end_sec": 4.244708
+    },
+    {
+      "text": "đồng",
+      "start_sec": 4.442125,
+      "end_sec": 4.639458
+    },
+    {
+      "text": "thời",
+      "start_sec": 4.639458,
+      "end_sec": 4.7929580000000005
+    },
+    {
+      "text": "trả",
+      "start_sec": 4.793,
+      "end_sec": 4.9465
+    },
+    {
+      "text": "sạch",
+      "start_sec": 4.9465,
+      "end_sec": 5.143875
+    },
+    {
+      "text": "RAM",
+      "start_sec": 5.143875,
+      "end_sec": 5.3631660000000005
+    },
+    {
+      "text": "ngay",
+      "start_sec": 5.363166,
+      "end_sec": 5.549541
+    },
+    {
+      "text": "khi",
+      "start_sec": 5.549541,
+      "end_sec": 5.692081999999999
+    },
+    {
+      "text": "thoát",
+      "start_sec": 5.692125,
+      "end_sec": 5.8785
+    },
+    {
+      "text": "game",
+      "start_sec": 5.8785,
+      "end_sec": 6.152625
+    }
+  ],
+  "sentence_cues": []
+}

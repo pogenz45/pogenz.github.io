@@ -1,0 +1,22 @@
+{
+  "appBadge": "Kiến trúc CPU · Giải thích",
+  "appIcon": "🧠",
+  "headlineLine1": "TẠI SAO SWITCH",
+  "headlineLine2": "MƯỢT HƠN PC",
+  "headlineLine3": "TRÊN ĐIỆN THOẠI?",
+  "headlineAccentLine": 2,
+  "ribbonText": "CÙNG NGÔN NGỮ CPU ARM",
+  "accentColor": "#3B82F6",
+  "proofTags": [
+    {
+      "tag": "ARM64",
+      "title": "Switch & Điện thoại",
+      "color": "#4ADE80"
+    },
+    {
+      "tag": "X86-64",
+      "title": "PC & PS5 (Phải dịch)",
+      "color": "#FACC15"
+    }
+  ]
+}

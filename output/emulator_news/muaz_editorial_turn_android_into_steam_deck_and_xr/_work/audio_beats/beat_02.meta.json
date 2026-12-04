@@ -1,0 +1,178 @@
+{
+  "fingerprint": "437ac1b515c16644",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 8.832,
+  "word_timings": [
+    {
+      "text": "Giao",
+      "start_sec": 0.1,
+      "end_sec": 0.341208
+    },
+    {
+      "text": "diện",
+      "start_sec": 0.341208,
+      "end_sec": 0.5604990000000001
+    },
+    {
+      "text": "mới",
+      "start_sec": 0.560541,
+      "end_sec": 0.7140409999999999
+    },
+    {
+      "text": "thiết",
+      "start_sec": 0.714041,
+      "end_sec": 0.8565820000000001
+    },
+    {
+      "text": "kế",
+      "start_sec": 0.856583,
+      "end_sec": 1.010083
+    },
+    {
+      "text": "hoàn",
+      "start_sec": 1.010083,
+      "end_sec": 1.229374
+    },
+    {
+      "text": "toàn",
+      "start_sec": 1.229375,
+      "end_sec": 1.4377080000000002
+    },
+    {
+      "text": "cho",
+      "start_sec": 1.437708,
+      "end_sec": 1.547374
+    },
+    {
+      "text": "tay",
+      "start_sec": 1.547375,
+      "end_sec": 1.7557079999999998
+    },
+    {
+      "text": "cầm",
+      "start_sec": 1.755708,
+      "end_sec": 2.062708
+    },
+    {
+      "text": "nên",
+      "start_sec": 2.062708,
+      "end_sec": 2.2271660000000004
+    },
+    {
+      "text": "không",
+      "start_sec": 2.227208,
+      "end_sec": 2.413583
+    },
+    {
+      "text": "cần",
+      "start_sec": 2.413583,
+      "end_sec": 2.578041
+    },
+    {
+      "text": "chạm",
+      "start_sec": 2.578083,
+      "end_sec": 2.8192909999999998
+    },
+    {
+      "text": "chuột",
+      "start_sec": 2.819291,
+      "end_sec": 3.0385820000000003
+    },
+    {
+      "text": "ảo",
+      "start_sec": 3.038583,
+      "end_sec": 3.170166
+    },
+    {
+      "text": "rườm",
+      "start_sec": 3.170166,
+      "end_sec": 3.356582
+    },
+    {
+      "text": "rà",
+      "start_sec": 3.356583,
+      "end_sec": 3.619749
+    },
+    {
+      "text": "kèm",
+      "start_sec": 3.784208,
+      "end_sec": 3.981583
+    },
+    {
+      "text": "thanh",
+      "start_sec": 3.981583,
+      "end_sec": 4.135083
+    },
+    {
+      "text": "Strip",
+      "start_sec": 4.135083,
+      "end_sec": 4.376291
+    },
+    {
+      "text": "HUD",
+      "start_sec": 4.376333,
+      "end_sec": 4.946498999999999
+    },
+    {
+      "text": "một",
+      "start_sec": 4.9465,
+      "end_sec": 5.132875
+    },
+    {
+      "text": "dòng",
+      "start_sec": 5.132875,
+      "end_sec": 5.33025
+    },
+    {
+      "text": "hiển",
+      "start_sec": 5.33025,
+      "end_sec": 5.505708
+    },
+    {
+      "text": "thị",
+      "start_sec": 5.505708,
+      "end_sec": 5.648249
+    },
+    {
+      "text": "đầy",
+      "start_sec": 5.64825,
+      "end_sec": 5.80175
+    },
+    {
+      "text": "đủ",
+      "start_sec": 5.80175,
+      "end_sec": 6.010083
+    },
+    {
+      "text": "FPS",
+      "start_sec": 6.010083,
+      "end_sec": 6.580249
+    },
+    {
+      "text": "1%",
+      "start_sec": 6.766666,
+      "end_sec": 7.3368329
+    },
+    {
+      "text": "Low",
+      "start_sec": 7.336833,
+      "end_sec": 7.5561240000000005
+    },
+    {
+      "text": "và",
+      "start_sec": 7.556125,
+      "end_sec": 7.665791
+    },
+    {
+      "text": "nhiệt",
+      "start_sec": 7.665791,
+      "end_sec": 7.830248999999999
+    },
+    {
+      "text": "độ",
+      "start_sec": 7.83025,
+      "end_sec": 8.093416000000001
+    }
+  ],
+  "sentence_cues": []
+}

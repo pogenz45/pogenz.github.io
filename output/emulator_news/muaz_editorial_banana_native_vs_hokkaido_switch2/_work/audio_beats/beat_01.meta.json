@@ -1,0 +1,168 @@
+{
+  "fingerprint": "4dfae8a0cfd2f690",
+  "engine": "edge-tts (vi-VN-NamMinhNeural)",
+  "duration_sec": 9.624,
+  "word_timings": [
+    {
+      "text": "Nhắc",
+      "start_sec": 0.1,
+      "end_sec": 0.30833299999999997
+    },
+    {
+      "text": "tới",
+      "start_sec": 0.308333,
+      "end_sec": 0.5166660000000001
+    },
+    {
+      "text": "chạy",
+      "start_sec": 0.516666,
+      "end_sec": 0.681124
+    },
+    {
+      "text": "thử",
+      "start_sec": 0.681125,
+      "end_sec": 0.823666
+    },
+    {
+      "text": "nghiệm",
+      "start_sec": 0.823666,
+      "end_sec": 1.064874
+    },
+    {
+      "text": "game",
+      "start_sec": 1.064916,
+      "end_sec": 1.262291
+    },
+    {
+      "text": "Switch",
+      "start_sec": 1.262291,
+      "end_sec": 1.4596660000000001
+    },
+    {
+      "text": "2",
+      "start_sec": 1.459666,
+      "end_sec": 1.6460409999999999
+    },
+    {
+      "text": "trên",
+      "start_sec": 1.646041,
+      "end_sec": 1.920166
+    },
+    {
+      "text": "Android",
+      "start_sec": 1.920166,
+      "end_sec": 2.380707
+    },
+    {
+      "text": "hai",
+      "start_sec": 2.545166,
+      "end_sec": 2.742541
+    },
+    {
+      "text": "cái",
+      "start_sec": 2.742541,
+      "end_sec": 2.917999
+    },
+    {
+      "text": "tên",
+      "start_sec": 2.918,
+      "end_sec": 3.082458
+    },
+    {
+      "text": "nóng",
+      "start_sec": 3.082458,
+      "end_sec": 3.2469159999999997
+    },
+    {
+      "text": "nhất",
+      "start_sec": 3.246916,
+      "end_sec": 3.444291
+    },
+    {
+      "text": "là",
+      "start_sec": 3.444291,
+      "end_sec": 3.7074570000000002
+    },
+    {
+      "text": "Banana",
+      "start_sec": 3.707458,
+      "end_sec": 4.146041
+    },
+    {
+      "text": "Native",
+      "start_sec": 4.146041,
+      "end_sec": 4.573666
+    },
+    {
+      "text": "và",
+      "start_sec": 4.573666,
+      "end_sec": 4.771041
+    },
+    {
+      "text": "Hokkaido",
+      "start_sec": 4.771041,
+      "end_sec": 5.286374
+    },
+    {
+      "text": "Điểm",
+      "start_sec": 6.014916,
+      "end_sec": 6.245166
+    },
+    {
+      "text": "thú",
+      "start_sec": 6.245166,
+      "end_sec": 6.409624
+    },
+    {
+      "text": "vị",
+      "start_sec": 6.409666,
+      "end_sec": 6.596041
+    },
+    {
+      "text": "là",
+      "start_sec": 6.596041,
+      "end_sec": 6.749541
+    },
+    {
+      "text": "Hokkaido",
+      "start_sec": 6.749541,
+      "end_sec": 7.242957
+    },
+    {
+      "text": "giờ",
+      "start_sec": 7.243,
+      "end_sec": 7.429375
+    },
+    {
+      "text": "tích",
+      "start_sec": 7.429375,
+      "end_sec": 7.62675
+    },
+    {
+      "text": "hợp",
+      "start_sec": 7.62675,
+      "end_sec": 7.802208
+    },
+    {
+      "text": "sẵn",
+      "start_sec": 7.802208,
+      "end_sec": 8.076333
+    },
+    {
+      "text": "cả",
+      "start_sec": 8.076333,
+      "end_sec": 8.240791
+    },
+    {
+      "text": "hai",
+      "start_sec": 8.240791,
+      "end_sec": 8.438165999999999
+    },
+    {
+      "text": "engine",
+      "start_sec": 8.438166,
+      "end_sec": 8.876749
+    }
+  ],
+  "sentence_cues": []
+}

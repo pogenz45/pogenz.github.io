@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T01:00:09.261171Z",
+  "checked_at": "2026-12-04T04:25:11.654038Z",
   "sources_checked": 15,
   "sources_blocked": [
     {
@@ -23,97 +23,61 @@
   "updates": [
     {
       "item": {
-        "uid": "nx2android_x:v0.4.1-alpha05",
-        "source_id": "nx2android_x",
-        "group": "native_aot",
-        "source_name": "nx2androidX",
-        "platform": "Android (Switch AOT / Port Fork)",
-        "title": "v0.4.1-alpha05",
-        "version": "v0.4.1-alpha05",
-        "published_at": "2026-12-01T10:27:50Z",
-        "url": "https://github.com/zFitness/nx2androidX/releases/tag/v0.4.1-alpha05",
-        "raw_summary": "## nx2Arm v0.4.1-alpha05\r\n\r\n### The app (the APK)\r\n\r\n**Before you update**\r\n\r\n- Frame generation is optional and off by default. It needs your own\r\n  `Lossless.dll` (LSFG 3.1 Performance shaders, exported from the Steam copy\r\n  of Lossless Scaling): import it in the app and it is validated before\r\n  use. The switch is in the pause menu's Picture tab and stays unavailable\r\n  until a usable DLL is imported. The DLL is never shipped with the app.\r\n\r\n**New**\r\n\r\n- Frame generation (Android): an optional 2× interpolation pass (Lossless\r\n  Scaling LSFG). 60 FPS target or no limit; the frame counter reports the\r\n  game's render rate, the display-measured rate and the submission estimate\r\n  separately; super resolution and sharpness apply to generated frames too.\r\n- Wide screen: a **Fill screen** switch in the pause menu stretches the\r\n  picture over the whole window on 20:9 phones, live. Tears of the Kingdom\r\n  carries a 20:9 wide-screen candidate patch in its profile (untested, no\r\n  effect until enabled).\r\n- GPU Turbo: when the game is GPU-bound the host asks the GPU for its high\r\n  clocks — `auto` or `need` (only while pinned below the target), working\r\n  with the new frame-rate pin.\r\n- The external display returns: run a game onto the external screen from\r\n  the game detail's options.\r\n- Per-game RomFS mods in the game detail drawer (#214).\r\n- Frame rate where you look for it: the pause menu pins the rate\r\n  (follow / 60 / 40 / 30, live), the game page sets the limit, and picture\r\n  and frame settings are grouped on a fifth tab (#213).\r\n- Upstream came in whole (38 commits): the fixes below, five new game\r\n  profiles, and the pipeline seed with `DM_DYN_FPS`.\r\n\r\n**Fixed**\r\n\r\n- Pokémon Sword and Shield: lakes and rivers rendered flat black — the\r\n  water's reflection sampled a cube probe through a one-face view and was\r\n  refused; such views widen to the whole cube now (upstream #530,\r\n  @rospec14).\r\n- The Legend of Zelda: Echoes of Wisdom: a save load hung (upstream #667,\r\n  @novasound6945).\r\n- Dying Light: Platinum Edition: the account-ID GetFriendList, purchase\r\n  notifications without a shop, and movies whose decoder overruns its\r\n  buffer (upstream #714/#715/#716, @Kolia2044).\r\n- Webbed: graphics memory statistics without a driver object (upstream\r\n  #712, @Kolia2044).\r\n- Fire Emblem: Three Houses: a handheld/docked switch restarts the\r\n  frame-rate governor, so it climbs back to 60 instead of staying at 40\r\n  (upstream #702, @rospec14).\r\n- PowerVR: zero-copy buffers map uncached (upstream #685, @DevPrice).\r\n- `DM_PIN_REPLAY=need` keeps the prime cores longer after a quick exit and\r\n  return (upstream #656, @StepwiseCord804).\r\n- Frame generation: a transient LSFG resource-build failure retries itself\r\n  instead of asking for a re-import; the credit survives full frame pairs;\r\n  an old `framegen_target=90` reads as No limit; the UI is localized.\r\n- The pause menu keeps its labels readable and scrolls overflowing tabs.\r\n\r\n### 游戏应用（APK）\r\n\r\n**更新之前**\r\n\r\n- 插帧默认关闭,也不是必须用。想用要自备 `Lossless.dll`(LSFG 3.1 Performance\r\n  着色器,从 Steam 版 Lossless Scaling 导出):应用内通过文件选择器导入,校验\r\n  通过才会启用。开关在暂停菜单的「画面」页,没导入可用的 DLL 之前不可用。\r\n  应用和安装包都不附带这个 DLL。\r\n\r\n**新功能**\r\n\r\n- 插帧(Android):可选的 2× 帧生成(Lossless Scaling LSFG)。60 FPS 目标或不\r\n  封顶两档;帧计数器分「渲染/显示/提交」三行;超分与锐化同样作用于生成帧。\r\n- 宽屏:暂停菜单新增「铺满屏幕」开关,20:9 手机上把画面拉伸铺满,实时生效。\r\n  王国之泪的 20:9 宽屏候选补丁也进了档案(未实测,默认不生效)。\r\n- GPU Turbo:游戏被 GPU 按住时向 GPU 申请高频,auto/need 两档,与新的帧率\r\n  钉住配合。\r\n- 外接显示回归:在游戏详情页的选项里开启,画面输出到外接屏。\r\n- 游戏 Mod:游戏详情抽屉新增按游戏的 RomFS Mod 管理(#214)。\r\n- 帧率控制更直接:暂停菜单可钉帧率(跟随/60/40/30,实时生效),游戏页可设\r\n  帧率上限,画面与帧率设置归组到构建抽屉的第五个标签页(#213)。\r\n- 上游整体同步(38 个提交):下面的修复、5 个新游戏档案,以及带 `DM_DYN_FPS`\r\n  的管线播种。\r\n\r\n**修复**\r\n\r\n- 宝可梦 剑/盾:湖面河面整片纯黑——水面反射读取立方体贴图时视图被收窄到\r\n  单面被拒,现在放宽到整个 cube(上游 #530,@rospec14)。\r\n- 塞尔达传说 智慧的回响:读存档卡死(上游 #667,@novasound6945)。\r\n- Dying Light: Platinum Edition:按账号 ID 拉好友列表、商店外的购买通知、\r\n  影片解码器越界写帧(上游 #714/#715/#716,@Kolia2044)。\r\n- Webbed:无驱动对象时的显存统计不再出错(上游 #712,@Kolia2044)。\r\n- 火焰纹章 风花雪月:手掌/底座切换后帧率治理器重新起步,回到 60 而不是停在\r\n  40(上游 #702,@rospec14)。\r\n- PowerVR:zero-copy 缓冲改 uncached 映射(上游 #685,@DevPrice)。\r\n- `DM_PIN_REPLAY=need` 快速切出再切回后把大核多留一会儿(上游 #656,\r\n  @StepwiseCord804)。\r\n- 插帧:临时的 LSFG 资源构建失败自动重试,不再要求重新导入;帧数额度跨完整\r\n  帧对保留;老 `framegen_target=90` 读作「不封顶」;界面已本地化。\r\n- 暂停菜单:标签文字保持可读,溢出的标签可滚动。\r\n\r\n### The game profiles (the package the player imports)\r\n\r\nNew on Android — import the package to play them (experimental: turn on the\r\nexperimental toggle on the game's page):\r\n\r\n- Yu-Gi-Oh! Legacy of the Duelist: Link Evolution — experimental (tested on\r\n  an AYN Odin 2, by @rospec14)\r\n- Fate/Samurai Remnant — experimental (tested on an AYN Odin 2, by\r\n  @rospec14, upstream #675)\r\n- NieR:Automata The End of YoRHa Edition (Asia) — experimental (upstream\r\n  #647, @AlanConstantino); this line's 1.0.3 patch rows ship in the same\r\n  profile, so both updates of the release play\r\n- DRAGON QUEST I & II HD-2D Remake — experimental (tested on a Xiaomi 15,\r\n  by @erpei)\r\n- Xenoblade Chronicles X: Definitive Edition — experimental (tested on a\r\n  Lenovo Legion Y700, by @mijuu); the profile carries this line's 1.0.2\r\n  allocator cuts and the Android alias headroom too\r\n\r\nChanged:\r\n\r\n- Pokémon Sword and Shield — the water fix ships in the profiles\r\n  (`DM_VK_CUBE_WIDEN=1`)\r\n- Fire Emblem: Three Houses — the governor restart on a handheld/docked\r\n  switch ships in the profile (`DM_ADAPT_OPMODE_RESET=1`)\r\n- Tears of the Kingdom — 20:9 wide-screen candidate CUTS (untested, no\r\n  effect until enabled)\r\n- Yu-Gi-Oh LotD LE holds 30 fps with `DM_GL_SWAP_INTERVAL`; Fate/Samurai\r\n  Remnant packs Turnip by default and drops the pipeline seed\r\n\r\n### 游戏档案(玩家导入的包)\r\n\r\n新增到 Android——导入新档案包后可玩(实验性:在游戏页打开实验开关):\r\n\r\n- 游戏王!决斗者遗产:链接进化 — 实验性(Odin 2 实测,@rospec14)\r\n- Fate/Samurai Remnant — 实验性(Odin 2 实测,@rospec14,上游 #675)\r\n- 尼尔:自动人形 The End of YoRHa Edition(亚洲版) — 实验性(上游 #647,\r\n  @AlanConstantino);同一档案带本线的 1.0.3 补丁行,两个更新版本都能跑\r\n- 勇者斗恶龙 I & II HD-2D Remake — 实验性(小米 15 实测,@erpei)\r\n- 异度神剑 X:终极版 — 实验性(Legion Y700 实测,@mijuu);档案带本线 1.0.2\r\n  的分配器裁剪与 Android 别名空间余量\r\n\r\n有变化(重新导入档案包才能拿到):\r\n\r\n- 宝可梦 剑/盾 — 水体修复写进档案(`DM_VK_CUBE_WIDEN=1`)\r\n- 火焰纹章 风花雪月 — 手掌/底座切换的治理器重启写进档案\r\n  (`DM_ADAPT_OPMODE_RESET=1`)\r\n- 塞尔达传说 王国之泪 — 20:9 宽屏候选补丁(未实测,默认不生效)\r\n- 游戏王 LotD LE 用 `DM_GL_SWAP_INTERVAL` 稳 30 帧;Fate/Samurai Remnant\r\n  默认打包 Turnip、撤管线种子\r\n\r\n### Community ports · 社区移植\r\n\r\n- @zFitness — #212 Motion aiming, #213 frame-rate pin and limit, #214\r\n  per-game RomFS mods\r\n- @rospec14 — Fate/Samurai Remnant (#675), Three Houses (#702), Pokémon\r\n  water (#530)\r\n- @novasound6945 — Echoes of Wisdom's save load (#667)\r\n- @Kolia2044 — Dying Light: Platinum Edition (#714/#715/#716), Webbed\r\n  (#712)\r\n- @DevPrice — PowerVR's uncached zero-copy (#685)\r\n- @AlanConstantino — NieR:Automata Asia (#647)\r\n- @StepwiseCord804 — the prime cores after a quick return (#656)\r\n- @erpei — DRAGON QUEST I & II HD-2D Remake\r\n- @mijuu — Xenoblade Chronicles X: Definitive Edition\r\n\r\nNote · 说明: the on-device regression of this build is still in progress\r\n(Tears of the Kingdom verified running); if you prefer stability, wait for\r\nthe regression conclusions before updating.\r\n说明:本版的真机回归仍在进行(王国之泪已实测可跑);求稳的话可以等回归结论\r\n出来再更新。\r\n\r\n<!-- qq-announced -->\r\n",
+        "uid": "apkvision_ports:mortal-kombat-11-136226:v1.0.26",
+        "source_id": "apkvision_ports",
+        "group": "apkvision",
+        "source_name": "APKVision — Android Ports & New Releases",
+        "platform": "Android (Port)",
+        "title": "Mortal Kombat 11 Full v1.0.26 (Android Port)",
+        "version": "v1.0.26",
+        "published_at": "2026-12-03T19:06:55Z",
+        "url": "https://apkvision.org/games/action/mortal-kombat-11-136226/",
+        "raw_summary": "Mortal Kombat 11 APK Download v1.0.26 free APK VISION .ORG Home\nGames\nAndroid Ports\nApps\nCollections\nTOP 100\nOrder table\n? Port author\nLight mode Site search Search games and apps Search Popular searches\nMinecraft GTA Poppy Playtime Resident Evil Stardew Valley Home Games Action Mortal Kombat 11 Mortal Kombat 11 APK\nv1.0.26 Full Port Offline Share Mortal Kombat 11 is a brutal fighting game developed by NetherRealm Studios and the eleventh main installment in the legendary Mortal Kombat franchise. The story follows the protectors of Earthrealm as they face a new threat in the form of Kronika, the Keeper of Time, who seeks to reshape history and create a new timeline. Featuring a cinematic story campaign with both returning and new characters, the game delivers intense one-on-one battles filled with devastating combos, spectacular special moves, and the series’ iconic Fatalities. Players can choose from a diverse roster of fighters, each with their own unique fighting style, abilities, and customizable variations, allowing them to personalize their appearance, weapons, and combat techniques. With its stunning visuals, detailed character animations, immersive environments, and signature over-the-top brutality, Mortal Kombat 11 offers a deep and spectacular fighting experience that continues the franchise’s long-running saga.\nDate 3.12.2026\nLatest Version v1.0.26\nGenre Action\nDeveloper NetherRealm Studios\nOS Version Android 10\nSupported languages English Supported languages in this APK.\nEnglish\n4.5 42 votes Rate this Game 4.50/5 (42 votes) Tags\nOffline Screenshots Download Mort",
         "highlights": [
-          "Frame generation is optional and off by default. It needs your own",
-          "Frame generation (Android): an optional 2× interpolation pass (Lossless",
-          "Wide screen: a Fill screen switch in the pause menu stretches the",
-          "GPU Turbo: when the game is GPU-bound the host asks the GPU for its high",
-          "The external display returns: run a game onto the external screen from",
-          "Per-game RomFS mods in the game detail drawer (#214).",
-          "Frame rate where you look for it: the pause menu pins the rate",
-          "Upstream came in whole (38 commits): the fixes below, five new game",
-          "Pokémon Sword and Shield: lakes and rivers rendered flat black — the",
-          "The Legend of Zelda: Echoes of Wisdom: a save load hung (upstream #667,",
-          "Dying Light: Platinum Edition: the account-ID GetFriendList, purchase",
-          "Webbed: graphics memory statistics without a driver object (upstream"
+          "Mortal Kombat 11 (Full v1.0.26) — Android Port"
         ],
-        "assets": [
-          {
-            "name": "nx2arm-profiles-r1-bf1e4edd.zip",
-            "size": 102715524,
-            "downloads": 1401
-          },
-          {
-            "name": "nx2arm-v0.4.1-alpha05-0-g99c66f25-linux-arm64-with-profiles.AppImage",
-            "size": 293038600,
-            "downloads": 280
-          },
-          {
-            "name": "nx2arm-v0.4.1-alpha05-0-g99c66f25-linux-arm64-with-profiles.manifest.json",
-            "size": 686,
-            "downloads": 82
-          },
-          {
-            "name": "nx2arm-v0.4.1-alpha05.apk",
-            "size": 281902376,
-            "downloads": 2431
-          }
-        ],
+        "assets": [],
         "extra": {
-          "prerelease": false,
-          "repo": "zFitness/nx2androidX",
-          "via": "github_api"
+          "edition": "Full",
+          "slug": "mortal-kombat-11-136226",
+          "via": "apkvision_ports"
         }
       },
       "score": {
         "freshness": 25,
-        "platform_heat": 20,
-        "user_value": 35,
-        "visual_proof": 15,
-        "total": 95,
+        "platform_heat": 23,
+        "user_value": 23,
+        "visual_proof": 6,
+        "total": 77,
         "matched_signals": [
-          "Siêu mới (14.5h)",
-          "Tăng FPS / Hiệu năng",
+          "Siêu mới (9.3h)",
           "Hỗ trợ game mới / Port mới",
           "Mở rộng hỗ trợ GPU/Chip/iOS",
           "Tính năng/tương thích mới",
-          "Sửa lỗi crash/âm thanh/chi tiết ẩn",
-          "Tựa game AAA/nổi tiếng",
-          "Có file build chính thức (4)"
+          "Tựa game AAA/nổi tiếng"
         ]
       },
       "is_seen": false
     },
     {
       "item": {
-        "uid": "apkvision_ports:far-cry-3-136162:v0.3.8",
+        "uid": "apkvision_ports:serious-sam-2-136224:v1.0",
         "source_id": "apkvision_ports",
         "group": "apkvision",
         "source_name": "APKVision — Android Ports & New Releases",
         "platform": "Android (Port)",
-        "title": "Far Cry 3 Full v0.3.8 (Android Port)",
-        "version": "v0.3.8",
-        "published_at": "2026-12-01T10:56:06Z",
-        "url": "https://apkvision.org/games/action/far-cry-3-136162/",
-        "raw_summary": "Far Cry 3 APK Download v0.3.8 free APK VISION .ORG Home\nGames\nAndroid Ports\nApps\nCollections\nTOP 100\nOrder table\n? Port author\nLight mode Site search Search games and apps Search Popular searches\nMinecraft GTA Poppy Playtime Resident Evil Stardew Valley Home Games Action Far Cry 3 Far Cry 3 APK\nv0.3.8 Full Port Share Far Cry 3 is an open-world first-person shooter set on a dangerous tropical island controlled by ruthless pirates and mercenaries. Play as Jason Brody, a young man fighting to rescue his kidnapped friends and escape the island. Explore dense jungles, hidden caves, and enemy outposts while hunting wildlife, crafting equipment, and upgrading your skills. Use stealth, powerful weapons, and vehicles to survive intense battles and confront the unpredictable pirate leader Vaas Montenegro in an action-packed adventure.\nDate 1.12.2026\nLatest Version v0.3.8\nGenre Action\nDeveloper Ubisoft\nOS Version Android 5.0\nSupported languages English Supported languages in this APK.\nEnglish\n4.2 124 votes Rate this Game 4.15/5 (124 votes) Screenshots Download Far Cry 3 APK free for Android v0.3.8 Full Port arm64-v8a This is an unofficial port of Far Cry 3 for Android with touchscreen controls. Enjoy the game!\nInstallation Instructions\nDownload and install the APK file.\nLaunch the app and select Game Files from the menu.\nTap Choose Folder and select the downloaded game files archive.\nChoose your preferred voice-over language.\nLaunch the game and enjoy!\nSystem Requirements\nAndroid: Android 8.0 – Android 15\nStorage Space: 4.23 GB\nRAM: 6–8 GB or more\nShow more Download APK v0.3.8 49.9 MB",
+        "title": "Serious Sam 2 Full v1.0 (Android Port)",
+        "version": "v1.0",
+        "published_at": "2026-12-03T18:11:16Z",
+        "url": "https://apkvision.org/games/action/serious-sam-2-136224/",
+        "raw_summary": "Serious Sam 2 APK Download v1.0 free APK VISION .ORG Home\nGames\nAndroid Ports\nApps\nCollections\nTOP 100\nOrder table\n? Port author\nLight mode Site search Search games and apps Search Popular searches\nMinecraft GTA Poppy Playtime Resident Evil Stardew Valley Home Games Action Serious Sam 2 Serious Sam 2 APK\nv1.0 Full Port Share Serious Sam 2 is a fast-paced first-person shooter that takes players on a wild adventure across colorful alien worlds. Play as Sam “Serious” Stone as he battles massive hordes of bizarre monsters in his mission to defeat the evil Mental. Explore exotic planets, use an arsenal of powerful weapons, and face gigantic bosses in action-packed battles. With chaotic combat, humorous characters, and a variety of vehicles, Serious Sam 2 delivers an explosive old-school shooting experience.\nDate 3.12.2026\nLatest Version v1.0\nGenre Action\nDeveloper Croteam\nOS Version Android 5.0\nSupported languages English Supported languages in this APK.\nEnglish\n4.2 26 votes Rate this Game 4.23/5 (26 votes) Download Serious Sam 2 APK free for Android v1.0 Full Port arm64-v8a This is an unofficial port of Serious Sam 2 for Android with touchscreen controls. Enjoy the game!\nAfter installing the APK, you will need to download an additional 3.7 GB of game data .\nShow more Download APK v1.0 177.53 MB · Full APK Works? 49 votes 86% Similar Popular Hot Grand Theft Auto: San Andreas\nGrand Theft Auto: Vice City\nGTA: San Andreas – Definitive\nResident Evil 4\nModern Combat 4: Zero Hour\nBully: Anniversary Edition\nHollow Knight: Silksong\nBlasphemous\nCuphead\nGTA 4 Mobile\nBrowse Action\nGrand Th",
         "highlights": [
-          "Far Cry 3 (Full v0.3.8) — Android Port",
-          "Android: Android 8.0 – Android 15 Storage Space: 4.23 GB RAM: 6–8 GB or more Show more Download APK v0.3.8 49.9 MB · Full APK Download OBB/Cache v0.3.8 6.83 GB OBB Works? 250 votes 76% Similar Popular"
+          "Serious Sam 2 (Full v1.0) — Android Port"
         ],
         "assets": [],
         "extra": {
           "edition": "Full",
-          "slug": "far-cry-3-136162",
+          "slug": "serious-sam-2-136224",
           "via": "apkvision_ports"
         }
       },
@@ -121,10 +85,10 @@
         "freshness": 25,
         "platform_heat": 23,
         "user_value": 22,
-        "visual_proof": 9,
-        "total": 79,
+        "visual_proof": 6,
+        "total": 76,
         "matched_signals": [
-          "Siêu mới (14.1h)",
+          "Siêu mới (10.2h)",
           "Hỗ trợ game mới / Port mới",
           "Tính năng/tương thích mới",
           "Sửa lỗi crash/âm thanh/chi tiết ẩn",
@@ -135,29 +99,29 @@
     },
     {
       "item": {
-        "uid": "eden_nightly:v1795995219.ef22d01ad2",
+        "uid": "eden_nightly:v1796325034.4ddefde5e1",
         "source_id": "eden_nightly",
         "group": "android_ios_emulators",
         "source_name": "Eden Emulator (Nightly CI)",
         "platform": "Android / PC (Switch Nightly)",
-        "title": "Eden Nightly - Nov 29 2026",
-        "version": "v1795995219.ef22d01ad2",
-        "published_at": "2026-11-30T01:37:58+01:00",
-        "url": "https://git.eden-emu.dev/eden-ci/nightly/releases/tag/v1795995219.ef22d01ad2",
-        "raw_summary": "Nightly build of commit [`ef22d01ad2`](https://git.eden-emu.dev/eden-emu/eden/compare/1cd2ecd562..ef22d01ad266118edfd67c7e04a07e4f019023a8).\n\n## Changelog\n\n- [cmake] fix: Fix cross-compiling for Android on Windows (#4812) [`ef22d01ad2`](https://git.eden-emu.dev/eden-emu/eden/commit/ef22d01ad266118edfd67c7e04a07e4f019023a8)\n  - PR #[4812](https://git.eden-emu.dev/eden-emu/eden/pulls/4812) merged on 2026-11-29 by Mike22\n\n\n# Packages\n\n## Targets\n\nEach build is optimized for a specific architecture and uses a specific compiler.\n\n- **aarch64/arm64**: For devices that use the armv8-a instruction set; e.g. Snapdragon X, all Android devices, and Apple Silicon Macs.\n- **amd64**: For devices that use the amd64 (aka x86_64) instruction set; this is exclusively used by Intel and AMD CPUs and is only found on desktops.\n- **v3**: For devices that use the x86_64-v3 instruction set or newer; this is found on Ryzen, Intel 4th Generation (Haswell), and newer.\n\n### PGO\n\nPGO builds usually perform ~10-30% better than standard builds, and are thus generally recommended for all users.\n\n## Linux\n\nLinux packages are distributed via AppImage.\n[zsync](https://zsync.moria.org.uk/) files are provided for easier updating, such as via\n[AM](https://github.com/ivan-hc/AM).\n\n| Build Type | Standard | PGO (Recommended) | Notes |\n|------------|----------|-----------|-------|\n| amd64 | [Standard AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-amd64-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-amd64-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-amd64-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-amd64-clang-pgo.AppImage.zsync)) |  |\n| Legacy amd64 | [Standard AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-legacy-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-legacy-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-legacy-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-legacy-clang-pgo.AppImage.zsync)) | Pre-Ryzen or Haswell CPUs (expect sadness) |\n| Steam Deck | [Standard AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-steamdeck-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-steamdeck-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-steamdeck-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-steamdeck-clang-pgo.AppImage.zsync)) | Zen 2 |\n| Zen 4 | [Standard AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-rog-ally-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-rog-ally-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-rog-ally-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-rog-ally-clang-pgo.AppImage.zsync)) | Zen 4 (AMD Z1/Z2, ROG Ally X, Legion Go S) |\n| ARM (aarch64) | [Standard AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-aarch64-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-aarch64-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-aarch64-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-aarch64-clang-pgo.AppImage.zsync)) |  |\n\n## Windows\n\nWindows packages are in-place zip files. Setup files are soon to come.\n\n| Build Type | Standard | PGO (Recommended) | Notes |\n|------------|----------|-------------------|-------|\n| amd64/x86_64 (MSVC) | [MSVC zip](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Windows-ef22d01ad2-amd64-msvc-standard.zip) |  | Use if you encounter graphical issues on other builds (e.g. Pokemon Scarlet & Violet) |\n| amd64/x86_64 v3 | [Standard zip](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Windows-ef22d01ad2-amd64-gcc-standard.zip) | [PGO zip](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Windows-ef22d01ad2-amd64-clang-pgo.zip) | Built with MinGW. Requires Ryzen, 4th gen Intel, or newer |\n| Zen 4 | [Standard zip](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Windows-ef22d01ad2-rog-ally-gcc-standard.zip) | [PGO zip](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Windows-ef22d01ad2-rog-ally-clang-pgo.zip) | Requires Zen 4 or newer (e.g. ROG Ally X, Legion Go S). Incompatible with Intel |\n| aarch64/arm64 | [Standard zip](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Windows-ef22d01ad2-arm64-clang-standard.zip) | [PGO zip](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Windows-ef22d01ad2-arm64-clang-pgo.zip) | Snapdragon devices |\n\n## Android\n\n\n| Build Type |  | Notes |\n|------------|--|-------|\n| Standard | [Standard APK](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Android-ef22d01ad2-standard.apk) |  | The standard build. Most users should use this. |\n| Genshin Spoof | [Genshin Spoof APK](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Android-ef22d01ad2-optimized.apk) |  | Spoofs Eden as Genshin Impact, which may enable optimizations/frame generation on some flagship devices. |\n| Legacy | [Legacy APK](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Android-ef22d01ad2-legacy.apk) |  | For Snapdragon 865 and other unsupported chipsets |\n\n## macOS\n\nmacOS comes in a DMG image. These builds are currently experimental, and you should expect major graphical glitches and crashes.\nIn order to run the app, you *may* need to go to System Settings -> Privacy & Security -> Security -> Allow untrusted app.\n\n- [macOS DMG](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-macOS-ef22d01ad2.dmg)\n\n## Torrent\n\nA torrent containing all artifacts. To use this, simply download the torrent and import it into your\nfavorite torrent client (BitTorrent only!), and artifacts will be downloaded automatically.\n- [Torrent](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-ef22d01ad2.torrent)",
+        "title": "Eden Nightly - Dec 03 2026",
+        "version": "v1796325034.4ddefde5e1",
+        "published_at": "2026-12-03T21:16:42+01:00",
+        "url": "https://git.eden-emu.dev/eden-ci/nightly/releases/tag/v1796325034.4ddefde5e1",
+        "raw_summary": "Nightly build of commit [`4ddefde5e1`](https://git.eden-emu.dev/eden-emu/eden/compare/ef22d01ad2..4ddefde5e1735304c7143d27d87f715709b88aa7).\n\n## Changelog\n\n- [qt_common] Use snprintf for hash print instead of sprintf (#4877) [`4ddefde5e1`](https://git.eden-emu.dev/eden-emu/eden/commit/4ddefde5e1735304c7143d27d87f715709b88aa7)\n  - PR #[4877](https://git.eden-emu.dev/eden-emu/eden/pulls/4877) merged on 2026-12-03 by crueter\n- [web_service] C++20 Modules port (#4876) [`5151bb1cc3`](https://git.eden-emu.dev/eden-emu/eden/commit/5151bb1cc3ebf300da4da24d0497c4d33e133a13)\n  - PR #[4876](https://git.eden-emu.dev/eden-emu/eden/pulls/4876) merged on 2026-12-03 by crueter\n- [desktop] Fix two build warnings (#4873) [`d1d4080712`](https://git.eden-emu.dev/eden-emu/eden/commit/d1d4080712812da81b1fadacbf57edef052d919d)\n  - PR #[4873](https://git.eden-emu.dev/eden-emu/eden/pulls/4873) merged on 2026-12-03 by crueter\n- [qt_common] Replace Frozen with a constexpr local map lookup (#4856) [`c810e17088`](https://git.eden-emu.dev/eden-emu/eden/commit/c810e17088c79186f9d91c111afa098fb9fd240d)\n  - PR #[4856](https://git.eden-emu.dev/eden-emu/eden/pulls/4856) merged on 2026-12-03 by crueter\n- [dynarmic] Fix unused parameter warnings (#4874) [`bbf2068371`](https://git.eden-emu.dev/eden-emu/eden/commit/bbf2068371185e8de2d269d629e8c75571dab420)\n  - PR #[4874](https://git.eden-emu.dev/eden-emu/eden/pulls/4874) merged on 2026-12-03 by crueter\n- [video_core, core] Fix remaining compiler warnings (#4875) [`8a72461b4a`](https://git.eden-emu.dev/eden-emu/eden/commit/8a72461b4a6a92eb9374e3fc42e0ea33b95ddee1)\n  - PR #[4875](https://git.eden-emu.dev/eden-emu/eden/pulls/4875) merged on 2026-12-03 by crueter\n- [hid] npad: disconnect doesn't reach application when multiple applet-resources are used (#4804) [`33bd5c78d6`](https://git.eden-emu.dev/eden-emu/eden/commit/33bd5c78d6f4d97e7c7d6167096e798b82da2c54)\n  - PR #[4804](https://git.eden-emu.dev/eden-emu/eden/pulls/4804) merged on 2026-12-02 by brickframe\n- [docs] Remove a few old declared dependencies (#4854) [`d27f2459ea`](https://git.eden-emu.dev/eden-emu/eden/commit/d27f2459eac10a99cea9ee8c391e34c0642fbe79)\n  - PR #[4854](https://git.eden-emu.dev/eden-emu/eden/pulls/4854) merged on 2026-12-02 by crueter\n- [cmake] Remove four instances of deprecated `make_directory` (#4853) [`2813b05972`](https://git.eden-emu.dev/eden-emu/eden/commit/2813b05972563138b2edc34436fd8f45d0c4655e)\n  - PR #[4853](https://git.eden-emu.dev/eden-emu/eden/pulls/4853) merged on 2026-12-02 by crueter\n- [frontend] Reset CPU backend to Dynarmic if NCE is unavailable (#4832) [`f18b1cb739`](https://git.eden-emu.dev/eden-emu/eden/commit/f18b1cb739f406e6f28e2669295df2e048837a72)\n  - PR #[4832](https://git.eden-emu.dev/eden-emu/eden/pulls/4832) merged on 2026-11-30 by crueter\n- [dist, android] Update translations from Transifex for Nov 30 (#4840) [`771caa5138`](https://git.eden-emu.dev/eden-emu/eden/commit/771caa5138f60fa3ebc9c40f974097c9f2bc3e51)\n  - PR #[4840](https://git.eden-emu.dev/eden-emu/eden/pulls/4840) merged on 2026-11-30 by Eden CI\n- [cmake] Add a macOS cross toolchain (#4835) [`a8076e2272`](https://git.eden-emu.dev/eden-emu/eden/commit/a8076e227229bfd73052723f62901495c734144f)\n  - PR #[4835](https://git.eden-emu.dev/eden-emu/eden/pulls/4835) merged on 2026-11-30 by crueter\n- [cmake] Miscellaneous GentooCross fixes (#4837) [`a1fa39ec70`](https://git.eden-emu.dev/eden-emu/eden/commit/a1fa39ec70fe0c27ac8bb9c83c87d0d5e90075f1)\n  - PR #[4837](https://git.eden-emu.dev/eden-emu/eden/pulls/4837) merged on 2026-11-30 by crueter\n- [fs] XCI above 4GiB is interpreted wrong on Windows (#4816) [`07756a895b`](https://git.eden-emu.dev/eden-emu/eden/commit/07756a895b9599b4f5cdf9e39bdb21467ed94e78)\n  - PR #[4816](https://git.eden-emu.dev/eden-emu/eden/pulls/4816) merged on 2026-11-30 by brickframe\n\n\n# Packages\n\n## Targets\n\nEach build is optimized for a specific architecture and uses a specific compiler.\n\n- **aarch64/arm64**: For devices that use the armv8-a instruction set; e.g. Snapdragon X, all Android devices, and Apple Silicon Macs.\n- **amd64**: For devices that use the amd64 (aka x86_64) instruction set; this is exclusively used by Intel and AMD CPUs and is only found on desktops.\n- **v3**: For devices that use the x86_64-v3 instruction set or newer; this is found on Ryzen, Intel 4th Generation (Haswell), and newer.\n\n### PGO\n\nPGO builds usually perform ~10-30% better than standard builds, and are thus generally recommended for all users.\n\n## Linux\n\nLinux packages are distributed via AppImage.\n[zsync](https://zsync.moria.org.uk/) files are provided for easier updating, such as via\n[AM](https://github.com/ivan-hc/AM).\n\n| Build Type | Standard | PGO (Recommended) | Notes |\n|------------|----------|-----------|-------|\n| amd64 | [Standard AppImage](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-4ddefde5e1-amd64-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-amd64-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-4ddefde5e1-amd64-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-amd64-clang-pgo.AppImage.zsync)) |  |\n| Legacy amd64 | [Standard AppImage](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-4ddefde5e1-legacy-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-legacy-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-4ddefde5e1-legacy-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-legacy-clang-pgo.AppImage.zsync)) | Pre-Ryzen or Haswell CPUs (expect sadness) |\n| Steam Deck | [Standard AppImage](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-4ddefde5e1-steamdeck-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-steamdeck-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-4ddefde5e1-steamdeck-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-steamdeck-clang-pgo.AppImage.zsync)) | Zen 2 |\n| Zen 4 | [Standard AppImage](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-4ddefde5e1-rog-ally-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-rog-ally-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-4ddefde5e1-rog-ally-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-rog-ally-clang-pgo.AppImage.zsync)) | Zen 4 (AMD Z1/Z2, ROG Ally X, Legion Go S) |\n| ARM (aarch64) | [Standard AppImage](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-4ddefde5e1-aarch64-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-aarch64-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-4ddefde5e1-aarch64-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-aarch64-clang-pgo.AppImage.zsync)) |  |\n\n## Windows\n\nWindows packages are in-place zip files. Setup files are soon to come.\n\n| Build Type | Standard | PGO (Recommended) | Notes |\n|------------|----------|-------------------|-------|\n| amd64/x86_64 (MSVC) | [MSVC zip](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Windows-4ddefde5e1-amd64-msvc-standard.zip) |  | Use if you encounter graphical issues on other builds (e.g. Pokemon Scarlet & Violet) |\n| amd64/x86_64 v3 | [Standard zip](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Windows-4ddefde5e1-amd64-gcc-standard.zip) | [PGO zip](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Windows-4ddefde5e1-amd64-clang-pgo.zip) | Built with MinGW. Requires Ryzen, 4th gen Intel, or newer |\n| Zen 4 | [Standard zip](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Windows-4ddefde5e1-rog-ally-gcc-standard.zip) | [PGO zip](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Windows-4ddefde5e1-rog-ally-clang-pgo.zip) | Requires Zen 4 or newer (e.g. ROG Ally X, Legion Go S). Incompatible with Intel |\n| aarch64/arm64 | [Standard zip](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Windows-4ddefde5e1-arm64-clang-standard.zip) | [PGO zip](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Windows-4ddefde5e1-arm64-clang-pgo.zip) | Snapdragon devices |\n\n## Android\n\n\n| Build Type |  | Notes |\n|------------|--|-------|\n| Standard | [Standard APK](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Android-4ddefde5e1-standard.apk) |  | The standard build. Most users should use this. |\n| Genshin Spoof | [Genshin Spoof APK](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Android-4ddefde5e1-optimized.apk) |  | Spoofs Eden as Genshin Impact, which may enable optimizations/frame generation on some flagship devices. |\n| Legacy | [Legacy APK](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Android-4ddefde5e1-legacy.apk) |  | For Snapdragon 865 and other unsupported chipsets |\n\n## macOS\n\nmacOS comes in a DMG image. These builds are currently experimental, and you should expect major graphical glitches and crashes.\nIn order to run the app, you *may* need to go to System Settings -> Privacy & Security -> Security -> Allow untrusted app.\n\n- [macOS DMG](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-macOS-4ddefde5e1.dmg)\n\n## Torrent\n\nA torrent containing all artifacts. To use this, simply download the torrent and import it into your\nfavorite torrent client (BitTorrent only!), and artifacts will be downloaded automatically.\n- [Torrent](https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-4ddefde5e1.torrent)",
         "highlights": [
-          "[cmake] fix: Fix cross-compiling for Android on Windows (#4812) ef22d01ad2",
-          "PR #4812 merged on 2026-11-29 by Mike22",
-          "aarch64/arm64: For devices that use the armv8-a instruction set; e.g. Snapdragon X, all Android devices, and Apple Silicon Macs.",
-          "amd64: For devices that use the amd64 (aka x86_64) instruction set; this is exclusively used by Intel and AMD CPUs and is only found on desktops.",
-          "v3: For devices that use the x86_64-v3 instruction set or newer; this is found on Ryzen, Intel 4th Generation (Haswell), and newer.",
-          "Build Type — Standard",
-          "amd64 — [Standard AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-amd64-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-amd64-gcc-standar",
-          "Legacy amd64 — [Standard AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-legacy-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-legacy-gc",
-          "Steam Deck — [Standard AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-steamdeck-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-steamdec",
-          "Zen 4 — [Standard AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-rog-ally-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-rog-ally-gcc-s",
-          "ARM (aarch64) — [Standard AppImage](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-ef22d01ad2-aarch64-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1795995219.ef22d01ad2/Eden-Linux-aarch64",
-          "Build Type — Standard"
+          "[qt_common] Use snprintf for hash print instead of sprintf (#4877) 4ddefde5e1",
+          "PR #4877 merged on 2026-12-03 by crueter",
+          "[web_service] C++20 Modules port (#4876) 5151bb1cc3",
+          "PR #4876 merged on 2026-12-03 by crueter",
+          "[desktop] Fix two build warnings (#4873) d1d4080712",
+          "PR #4873 merged on 2026-12-03 by crueter",
+          "[qt_common] Replace Frozen with a constexpr local map lookup (#4856) c810e17088",
+          "PR #4856 merged on 2026-12-03 by crueter",
+          "[dynarmic] Fix unused parameter warnings (#4874) bbf2068371",
+          "PR #4874 merged on 2026-12-03 by crueter",
+          "[video_core, core] Fix remaining compiler warnings (#4875) 8a72461b4a",
+          "PR #4875 merged on 2026-12-03 by crueter"
         ],
         "assets": [],
         "extra": {
@@ -166,13 +130,13 @@
         }
       },
       "score": {
-        "freshness": 21,
+        "freshness": 25,
         "platform_heat": 19,
         "user_value": 21,
         "visual_proof": 11,
-        "total": 72,
+        "total": 76,
         "matched_signals": [
-          "Mới trong 72h (48h)",
+          "Siêu mới (8.1h)",
           "Mở rộng hỗ trợ GPU/Chip/iOS",
           "Tính năng/tương thích mới",
           "Sửa lỗi crash/âm thanh/chi tiết ẩn",
@@ -183,58 +147,21 @@
     },
     {
       "item": {
-        "uid": "apkvision_ports:resident-evil-6-136153:v0.1.14",
-        "source_id": "apkvision_ports",
-        "group": "apkvision",
-        "source_name": "APKVision — Android Ports & New Releases",
-        "platform": "Android (Port)",
-        "title": "Resident Evil 6 Full v0.1.14 (Android Port)",
-        "version": "v0.1.14",
-        "published_at": "2026-12-01T13:48:53Z",
-        "url": "https://apkvision.org/games/resident-evil-6-136153/",
-        "raw_summary": "Resident Evil 6 APK Download v0.1.14 free APK VISION .ORG Home\nGames\nAndroid Ports\nApps\nCollections\nTOP 100\nOrder table\n? Port author\nLight mode Site search Search games and apps Search Popular searches\nMinecraft GTA Poppy Playtime Resident Evil Stardew Valley Home Games Action Resident Evil 6 Resident Evil 6 APK\nv0.1.14 Full Port Offline Share Resident Evil 6 is an action-packed survival horror game developed by Capcom, featuring an ambitious story that follows several familiar and new characters as they struggle to stop a global outbreak of the deadly C-virus. Players take control of iconic series protagonists Leon S. Kennedy, Chris Redfield, and Ada Wong, alongside newcomer Jake Muller, across four interconnected campaigns set in North America, Eastern Europe, and China. Each campaign offers a distinct gameplay experience, combining intense third-person shooting, exploration, cinematic action sequences, puzzle-solving, and encounters with terrifying infected creatures and powerful bio-organic monsters. The game introduces an updated combat system that allows players to shoot while moving, perform evasive maneuvers, slide, roll, and use a variety of melee attacks. With its multiple perspectives, branching storylines, diverse enemies, and a blend of survival horror and fast-paced action, Resident Evil 6 delivers one of the most expansive and action-oriented entries in the series.\nDate 1.12.2026\nLatest Version v0.1.14\nGenre Action\nDeveloper CAPCOM CO.\nOS Version Android 11\nSupported languages English Supported languages in this APK.\nEnglish\n4.0 69 votes Rate this Game 3.96/",
-        "highlights": [
-          "Resident Evil 6 (Full v0.1.14) — Android Port"
-        ],
-        "assets": [],
-        "extra": {
-          "edition": "Full",
-          "slug": "resident-evil-6-136153",
-          "via": "apkvision_ports"
-        }
-      },
-      "score": {
-        "freshness": 25,
-        "platform_heat": 23,
-        "user_value": 17,
-        "visual_proof": 6,
-        "total": 71,
-        "matched_signals": [
-          "Siêu mới (11.2h)",
-          "Hỗ trợ game mới / Port mới",
-          "Tính năng/tương thích mới",
-          "Tựa game AAA/nổi tiếng"
-        ]
-      },
-      "is_seen": false
-    },
-    {
-      "item": {
-        "uid": "nxnative:2b42f47",
+        "uid": "nxnative:461381c",
         "source_id": "nxnative",
         "group": "native_aot",
         "source_name": "nxnative",
         "platform": "iOS / iPadOS / macOS (Switch AOT)",
-        "title": "nxnative — Commit 2b42f47: host/ldn: add AP/Station local wireless and pctl/friends opt-in under…",
-        "version": "commit-2b42f47",
-        "published_at": "2026-12-02T00:58:42Z",
-        "url": "https://github.com/seedds/nxnative/commit/2b42f47cfcaf5e142d4d7b9c6d65afb630a19e38",
-        "raw_summary": "- host/ldn: add AP/Station local wireless and pctl/friends opt-in under…\n- game: port Voice of Cards: The Beasts of Burden 1.0.1\n- game/starlink: default to 60 fps with display pacing\n- game: port Monument Valley 3 1.5.20461",
+        "title": "nxnative — Commit 461381c: game/star-ocean: select 60 Hz updates and presents together",
+        "version": "commit-461381c",
+        "published_at": "2026-12-04T04:11:11Z",
+        "url": "https://github.com/seedds/nxnative/commit/461381c8fa30b835753287aa67fee66df0c69202",
+        "raw_summary": "- game/star-ocean: select 60 Hz updates and presents together\n- host/mac: add DM_KEYMAP and DM_PAD_MAP remapping with saved launcher …\n- ios/input: add physical keyboard support via GCKeyboard (PR #179)\n- games/profiles: drop re-committed shader split tables and guard again…",
         "highlights": [
-          "host/ldn: add AP/Station local wireless and pctl/friends opt-in under…",
-          "game: port Voice of Cards: The Beasts of Burden 1.0.1",
-          "game/starlink: default to 60 fps with display pacing",
-          "game: port Monument Valley 3 1.5.20461"
+          "game/star-ocean: select 60 Hz updates and presents together",
+          "host/mac: add DM_KEYMAP and DM_PAD_MAP remapping with saved launcher …",
+          "ios/input: add physical keyboard support via GCKeyboard (PR #179)",
+          "games/profiles: drop re-committed shader split tables and guard again…"
         ],
         "assets": [],
         "extra": {
@@ -245,88 +172,148 @@
       "score": {
         "freshness": 25,
         "platform_heat": 24,
-        "user_value": 7,
+        "user_value": 11,
         "visual_proof": 9,
-        "total": 65,
+        "total": 69,
         "matched_signals": [
-          "Siêu mới (0.0h)",
-          "Tăng FPS / Hiệu năng"
+          "Siêu mới (0.2h)",
+          "Mở rộng hỗ trợ GPU/Chip/iOS",
+          "Sửa lỗi crash/âm thanh/chi tiết ẩn"
         ]
       },
       "is_seen": false
     },
     {
       "item": {
-        "uid": "ios_ports_news:take-two-shuts-down-fan-made-gta-5-iphone-port-w:20261125",
-        "source_id": "ios_ports_news",
-        "group": "ios_ports",
-        "source_name": "iOS / iPhone Game Ports News (Google News RSS)",
-        "platform": "iOS / iPadOS (Port)",
-        "title": "Take-Two Shuts Down Fan-Made GTA 5 iPhone Port With Cease-and-Desist Letter",
-        "version": "20261125",
-        "published_at": "2026-11-25T16:05:00Z",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15OWxiTUFoTnE2VmpLNDRBZ2VqUFhTQXJEQkxwV2tGU3JmZFM5S2pMdWtYcE1sa2hFME9wLVBvVlB5VFlsWjZhYTBVZk5pZ2xnYjY0WXp0cjJwdS1qQkxMMVQyZlZjalRKWHFJcmFtU1d3N19STFE?oc=5",
-        "raw_summary": "Take-Two Shuts Down Fan-Made GTA 5 iPhone Port With Cease-and-Desist Letter - BigGo Finance\nTake-Two Shuts Down Fan-Made GTA 5 iPhone Port With Cease-and-Desist Letter BigGo Finance",
+        "uid": "apkvision_ports:cyberpunk-2077-77629:v0.1.256-bringup",
+        "source_id": "apkvision_ports",
+        "group": "apkvision",
+        "source_name": "APKVision — Android Ports & New Releases",
+        "platform": "Android (Port)",
+        "title": "Cyberpunk 2077 Full v0.1.256-bringup (Android Port)",
+        "version": "v0.1.256-bringup",
+        "published_at": "2026-12-03T16:45:10Z",
+        "url": "https://apkvision.org/games/action/cyberpunk-2077-77629/",
+        "raw_summary": "APKVision Android Port: Cyberpunk 2077 v0.1.256-bringup",
         "highlights": [
-          "Take-Two Shuts Down Fan-Made GTA 5 iPhone Port With Cease-and-Desist Letter",
-          "Take-Two Shuts Down Fan-Made GTA 5 iPhone Port With Cease-and-Desist Letter BigGo Finance",
-          "Nguồn tin công khai: BigGo Finance"
+          "Cyberpunk 2077 (Full v0.1.256-bringup) — Android Port"
         ],
         "assets": [],
         "extra": {
-          "via": "rss_filtered",
-          "publisher": "BigGo Finance"
+          "edition": "Full",
+          "slug": "cyberpunk-2077-77629",
+          "via": "apkvision_ports"
         }
       },
       "score": {
-        "freshness": 14,
+        "freshness": 25,
         "platform_heat": 23,
-        "user_value": 18,
-        "visual_proof": 9,
-        "total": 64,
+        "user_value": 12,
+        "visual_proof": 6,
+        "total": 66,
         "matched_signals": [
-          "Trong 7 ngày",
+          "Siêu mới (11.7h)",
           "Hỗ trợ game mới / Port mới",
-          "Mở rộng hỗ trợ GPU/Chip/iOS",
-          "Tựa game AAA/nổi tiếng"
+          "Tính năng/tương thích mới"
         ]
       },
       "is_seen": false
     },
     {
       "item": {
-        "uid": "ios_ports_news:i-am-complying-with-it-creator-of-unofficial-gta:20261125",
-        "source_id": "ios_ports_news",
-        "group": "ios_ports",
-        "source_name": "iOS / iPhone Game Ports News (Google News RSS)",
-        "platform": "iOS / iPadOS (Port)",
-        "title": "'I Am Complying With It' — Creator of Unofficial GTA 5 iPhone Port Ends Project After Take-Two Cease and Desist",
-        "version": "20261125",
-        "published_at": "2026-11-25T15:44:55Z",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XOERkaVQyOTVRLWpNbmpGUWw2TkxieXpVQ1FTb2NtSnpzZU5SWEF2MEFfX19ETEtVcnp3N2Zvc3p1Y01JbW4yRFF3YzZ6Z2FFckZXdnROUGluNWRheVJib0l4cTFUcmhRTTZDN2RZVm1SWU9fSkhR?oc=5",
-        "raw_summary": "'I Am Complying With It' — Creator of Unofficial GTA 5 iPhone Port Ends Project After Take-Two Cease and Desist - IGN\n'I Am Complying With It' — Creator of Unofficial GTA 5 iPhone Port Ends Project After Take-Two Cease and Desist IGN",
+        "uid": "apkvision_ports:trackmania-united-forever-136213:v0.1.0",
+        "source_id": "apkvision_ports",
+        "group": "apkvision",
+        "source_name": "APKVision — Android Ports & New Releases",
+        "platform": "Android (Port)",
+        "title": "Trackmania United Forever Full v0.1.0 (Android Port)",
+        "version": "v0.1.0",
+        "published_at": "2026-12-03T06:15:19Z",
+        "url": "https://apkvision.org/games/racing/trackmania-united-forever-136213/",
+        "raw_summary": "APKVision Android Port: Trackmania United Forever v0.1.0",
         "highlights": [
-          "'I Am Complying With It' — Creator of Unofficial GTA 5 iPhone Port Ends Project After Take-Two Cease and Desist",
-          "'I Am Complying With It' — Creator of Unofficial GTA 5 iPhone Port Ends Project After Take-Two Cease and Desist IGN",
-          "Nguồn tin công khai: IGN"
+          "Trackmania United Forever (Full v0.1.0) — Android Port"
         ],
         "assets": [],
         "extra": {
-          "via": "rss_filtered",
-          "publisher": "IGN"
+          "edition": "Full",
+          "slug": "trackmania-united-forever-136213",
+          "via": "apkvision_ports"
         }
       },
       "score": {
-        "freshness": 14,
+        "freshness": 25,
         "platform_heat": 23,
-        "user_value": 18,
-        "visual_proof": 9,
-        "total": 64,
+        "user_value": 12,
+        "visual_proof": 6,
+        "total": 66,
         "matched_signals": [
-          "Trong 7 ngày",
+          "Siêu mới (22.2h)",
           "Hỗ trợ game mới / Port mới",
-          "Mở rộng hỗ trợ GPU/Chip/iOS",
-          "Tựa game AAA/nổi tiếng"
+          "Tính năng/tương thích mới"
+        ]
+      },
+      "is_seen": false
+    },
+    {
+      "item": {
+        "uid": "nx2android_x:v0.4.1-alpha06",
+        "source_id": "nx2android_x",
+        "group": "native_aot",
+        "source_name": "nx2androidX",
+        "platform": "Android (Switch AOT / Port Fork)",
+        "title": "v0.4.1-alpha06",
+        "version": "v0.4.1-alpha06",
+        "published_at": "2026-12-02T08:40:25Z",
+        "url": "https://github.com/zFitness/nx2arm/releases/tag/v0.4.1-alpha06",
+        "raw_summary": "## What's new · 更新内容\r\n\r\nThis update centers on **build packs**: a per-game fix now builds into a named pack you can export, import, and share. A catalog is online at <https://zfitness.github.io/nx2a-config-packages/> — download a pack somebody else fixed and import it; using a pack never needs AI, the assistant is only for making fixes. Packs record which app version they fit, and the app warns when one may not fit yours, so swap packs with players on the same version. Old AI fix cases convert to build packs in one tap from the assistant (\"Fixes to build packs\"). The frame-generation `Lossless.dll` is imported once for all games now, instead of once per game.\r\n\r\n本次更新以**构建包**为核心：设备上做出的单游戏修复现在构建成命名构建包，可导出、导入、分享。构建包目录站已上线（<https://zfitness.github.io/nx2a-config-packages/>）——下载别人修好的包导入即可，使用完全不需要 AI，AI 只在制作修复时需要。每个包记录适配的应用版本，不匹配时应用会提示，请与同版本的玩家互传。旧的 AI 修复案例可在助手里一键转换为构建包（「修复转构建包」）。插帧 `Lossless.dll` 改为导入一次、全部游戏共用，不再每个游戏导一次。\r\n\r\n## Before you update · 更新之前\r\n\r\n- Build packs are tied to the app's version: a pack made on 0.4.1 fits every 0.4.1 alpha, and each pack records the version it was built on. The app tells you when one may not fit your build.\r\n- 构建包和应用版本绑定：0.4.1 上做的包适配所有 0.4.1 的 alpha，每个包都记录适配版本。版本对不上或代码变了，应用会提示「与新版代码可能不兼容」。\r\n- Frame generation still needs your own `Lossless.dll`; the app never ships it. What is new: import it once and every game picks it up.\r\n- 插帧仍要自备 `Lossless.dll`，应用依旧不附带。新的是：导入一次，所有游戏都能用。\r\n\r\n## The game profiles package · 游戏 profiles 包\r\n\r\nThe profiles package did not change in this release — a re-import buys nothing.\r\n\r\n本次 profiles 包没有变化，重新导入没有收益。\r\n\r\n## Community ports · 社区移植\r\n\r\n- **@zFitness** — #221: feat(android): share the imported Lossless.dll across games\r\n- **@zFitness** — #224: feat(configs): device build configs - fix packs, harvest, serial lock\r\n\r\n<!-- qq-announced -->\r\n",
+        "highlights": [
+          "Build packs are tied to the app's version: a pack made on 0.4.1 fits every 0.4.1 alpha, and each pack records the version it was built on. The app tells you when one may not fit your build.",
+          "构建包和应用版本绑定：0.4.1 上做的包适配所有 0.4.1 的 alpha，每个包都记录适配版本。版本对不上或代码变了，应用会提示「与新版代码可能不兼容」。",
+          "Frame generation still needs your own Lossless.dll; the app never ships it. What is new: import it once and every game picks it up.",
+          "插帧仍要自备 Lossless.dll，应用依旧不附带。新的是：导入一次，所有游戏都能用。",
+          "@zFitness — #221: feat(android): share the imported Lossless.dll across games",
+          "@zFitness — #224: feat(configs): device build configs - fix packs, harvest, serial lock"
+        ],
+        "assets": [
+          {
+            "name": "nx2arm-profiles-r1-bf1e4edd.zip",
+            "size": 102715524,
+            "downloads": 2044
+          },
+          {
+            "name": "nx2arm-v0.4.1-alpha06-0-ga3e1b326-linux-arm64-with-profiles.AppImage",
+            "size": 293079560,
+            "downloads": 580
+          },
+          {
+            "name": "nx2arm-v0.4.1-alpha06-0-ga3e1b326-linux-arm64-with-profiles.manifest.json",
+            "size": 686,
+            "downloads": 133
+          },
+          {
+            "name": "nx2arm-v0.4.1-alpha06.apk",
+            "size": 280281915,
+            "downloads": 4950
+          }
+        ],
+        "extra": {
+          "prerelease": false,
+          "repo": "zFitness/nx2androidX",
+          "via": "github_api"
+        }
+      },
+      "score": {
+        "freshness": 21,
+        "platform_heat": 20,
+        "user_value": 10,
+        "visual_proof": 15,
+        "total": 66,
+        "matched_signals": [
+          "Mới trong 72h (44h)",
+          "Tính năng/tương thích mới",
+          "Sửa lỗi crash/âm thanh/chi tiết ẩn",
+          "Có file build chính thức (4)"
         ]
       },
       "is_seen": false
@@ -557,25 +544,25 @@
     },
     {
       "item": {
-        "uid": "android_ports_news:call-of-duty-modern-warfare-3-android-port-expla:20261129",
+        "uid": "android_ports_news:gran-turismo-4-revisited-ps2-android-port-odin-2:20261201",
         "source_id": "android_ports_news",
         "group": "apkvision",
         "source_name": "Android Game Ports News (Google News RSS)",
         "platform": "Android (Port)",
-        "title": "Call of Duty: Modern Warfare 3 Android Port Explained",
-        "version": "20261129",
-        "published_at": "2026-11-29T07:21:01Z",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYkxIeHItUlE2ZjMyWHNOWmhKdEdHdjFIM0xCM21NTTctR284Q2hKTE5Ca0lvMG9jQXdkd05YZ25zZWtmdlJOTFBlQVhSYzg5bzhKWVpsRmprYk52eGFzSl9JRXZmclhtcVdSWTBsZ0lIY1RkRVpyRVpBcGdsMXVuWUhrWG82dlk?oc=5",
-        "raw_summary": "Call of Duty: Modern Warfare 3 Android Port Explained - destroy all fanboys!\nCall of Duty: Modern Warfare 3 Android Port Explained destroy all fanboys!",
+        "title": "Gran Turismo 4 Revisited (PS2) | Android Port | Odin 2 Portal",
+        "version": "20261201",
+        "published_at": "2026-12-01T11:13:22Z",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zMzNEVWNkckRlSFJjaFh1ZUZBdXpYOEJyOHV4WllDQ1BPcDd0NTI0R2F0U1lCUzhCS0w4SVlXaVlvUQ?oc=5",
+        "raw_summary": "Gran Turismo 4 Revisited (PS2) | Android Port | Odin 2 Portal - YouTube\nGran Turismo 4 Revisited (PS2) | Android Port | Odin 2 Portal YouTube",
         "highlights": [
-          "Call of Duty: Modern Warfare 3 Android Port Explained",
-          "Call of Duty: Modern Warfare 3 Android Port Explained destroy all fanboys!",
-          "Nguồn tin công khai: destroy all fanboys!"
+          "Gran Turismo 4 Revisited (PS2) | Android Port | Odin 2 Portal",
+          "Gran Turismo 4 Revisited (PS2) | Android Port | Odin 2 Portal YouTube",
+          "Nguồn tin công khai: YouTube"
         ],
         "assets": [],
         "extra": {
           "via": "rss_filtered",
-          "publisher": "destroy all fanboys!"
+          "publisher": "YouTube"
         }
       },
       "score": {
@@ -585,80 +572,7 @@
         "visual_proof": 9,
         "total": 63,
         "matched_signals": [
-          "Mới trong 72h (66h)",
-          "Hỗ trợ game mới / Port mới",
-          "Tính năng/tương thích mới"
-        ]
-      },
-      "is_seen": false
-    },
-    {
-      "item": {
-        "uid": "android_ports_news:developer-releases-unofficial-android-port-of-pa:20261130",
-        "source_id": "android_ports_news",
-        "group": "apkvision",
-        "source_name": "Android Game Ports News (Google News RSS)",
-        "platform": "Android (Port)",
-        "title": "Developer Releases Unofficial Android Port of Painkiller",
-        "version": "20261130",
-        "published_at": "2026-11-30T16:24:37Z",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1pNZjZhZ0xyX3pSa2lfR1Vnc3kzNklqdkhJLWF0YXhmZnJCcXpSb3BrS3F6SGhRZlQ5OUsyemt2aFhfY1NGSUJjMC1MVFJCaHBKYW1wTHBBTlI0bVFuU3BiTXJ5WDk0LWpHMmZzdmN3RUNuQ2h5REdpYjVKamMwOWRibTI2ZzRBUHpNMGs0ems?oc=5",
-        "raw_summary": "Developer Releases Unofficial Android Port of Painkiller - Wisevoter\nDeveloper Releases Unofficial Android Port of Painkiller Wisevoter",
-        "highlights": [
-          "Developer Releases Unofficial Android Port of Painkiller",
-          "Developer Releases Unofficial Android Port of Painkiller Wisevoter",
-          "Nguồn tin công khai: Wisevoter"
-        ],
-        "assets": [],
-        "extra": {
-          "via": "rss_filtered",
-          "publisher": "Wisevoter"
-        }
-      },
-      "score": {
-        "freshness": 21,
-        "platform_heat": 21,
-        "user_value": 12,
-        "visual_proof": 9,
-        "total": 63,
-        "matched_signals": [
-          "Mới trong 72h (33h)",
-          "Hỗ trợ game mới / Port mới",
-          "Tính năng/tương thích mới"
-        ]
-      },
-      "is_seen": false
-    },
-    {
-      "item": {
-        "uid": "apkvision_ports:silver-pines-136146:v1.0",
-        "source_id": "apkvision_ports",
-        "group": "apkvision",
-        "source_name": "APKVision — Android Ports & New Releases",
-        "platform": "Android (Port)",
-        "title": "Silver Pines Full v1.0 (Android Port)",
-        "version": "v1.0",
-        "published_at": "2026-11-30T19:25:50Z",
-        "url": "https://apkvision.org/games/action/silver-pines-136146/",
-        "raw_summary": "APKVision Android Port: Silver Pines v1.0",
-        "highlights": [
-          "Silver Pines (Full v1.0) — Android Port"
-        ],
-        "assets": [],
-        "extra": {
-          "edition": "Full",
-          "slug": "silver-pines-136146",
-          "via": "apkvision_ports"
-        }
-      },
-      "score": {
-        "freshness": 21,
-        "platform_heat": 23,
-        "user_value": 12,
-        "visual_proof": 6,
-        "total": 62,
-        "matched_signals": [
-          "Mới trong 72h (30h)",
+          "Mới trong 72h (65h)",
           "Hỗ trợ game mới / Port mới",
           "Tính năng/tương thích mới"
         ]
@@ -693,7 +607,7 @@
           {
             "name": "banana-native-pokopia.apk",
             "size": 32556388,
-            "downloads": 13050
+            "downloads": 13594
           }
         ],
         "extra": {
@@ -720,34 +634,109 @@
     },
     {
       "item": {
-        "uid": "android_ports_news:tactics-ogre-the-knight-of-lodis-gba-android-por:20261118",
-        "source_id": "android_ports_news",
-        "group": "apkvision",
-        "source_name": "Android Game Ports News (Google News RSS)",
-        "platform": "Android (Port)",
-        "title": "Tactics Ogre: The Knight of Lodis (GBA) | Android Port | Odin 2 Portal",
-        "version": "20261118",
-        "published_at": "2026-11-18T11:46:18Z",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5iSzJqQVlXb2lUNHZrRmJXaDZ2WnppOEd3R2p3bHR1RnNoclNDcUlxMDVWVDRsX2FBYzhfYUlEVVBEQQ?oc=5",
-        "raw_summary": "Tactics Ogre: The Knight of Lodis (GBA) | Android Port | Odin 2 Portal - YouTube\nTactics Ogre: The Knight of Lodis (GBA) | Android Port | Odin 2 Portal YouTube",
+        "uid": "ios_ports_news:take-two-shuts-down-fan-made-gta-5-iphone-port-w:20261125",
+        "source_id": "ios_ports_news",
+        "group": "ios_ports",
+        "source_name": "iOS / iPhone Game Ports News (Google News RSS)",
+        "platform": "iOS / iPadOS (Port)",
+        "title": "Take-Two Shuts Down Fan-Made GTA 5 iPhone Port With Cease-and-Desist Letter",
+        "version": "20261125",
+        "published_at": "2026-11-25T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15OWxiTUFoTnE2VmpLNDRBZ2VqUFhTQXJEQkxwV2tGU3JmZFM5S2pMdWtYcE1sa2hFME9wLVBvVlB5VFlsWjZhYTBVZk5pZ2xnYjY0WXp0cjJwdS1qQkxMMVQyZlZjalRKWHFJcmFtU1d3N19STFE?oc=5",
+        "raw_summary": "Take-Two Shuts Down Fan-Made GTA 5 iPhone Port With Cease-and-Desist Letter - BigGo Finance\nTake-Two Shuts Down Fan-Made GTA 5 iPhone Port With Cease-and-Desist Letter BigGo Finance",
         "highlights": [
-          "Tactics Ogre: The Knight of Lodis (GBA) | Android Port | Odin 2 Portal",
-          "Tactics Ogre: The Knight of Lodis (GBA) | Android Port | Odin 2 Portal YouTube",
-          "Nguồn tin công khai: YouTube"
+          "Take-Two Shuts Down Fan-Made GTA 5 iPhone Port With Cease-and-Desist Letter",
+          "Take-Two Shuts Down Fan-Made GTA 5 iPhone Port With Cease-and-Desist Letter BigGo Finance",
+          "Nguồn tin công khai: BigGo Finance"
         ],
         "assets": [],
         "extra": {
           "via": "rss_filtered",
-          "publisher": "YouTube"
+          "publisher": "BigGo Finance"
         }
       },
       "score": {
         "freshness": 8,
+        "platform_heat": 23,
+        "user_value": 18,
+        "visual_proof": 9,
+        "total": 58,
+        "matched_signals": [
+          "Hỗ trợ game mới / Port mới",
+          "Mở rộng hỗ trợ GPU/Chip/iOS",
+          "Tựa game AAA/nổi tiếng"
+        ]
+      },
+      "is_seen": false
+    },
+    {
+      "item": {
+        "uid": "ios_ports_news:i-am-complying-with-it-creator-of-unofficial-gta:20261125",
+        "source_id": "ios_ports_news",
+        "group": "ios_ports",
+        "source_name": "iOS / iPhone Game Ports News (Google News RSS)",
+        "platform": "iOS / iPadOS (Port)",
+        "title": "'I Am Complying With It' — Creator of Unofficial GTA 5 iPhone Port Ends Project After Take-Two Cease and Desist",
+        "version": "20261125",
+        "published_at": "2026-11-25T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XOERkaVQyOTVRLWpNbmpGUWw2TkxieXpVQ1FTb2NtSnpzZU5SWEF2MEFfX19ETEtVcnp3N2Zvc3p1Y01JbW4yRFF3YzZ6Z2FFckZXdnROUGluNWRheVJib0l4cTFUcmhRTTZDN2RZVm1SWU9fSkhR?oc=5",
+        "raw_summary": "'I Am Complying With It' — Creator of Unofficial GTA 5 iPhone Port Ends Project After Take-Two Cease and Desist - IGN\n'I Am Complying With It' — Creator of Unofficial GTA 5 iPhone Port Ends Project After Take-Two Cease and Desist IGN",
+        "highlights": [
+          "'I Am Complying With It' — Creator of Unofficial GTA 5 iPhone Port Ends Project After Take-Two Cease and Desist",
+          "'I Am Complying With It' — Creator of Unofficial GTA 5 iPhone Port Ends Project After Take-Two Cease and Desist IGN",
+          "Nguồn tin công khai: IGN"
+        ],
+        "assets": [],
+        "extra": {
+          "via": "rss_filtered",
+          "publisher": "IGN"
+        }
+      },
+      "score": {
+        "freshness": 8,
+        "platform_heat": 23,
+        "user_value": 18,
+        "visual_proof": 9,
+        "total": 58,
+        "matched_signals": [
+          "Hỗ trợ game mới / Port mới",
+          "Mở rộng hỗ trợ GPU/Chip/iOS",
+          "Tựa game AAA/nổi tiếng"
+        ]
+      },
+      "is_seen": false
+    },
+    {
+      "item": {
+        "uid": "android_ports_news:call-of-duty-modern-warfare-3-android-port-expla:20261129",
+        "source_id": "android_ports_news",
+        "group": "apkvision",
+        "source_name": "Android Game Ports News (Google News RSS)",
+        "platform": "Android (Port)",
+        "title": "Call of Duty: Modern Warfare 3 Android Port Explained",
+        "version": "20261129",
+        "published_at": "2026-11-29T07:21:01Z",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYkxIeHItUlE2ZjMyWHNOWmhKdEdHdjFIM0xCM21NTTctR284Q2hKTE5Ca0lvMG9jQXdkd05YZ25zZWtmdlJOTFBlQVhSYzg5bzhKWVpsRmprYk52eGFzSl9JRXZmclhtcVdSWTBsZ0lIY1RkRVpyRVpBcGdsMXVuWUhrWG82dlk?oc=5",
+        "raw_summary": "Call of Duty: Modern Warfare 3 Android Port Explained - destroy all fanboys!\nCall of Duty: Modern Warfare 3 Android Port Explained destroy all fanboys!",
+        "highlights": [
+          "Call of Duty: Modern Warfare 3 Android Port Explained",
+          "Call of Duty: Modern Warfare 3 Android Port Explained destroy all fanboys!",
+          "Nguồn tin công khai: destroy all fanboys!"
+        ],
+        "assets": [],
+        "extra": {
+          "via": "rss_filtered",
+          "publisher": "destroy all fanboys!"
+        }
+      },
+      "score": {
+        "freshness": 14,
         "platform_heat": 21,
         "user_value": 12,
         "visual_proof": 9,
-        "total": 50,
+        "total": 56,
         "matched_signals": [
+          "Trong 7 ngày",
           "Hỗ trợ game mới / Port mới",
           "Tính năng/tương thích mới"
         ]
@@ -756,35 +745,72 @@
     },
     {
       "item": {
-        "uid": "peanuts_native:v0.1.9-1",
+        "uid": "android_ports_news:stakegun-hordes-of-demons-and-insane-action-cult:20261130",
+        "source_id": "android_ports_news",
+        "group": "apkvision",
+        "source_name": "Android Game Ports News (Google News RSS)",
+        "platform": "Android (Port)",
+        "title": "Stakegun, hordes of demons, and insane action: cult classic Painkiller gets an Android port",
+        "version": "20261130",
+        "published_at": "2026-11-30T13:53:00Z",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOElONjB3WlJ2SmtIM2FZZGtZNWNMQS1ZNXhJV1UtVUVvRDJJelJrUkhualRZY0lrTjRlSDhrRTE5dW41UENzdFJVU280UUhGaDNpVHd3RHB6UjViSS1jalM3OVZNejVia3NsWnIzTDhIZ3NkSWNaUV9JWUdDdUowWnBBdTk0Zm5DdmhpamZualI0Ulcwcm9FaExUV0pvaGRHclE5T05DVEJCTHdtb19lWUJyYTgxLUd3VWJROHo1VUxUR0pyRHRDYWVn0gHKAUFVX3lxTE44SU42MHdaUnZKa0gzYVlka1k1Y0xBLVk1eElXVS1VRW9EMkl6UmtSSG5qVFljSWtONGVIOGtFMTl1bjVQQ3N0UlVTbzRRSEZoM2lUd3dEcHpSNWJJLWNqUzc5Vk16NWJrc2xacjNMOEhnc2RJY1pRX0lZR0N1SjBacEF1OTRmbkN2aGlqZm5qUjRSVzByb0VoTFRXSm9oZEdyUTlPTkNUQkJMd21vX2VZQnJhODEtR3dVYlE4ejVVTFRHSnJEdENhZWc?oc=5",
+        "raw_summary": "Stakegun, hordes of demons, and insane action: cult classic Painkiller gets an Android port - iXBT.games\nStakegun, hordes of demons, and insane action: cult classic Painkiller gets an Android port iXBT.games",
+        "highlights": [
+          "Stakegun, hordes of demons, and insane action: cult classic Painkiller gets an Android port",
+          "Stakegun, hordes of demons, and insane action: cult classic Painkiller gets an Android port iXBT.games",
+          "Nguồn tin công khai: iXBT.games"
+        ],
+        "assets": [],
+        "extra": {
+          "via": "rss_filtered",
+          "publisher": "iXBT.games"
+        }
+      },
+      "score": {
+        "freshness": 14,
+        "platform_heat": 21,
+        "user_value": 12,
+        "visual_proof": 9,
+        "total": 56,
+        "matched_signals": [
+          "Trong 7 ngày",
+          "Hỗ trợ game mới / Port mới",
+          "Tính năng/tương thích mới"
+        ]
+      },
+      "is_seen": false
+    },
+    {
+      "item": {
+        "uid": "peanuts_native:v0.1.11-1",
         "source_id": "peanuts_native",
         "group": "native_aot",
         "source_name": "Peanuts Native",
         "platform": "Android (Switch AOT)",
-        "title": "Peanuts Native 0.1.9",
-        "version": "v0.1.9-1",
-        "published_at": "2026-11-27T01:28:13Z",
-        "url": "https://github.com/igawa6/peanuts-native/releases/tag/v0.1.9-1",
-        "raw_summary": "# Peanuts Native 0.1.9\n\nPeanuts Native 0.1.9 includes 87 games, 11 of them new. This release is also about fixes, sound, saves and building.\n\n## New games\n\n- **One Piece: Pirate Warriors 4** plays with sound on the Turnip driver, at 30 or 60 fps. The menu sound can crackle, and Qualcomm's own driver is not tested yet. Thanks to codetz7.\n- **FINAL FANTASY XII THE ZODIAC AGE** plays on the Turnip driver. It builds from update 1.1.0, which was only checked as far as the title screen; the longer play was on the base game. Thanks to shamonj03.\n- **FINAL FANTASY Pixel Remaster** plays at 60 fps on the Turnip driver and needs update 1.2.0. Qualcomm's own driver shows graphics glitches. Thanks to shamonj03.\n- **Battle Brothers** plays at 60 fps on the Turnip driver and on Qualcomm's own driver. Build it from files that include the add-ons if you have them. Thanks to marojiro.\n- **The Hundred Line -Last Defense Academy-** works with the Turnip driver only: Qualcomm's own driver draws no 3D world. It runs at its own 30 fps, and you can pick 60 fps as the frame rate cap. The first battle can stutter once while its graphics are prepared. Thanks to buinghia98.\n- **DRAGON QUEST VII Reimagined** is new and not tried on a phone yet. Thanks to tapionallanaire.\n- **Sea of Stars** plays at 60 fps on the Turnip driver. Qualcomm's own driver before version 512.800 draws broken graphics, so there the app uses Turnip by default if you have it installed. Thanks to Alliance-Sky.\n- **FANTASIAN Neo Dimension** is experimental. It plays on the Turnip driver through the first battle and into free movement. Qualcomm's own driver is not tested yet. Thanks to tapionallanaire.\n- **CRISIS CORE FINAL FANTASY VII REUNION** is early: only the opening was played, on the Turnip driver. On the first start the picture can be washed out white. Start the game again and it looks right. Qualcomm's own driver crashes. Thanks to tapionallanaire.\n- **Batman: Arkham Knight** works with the Turnip driver only: Qualcomm's own driver does not run it. Only the opening and Gotham's streets were played. On a first start the picture flickers for the first minutes in new places. With Turnip the app turns on its three road fixes by itself. Thanks to tapionallanaire.\n- **OCTOPATH TRAVELER** plays at 30 fps on the Turnip driver and on Qualcomm's own driver. A rug in the Royal Library can show a broken texture on the first visit; leave and come back. Thanks to Alliance-Sky.\n\n## New game updates\n\n| Game | New update |\n|---|---|\n| FANTASY LIFE i: The Girl Who Steals Time | 2.2.0 |\n| Trails in the Sky 1st Chapter | 1.0.8 |\n\nThanks to tapionallanaire.\n\n## New\n\n- **In-game menus:** everything about the running game is one press away, as on a console, and the game keeps running behind them. The game menu at the left is for this session: pause, back up the save, button mapping, share the log and stop the game. The quick menu at the right has tabs for what you tune while you play: performance, display, cheats, mods and controls. If you prefer one menu, show it at the right over the game, or on the bottom screen of a dual-screen handheld. The app asks once which you like, with pictures. Pick a button of your own to open the quick menu at once. Thanks to davdxpx.\n- **Several game folders:** the library can read games, updates and DLC from more than one folder, on the phone and on the SD card, in one list. Thanks to davdxpx.\n- **Sort:** a Sort button beside Find orders your games by Last played, Name, Recently added or Play time. Thanks to intermission88.\n- **Android 12:** the app now installs on Android 12 and 12L. The library, settings, imports and saves work there. Games still need Android 13, and starting one on Android 12 says so.\n- **Smooth Experience:** for a start like a console's, turn it on in Settings › App › Extras. A game then starts with its cover instead of log lines, and the Preparing graphics and graphics driver notices stay away. Errors still show. It is off by default. Messages only testers need now go to the log unless Developer view is on in Settings › Developer. Thanks to davdxpx.\n\n## Improved\n\n- **Sound with a frame rate cap:** the sound keeps its normal speed when you pick a cap below the game's own rate. It no longer plays slowed down, as it did in Breath of the Wild at 30 fps.\n- **Super Mario Odyssey:** the Wooded Kingdom and other busy places no longer slow down to a crawl.\n- **Mods and saves:** while a game's build with mods is not ready, Play waits for it and says when it will be done, instead of starting the game without its mods. Before the first start of a new build, a game with code mods backs up its save first. Restore saves lists the copy.\n- **Builds in the heat:** when the phone gets hot during a build, the build pauses and goes on where it was once the phone has cooled, instead of starting the step again.\n- **Build queue:** a game that crashes, hangs or fills the storage while it builds no longer holds up the games after it, and a slow phone's long shader step is no longer stopped as hung. Thanks to davdxpx.\n- **Hogwarts Legacy on phones:** it saves its large pipeline cache less often, so the game stops less, and it holds 30 fps while the phone is very hot and says so. Thanks to tapionallanaire.\n- **Trails in the Sky 1st Chapter** looks sharp again: the game draws at its full resolution instead of a blurred low one. Thanks to Tauburn42 and intermission88.\n- **Resolution scale:** at 2x, games that draw into special colour targets, such as Digimon Story Time Stranger, now really draw at 2x. Thanks to intermission88.\n- **Breath of the Wild** runs a little faster on Adreno phones. Thanks to g0giberry.\n- **Quick Y on a cover** opens the game's page and never starts the game. Thanks to davdxpx.\n- **Mods tab switch:** the switch that shows or hides the quick menu's Cheats and Mods tabs is now in Settings › App. Thanks to davdxpx.\n- **Shader update:** an optional shader update is now one quiet line beside the game on its page, Shader update · Optional, instead of a large card above the game's settings. Thanks to davdxpx.\n\n## Fixed\n\n- DRAGON BALL Z: KAKAROT drew some textures blurry or missing after the first area.\n- Hogwarts Legacy: the light of Lumos and other spells stuck on screen or flashed white. Thanks to tapionallanaire.\n- NieR:Automata was missing textures and showed black boxes.\n- Kirby and the Forgotten Land could drop to a few frames per second for a minute or more. Thanks to intermission88.\n- Motion controls ran inverted after turning the phone from one landscape side to the other.\n- LEGO MARVEL Super Heroes drew its streets as noise. Thanks to intermission88.\n- Digimon Story Time Stranger had graphics errors in some scenes. Thanks to intermission88.\n- Tetris Effect: Connected could crash at launch on some phones. Thanks to intermission88.\n- Hyrule Warriors: Age of Calamity found only its first DLC, so the Expansion Pass was not detected. Thanks to g0giberry.\n- Pokémon: Let's Go showed black characters and models with Qualcomm's own driver. Thanks to fireworksordie.\n- FINAL FANTASY RESONANCE could keep its companion from loading. Thanks to danielcamilo1.\n- A game with more than 64 add-on files did not build. Thanks to thehobbit85.\n- Building on a microSD card could stop while copying the shaders. Thanks to thehobbit85.\n- A game file that was cut off when it was copied stopped the import without saying why. The card now names the file and says what to do. Thanks to thehobbit85.\n- After a game update, the PC builder's shader cache could be reused for the wrong package. Thanks to thehobbit85.\n- A game set to a language it does not have now starts in one it has. Thanks to tapionallanaire.\n- Picking a file that is not a prod.keys in Settings › Console › Keys replaced your keys, and every build failed until the right file was picked again. Now a wrong file changes nothing, and the app says so. Thanks to davdxpx.\n\n## Removed\n\n- The Xbox button label swap in Controls. Peanuts Native already maps buttons by their label, so the swap did nothing useful and drew some prompts wrong.\n- The Persona 5 Royal HD resolution option.\n\n## Good to know\n\n- 0.1.9 changes how shaders are translated. A game built with 0.1.8 or earlier still plays with its old shaders. To get this release's graphics fixes, open the game's page, tap Shader update beside the game, then Update shaders, then Rebuild. It takes about as long as the shader step of a first build, and the game still plays while it runs.\n- Peanuts Native supports Switch 1 games only. Game requests are no longer taken as issues.\n- The Witcher 3: Wild Hunt Complete Edition can crash about once in four save loads. Load again if it does.\n\n**APK SHA-256** `8808457c40f87c213ac5ccdd3afd7c4080231df649910063d615e58ea42d8ff5`\n",
+        "title": "Peanuts Native 0.1.11",
+        "version": "v0.1.11-1",
+        "published_at": "2026-12-03T10:22:34Z",
+        "url": "https://github.com/igawa6/peanuts-native/releases/tag/v0.1.11-1",
+        "raw_summary": "<img width=\"3000\" height=\"540\" alt=\"banner-0 1 11\" src=\"https://github.com/user-attachments/assets/c0fb3a2a-ba71-49d2-b883-f682c31c626c\" />\n\nA hotfix for 0.1.10. Install it over your current app and do not uninstall first, because uninstalling deletes your saves and built games.\n\n## Fixed\n\n- The setup after updating to 0.1.10: Set up works every time, and built games are no longer hidden behind it.\n- Big games ran out of memory while finding shaders. Hogwarts Legacy, FINAL FANTASY RESONANCE, DRAGON QUEST III and others build again.\n- Xenoblade Chronicles: Definitive Edition (\"could not read 18 of the game's files\"), Hades, Balatro, Super Mario Galaxy, Super Mario Galaxy 2 and Digimon Story Cyber Sleuth build on the phone again.\n- DRAGON BALL: Sparking! ZERO on phones with less than 14 GB of memory: the code rewrite runs first and on its own again, as in 0.1.9.\n- A stopped build no longer starts again by itself after the app restarts.\n- DLC of a newer key generation imports, or names the key that is missing.\n- CTGP Deluxe: Add again no longer makes a second copy, and copies from before are merged.\n- Pokémon Compass and other code mods with hooks: the Mods card no longer says the hooks will not run.\n- Mega Man Star Force Legacy Collection starts again.\n- Peanuts Local: players no longer drop out when their screens run at different refresh rates, and big packets are no longer lost.\n- Games no longer start in Chinese on phones set to Polish or Thai.\n- A game's page no longer freezes while a build writes to the same SD card.\n- Android 12: two calls that could close the app (kit versions, mod frame rate variants).\n- LAST RUN is kept however a game ends.\n- A build no longer says \"Ready, without its companion\" for a game that was not built, or \"Dump the game again\" when the files were fine.\n- The bug report forms list each version once.\n\n## New\n\n- Build kit downloads show a progress window with Hide and Cancel.\n- A failed build says why, with an error ID and Retry where a retry helps. Crash logs name the thread that crashed.\n- A build that misses a build kit offers Allow build kit downloads right there.\n- Pause and Build all say what they do, and Build all can be cancelled.\n- Clear storage shows what goes first, and backups no longer contain your keys.\n- If the folder picker shows nothing, Peanuts can use the Download folder or make a Games folder.\n- Allow file access is one row on Home.\n- Free up space, the firmware zip copy, removing a companion and an amiibo import show their progress.\n- A mod's switch waits until its change is saved.\n- The CRT filter has two handheld looks, Dot matrix and LCD3x, and works on the bottom screen's companion too.\n- The overlay pill has the in-game menu's look, and the overlay settings are shorter.\n- A Beta updates switch in Settings › App, off by default. The app understands hotfix versions.\n\nFixes by davdxpx, with thehobbit85, intermission88 and ddagent. If something still fails: Builds › Share build log, and attach the file to a bug report.\n\n- PeanutsNative-0.1.11.apk SHA-256: `48ca2bc9b3f3faa42f789f774a9604ad0f58bfa07232942197d9fb36547acda8`\n- Signing certificate SHA-256: `91e91c79fa67c0e0a372106e599b49910b2237f194f5285d11b796e49d3bf4d1`, the same as 0.1.10\n",
         "highlights": [
-          "One Piece: Pirate Warriors 4 plays with sound on the Turnip driver, at 30 or 60 fps. The menu sound can crackle, and Qualcomm's own driver is not tested yet. Thanks to codetz7.",
-          "FINAL FANTASY XII THE ZODIAC AGE plays on the Turnip driver. It builds from update 1.1.0, which was only checked as far as the title screen; the longer play was on the base game. Thanks to shamonj03.",
-          "FINAL FANTASY Pixel Remaster plays at 60 fps on the Turnip driver and needs update 1.2.0. Qualcomm's own driver shows graphics glitches. Thanks to shamonj03.",
-          "Battle Brothers plays at 60 fps on the Turnip driver and on Qualcomm's own driver. Build it from files that include the add-ons if you have them. Thanks to marojiro.",
-          "The Hundred Line -Last Defense Academy- works with the Turnip driver only: Qualcomm's own driver draws no 3D world. It runs at its own 30 fps, and you can pick 60 fps as the frame rate cap. The first battle can stutter o",
-          "DRAGON QUEST VII Reimagined is new and not tried on a phone yet. Thanks to tapionallanaire.",
-          "Sea of Stars plays at 60 fps on the Turnip driver. Qualcomm's own driver before version 512.800 draws broken graphics, so there the app uses Turnip by default if you have it installed. Thanks to Alliance-Sky.",
-          "FANTASIAN Neo Dimension is experimental. It plays on the Turnip driver through the first battle and into free movement. Qualcomm's own driver is not tested yet. Thanks to tapionallanaire.",
-          "CRISIS CORE FINAL FANTASY VII REUNION is early: only the opening was played, on the Turnip driver. On the first start the picture can be washed out white. Start the game again and it looks right. Qualcomm's own driver cr",
-          "Batman: Arkham Knight works with the Turnip driver only: Qualcomm's own driver does not run it. Only the opening and Gotham's streets were played. On a first start the picture flickers for the first minutes in new places",
-          "OCTOPATH TRAVELER plays at 30 fps on the Turnip driver and on Qualcomm's own driver. A rug in the Royal Library can show a broken texture on the first visit; leave and come back. Thanks to Alliance-Sky.",
-          "FANTASY LIFE i: The Girl Who Steals Time — 2.2.0"
+          "The setup after updating to 0.1.10: Set up works every time, and built games are no longer hidden behind it.",
+          "Big games ran out of memory while finding shaders. Hogwarts Legacy, FINAL FANTASY RESONANCE, DRAGON QUEST III and others build again.",
+          "Xenoblade Chronicles: Definitive Edition (\"could not read 18 of the game's files\"), Hades, Balatro, Super Mario Galaxy, Super Mario Galaxy 2 and Digimon Story Cyber Sleuth build on the phone again.",
+          "DRAGON BALL: Sparking! ZERO on phones with less than 14 GB of memory: the code rewrite runs first and on its own again, as in 0.1.9.",
+          "A stopped build no longer starts again by itself after the app restarts.",
+          "DLC of a newer key generation imports, or names the key that is missing.",
+          "CTGP Deluxe: Add again no longer makes a second copy, and copies from before are merged.",
+          "Pokémon Compass and other code mods with hooks: the Mods card no longer says the hooks will not run.",
+          "Mega Man Star Force Legacy Collection starts again.",
+          "Peanuts Local: players no longer drop out when their screens run at different refresh rates, and big packets are no longer lost.",
+          "Games no longer start in Chinese on phones set to Polish or Thai.",
+          "A game's page no longer freezes while a build writes to the same SD card."
         ],
         "assets": [
           {
-            "name": "PeanutsNative-0.1.9.apk",
-            "size": 88178137,
-            "downloads": 103117
+            "name": "PeanutsNative-0.1.11.apk",
+            "size": 36081804,
+            "downloads": 27176
           }
         ],
         "extra": {
@@ -794,16 +820,14 @@
         }
       },
       "score": {
-        "freshness": 14,
+        "freshness": 25,
         "platform_heat": 25,
-        "user_value": 35,
+        "user_value": 22,
         "visual_proof": 15,
-        "total": 89,
+        "total": 87,
         "matched_signals": [
-          "Trong 7 ngày",
-          "Tăng FPS / Hiệu năng",
+          "Siêu mới (18.0h)",
           "Hỗ trợ game mới / Port mới",
-          "Mở rộng hỗ trợ GPU/Chip/iOS",
           "Tính năng/tương thích mới",
           "Sửa lỗi crash/âm thanh/chi tiết ẩn",
           "Tựa game AAA/nổi tiếng",
@@ -842,32 +866,32 @@
           {
             "name": "nx2android-v0.4.0-linux-arm64.AppImage",
             "size": 169064968,
-            "downloads": 1011
+            "downloads": 1121
           },
           {
             "name": "nx2android-v0.4.0-linux-arm64.zip",
             "size": 232442285,
-            "downloads": 807
+            "downloads": 889
           },
           {
             "name": "nx2android-v0.4.0-linux-x64.AppImage",
             "size": 174975480,
-            "downloads": 407
+            "downloads": 438
           },
           {
             "name": "nx2android-v0.4.0-linux-x64.zip",
             "size": 239144259,
-            "downloads": 382
+            "downloads": 417
           },
           {
             "name": "nx2android-v0.4.0-macos-arm64.zip",
             "size": 133378237,
-            "downloads": 823
+            "downloads": 923
           },
           {
             "name": "nx2android-v0.4.0-windows-x64.zip",
             "size": 151718577,
-            "downloads": 5560
+            "downloads": 5976
           }
         ],
         "extra": {
@@ -957,7 +981,7 @@
           {
             "name": "banana-native-v0.3.54.apk",
             "size": 100129402,
-            "downloads": 55
+            "downloads": 69
           }
         ],
         "extra": {
@@ -976,42 +1000,6 @@
           "Hỗ trợ game mới / Port mới",
           "Tính năng/tương thích mới",
           "Có file build chính thức (1)"
-        ]
-      },
-      "is_seen": true
-    },
-    {
-      "item": {
-        "uid": "apkvision_ports:naruto-storm-4-evolution-136140:vBETA 1.0",
-        "source_id": "apkvision_ports",
-        "group": "apkvision",
-        "source_name": "APKVision — Android Ports & New Releases",
-        "platform": "Android (Port)",
-        "title": "Naruto Storm 4 Evolution Full vBETA 1.0 (Android Port)",
-        "version": "vBETA 1.0",
-        "published_at": "2026-11-29T18:41:31Z",
-        "url": "https://apkvision.org/games/action/naruto-storm-4-evolution-136140/",
-        "raw_summary": "APKVision Android Port: Naruto Storm 4 Evolution vBETA 1.0",
-        "highlights": [
-          "Naruto Storm 4 Evolution (Full vBETA 1.0) — Android Port"
-        ],
-        "assets": [],
-        "extra": {
-          "edition": "Full",
-          "slug": "naruto-storm-4-evolution-136140",
-          "via": "apkvision_ports"
-        }
-      },
-      "score": {
-        "freshness": 21,
-        "platform_heat": 23,
-        "user_value": 12,
-        "visual_proof": 6,
-        "total": 62,
-        "matched_signals": [
-          "Mới trong 72h (54h)",
-          "Hỗ trợ game mới / Port mới",
-          "Tính năng/tương thích mới"
         ]
       },
       "is_seen": true

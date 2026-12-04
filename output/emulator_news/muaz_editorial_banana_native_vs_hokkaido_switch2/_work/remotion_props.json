@@ -1,0 +1,480 @@
+{
+  "uid": "muaz_editorial:banana_native_vs_hokkaido_switch2",
+  "channelName": "EMULATOR NEWS",
+  "sourceName": "Switch 2 trên Android",
+  "version": "head_to_head",
+  "sourceUrl": "https://www.tiktok.com/@muaz_emulation",
+  "sourceDisplay": "www.tiktok.com/@muaz_emulation",
+  "fps": 30,
+  "totalDurationInFrames": 1295,
+  "visualTheme": "editorial",
+  "coverIntroFrames": 6,
+  "coverPoster": {
+    "appBadge": "Switch 2 · Android",
+    "appIcon": "🍌",
+    "headlineLine1": "2 ENGINE SWITCH 2",
+    "headlineLine2": "TRONG 1 APP",
+    "headlineLine3": "CHỌN BÊN NÀO?",
+    "headlineAccentLine": 1,
+    "ribbonText": "BANANA NATIVE + HOKKAIDO",
+    "accentColor": "#EAB308",
+    "proofTags": [
+      {
+        "tag": "BANANA",
+        "title": "Chạy mã game kiểu Wine/AOT",
+        "color": "#FACC15"
+      },
+      {
+        "tag": "HOKKAIDO",
+        "title": "Tích hợp 2 Engine tự chọn",
+        "color": "#F97316"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "beatIndex": 1,
+      "label": "Hook 2 Dự Án Switch 2",
+      "cardStyle": "editorial_split_vs",
+      "bannerTop": "SWITCH 2 TRÊN ANDROID",
+      "bannerBottom": "Banana Native và Hokkaido khác nhau gì mà giờ lại gộp làm một?",
+      "showBanner": true,
+      "cardTitle": "2 cái tên nóng nhất Switch 2",
+      "cardSubtitle": "",
+      "calloutBadge": "2 ENGINE / 1 APP",
+      "bullets": [
+        "Banana Native -> Dịch chạy native",
+        "Hokkaido -> Kết hợp cả 2 engine"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Nhắc tới chạy thử nghiệm game Switch 2 trên Android, hai cái tên nóng nhất là Banana Native và Hokkaido. Điểm thú vị là Hokkaido giờ tích hợp sẵn cả hai engine.",
+      "audioFile": "jobs/muaz_editorial_banana_native_vs_hokkaido_switch2/beat_01.mp3",
+      "speechFrames": 289,
+      "durationInFrames": 295,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 37,
+          "text": "Nhắc tới chạy thử nghiệm game"
+        },
+        {
+          "startFrame": 38,
+          "endFrame": 75,
+          "text": "Switch 2 trên Android,"
+        },
+        {
+          "startFrame": 76,
+          "endFrame": 110,
+          "text": "hai cái tên nóng nhất là"
+        },
+        {
+          "startFrame": 111,
+          "endFrame": 179,
+          "text": "Banana Native và Hokkaido."
+        },
+        {
+          "startFrame": 180,
+          "endFrame": 222,
+          "text": "Điểm thú vị là Hokkaido giờ"
+        },
+        {
+          "startFrame": 223,
+          "endFrame": 289,
+          "text": "tích hợp sẵn cả hai engine."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.06,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.26,
+          "sound": "ding"
+        },
+        {
+          "ratio": 0.48,
+          "sound": "pop"
+        }
+      ],
+      "editorial": {
+        "headline": "2 engine trong 1 ứng dụng",
+        "splitVs": {
+          "topTitle": "Banana Native",
+          "topSubtitle": "CHẠY MÃ GỐC KIỂU WINE / AOT",
+          "topMetric": "TỐC ĐỘ NHANH",
+          "topAccent": "#FACC15",
+          "bottomTitle": "Hokkaido (Chế độ Auto)",
+          "bottomSubtitle": "CHỌN ENGINE THEO TỪNG GAME",
+          "bottomMetric": "2 TRONG 1",
+          "bottomAccent": "#F97316",
+          "vsLabel": "+",
+          "bottomNote": "Tự chọn Banana cho game đã tối ưu"
+        }
+      }
+    },
+    {
+      "beatIndex": 2,
+      "label": "Tùy Chọn Engine Theo Game",
+      "cardStyle": "editorial_settings_ui",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Per-Game Engine Picker",
+      "cardSubtitle": "",
+      "calloutBadge": "AUTO ENGINE",
+      "bullets": [
+        "Chế độ Auto chọn Banana cho game hỗ trợ",
+        "Lưu shader cũ sau khi cập nhật",
+        "Bật RAM Saver: Strong"
+      ],
+      "highlightIndex": 0,
+      "redFlash": true,
+      "narration": "Trong Hokkaido, bạn có thể để chế độ Auto để app tự chọn Banana Native cho các tựa đã chạy tốt, kèm sẵn nút build toàn bộ shader và chế độ tiết kiệm RAM.",
+      "audioFile": "jobs/muaz_editorial_banana_native_vs_hokkaido_switch2/beat_02.mp3",
+      "speechFrames": 255,
+      "durationInFrames": 261,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 31,
+          "text": "Trong Hokkaido,"
+        },
+        {
+          "startFrame": 32,
+          "endFrame": 59,
+          "text": "bạn có thể để chế độ"
+        },
+        {
+          "startFrame": 60,
+          "endFrame": 105,
+          "text": "Auto để app tự chọn Banana"
+        },
+        {
+          "startFrame": 106,
+          "endFrame": 125,
+          "text": "Native cho các"
+        },
+        {
+          "startFrame": 126,
+          "endFrame": 153,
+          "text": "tựa đã chạy tốt,"
+        },
+        {
+          "startFrame": 154,
+          "endFrame": 186,
+          "text": "kèm sẵn nút build toàn bộ"
+        },
+        {
+          "startFrame": 187,
+          "endFrame": 207,
+          "text": "shader và chế"
+        },
+        {
+          "startFrame": 208,
+          "endFrame": 255,
+          "text": "độ tiết kiệm RAM."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.12,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.36,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.6,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Tự động chọn engine tối ưu",
+        "settingsUi": {
+          "panelTitle": "Hokkaido → Per-Game Settings",
+          "menuPath": "Game Options → Engine: Auto (Banana / Hokkaido) + RAM Saver",
+          "stripHud": [
+            "ENGINE AUTO",
+            "SHADER KEEP",
+            "RAM SAVER",
+            "EXPERIMENTAL"
+          ],
+          "rows": [
+            {
+              "label": "Engine Selection: Auto",
+              "description": "Tự chuyển sang Banana Native ở tựa tương thích",
+              "enabled": true,
+              "animateToggle": true
+            },
+            {
+              "label": "Keep Working Shaders",
+              "description": "Giữ shader còn dùng được sau mỗi bản cập nhật",
+              "enabled": true,
+              "animateToggle": true
+            },
+            {
+              "label": "RAM Saver: Strong",
+              "description": "Giải phóng bộ nhớ ngay khi đóng game",
+              "enabled": true,
+              "animateToggle": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 3,
+      "label": "Biểu Đồ RAM Freed",
+      "cardStyle": "editorial_frame_chart",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Cải tiến quản lý bộ nhớ",
+      "cardSubtitle": "",
+      "calloutBadge": "GIẢI PHÓNG RAM",
+      "bullets": [
+        "Đóng game trả sạch RAM ngay",
+        "Thêm Frame Skip mượt tốc độ"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Các bản cập nhật liên tục gần đây còn cho phép build shader trong lúc chơi để vào game chỉ sau vài phút, đồng thời trả sạch RAM ngay khi thoát game.",
+      "audioFile": "jobs/muaz_editorial_banana_native_vs_hokkaido_switch2/beat_03.mp3",
+      "speechFrames": 207,
+      "durationInFrames": 213,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 34,
+          "text": "Các bản cập nhật liên tục"
+        },
+        {
+          "startFrame": 35,
+          "endFrame": 65,
+          "text": "gần đây còn cho phép build"
+        },
+        {
+          "startFrame": 66,
+          "endFrame": 99,
+          "text": "shader trong lúc chơi để vào"
+        },
+        {
+          "startFrame": 100,
+          "endFrame": 132,
+          "text": "game chỉ sau vài phút,"
+        },
+        {
+          "startFrame": 133,
+          "endFrame": 165,
+          "text": "đồng thời trả sạch RAM ngay"
+        },
+        {
+          "startFrame": 166,
+          "endFrame": 207,
+          "text": "khi thoát game."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.1,
+          "sound": "tick"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "ding"
+        }
+      ],
+      "editorial": {
+        "headline": "Vào game nhanh hơn, sạch RAM hơn",
+        "frameChart": {
+          "chartTitle": "Giải phóng RAM sau khi thoát game",
+          "targetLabel": "RAM Freed",
+          "beforeLabel": "Bản cũ: thoát game vẫn kẹt bộ nhớ",
+          "afterLabel": "Bản mới: trả sạch RAM cho game tiếp theo",
+          "beforePoints": [
+            34,
+            38,
+            41,
+            43,
+            44,
+            45,
+            44,
+            45,
+            46,
+            45
+          ],
+          "afterPoints": [
+            18,
+            17,
+            16.8,
+            16.7,
+            16.6,
+            16.7,
+            16.5,
+            16.6,
+            16.6,
+            16.5
+          ],
+          "mode": "ram_bar",
+          "ramBeforeLabel": "RAM chiếm dụng",
+          "ramAfterLabel": "Trả sạch RAM khi dừng game",
+          "ramFreedPct": 58
+        }
+      }
+    },
+    {
+      "beatIndex": 4,
+      "label": "The Catch 12 GB RAM",
+      "cardStyle": "editorial_catch_stamp",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Rào cản phần cứng rất lớn",
+      "cardSubtitle": "",
+      "calloutBadge": "CẦN 12 GB RAM",
+      "bullets": [
+        "Máy 8 GB RAM (kể cả S23 Ultra bản 8 GB) trượt bài kiểm tra",
+        "Cả hai vẫn là bản thử nghiệm sớm, chưa ổn định mọi máy"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Nhưng điểm cần nói thẳng là cả hai vẫn đang ở giai đoạn thử nghiệm rất sớm, và bài kiểm tra phần cứng đòi tối thiểu mười hai ghi RAM — máy tám ghi RAM sẽ trượt ngay từ đầu.",
+      "audioFile": "jobs/muaz_editorial_banana_native_vs_hokkaido_switch2/beat_04.mp3",
+      "speechFrames": 246,
+      "durationInFrames": 252,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 35,
+          "text": "Nhưng điểm cần nói thẳng là"
+        },
+        {
+          "startFrame": 36,
+          "endFrame": 62,
+          "text": "cả hai vẫn đang ở giai"
+        },
+        {
+          "startFrame": 63,
+          "endFrame": 96,
+          "text": "đoạn thử nghiệm rất sớm,"
+        },
+        {
+          "startFrame": 97,
+          "endFrame": 122,
+          "text": "và bài kiểm tra phần cứng"
+        },
+        {
+          "startFrame": 123,
+          "endFrame": 153,
+          "text": "đòi tối thiểu mười hai ghi"
+        },
+        {
+          "startFrame": 154,
+          "endFrame": 195,
+          "text": "RAM — máy tám ghi RAM"
+        },
+        {
+          "startFrame": 196,
+          "endFrame": 246,
+          "text": "sẽ trượt ngay từ đầu."
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.16,
+          "sound": "mallet"
+        },
+        {
+          "ratio": 0.5,
+          "sound": "tick"
+        }
+      ],
+      "editorial": {
+        "headline": "Điểm cần lưu ý",
+        "accentColor": "#EF4444",
+        "catchStamp": {
+          "cardTitle": "Yêu cầu thực tế rất khắt khe",
+          "cardSubtitle": "Experimental · Unofficial · No games included",
+          "stampText": "CẦN TỐI THIỂU 12 GB RAM",
+          "caveats": [
+            "Máy 8 GB RAM không vượt qua bài kiểm tra sẵn sàng",
+            "Vẫn là bản thử nghiệm sớm, nhiều game còn lỗi đồ họa"
+          ]
+        }
+      }
+    },
+    {
+      "beatIndex": 5,
+      "label": "Outro",
+      "cardStyle": "editorial_outro",
+      "bannerTop": "",
+      "bannerBottom": "",
+      "showBanner": false,
+      "cardTitle": "Banana Native + Hokkaido",
+      "cardSubtitle": "tiến độ cực nhanh nhưng còn sớm!",
+      "calloutBadge": "LƯU & COMMENT",
+      "bullets": [
+        "Máy bạn đủ 12 GB RAM chưa?"
+      ],
+      "highlightIndex": 0,
+      "redFlash": false,
+      "narration": "Máy bạn có đủ mười hai ghi RAM để hóng các bản cập nhật Switch 2 tới không? Lưu video và bình luận cấu hình máy bạn bên dưới nhé!",
+      "audioFile": "jobs/muaz_editorial_banana_native_vs_hokkaido_switch2/beat_05.mp3",
+      "speechFrames": 228,
+      "durationInFrames": 268,
+      "cues": [
+        {
+          "startFrame": 3,
+          "endFrame": 36,
+          "text": "Máy bạn có đủ mười hai"
+        },
+        {
+          "startFrame": 37,
+          "endFrame": 70,
+          "text": "ghi RAM để hóng các bản"
+        },
+        {
+          "startFrame": 71,
+          "endFrame": 126,
+          "text": "cập nhật Switch 2 tới không?"
+        },
+        {
+          "startFrame": 127,
+          "endFrame": 169,
+          "text": "Lưu video và bình luận cấu"
+        },
+        {
+          "startFrame": 170,
+          "endFrame": 228,
+          "text": "hình máy bạn bên dưới nhé!"
+        }
+      ],
+      "reveals": [
+        {
+          "ratio": 0.08,
+          "sound": "pop"
+        },
+        {
+          "ratio": 0.35,
+          "sound": "chime"
+        }
+      ],
+      "editorial": {
+        "outro": {
+          "line1": "Switch 2 trên Android",
+          "line2": "máy bạn đủ 12 GB RAM chưa?",
+          "ctaPill1": "LƯU THEO DÕI 🔖",
+          "ctaPill2": "COMMENT CẤU HÌNH 💬",
+          "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+          "deviceFooter": "Theo dõi tiến độ Switch 2 AOT · 1080×1920"
+        }
+      }
+    }
+  ],
+  "accentColor": "#EAB308",
+  "topicPill": "Switch 2 trên Android",
+  "topicIcon": "🍌"
+}
