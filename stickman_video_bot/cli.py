@@ -17,6 +17,7 @@ from stickman_video_bot.config import (
     PREVIEW_MAX_SECONDS,
     RATIO_DIMENSIONS,
     STICKMAN_OUTPUT_ROOT,
+    STORY_FORMATS,
     VOICE_PROFILES,
     resolve_font_path,
 )
@@ -96,6 +97,8 @@ def _cmd_doctor(_args: argparse.Namespace) -> int:
             "unseen_episodes": unseen_count,
         },
         "auto_idea_generator": list_idea_pool_stats(),
+        "code_engine_styles_count": len(CODE_ENGINE_STYLES),
+        "story_formats_count": len(STORY_FORMATS),
         "output_root": str(STICKMAN_OUTPUT_ROOT),
         "isolation_note": "Bot Stickman độc lập 100%, khóa kênh đăng tiktok_2 (@stickman.what_if) + yt_stickman (YouTube Stickman), 0% ảnh hưởng tới emulator_bot, yt_main hay tiktok_1.",
     }
@@ -104,9 +107,13 @@ def _cmd_doctor(_args: argparse.Namespace) -> int:
 
 
 def _cmd_styles(_args: argparse.Namespace) -> int:
-    print("=== Code Engine B (Render Cục bộ $0 trong stickman_video_bot) ===")
+    print(f"=== Code Engine B ({len(CODE_ENGINE_STYLES)} phong cách Render Cục bộ $0 trong stickman_video_bot) ===")
     for sid, st in CODE_ENGINE_STYLES.items():
-        print(f"  - {sid}: {st.name} [{st.kaomei_equivalent}] -> {st.description}")
+        boil_lbl = "boil-on-2s" if st.boil_on_2s else "smooth-1s"
+        print(f"  - {sid}: {st.name} [{st.kaomei_equivalent} | {boil_lbl}] -> {st.description}")
+    print(f"\n=== 8 Short-Form Story Formats (Story Grammar) ===")
+    for fid, info in STORY_FORMATS.items():
+        print(f"  - {fid}: {info['name']} (best_for={info['best_for']}) -> {info['plot_engine']}")
     print("\n=== Model Engine A (Xuất Prompt 4-Block cho Google Flow / Kling / Veo) ===")
     for aid, info in MODEL_ENGINE_A_STYLES.items():
         print(f"  - {aid}: {info['name']} -> {info['good_for']}")
@@ -296,6 +303,7 @@ def _cmd_plan(args: argparse.Namespace) -> int:
         language=args.lang,
         series_tag=args.series_tag,
         thumbnail_headline=args.thumb_headline,
+        story_format=args.story_format,
     )
     proj_dir = Path(args.output_root) / project.slug
     files = _write_project_artifacts(project, proj_dir)
@@ -373,6 +381,7 @@ def _cmd_quick(args: argparse.Namespace) -> int:
         language=args.lang,
         series_tag=args.series_tag,
         thumbnail_headline=args.thumb_headline,
+        story_format=args.story_format,
     )
     proj_dir = Path(args.output_root) / project.slug
     _write_project_artifacts(project, proj_dir)
@@ -596,7 +605,7 @@ def main(argv: list[str] | None = None) -> int:
     p_doc = sub.add_parser("doctor", help="Kiểm tra FFmpeg, Pillow, numpy, edge-tts, font, hạn mức 4 bài/ngày & kho chủ đề")
     p_doc.set_defaults(func=_cmd_doctor)
 
-    p_st = sub.add_parser("styles", help="Liệt kê 5 phong cách Code Engine B & 9 phong cách Model Engine A")
+    p_st = sub.add_parser("styles", help="Liệt kê 8 phong cách Code Engine B, 8 Story Formats & 9 phong cách Model Engine A")
     p_st.set_defaults(func=_cmd_styles)
 
     p_bank = sub.add_parser("bank-list", help="Xem kho chủ đề Stickman What-If & trạng thái đã làm/chưa làm")
@@ -680,6 +689,7 @@ def main(argv: list[str] | None = None) -> int:
     p_plan.add_argument("--lang", choices=["vi", "en"], default="vi")
     p_plan.add_argument("--series-tag", default="PART 1")
     p_plan.add_argument("--thumb-headline", default=None)
+    p_plan.add_argument("--story-format", choices=list(STORY_FORMATS), default=None, help="Chọn 1 trong 8 Short-Form Story Formats")
     p_plan.add_argument("--output-root", type=Path, default=STICKMAN_OUTPUT_ROOT)
     p_plan.set_defaults(func=_cmd_plan)
 
@@ -710,6 +720,7 @@ def main(argv: list[str] | None = None) -> int:
     p_qk.add_argument("--lang", choices=["vi", "en"], default="vi")
     p_qk.add_argument("--series-tag", default="PART 1")
     p_qk.add_argument("--thumb-headline", default=None)
+    p_qk.add_argument("--story-format", choices=list(STORY_FORMATS), default=None, help="Chọn 1 trong 8 Short-Form Story Formats")
     p_qk.add_argument("--channels", default=default_channels_csv)
     p_qk.add_argument("--preview-seconds", type=float, default=PREVIEW_MAX_SECONDS)
     p_qk.add_argument("--full", action="store_true")

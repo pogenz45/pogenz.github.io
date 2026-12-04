@@ -9,6 +9,7 @@ from .config import (
     CODE_ENGINE_STYLES,
     FORBIDDEN_VIETNAMESE_VOICES,
     RATIO_DIMENSIONS,
+    STORY_FORMATS,
     resolve_font_path,
 )
 from .schemas import RubricAuditResult, StickmanProject
@@ -161,6 +162,28 @@ def audit_stickman_project(project: StickmanProject) -> RubricAuditResult:
         warnings.append(f"Số lượng hashtag ({len(norm_tags)}) nên đúng 4–5 thẻ ngách sạch.")
     criteria.append({"name": "Đóng gói Thumbnail, Tiêu đề & Hashtag Sạch", "score": pack_score, "max_score": 15})
 
+    # Quantitative Artistic Craft & Story Grammar checks (cth9191/animate MIT + YouTube Machine)
+    total_words = sum(len((s.narration or "").split()) for s in project.shots)
+    est_wps = round(total_words / max(1.0, total_hint), 2) if total_words else 0.0
+    if est_wps > 4.6:
+        warnings.append(f"Tốc độ lời đọc ước tính ({est_wps:.2f} từ/s) hơi dồn; nên giữ 2.0–4.2 từ/s để khớp hình từng từ.")
+    elif total_words > 0 and est_wps < 1.1:
+        warnings.append(f"Tốc độ lời đọc ước tính ({est_wps:.2f} từ/s) hơi chậm; nên nén câu cho nhịp giữ chân sắc hơn.")
+
+    has_twist = "twist" in roles
+    has_silence_before_twist = (
+        not has_twist
+        or bool(getattr(project, "silence_before_twist", True))
+        or any(s.role == "twist" and float(getattr(s, "silence_lead_sec", 0.0) or 0.0) >= 0.2 for s in project.shots)
+    )
+    if has_twist and not has_silence_before_twist:
+        warnings.append("Tập có cảnh Twist nhưng chưa bật Silence -> Loudest Payoff (nên giữ khoảng lặng 0.35–0.5s trước cú ngoặt).")
+
+    story_fmt = str(getattr(project, "story_format", "F5_FIXED_HERO_JOURNEY") or "")
+    if story_fmt and story_fmt not in STORY_FORMATS:
+        warnings.append(f"story_format '{story_fmt}' chưa nằm trong 8 khung chuẩn STORY_FORMATS.")
+
+    preset = CODE_ENGINE_STYLES.get(project.style_id)
     total_score = sum(c["score"] for c in criteria)
     passed = (total_score >= 80) and (len(fatal_errors) == 0)
 
@@ -174,9 +197,17 @@ def audit_stickman_project(project: StickmanProject) -> RubricAuditResult:
             "shot_count": shot_count,
             "estimated_total_sec": round(total_hint, 1),
             "avg_shot_sec": round(avg_shot, 2),
+            "estimated_words_per_sec": est_wps,
             "unique_poses": unique_poses,
             "unique_props": unique_props,
             "voice": project.voice,
             "ratio": project.ratio,
+            "story_format": story_fmt,
+            "has_silence_before_twist": has_silence_before_twist,
+            "color_semantics_locked": bool(getattr(project, "color_semantic_meaning", "")),
+            "the_one_constant_locked": bool(getattr(project, "the_one_constant", "")),
+            "end_mirrors_start": bool(getattr(project, "end_mirrors_start", True)),
+            "validation_brief_ready": bool(getattr(project, "validation_brief", {})),
+            "boil_on_2s": bool(preset.boil_on_2s) if preset else False,
         },
     )

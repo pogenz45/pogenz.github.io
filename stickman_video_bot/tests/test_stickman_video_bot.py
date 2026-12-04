@@ -345,3 +345,69 @@ def test_cli_slot_status_and_gen_ideas(tmp_path: Path) -> None:
     seen_file = tmp_path / "seen_status.json"
     assert cli_main(["slot-status", "--seen-file", str(seen_file)]) == 0
     assert cli_main(["gen-ideas", "--count", "4", "--pillar", "all", "--json", "--seen-file", str(seen_file)]) == 0
+
+
+def test_new_mit_animate_styles_story_grammar_and_audio_craft(tmp_path: Path) -> None:
+    from stickman_video_bot.animator import _smooth_manim, _spring_step, render_stickman_video
+    from stickman_video_bot.config import STORY_FORMATS
+
+    assert len(CODE_ENGINE_STYLES) == 8
+    assert len(STORY_FORMATS) == 8
+    assert CODE_ENGINE_STYLES["S6_CROSSHATCH_INK"].boil_on_2s is True
+    assert CODE_ENGINE_STYLES["S7_CUT_PAPER"].boil_on_2s is True
+    assert CODE_ENGINE_STYLES["S8_MATH_STAGE"].boil_on_2s is False
+    assert CODE_ENGINE_STYLES["S8_MATH_STAGE"].paper_grain is False
+
+    # Spring physics & Manim sigmoid sanity
+    assert _spring_step(0.0) == 0.0
+    assert max(_spring_step(t * 0.05) for t in range(1, 16)) > 1.01
+    assert abs(_spring_step(1.5) - 1.0) < 1e-6
+    assert abs(_smooth_manim(0.0) - 0.0) < 1e-6
+    assert abs(_smooth_manim(0.5) - 0.5) < 1e-6
+    assert abs(_smooth_manim(1.0) - 1.0) < 1e-6
+
+    # Render fast offline verification across the 3 new styles + verify Silence->Payoff & word timings
+    for style_id, arch, fmt in (
+        ("S6_CROSSHATCH_INK", "explainer", "F1_MACHINE_STATIONS"),
+        ("S7_CUT_PAPER", "prehistoric_satire", "F8_CLAIM_PROOF_TRAILER"),
+        ("S8_MATH_STAGE", "explainer", "F6_PROCESS_LOOP"),
+    ):
+        proj = build_project_from_topic(
+            topic="quy luật 4 phần trăm giúp đột phá hiệu suất",
+            slug=f"test_{style_id.lower()}",
+            style_id=style_id,
+            archetype=arch,
+            ratio="9:16",
+            language="vi",
+            story_format=fmt,
+        )
+        assert proj.story_format == fmt
+        assert proj.validation_brief.get("pre_script_locked") is True
+        assert proj.color_semantic_meaning
+        assert proj.the_one_constant
+        assert proj.silence_before_twist is True
+        assert any(s.role in ("twist", "climax") and s.silence_lead_sec >= 0.4 for s in proj.shots)
+
+        audit = audit_stickman_project(proj)
+        assert audit.passed is True and audit.total_score >= 90
+        assert audit.metrics["story_format"] == fmt
+        assert audit.metrics["has_silence_before_twist"] is True
+        assert audit.metrics["validation_brief_ready"] is True
+
+        pub_md = export_publishing_kit(proj)
+        assert "Validation-First Brief" in pub_md
+        assert fmt in pub_md
+
+        # Shorten duration for fast test render of full arc including Twist
+        proj.fps = 10
+        for s in proj.shots:
+            s.duration_hint = 1.5
+        out_dir = tmp_path / proj.slug
+        res = render_stickman_video(proj, out_dir, preview_only=False, use_synthetic_voice=True)
+        assert Path(res["video_path"]).exists()
+        assert Path(res["qa_sheet_path"]).exists()
+        craft = res["audio_craft"]
+        assert craft["total_words_timed"] > 20
+        assert len(craft["silence_windows"]) >= 1
+        assert len(craft["payoff_hits"]) >= 1
+        assert craft["payoff_hits"][0]["gain"] >= 1.4

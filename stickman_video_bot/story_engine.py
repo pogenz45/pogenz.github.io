@@ -4,8 +4,30 @@ from datetime import datetime
 import re
 from typing import Any
 
-from .config import CODE_ENGINE_STYLES, VOICE_PROFILES
+from .config import (
+    CODE_ENGINE_STYLES,
+    DEFAULT_SILENCE_BEFORE_TWIST_SEC,
+    STORY_FORMATS,
+    VOICE_PROFILES,
+)
 from .schemas import CharacterProfile, StickmanProject, StickmanShot
+
+
+_ARCHETYPE_DEFAULT_FORMAT: dict[str, str] = {
+    "what_if": "F5_FIXED_HERO_JOURNEY",
+    "explainer": "F6_PROCESS_LOOP",
+    "survival_clock": "F4_MISSION_DEADLINE",
+    "prehistoric_satire": "F8_CLAIM_PROOF_TRAILER",
+}
+
+_ROLE_BEAT_TYPE_MAP: dict[str, str] = {
+    "hook": "start",
+    "setup": "build",
+    "escalation": "journey",
+    "climax": "change",
+    "twist": "turn",
+    "cliffhanger": "title_loop",
+}
 
 
 def slugify(text: str) -> str:
@@ -42,6 +64,33 @@ def _character_for_style(style_id: str) -> CharacterProfile:
             accessory="caveman_club",
             expression_default="shocked",
         )
+    if style_id == "S6_CROSSHATCH_INK":
+        return CharacterProfile(
+            name="Ink",
+            hoodie_color=preset.default_hoodie,
+            glow_eyes=False,
+            white_gloves=False,
+            accessory="hoodie",
+            expression_default="focused",
+        )
+    if style_id == "S7_CUT_PAPER":
+        return CharacterProfile(
+            name="Spark",
+            hoodie_color=preset.default_hoodie,
+            glow_eyes=False,
+            white_gloves=False,
+            accessory="hoodie",
+            expression_default="smug",
+        )
+    if style_id == "S8_MATH_STAGE":
+        return CharacterProfile(
+            name="Pi",
+            hoodie_color=preset.default_hoodie,
+            glow_eyes=True,
+            white_gloves=False,
+            accessory="hoodie",
+            expression_default="focused",
+        )
     return CharacterProfile(
         name="Nova",
         hoodie_color=preset.default_hoodie,
@@ -56,7 +105,7 @@ def _model_a_style_block(style_id: str, character: CharacterProfile) -> tuple[st
     if style_id == "S1_IFVERSE_NOIR":
         char_block = (
             f"Minimalist jet-black 2D stickman protagonist ({character.name}) with crisp glowing white oval eyes, "
-            "wearing an oversized matte orange hoodie, clean bold ink silhouette, zero facial clutter."
+            "wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter."
         )
         style_block = (
             "Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal "
@@ -65,7 +114,7 @@ def _model_a_style_block(style_id: str, character: CharacterProfile) -> tuple[st
     elif style_id == "S2_MINIMAL_WHITEBOARD":
         char_block = (
             f"Hand-drawn black-ink minimalist stick figure ({character.name}) with simple white circle head and expressive "
-            "minimal dot eyes, consistent medium-weight ink line."
+            "minimal dot eyes, consistent medium-weight ink line boiling gently on 2s."
         )
         style_block = (
             "Clean warm off-white paper canvas (#FAF8F4), hand-drawn ink illustration with red crayon accents (#EC4338), "
@@ -88,16 +137,121 @@ def _model_a_style_block(style_id: str, character: CharacterProfile) -> tuple[st
             "Stark sunset-crimson and deep shadow 2D survival thriller animation, gritty urban rooftop lighting, "
             "glowing red digital HUD accents, restrained cel shadows, tense framing."
         )
+    elif style_id == "S6_CROSSHATCH_INK":
+        char_block = (
+            f"Hand-inked sepia-brown stickman ({character.name}) wearing a terracotta hoodie (#D97757) with crosshatch ink shading, "
+            "expressive dot eyes, boiling on 2s."
+        )
+        style_block = (
+            "Crosshatch ink sketchbook animation (inspired by cth9191/animate MIT), warm cream paper (#F4ECD9), "
+            "fine brown ink crosshatch shadows lit from top-left, red plan dashes (#D4382C), subtle paper grain, animated on 2s."
+        )
+    elif style_id == "S7_CUT_PAPER":
+        char_block = (
+            f"Playful torn cut-paper stickman ({character.name}) in a reserved bright orange craft-paper hoodie (#EC7A4F), "
+            "soft drop shadow, expressive storybook face, animated on 2s."
+        )
+        style_block = (
+            "Layered torn-edge cut-paper collage animation (inspired by cth9191/animate MIT), full-bleed sky/mint/cream paper bands "
+            "with subtle stripes and polka-dot paper textures, soft offset shadows, warm storybook lighting."
+        )
+    elif style_id == "S8_MATH_STAGE":
+        char_block = (
+            f"Minimalist crisp vector stickman observer ({character.name}) in Manim pi-blue (#2E86AB) with glowing cyan eyes (#58C4DD), "
+            "smooth vector silhouette, zero line wobble."
+        )
+        style_block = (
+            "Manim / 3Blue1Brown mathematical explainer stage (inspired by cth9191/animate MIT), flat near-black stage (#0E0E10), "
+            "faint cyan coordinate number plane (#29ABCA), strict color-coded math variables (#FC6255 red, #83C167 green, #F7D96F yellow), "
+            "smooth 1s sigmoid motion, zero grain or textures."
+        )
     else:
         char_block = (
             f"Rough charcoal-ink prehistoric caveman stickman ({character.name}) holding a wooden club, exaggerated "
-            "wide-eyed comic expressions."
+            "wide-eyed comic expressions, boiling gently on 2s."
         )
         style_block = (
             "Warm ochre cave-wall parchment texture (#DBBF94), rough brush ink lines, dry-brush shading, "
             "deadpan prehistoric dark comedy animation."
         )
     return char_block, style_block
+
+
+def _extract_focus_keywords(shot: StickmanShot) -> list[str]:
+    """Pick crisp numbers / high-impact tokens from headline + caption for word-level visual emphasis."""
+    source = f"{shot.headline} {shot.caption}".strip()
+    tokens = re.findall(r"[A-Za-z0-9À-ỹ]+%?", source)
+    picked: list[str] = []
+    for tok in tokens:
+        if any(ch.isdigit() for ch in tok) or len(tok) >= 5:
+            low = tok.lower()
+            if low not in picked:
+                picked.append(low)
+        if len(picked) >= 4:
+            break
+    return picked
+
+
+def enrich_project_story_grammar(project: StickmanProject, story_format: str | None = None) -> StickmanProject:
+    """Attach Validation-First Brief + Story Grammar invariants (cth9191/animate MIT + YouTube Machine) to any project."""
+    preset = CODE_ENGINE_STYLES.get(project.style_id, CODE_ENGINE_STYLES["S1_IFVERSE_NOIR"])
+
+    chosen_fmt = story_format or project.story_format
+    if chosen_fmt not in STORY_FORMATS:
+        chosen_fmt = _ARCHETYPE_DEFAULT_FORMAT.get(project.story_archetype, "F5_FIXED_HERO_JOURNEY")
+    elif story_format is None and chosen_fmt == "F5_FIXED_HERO_JOURNEY" and project.story_archetype != "what_if":
+        chosen_fmt = _ARCHETYPE_DEFAULT_FORMAT.get(project.story_archetype, "F5_FIXED_HERO_JOURNEY")
+    project.story_format = chosen_fmt
+    fmt_meta = STORY_FORMATS[chosen_fmt]
+
+    if not project.color_semantic_meaning:
+        project.color_semantic_meaning = (
+            preset.color_semantics_default
+            or f"Màu nhấn chính đại diện cho biến số cốt lõi của '{project.title[:48]}'"
+        )
+    if not project.the_one_constant:
+        project.the_one_constant = (
+            f"Nhân vật {project.character.name} giữ mỏ neo vị trí & nhận diện xuyên suốt mọi cú chuyển cảnh"
+        )
+
+    # Ensure each shot carries Story Grammar beat_type, focus_keywords, and Silence->Payoff cue on Twist (or Climax if no Twist)
+    has_twist = any(s.role == "twist" for s in project.shots)
+    payoff_role = "twist" if has_twist else "climax"
+    for idx, shot in enumerate(project.shots):
+        if not shot.beat_type:
+            shot.beat_type = _ROLE_BEAT_TYPE_MAP.get(shot.role, "journey")
+        if not shot.focus_keywords:
+            shot.focus_keywords = _extract_focus_keywords(shot)
+        if shot.transition_out == "cut" and idx < len(project.shots) - 1:
+            shot.transition_out = fmt_meta["transition_default"]
+        if shot.role == payoff_role and project.silence_before_twist and shot.silence_lead_sec <= 0.0 and idx > 0:
+            shot.silence_lead_sec = DEFAULT_SILENCE_BEFORE_TWIST_SEC
+        if shot.role == "cliffhanger" and project.end_mirrors_start:
+            shot.transition_out = "callback"
+
+    if not project.validation_brief:
+        hook_caption = project.shots[0].caption.replace("\n", " ") if project.shots else project.premise
+        twist_head = next((s.headline for s in project.shots if s.role == "twist"), "Cú ngoặt bất ngờ")
+        project.validation_brief = {
+            "pre_script_locked": True,
+            "title_thumb_promise": f"{project.thumbnail_headline} ({project.thumbnail_subline}) -> {project.title}",
+            "curiosity_gap_hook": hook_caption,
+            "demand_pillar": project.story_archetype,
+            "story_format": chosen_fmt,
+            "fact_check_required": project.story_archetype == "explainer",
+            "open_loops": [
+                f"Mở vòng lặp 0–3s: {project.thumbnail_headline} sẽ dẫn tới cái giá nào?",
+                f"Giữ chân tới cú ngoặt: {twist_head}",
+            ],
+            "retention_blueprint": {
+                "hook_0_3s": "Chốt xung đột + số cụ thể ngay 3 giây đầu",
+                "silence_before_twist_sec": DEFAULT_SILENCE_BEFORE_TWIST_SEC if project.silence_before_twist else 0.0,
+                "word_boundary_sync": True,
+                "callback_loop": "Khung kết phản chiếu khung mở đầu đã biến đổi (The End Is The Start Changed)",
+                "longform_45s_reset": "Nếu mở rộng bản YouTube 16:9 dài > 90s, bắt buộc đổi cấp độ/bối cảnh mỗi 45s + bản duyệt 720p từng đoạn",
+            },
+        }
+    return project
 
 
 def _attach_model_a_prompts(project: StickmanProject) -> None:
@@ -160,6 +314,7 @@ def build_project_from_topic(
     language: str = "vi",
     series_tag: str = "PART 1",
     thumbnail_headline: str | None = None,
+    story_format: str | None = None,
 ) -> StickmanProject:
     """Build a complete, high-retention StickmanProject storyboard from a topic/premise."""
     if style_id not in CODE_ENGINE_STYLES:
@@ -841,6 +996,7 @@ def build_project_from_topic(
         pinned_comment=pinned_comment,
         created_at=datetime.now().strftime("%Y-%m-%d %H:%M"),
     )
+    enrich_project_story_grammar(project, story_format=story_format)
     _attach_model_a_prompts(project)
     return project
 
@@ -874,15 +1030,31 @@ def export_model_a_prompt_pack(project: StickmanProject) -> str:
 
 
 def export_publishing_kit(project: StickmanProject) -> str:
-    """Export Thumbnail & Publishing Kit (5 YouTube title variants, description, hashtags, pinned comment)."""
+    """Export Validation-First Brief, Story Grammar Contract, and Thumbnail & Publishing Kit."""
+    vb = project.validation_brief or {}
     lines: list[str] = [
         f"# Thumbnail & Publishing Kit — `{project.slug}`",
         "",
-        f"- **Phong cách:** `{project.style_id}` · **Tỷ lệ:** `{project.ratio}` · **Giọng đọc:** `{project.voice}` (`{project.rate}`)",
+        f"- **Phong cách:** `{project.style_id}` · **Khung truyện:** `{project.story_format}` · **Tỷ lệ:** `{project.ratio}` · **Giọng đọc:** `{project.voice}` (`{project.rate}`)",
         f"- **Thumbnail Headline (2–3 từ Trắng/Vàng):** `{project.thumbnail_headline}` · Subline: `{project.thumbnail_subline}`",
+        f"- **Color Semantics (1 màu = 1 nghĩa):** {project.color_semantic_meaning or 'Khóa theo style'}",
+        f"- **The One Constant (Mỏ neo thị giác):** {project.the_one_constant or project.character.name}",
+        f"- **Silence → Loudest Payoff:** `{'ON' if project.silence_before_twist else 'OFF'}` · **End Mirrors Start:** `{'ON' if project.end_mirrors_start else 'OFF'}`",
         "",
-        "## 5 Biến thể Tiêu đề YouTube / TikTok (Đa Góc Tâm Lý)",
     ]
+    if vb:
+        lines.extend(
+            [
+                "## Validation-First Brief (Chốt Trước Khi Viết Kịch Bản)",
+                f"- **Lời hứa Title + Thumbnail:** {vb.get('title_thumb_promise', project.title)}",
+                f"- **Curiosity Gap (0–3s):** {vb.get('curiosity_gap_hook', '')}",
+                f"- **Cần kiểm chứng Fact-Check:** `{'CÓ' if vb.get('fact_check_required') else 'Không bắt buộc (giả định sáng tạo)'}`",
+            ]
+        )
+        for lp in vb.get("open_loops", []):
+            lines.append(f"- **Open Loop:** {lp}")
+        lines.append("")
+    lines.append("## 5 Biến thể Tiêu đề YouTube / TikTok (Đa Góc Tâm Lý)")
     for idx, t in enumerate(project.title_variants, start=1):
         lines.append(f"{idx}. {t}")
     lines.extend(

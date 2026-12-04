@@ -50,6 +50,10 @@ class StickmanShot:
     duration_hint: float = 4.5
     custom_image_path: str | None = None
     model_a_prompt: str = ""
+    beat_type: str = ""  # start | build | change | travel | journey | turn | quiet | connection | title_loop
+    transition_out: str = "cut"  # cut | morph_iris | match_position | callback
+    focus_keywords: list[str] = field(default_factory=list)
+    silence_lead_sec: float = 0.0
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> StickmanShot:
@@ -69,6 +73,10 @@ class StickmanShot:
             duration_hint=float(data.get("duration_hint", 4.5)),
             custom_image_path=data.get("custom_image_path"),
             model_a_prompt=str(data.get("model_a_prompt", "")),
+            beat_type=str(data.get("beat_type", "")),
+            transition_out=str(data.get("transition_out", "cut")),
+            focus_keywords=[str(k) for k in data.get("focus_keywords", []) if str(k).strip()],
+            silence_lead_sec=float(data.get("silence_lead_sec", 0.0)),
         )
 
 
@@ -80,7 +88,7 @@ class StickmanProject:
     title: str
     premise: str
     story_archetype: str  # what_if | explainer | survival_clock | prehistoric_satire
-    style_id: str  # S1_IFVERSE_NOIR | S2_MINIMAL_WHITEBOARD | S3_RETRO_TV | S4_SURVIVAL_CLOCK | S5_PREHISTORIC_CAVE
+    style_id: str  # S1_IFVERSE_NOIR .. S8_MATH_STAGE
     ratio: str = "9:16"
     language: str = "vi"
     voice: str = "vi-VN-NamMinhNeural"
@@ -96,6 +104,13 @@ class StickmanProject:
     description: str = ""
     pinned_comment: str = ""
     created_at: str = ""
+    # Upgraded Story Grammar & Validation-First fields (backward compatible)
+    story_format: str = "F5_FIXED_HERO_JOURNEY"
+    validation_brief: dict[str, Any] = field(default_factory=dict)
+    color_semantic_meaning: str = ""
+    the_one_constant: str = ""
+    silence_before_twist: bool = True
+    end_mirrors_start: bool = True
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
@@ -129,6 +144,12 @@ class StickmanProject:
             description=str(raw.get("description", "")),
             pinned_comment=str(raw.get("pinned_comment", "")),
             created_at=str(raw.get("created_at", "")),
+            story_format=str(raw.get("story_format", "F5_FIXED_HERO_JOURNEY")),
+            validation_brief=dict(raw.get("validation_brief", {}) or {}),
+            color_semantic_meaning=str(raw.get("color_semantic_meaning", "")),
+            the_one_constant=str(raw.get("the_one_constant", "")),
+            silence_before_twist=bool(raw.get("silence_before_twist", True)),
+            end_mirrors_start=bool(raw.get("end_mirrors_start", True)),
         )
 
 

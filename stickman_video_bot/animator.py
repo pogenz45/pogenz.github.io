@@ -29,8 +29,131 @@ def _ease_out_cubic(t: float) -> float:
     return 1.0 - (1.0 - t) ** 3
 
 
+def _spring_step(t: float, stiffness: float = 185.0, damping: float = 15.5) -> float:
+    """Closed-form underdamped spring (cth9191/animate craft.md: springs over easing for mass)."""
+    if t <= 0.0:
+        return 0.0
+    if t >= 1.5:
+        return 1.0
+    w0 = math.sqrt(max(1.0, stiffness))
+    zeta = min(0.95, max(0.25, damping / (2.0 * w0)))
+    wd = w0 * math.sqrt(max(1e-6, 1.0 - zeta * zeta))
+    decay = math.exp(-zeta * w0 * t)
+    val = 1.0 - decay * (math.cos(wd * t) + (zeta * w0 / wd) * math.sin(wd * t))
+    return max(0.0, min(1.18, val))
+
+
+def _smooth_manim(u: float) -> float:
+    """Manim-style sigmoid easing (inflection=10, smooth on 1s for S8_MATH_STAGE)."""
+    u = _clamp(u)
+    s0 = 1.0 / (1.0 + math.exp(5.0))
+    s1 = 1.0 / (1.0 + math.exp(-5.0))
+    raw = 1.0 / (1.0 + math.exp(-10.0 * (u - 0.5)))
+    return _clamp((raw - s0) / (s1 - s0))
+
+
+def _det_noise(seed: int, boil_idx: int) -> float:
+    """Deterministic pseudo-random scalar in [-1.0, 1.0] keyed by (seed, boil_idx)."""
+    x = math.sin(seed * 12.9898 + boil_idx * 78.233) * 43758.5453
+    return (x - math.floor(x)) * 2.0 - 1.0
+
+
+def _wobble_pt(
+    pt: tuple[float, float],
+    seed: int,
+    boil_idx: int,
+    amt: float,
+) -> tuple[float, float]:
+    if amt <= 0.0:
+        return pt
+    dx = _det_noise(seed * 2 + 1, boil_idx) * amt
+    dy = _det_noise(seed * 2 + 2, boil_idx) * amt
+    return (pt[0] + dx, pt[1] + dy)
+
+
+def _draw_wobbly_polyline(
+    draw: ImageDraw.ImageDraw,
+    pts: list[tuple[float, float]],
+    color: tuple[int, int, int, int],
+    width: int,
+    boil_idx: int,
+    amt: float,
+    seed: int = 1,
+) -> None:
+    if amt <= 0.0 or len(pts) < 2:
+        draw.line(pts, fill=color, width=width)
+        return
+    out: list[tuple[float, float]] = []
+    for i in range(len(pts) - 1):
+        p0, p1 = pts[i], pts[i + 1]
+        mid = ((p0[0] + p1[0]) * 0.5, (p0[1] + p1[1]) * 0.5)
+        out.append(_wobble_pt(p0, seed + i * 7, boil_idx, amt))
+        out.append(_wobble_pt(mid, seed + i * 7 + 3, boil_idx, amt * 0.85))
+    out.append(_wobble_pt(pts[-1], seed + len(pts) * 7, boil_idx, amt))
+    draw.line(out, fill=color, width=width)
+
+
+def _draw_cut_paper_polygon(
+    draw: ImageDraw.ImageDraw,
+    pts: list[tuple[float, float]],
+    fill: tuple[int, int, int, int],
+    outline: tuple[int, int, int, int] | None = None,
+    shadow_offset: tuple[float, float] = (5.0, 7.0),
+    boil_idx: int = 0,
+    tear_amt: float = 2.0,
+    seed: int = 11,
+) -> None:
+    """Draw a torn-edge cut-paper shape with soft drop shadow (cth9191/animate Cut Paper MIT)."""
+    torn: list[tuple[float, float]] = []
+    n = len(pts)
+    for i in range(n):
+        p0 = pts[i]
+        p1 = pts[(i + 1) % n]
+        torn.append(_wobble_pt(p0, seed + i * 13, boil_idx, tear_amt))
+        for k in (0.33, 0.67):
+            q = (p0[0] + (p1[0] - p0[0]) * k, p0[1] + (p1[1] - p0[1]) * k)
+            torn.append(_wobble_pt(q, seed + i * 13 + int(k * 10), boil_idx, tear_amt * 0.9))
+    sh_pts = [(x + shadow_offset[0], y + shadow_offset[1]) for (x, y) in torn]
+    draw.polygon(sh_pts, fill=(32, 22, 16, 46))
+    draw.polygon(torn, fill=fill)
+    if outline:
+        draw.line(torn + [torn[0]], fill=outline, width=2)
+
+
 def _make_base_background(w: int, h: int, preset: StylePreset) -> Image.Image:
-    """Create rich atmospheric base background for a given visual style."""
+    """Create rich atmospheric base background tailored strictly to each visual style."""
+    # S8_MATH_STAGE honors Manim/cth9191 math style strictly: flat near-black stage, zero grain, zero gradient!
+    if preset.style_id == "S8_MATH_STAGE":
+        img = Image.new("RGB", (w, h), preset.bg_top)
+        draw = ImageDraw.Draw(img, "RGBA")
+        # Faint Manim NumberPlane (#29ABCA at subtle alpha) + major axes + tick marks
+        grid_step = max(56, min(w, h) // 12)
+        sub_step = max(28, grid_step // 2)
+        cx_g = w // 2
+        cy_g = int(h * (0.46 if h > w else 0.50))
+        for gx in range(cx_g % sub_step, w, sub_step):
+            is_maj = ((gx - cx_g) % grid_step) == 0
+            col = (41, 171, 202, 54 if is_maj else 22)
+            draw.line([(gx, 0), (gx, h)], fill=col, width=1)
+        for gy in range(cy_g % sub_step, h, sub_step):
+            is_maj = ((gy - cy_g) % grid_step) == 0
+            col = (41, 171, 202, 54 if is_maj else 22)
+            draw.line([(0, gy), (w, gy)], fill=col, width=1)
+        # Clean coordinate axes (#BBBBBB subtle) + ticks
+        ax_col = (187, 187, 187, 105)
+        draw.line([(int(w * 0.06), cy_g), (int(w * 0.94), cy_g)], fill=ax_col, width=2)
+        draw.line([(cx_g, int(h * 0.14)), (cx_g, int(h * 0.82))], fill=ax_col, width=2)
+        # Arrow tips on axes
+        draw.polygon([(int(w * 0.94), cy_g), (int(w * 0.94) - 12, cy_g - 6), (int(w * 0.94) - 12, cy_g + 6)], fill=ax_col)
+        draw.polygon([(cx_g, int(h * 0.14)), (cx_g - 6, int(h * 0.14) + 12), (cx_g + 6, int(h * 0.14) + 12)], fill=ax_col)
+        for tx in range(cx_g - grid_step * 5, cx_g + grid_step * 6, grid_step):
+            if int(w * 0.08) < tx < int(w * 0.92):
+                draw.line([(tx, cy_g - 6), (tx, cy_g + 6)], fill=ax_col, width=2)
+        for ty in range(cy_g - grid_step * 5, cy_g + grid_step * 6, grid_step):
+            if int(h * 0.16) < ty < int(h * 0.80):
+                draw.line([(cx_g - 6, ty), (cx_g + 6, ty)], fill=ax_col, width=2)
+        return img
+
     y = np.linspace(0.0, 1.0, h, dtype=np.float32)[:, None]
     top = np.array(preset.bg_top, dtype=np.float32)
     bot = np.array(preset.bg_bottom, dtype=np.float32)
@@ -45,14 +168,20 @@ def _make_base_background(w: int, h: int, preset: StylePreset) -> Image.Image:
     dist = np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2) / rad
     glow_mask = np.clip(1.0 - dist, 0.0, 1.0) ** 2.2
     accent = np.array(preset.accent_primary, dtype=np.float32)
-    glow_strength = 0.14 if not preset.light_mode else 0.06
+    glow_strength = 0.14 if not preset.light_mode else 0.05
     arr = np.clip(arr + glow_mask[:, :, None] * accent * glow_strength, 0, 255)
 
-    # Subtle texture / vignette
+    # Subtle vignette on dark cinema themes
     edge_dist = np.sqrt(((xx - w * 0.5) / (w * 0.55)) ** 2 + ((yy - h * 0.5) / (h * 0.55)) ** 2)
     vig = np.clip(1.0 - 0.32 * np.maximum(0.0, edge_dist - 0.55), 0.58, 1.0)
     if not preset.light_mode:
         arr *= vig[:, :, None]
+
+    # Deterministic subtle paper grain for tactile hand-drawn styles (S5/S6/S7)
+    if preset.paper_grain:
+        rng_g = np.random.default_rng(101)
+        grain = rng_g.normal(0.0, 4.2, (h, w, 1)).astype(np.float32)
+        arr = np.clip(arr + grain, 0, 255)
 
     # Subtle scanlines for Retro CRT
     if preset.scanlines:
@@ -76,14 +205,12 @@ def _make_base_background(w: int, h: int, preset: StylePreset) -> Image.Image:
             bw = int(rng.integers(max(45, w // 18), max(95, w // 9)))
             bh = int(rng.integers(int(h * 0.07), int(h * 0.22)))
             draw.rectangle([bx, horizon_y - bh, bx + bw - 6, h], fill=(14, 10, 16, 235))
-            # Tiny amber windows
             for wy in range(horizon_y - bh + 16, horizon_y - 14, 24):
                 for wx in range(bx + 10, bx + bw - 20, 18):
                     if rng.random() > 0.68:
                         draw.rectangle([wx, wy, wx + 8, wy + 12], fill=(251, 191, 36, 120))
             bx += bw
     elif preset.style_id == "S5_PREHISTORIC_CAVE":
-        # Subtle stone speckles + rough cave framing at top corners
         rng = np.random.default_rng(19)
         for _ in range(180):
             px = int(rng.integers(0, w))
@@ -92,6 +219,73 @@ def _make_base_background(w: int, h: int, preset: StylePreset) -> Image.Image:
             draw.ellipse([px - r, py - r, px + r, py + r], fill=(120, 82, 46, 48))
         draw.polygon([(0, 0), (int(w * 0.28), 0), (0, int(h * 0.14))], fill=(72, 46, 28, 160))
         draw.polygon([(w, 0), (int(w * 0.72), 0), (w, int(h * 0.14))], fill=(72, 46, 28, 160))
+    elif preset.style_id == "S6_CROSSHATCH_INK":
+        # Crosshatch Ink Sketchbook (cth9191/animate MIT): light top-left, diagonal hatch shading bottom-right
+        ink_light = (58, 36, 23, 30)
+        ink_mid = (58, 36, 23, 48)
+        # Sketchbook notebook frame + terracotta plan rule
+        pad_x = int(w * 0.04)
+        pad_y = int(h * 0.04)
+        draw.rectangle([pad_x, pad_y, w - pad_x, h - pad_y], outline=(58, 36, 23, 65), width=2)
+        draw.line([(pad_x + int(w * 0.05), pad_y), (pad_x + int(w * 0.05), h - pad_y)], fill=(212, 56, 44, 52), width=2)
+        # Diagonal crosshatch corner shading (bottom-right & top-right subtle)
+        step = max(16, w // 48)
+        for offset in range(-h, w, step):
+            x0, y0 = int(w * 0.56) + offset, h
+            x1, y1 = w, int(h * 0.56) + offset
+            draw.line([(x0, y0), (x1, y1)], fill=ink_light, width=1)
+        for offset in range(0, int(w * 0.45), step + 4):
+            draw.line([(w - offset, h), (w, h - offset)], fill=ink_mid, width=1)
+        # Warm wood desk strip along lower stage ground
+        desk_y = int(h * (0.64 if h > w else 0.76))
+        draw.rectangle([0, desk_y, w, h], fill=(214, 164, 102, 72))
+        for gx in range(0, w, 26):
+            draw.line([(gx, desk_y), (gx - 18, h)], fill=(58, 36, 23, 24), width=1)
+    elif preset.style_id == "S7_CUT_PAPER":
+        # Torn Cut-Paper Collage (cth9191/animate MIT): layered colour paper bands + drop shadows + dots/stripes
+        sky_h = int(h * (0.36 if h > w else 0.40))
+        _draw_cut_paper_polygon(
+            draw,
+            [(0, 0), (w, 0), (w, sky_h), (w * 0.65, sky_h + 18), (w * 0.30, sky_h - 14), (0, sky_h + 10)],
+            fill=(207, 226, 238, 220),  # Sky paper #cfe2ee
+            shadow_offset=(0.0, 9.0),
+            boil_idx=0,
+            tear_amt=3.0,
+            seed=21,
+        )
+        # Subtle diagonal paper stripes in sky band
+        for sx in range(-sky_h, w, 36):
+            draw.line([(sx, 0), (sx + sky_h, sky_h)], fill=(255, 255, 255, 42), width=4)
+        # Mid-ground mint/teal paper hill
+        ground_y = int(h * (0.63 if h > w else 0.74))
+        _draw_cut_paper_polygon(
+            draw,
+            [(0, ground_y - 26), (w * 0.35, ground_y - 44), (w * 0.72, ground_y - 18), (w, ground_y - 36), (w, h), (0, h)],
+            fill=(169, 217, 198, 200),  # Mint paper #a9d9c6
+            shadow_offset=(0.0, -5.0),
+            boil_idx=0,
+            tear_amt=3.5,
+            seed=33,
+        )
+        # Foreground warm cream/wood floor strip with polka dots
+        _draw_cut_paper_polygon(
+            draw,
+            [(0, ground_y + 16), (w * 0.50, ground_y + 6), (w, ground_y + 20), (w, h), (0, h)],
+            fill=(243, 234, 214, 235),  # Cream paper #f3ead6
+            shadow_offset=(0.0, -4.0),
+            boil_idx=0,
+            tear_amt=2.5,
+            seed=47,
+        )
+        for dx in range(36, w, 64):
+            for dy in range(ground_y + 42, h - 20, 64):
+                draw.ellipse([dx - 4, dy - 4, dx + 4, dy + 4], fill=(217, 164, 65, 58))
+        # Cut-paper decorative bunting flags at upper corners (background life!)
+        flag_cols = [(246, 207, 85, 215), (243, 163, 191, 215), (63, 159, 154, 215), (236, 122, 79, 215)]
+        for i in range(4):
+            fx = int(w * (0.04 + i * 0.065))
+            fy = int(h * (0.045 + i * 0.008))
+            draw.polygon([(fx, fy), (fx + 38, fy + 6), (fx + 16, fy + 38)], fill=flag_cols[i % len(flag_cols)])
 
     return img
 
@@ -102,11 +296,58 @@ def _draw_thick_limb(
     p2: tuple[float, float],
     color: tuple[int, int, int, int],
     width: int,
+    *,
+    boil_idx: int = 0,
+    boil_amt: float = 0.0,
+    seed: int = 1,
 ) -> None:
+    if boil_amt > 0.0:
+        q1 = _wobble_pt(p1, seed, boil_idx, boil_amt)
+        q2 = _wobble_pt(p2, seed + 5, boil_idx, boil_amt)
+        mid = ((q1[0] + q2[0]) * 0.5, (q1[1] + q2[1]) * 0.5)
+        qm = _wobble_pt(mid, seed + 11, boil_idx, boil_amt * 0.8)
+        draw.line([q1, qm, q2], fill=color, width=width)
+        r = width * 0.5
+        draw.ellipse([q1[0] - r, q1[1] - r, q1[0] + r, q1[1] + r], fill=color)
+        draw.ellipse([q2[0] - r, q2[1] - r, q2[0] + r, q2[1] + r], fill=color)
+        return
     draw.line([p1, p2], fill=color, width=width)
     r = width * 0.5
     draw.ellipse([p1[0] - r, p1[1] - r, p1[0] + r, p1[1] + r], fill=color)
     draw.ellipse([p2[0] - r, p2[1] - r, p2[0] + r, p2[1] + r], fill=color)
+
+
+def _draw_tapered_cutout_segment(
+    draw: ImageDraw.ImageDraw,
+    p1: tuple[float, float],
+    p2: tuple[float, float],
+    w1: float,
+    w2: float,
+    fill: tuple[int, int, int, int],
+    outline: tuple[int, int, int, int],
+    *,
+    boil_idx: int = 0,
+    boil_amt: float = 0.0,
+    seed: int = 1,
+) -> None:
+    """Articulated cutout sleeve / trouser segment rotating around joint (Video 1 Pops cutout rig)."""
+    dx = p2[0] - p1[0]
+    dy = p2[1] - p1[1]
+    dist = math.hypot(dx, dy)
+    if dist < 1.0:
+        return
+    nx = -dy / dist
+    ny = dx / dist
+    poly = [
+        (p1[0] + nx * w1, p1[1] + ny * w1),
+        (p2[0] + nx * w2, p2[1] + ny * w2),
+        (p2[0] - nx * w2, p2[1] - ny * w2),
+        (p1[0] - nx * w1, p1[1] - ny * w1),
+    ]
+    if boil_amt > 0.0:
+        poly = [_wobble_pt(pt, seed + i * 3, boil_idx, boil_amt * 0.85) for i, pt in enumerate(poly)]
+    draw.polygon(poly, fill=fill)
+    draw.line(poly + [poly[0]], fill=outline, width=max(2, int(w2 * 0.18)))
 
 
 def _draw_stickman(
@@ -119,9 +360,13 @@ def _draw_stickman(
     t_local: float,
     preset: StylePreset,
     char: CharacterProfile,
+    *,
+    boil_idx: int = 0,
+    speech_pulse: float = 0.0,
 ) -> None:
-    """Draw expressive, articulated procedural stickman with optional hoodie/gloves/glowing eyes."""
-    bob = math.sin(t_local * 4.2) * (5.5 * scale)
+    """Draw expressive, articulated stickman with cutout sleeves/trousers, line boil on 2s, & speech pulse."""
+    boil_amt = (2.1 * scale) if preset.boil_on_2s else 0.0
+    bob = math.sin(t_local * 4.2) * (5.5 * scale) - speech_pulse * (4.5 * scale)
     sway = math.sin(t_local * 2.4) * (4.0 * scale)
 
     # Ground shadow
@@ -230,40 +475,84 @@ def _draw_stickman(
     head_c = (shoulder[0] + lean * 0.12, shoulder[1] - head_r - 12 * scale)
 
     stick_rgba = (*preset.stick_color, 255)
-    outline_rgba = (255, 255, 255, 190) if not preset.light_mode else (24, 24, 28, 255)
+    outline_rgba = (255, 255, 255, 190) if not preset.light_mode else (*preset.stick_color, 255)
+    if preset.style_id == "S8_MATH_STAGE":
+        outline_rgba = (88, 196, 221, 240)
 
-    # Subtle outer rim on dark canvases so black stickman pops crisply
+    # S7_CUT_PAPER: soft offset paper drop shadow behind the whole stickman silhouette
+    if preset.style_id == "S7_CUT_PAPER":
+        sh_dx, sh_dy = 7 * scale, 8 * scale
+        sh_col = (36, 24, 16, 48)
+        for a, b in ((hip, l_knee), (l_knee, l_foot), (hip, r_knee), (r_knee, r_foot), (shoulder, l_elbow), (l_elbow, l_hand), (shoulder, r_elbow), (r_elbow, r_hand)):
+            _draw_thick_limb(draw, (a[0] + sh_dx, a[1] + sh_dy), (b[0] + sh_dx, b[1] + sh_dy), sh_col, limb_w + 4)
+        draw.ellipse(
+            [head_c[0] + sh_dx - head_r, head_c[1] + sh_dy - head_r, head_c[0] + sh_dx + head_r, head_c[1] + sh_dy + head_r],
+            fill=sh_col,
+        )
+
+    # Subtle outer rim on dark cinema canvas so black stickman pops crisply
     if not preset.light_mode and preset.style_id == "S1_IFVERSE_NOIR":
         rim_w = limb_w + 5
         rim_c = (*preset.accent_primary, 95)
         for a, b in ((hip, l_knee), (l_knee, l_foot), (hip, r_knee), (r_knee, r_foot), (shoulder, l_elbow), (l_elbow, l_hand), (shoulder, r_elbow), (r_elbow, r_hand)):
             _draw_thick_limb(draw, a, b, rim_c, rim_w)
 
-    # Legs
-    _draw_thick_limb(draw, hip, l_knee, stick_rgba, limb_w)
-    _draw_thick_limb(draw, l_knee, l_foot, stick_rgba, limb_w)
-    _draw_thick_limb(draw, hip, r_knee, stick_rgba, limb_w)
-    _draw_thick_limb(draw, r_knee, r_foot, stick_rgba, limb_w)
+    # Legs (lower calves + articulated upper trouser cuffs when wearing hoodie)
+    _draw_thick_limb(draw, hip, l_knee, stick_rgba, limb_w, boil_idx=boil_idx, boil_amt=boil_amt, seed=10)
+    _draw_thick_limb(draw, l_knee, l_foot, stick_rgba, limb_w, boil_idx=boil_idx, boil_amt=boil_amt, seed=20)
+    _draw_thick_limb(draw, hip, r_knee, stick_rgba, limb_w, boil_idx=boil_idx, boil_amt=boil_amt, seed=30)
+    _draw_thick_limb(draw, r_knee, r_foot, stick_rgba, limb_w, boil_idx=boil_idx, boil_amt=boil_amt, seed=40)
 
-    # Arms
-    _draw_thick_limb(draw, shoulder, l_elbow, stick_rgba, limb_w)
-    _draw_thick_limb(draw, l_elbow, l_hand, stick_rgba, limb_w)
-    _draw_thick_limb(draw, shoulder, r_elbow, stick_rgba, limb_w)
-    _draw_thick_limb(draw, r_elbow, r_hand, stick_rgba, limb_w)
+    # Forearms (lower arms always stick limbs emerging cleanly from articulated upper sleeves)
+    _draw_thick_limb(draw, shoulder, l_elbow, stick_rgba, limb_w, boil_idx=boil_idx, boil_amt=boil_amt, seed=50)
+    _draw_thick_limb(draw, l_elbow, l_hand, stick_rgba, limb_w, boil_idx=boil_idx, boil_amt=boil_amt, seed=60)
+    _draw_thick_limb(draw, shoulder, r_elbow, stick_rgba, limb_w, boil_idx=boil_idx, boil_amt=boil_amt, seed=70)
+    _draw_thick_limb(draw, r_elbow, r_hand, stick_rgba, limb_w, boil_idx=boil_idx, boil_amt=boil_amt, seed=80)
 
-    # Torso or Stylized Hoodie (signature @IfverseTales look!)
+    # Torso or Stylized Articulated Cutout Hoodie (signature @IfverseTales + Video 1 cutout sleeves!)
     hoodie_rgb = char.hoodie_color or preset.default_hoodie
     if hoodie_rgb and char.accessory == "hoodie":
         hc = (*hoodie_rgb, 255)
         h_dark = (max(0, hoodie_rgb[0] - 48), max(0, hoodie_rgb[1] - 48), max(0, hoodie_rgb[2] - 48), 255)
+        # Articulated upper trouser cuffs rotating with hip -> knee
+        if preset.cutout_sleeves:
+            pant_col = (34, 42, 58, 255) if not preset.light_mode else (68, 72, 86, 255)
+            pant_out = (18, 22, 32, 255)
+            l_hip_joint = (hip[0] - 14 * scale, hip[1] + 6 * scale)
+            r_hip_joint = (hip[0] + 14 * scale, hip[1] + 6 * scale)
+            _draw_tapered_cutout_segment(draw, l_hip_joint, l_knee, 16 * scale, 13 * scale, pant_col, pant_out, boil_idx=boil_idx, boil_amt=boil_amt, seed=91)
+            _draw_tapered_cutout_segment(draw, r_hip_joint, r_knee, 16 * scale, 13 * scale, pant_col, pant_out, boil_idx=boil_idx, boil_amt=boil_amt, seed=95)
+
         torso_poly = [
             (shoulder[0] - 42 * scale, shoulder[1] - 6 * scale),
             (shoulder[0] + 42 * scale, shoulder[1] - 6 * scale),
             (hip[0] + 46 * scale, hip[1] + 18 * scale),
             (hip[0] - 46 * scale, hip[1] + 18 * scale),
         ]
-        draw.polygon(torso_poly, fill=hc)
-        draw.line(torso_poly + [torso_poly[0]], fill=h_dark, width=max(3, int(4 * scale)))
+        if preset.style_id == "S7_CUT_PAPER":
+            _draw_cut_paper_polygon(draw, torso_poly, fill=hc, outline=h_dark, shadow_offset=(5 * scale, 6 * scale), boil_idx=boil_idx, tear_amt=1.8 * scale, seed=101)
+        else:
+            if boil_amt > 0.0:
+                torso_poly = [_wobble_pt(pt, 101 + i * 5, boil_idx, boil_amt * 0.8) for i, pt in enumerate(torso_poly)]
+            draw.polygon(torso_poly, fill=hc)
+            draw.line(torso_poly + [torso_poly[0]], fill=h_dark, width=max(3, int(4 * scale)))
+
+        # Crosshatch ink shading inside torso for S6_CROSSHATCH_INK
+        if preset.style_id == "S6_CROSSHATCH_INK":
+            for hi in range(-2, 4):
+                hx0 = shoulder[0] + (hi * 12 - 10) * scale
+                hy0 = shoulder[1] + 10 * scale
+                hx1 = hip[0] + (hi * 12 + 12) * scale
+                hy1 = hip[1] + 12 * scale
+                draw.line([(hx0, hy0), (hx1, hy1)], fill=(58, 36, 23, 68), width=max(1, int(2 * scale)))
+
+        # Articulated cutout upper sleeves rotating naturally around shoulder -> elbow
+        if preset.cutout_sleeves:
+            l_sh_joint = (shoulder[0] - 32 * scale, shoulder[1] + 8 * scale)
+            r_sh_joint = (shoulder[0] + 32 * scale, shoulder[1] + 8 * scale)
+            _draw_tapered_cutout_segment(draw, l_sh_joint, l_elbow, 17 * scale, 13 * scale, hc, h_dark, boil_idx=boil_idx, boil_amt=boil_amt, seed=111)
+            _draw_tapered_cutout_segment(draw, r_sh_joint, r_elbow, 17 * scale, 13 * scale, hc, h_dark, boil_idx=boil_idx, boil_amt=boil_amt, seed=117)
+
         # Hoodie front pocket & drawstrings
         draw.rounded_rectangle(
             [hip[0] - 26 * scale, hip[1] - 24 * scale, hip[0] + 26 * scale, hip[1] + 6 * scale],
@@ -281,7 +570,7 @@ def _draw_stickman(
             width=max(2, int(3 * scale)),
         )
     else:
-        _draw_thick_limb(draw, shoulder, hip, stick_rgba, int(limb_w * 1.25))
+        _draw_thick_limb(draw, shoulder, hip, stick_rgba, int(limb_w * 1.25), boil_idx=boil_idx, boil_amt=boil_amt, seed=90)
 
     # Optional white gloves (B4 Survival Thriller signature!)
     if char.white_gloves or preset.white_gloves:
@@ -292,69 +581,73 @@ def _draw_stickman(
     # Optional prehistoric caveman club (S5 signature)
     if char.accessory == "caveman_club" or preset.style_id == "S5_PREHISTORIC_CAVE":
         club_tip = (r_hand[0] + 62 * scale, r_hand[1] - 58 * scale)
-        draw.line([r_hand, club_tip], fill=(104, 62, 32, 255), width=max(10, int(18 * scale)))
+        _draw_wobbly_polyline(draw, [r_hand, club_tip], (104, 62, 32, 255), max(10, int(18 * scale)), boil_idx, boil_amt, seed=125)
         cr = 22 * scale
         draw.ellipse([club_tip[0] - cr, club_tip[1] - cr, club_tip[0] + cr, club_tip[1] + cr], fill=(92, 54, 28, 255), outline=(36, 22, 14, 255), width=4)
 
-    # Head with crisp silhouette border
-    if not preset.light_mode and char.glow_eyes:
-        # Soft halo around head
+    # Head with crisp silhouette border (subtle wobble on 2s for hand-drawn styles)
+    hc_w = _wobble_pt(head_c, 140, boil_idx, boil_amt * 0.55)
+    if not preset.light_mode and char.glow_eyes and preset.style_id != "S8_MATH_STAGE":
         draw.ellipse(
-            [head_c[0] - head_r - 8, head_c[1] - head_r - 8, head_c[0] + head_r + 8, head_c[1] + head_r + 8],
+            [hc_w[0] - head_r - 8, hc_w[1] - head_r - 8, hc_w[0] + head_r + 8, hc_w[1] + head_r + 8],
             fill=(*preset.accent_primary, 45),
         )
     draw.ellipse(
-        [head_c[0] - head_r, head_c[1] - head_r, head_c[0] + head_r, head_c[1] + head_r],
+        [hc_w[0] - head_r, hc_w[1] - head_r, hc_w[0] + head_r, hc_w[1] + head_r],
         fill=(*preset.head_fill, 255),
         outline=outline_rgba,
         width=max(4, int(5 * scale)),
     )
 
-    # Expressive Eyes (blink gently every ~3.4s)
+    # Expressive Eyes (blink gently every ~3.4s) + subtle speech mouth indicator on character styles
     blink = (t_local % 3.4) > 3.26
     eye_c = (*preset.eye_color, 255)
     ex_off = 14 * scale
-    ey = head_c[1] - 3 * scale
+    ey = hc_w[1] - 3 * scale
     if blink:
-        draw.line([(head_c[0] - ex_off - 7 * scale, ey), (head_c[0] - ex_off + 7 * scale, ey)], fill=eye_c, width=max(3, int(4 * scale)))
-        draw.line([(head_c[0] + ex_off - 7 * scale, ey), (head_c[0] + ex_off + 7 * scale, ey)], fill=eye_c, width=max(3, int(4 * scale)))
+        draw.line([(hc_w[0] - ex_off - 7 * scale, ey), (hc_w[0] - ex_off + 7 * scale, ey)], fill=eye_c, width=max(3, int(4 * scale)))
+        draw.line([(hc_w[0] + ex_off - 7 * scale, ey), (hc_w[0] + ex_off + 7 * scale, ey)], fill=eye_c, width=max(3, int(4 * scale)))
     elif emotion == "shocked":
         er = 10 * scale
-        draw.ellipse([head_c[0] - ex_off - er, ey - er, head_c[0] - ex_off + er, ey + er], fill=eye_c)
-        draw.ellipse([head_c[0] + ex_off - er, ey - er, head_c[0] + ex_off + er, ey + er], fill=eye_c)
-        draw.ellipse([head_c[0] - 8 * scale, ey + 14 * scale, head_c[0] + 8 * scale, ey + 28 * scale], outline=eye_c, width=max(3, int(4 * scale)))
+        draw.ellipse([hc_w[0] - ex_off - er, ey - er, hc_w[0] - ex_off + er, ey + er], fill=eye_c)
+        draw.ellipse([hc_w[0] + ex_off - er, ey - er, hc_w[0] + ex_off + er, ey + er], fill=eye_c)
+        draw.ellipse([hc_w[0] - 8 * scale, ey + 14 * scale, hc_w[0] + 8 * scale, ey + 28 * scale], outline=eye_c, width=max(3, int(4 * scale)))
     elif emotion == "intense" or emotion == "focused":
-        # Iconic slanted glowing anime stickman eyes (@IfverseTales)
         draw.polygon(
             [
-                (head_c[0] - ex_off - 12 * scale, ey - 6 * scale),
-                (head_c[0] - ex_off + 10 * scale, ey - 1 * scale),
-                (head_c[0] - ex_off + 8 * scale, ey + 7 * scale),
-                (head_c[0] - ex_off - 10 * scale, ey + 4 * scale),
+                (hc_w[0] - ex_off - 12 * scale, ey - 6 * scale),
+                (hc_w[0] - ex_off + 10 * scale, ey - 1 * scale),
+                (hc_w[0] - ex_off + 8 * scale, ey + 7 * scale),
+                (hc_w[0] - ex_off - 10 * scale, ey + 4 * scale),
             ],
             fill=eye_c,
         )
         draw.polygon(
             [
-                (head_c[0] + ex_off + 12 * scale, ey - 6 * scale),
-                (head_c[0] + ex_off - 10 * scale, ey - 1 * scale),
-                (head_c[0] + ex_off - 8 * scale, ey + 7 * scale),
-                (head_c[0] + ex_off + 10 * scale, ey + 4 * scale),
+                (hc_w[0] + ex_off + 12 * scale, ey - 6 * scale),
+                (hc_w[0] + ex_off - 10 * scale, ey - 1 * scale),
+                (hc_w[0] + ex_off - 8 * scale, ey + 7 * scale),
+                (hc_w[0] + ex_off + 10 * scale, ey + 4 * scale),
             ],
             fill=eye_c,
         )
     else:
         er = 7.5 * scale
-        draw.ellipse([head_c[0] - ex_off - er, ey - er, head_c[0] - ex_off + er, ey + er], fill=eye_c)
-        draw.ellipse([head_c[0] + ex_off - er, ey - er, head_c[0] + ex_off + er, ey + er], fill=eye_c)
+        draw.ellipse([hc_w[0] - ex_off - er, ey - er, hc_w[0] - ex_off + er, ey + er], fill=eye_c)
+        draw.ellipse([hc_w[0] + ex_off - er, ey - er, hc_w[0] + ex_off + er, ey + er], fill=eye_c)
         if emotion == "smug":
             draw.arc(
-                [head_c[0] - 14 * scale, ey + 8 * scale, head_c[0] + 16 * scale, ey + 24 * scale],
+                [hc_w[0] - 14 * scale, ey + 8 * scale, hc_w[0] + 16 * scale, ey + 24 * scale],
                 start=10,
                 end=165,
                 fill=eye_c,
                 width=max(3, int(4 * scale)),
             )
+
+    # Expressive speaking indicator for light/storybook/cut-paper/crosshatch faces when words are actively spoken
+    if preset.light_mode and speech_pulse > 0.35 and emotion != "shocked":
+        mr = (4.5 + speech_pulse * 4.5) * scale
+        draw.ellipse([hc_w[0] - mr, ey + 15 * scale, hc_w[0] + mr, ey + 15 * scale + mr * 1.15], fill=eye_c)
 
 
 def _draw_prop(
@@ -369,34 +662,41 @@ def _draw_prop(
     preset: StylePreset,
     font_bold: ImageFont.FreeTypeFont,
     font_mono: ImageFont.FreeTypeFont,
+    *,
+    boil_idx: int = 0,
+    speech_pulse: float = 0.0,
 ) -> None:
-    """Draw animated story props & micro-diagrams."""
-    prog = _ease_out_cubic(min(1.0, t_local / max(0.8, min(1.8, duration * 0.5))))
+    """Draw animated story props & micro-diagrams with spring physics, Manim colour coding, or cut-paper craft."""
+    if preset.style_id == "S8_MATH_STAGE":
+        prog = _smooth_manim(min(1.0, t_local / max(0.7, min(1.3, duration * 0.42))))
+    elif preset.spring_motion:
+        prog = _spring_step(t_local, stiffness=185.0, damping=15.5)
+    else:
+        prog = _ease_out_cubic(min(1.0, t_local / max(0.8, min(1.8, duration * 0.5))))
+
+    prog_clamped = _clamp(prog, 0.0, 1.15)
+    scale = scale * (1.0 + 0.025 * speech_pulse)
     acc = (*preset.accent_primary, 255)
     acc2 = (*preset.accent_secondary, 255)
+    boil_amt = (1.6 * scale) if preset.boil_on_2s else 0.0
 
     if prop == "bullet_time":
-        # Flying golden bullet + sonic rings + speed streaks
-        bx = px - 140 * scale + prog * 230 * scale
+        bx = px - 140 * scale + min(1.08, prog_clamped) * 225 * scale
         by = py + math.sin(t_local * 5) * 6 * scale
-        # Speed streaks
         for i in range(6):
             sy = by - 55 * scale + i * 22 * scale
-            draw.line([(bx - 210 * scale - i * 18, sy), (bx - 25 * scale, sy)], fill=(255, 214, 0, 120), width=4)
-        # Sonic rings
+            draw.line([(bx - 210 * scale - i * 18, sy), (bx - 25 * scale, sy)], fill=(*preset.accent_primary, 120), width=4)
         for r_idx in range(3):
             rr = (28 + r_idx * 22 + (t_local * 30) % 18) * scale
-            draw.ellipse([bx - rr * 0.45, by - rr, bx + rr * 0.45, by + rr], outline=(255, 214, 0, 180 - r_idx * 45), width=4)
-        # Bullet silhouette
+            draw.ellipse([bx - rr * 0.45, by - rr, bx + rr * 0.45, by + rr], outline=(*preset.accent_primary, 180 - r_idx * 45), width=4)
         draw.rounded_rectangle([bx - 42 * scale, by - 16 * scale, bx + 20 * scale, by + 16 * scale], radius=8, fill=(250, 204, 21, 255))
         draw.polygon([(bx + 18 * scale, by - 16 * scale), (bx + 54 * scale, by), (bx + 18 * scale, by + 16 * scale)], fill=(255, 240, 140, 255))
 
     elif prop == "aura_rings":
         for i in range(4):
-            r = (75 + i * 48 + ((t_local * 65) % 48)) * scale
+            r = (75 + i * 48 + ((t_local * 65) % 48)) * scale * max(0.35, min(1.12, prog_clamped))
             alpha = max(35, int(210 - i * 45))
             draw.ellipse([px - r, py - r, px + r, py + r], outline=(*preset.accent_primary, alpha), width=max(4, int(7 * scale)))
-        # Rising golden energy sparks
         for i in range(10):
             ang = i * 0.628 + t_local * 1.4
             sx = px + math.cos(ang) * (110 + (i % 3) * 38) * scale
@@ -405,12 +705,20 @@ def _draw_prop(
             draw.ellipse([sx - sr, sy - sr, sx + sr, sy + sr], fill=(*preset.accent_primary, 210))
 
     elif prop == "countdown_clock":
-        cw, ch = 360 * scale, 118 * scale
+        pop = max(0.2, min(1.12, prog_clamped))
+        cw, ch = 360 * scale * pop, 118 * scale * pop
+        if preset.style_id == "S7_CUT_PAPER":
+            draw.rounded_rectangle(
+                [px - cw * 0.5 + 8 * scale, py - ch * 0.5 + 10 * scale, px + cw * 0.5 + 8 * scale, py + ch * 0.5 + 10 * scale],
+                radius=int(20 * scale),
+                fill=(32, 22, 16, 48),
+            )
+        box_fill = (16, 12, 18, 235) if not preset.light_mode else (36, 26, 22, 235)
         draw.rounded_rectangle(
             [px - cw * 0.5, py - ch * 0.5, px + cw * 0.5, py + ch * 0.5],
             radius=int(20 * scale),
-            fill=(16, 12, 18, 235),
-            outline=(239, 68, 68, 255),
+            fill=box_fill,
+            outline=acc,
             width=5,
         )
         blink_alpha = 255 if int(t_local * 2.5) % 2 == 0 else 190
@@ -418,38 +726,80 @@ def _draw_prop(
         bbox = font_mono.getbbox(label)
         tw = bbox[2] - bbox[0]
         th = bbox[3] - bbox[1]
-        draw.text((px - tw * 0.5, py - th * 0.62), label, font=font_mono, fill=(248, 65, 65, blink_alpha))
+        num_c = (248, 65, 65, blink_alpha) if preset.style_id != "S8_MATH_STAGE" else (247, 217, 111, blink_alpha)
+        draw.text((px - tw * 0.5, py - th * 0.62), label, font=font_mono, fill=num_c)
 
     elif prop == "speed_meter":
         r = 115 * scale
-        draw.arc([px - r, py - r, px + r, py + r], start=180, end=360, fill=(140, 150, 170, 160), width=int(18 * scale))
-        sweep = int(180 + prog * 165)
-        draw.arc([px - r, py - r, px + r, py + r], start=180, end=sweep, fill=acc, width=int(18 * scale))
-        ang_rad = math.radians(sweep)
-        nx = px + math.cos(ang_rad) * (r * 0.82)
-        ny = py + math.sin(ang_rad) * (r * 0.82)
-        draw.line([(px, py), (nx, ny)], fill=(239, 68, 68, 255), width=max(5, int(8 * scale)))
-        draw.ellipse([px - 12 * scale, py - 12 * scale, px + 12 * scale, py + 12 * scale], fill=acc)
-        if prop_label:
-            bbox = font_bold.getbbox(prop_label)
-            draw.text((px - (bbox[2] - bbox[0]) * 0.5, py + 24 * scale), prop_label, font=font_bold, fill=(*preset.text_highlight, 255))
+        if preset.style_id == "S8_MATH_STAGE":
+            # Manim unit-circle + sweeping radius vector & live readout
+            draw.ellipse([px - r, py - r, px + r, py + r], fill=(41, 171, 202, 26), outline=(88, 196, 221, 220), width=max(3, int(4 * scale)))
+            theta = _clamp(prog, 0.0, 1.0) * math.pi * 1.35 + t_local * 0.5
+            vx = px + math.cos(theta) * r
+            vy = py - math.sin(theta) * r
+            # Drop lines: cos (red) & sin (green)
+            draw.line([(px, py), (vx, py)], fill=(252, 98, 85, 235), width=max(4, int(5 * scale)))
+            draw.line([(vx, py), (vx, vy)], fill=(131, 193, 103, 235), width=max(4, int(5 * scale)))
+            draw.line([(px, py), (vx, vy)], fill=(247, 217, 111, 255), width=max(4, int(6 * scale)))
+            draw.ellipse([vx - 9 * scale, vy - 9 * scale, vx + 9 * scale, vy + 9 * scale], fill=(247, 217, 111, 255))
+            lbl = prop_label or f"θ = {math.degrees(theta % (2 * math.pi)):.0f}°"
+            bbox = font_mono.getbbox(lbl)
+            draw.text((px - (bbox[2] - bbox[0]) * 0.5, py + r + 16 * scale), lbl, font=font_mono, fill=(247, 217, 111, 255))
+        else:
+            draw.arc([px - r, py - r, px + r, py + r], start=180, end=360, fill=(140, 150, 170, 160), width=int(18 * scale))
+            sweep = int(180 + _clamp(prog_clamped, 0.0, 1.08) * 162)
+            draw.arc([px - r, py - r, px + r, py + r], start=180, end=min(358, sweep), fill=acc, width=int(18 * scale))
+            ang_rad = math.radians(min(358, sweep))
+            nx = px + math.cos(ang_rad) * (r * 0.82)
+            ny = py + math.sin(ang_rad) * (r * 0.82)
+            draw.line([(px, py), (nx, ny)], fill=(239, 68, 68, 255), width=max(5, int(8 * scale)))
+            draw.ellipse([px - 12 * scale, py - 12 * scale, px + 12 * scale, py + 12 * scale], fill=acc)
+            if prop_label:
+                bbox = font_bold.getbbox(prop_label)
+                draw.text((px - (bbox[2] - bbox[0]) * 0.5, py + 24 * scale), prop_label, font=font_bold, fill=(*preset.text_highlight, 255))
 
     elif prop == "bar_chart":
         bw = 44 * scale
         gap = 22 * scale
-        vals = [0.18, 0.14, 0.22, 0.95 * prog]
+        vals = [0.22 * min(1.0, prog_clamped * 1.2), 0.34 * min(1.0, prog_clamped * 1.1), 0.48 * min(1.0, prog_clamped), 0.95 * min(1.06, prog_clamped)]
         base_y = py + 95 * scale
         start_x = px - (len(vals) * (bw + gap) - gap) * 0.5
+        manim_cols = [(252, 98, 85), (131, 193, 103), (88, 196, 221), (247, 217, 111)]
         for idx, val in enumerate(vals):
             bh = max(16 * scale, val * 195 * scale)
             bx = start_x + idx * (bw + gap)
-            c = acc if idx == len(vals) - 1 else (120, 128, 145, 190)
-            draw.rounded_rectangle([bx, base_y - bh, bx + bw, base_y], radius=8, fill=c)
-        draw.line([(start_x - 16, base_y), (start_x + len(vals) * (bw + gap), base_y)], fill=(*preset.text_primary, 180), width=4)
+            if preset.style_id == "S8_MATH_STAGE":
+                mc = manim_cols[idx % len(manim_cols)]
+                draw.rectangle([bx, base_y - bh, bx + bw, base_y], fill=(*mc, 75), outline=(*mc, 255), width=max(3, int(4 * scale)))
+            elif preset.style_id == "S7_CUT_PAPER":
+                c = acc if idx == len(vals) - 1 else (63, 159, 154, 230)
+                _draw_cut_paper_polygon(
+                    draw,
+                    [(bx, base_y - bh), (bx + bw, base_y - bh), (bx + bw, base_y), (bx, base_y)],
+                    fill=c,
+                    shadow_offset=(4 * scale, 5 * scale),
+                    boil_idx=boil_idx,
+                    tear_amt=1.4 * scale,
+                    seed=210 + idx * 9,
+                )
+            else:
+                c = acc if idx == len(vals) - 1 else (120, 128, 145, 190)
+                draw.rounded_rectangle([bx, base_y - bh, bx + bw, base_y], radius=8, fill=c)
+        _draw_wobbly_polyline(
+            draw,
+            [(start_x - 16, base_y), (start_x + len(vals) * (bw + gap), base_y)],
+            (*preset.text_primary, 190),
+            4,
+            boil_idx,
+            boil_amt,
+            seed=250,
+        )
+        if prop_label:
+            bbox = font_bold.getbbox(prop_label)
+            draw.text((px - (bbox[2] - bbox[0]) * 0.5, base_y + 14 * scale), prop_label, font=font_bold, fill=(*preset.text_highlight, 255))
 
     elif prop == "lightbulb":
-        r = 56 * scale
-        # Rays
+        r = 56 * scale * max(0.3, min(1.12, prog_clamped))
         for i in range(8):
             ang = i * (math.pi / 4.0) + t_local * 0.8
             r1 = r + 14 * scale
@@ -459,11 +809,11 @@ def _draw_prop(
                 fill=acc,
                 width=max(4, int(6 * scale)),
             )
-        draw.ellipse([px - r, py - r, px + r, py + r], fill=(254, 240, 138, 255), outline=(24, 24, 28, 255), width=5)
+        draw.ellipse([px - r, py - r, px + r, py + r], fill=(254, 240, 138, 255), outline=(*preset.stick_color, 255), width=5)
         draw.rounded_rectangle([px - 26 * scale, py + r - 8 * scale, px + 26 * scale, py + r + 28 * scale], radius=6, fill=(100, 116, 139, 255))
 
     elif prop == "brain_iq":
-        r = 72 * scale
+        r = 72 * scale * max(0.3, min(1.12, prog_clamped))
         draw.ellipse([px - r, py - r * 0.78, px + r * 0.25, py + r * 0.78], fill=(*preset.accent_primary, 75), outline=acc, width=5)
         draw.ellipse([px - r * 0.25, py - r * 0.78, px + r, py + r * 0.78], fill=(*preset.accent_secondary, 75), outline=acc2, width=5)
         if prop_label:
@@ -471,24 +821,37 @@ def _draw_prop(
             draw.text((px - (bbox[2] - bbox[0]) * 0.5, py - (bbox[3] - bbox[1]) * 0.55), prop_label, font=font_bold, fill=(*preset.text_primary, 255))
 
     elif prop == "lightning":
+        s_pop = scale * max(0.35, min(1.15, prog_clamped))
         pts = [
-            (px + 25 * scale, py - 125 * scale),
-            (px - 38 * scale, py - 18 * scale),
-            (px + 12 * scale, py - 18 * scale),
-            (px - 28 * scale, py + 125 * scale),
-            (px + 48 * scale, py + 8 * scale),
-            (px - 2 * scale, py + 8 * scale),
+            (px + 25 * s_pop, py - 125 * s_pop),
+            (px - 38 * s_pop, py - 18 * s_pop),
+            (px + 12 * s_pop, py - 18 * s_pop),
+            (px - 28 * s_pop, py + 125 * s_pop),
+            (px + 48 * s_pop, py + 8 * s_pop),
+            (px - 2 * s_pop, py + 8 * s_pop),
         ]
         flash = 255 if int(t_local * 10) % 3 != 0 else 170
         draw.polygon(pts, fill=(255, 224, 48, flash), outline=(255, 255, 255, 220))
 
     elif prop == "cliffhanger_card":
-        cw, ch = 360 * scale, 110 * scale
-        draw.rounded_rectangle(
-            [px - cw * 0.5, py - ch * 0.5, px + cw * 0.5, py + ch * 0.5],
-            radius=int(24 * scale),
-            fill=acc,
-        )
+        pop = max(0.25, min(1.12, prog_clamped))
+        cw, ch = 360 * scale * pop, 110 * scale * pop
+        if preset.style_id == "S7_CUT_PAPER":
+            _draw_cut_paper_polygon(
+                draw,
+                [(px - cw * 0.5, py - ch * 0.5), (px + cw * 0.5, py - ch * 0.5), (px + cw * 0.5, py + ch * 0.5), (px - cw * 0.5, py + ch * 0.5)],
+                fill=acc,
+                shadow_offset=(6 * scale, 8 * scale),
+                boil_idx=boil_idx,
+                tear_amt=2.2 * scale,
+                seed=310,
+            )
+        else:
+            draw.rounded_rectangle(
+                [px - cw * 0.5, py - ch * 0.5, px + cw * 0.5, py + ch * 0.5],
+                radius=int(24 * scale),
+                fill=acc,
+            )
         lbl = prop_label or "PART 2?"
         bbox = font_bold.getbbox(lbl)
         tw = bbox[2] - bbox[0]
@@ -536,6 +899,94 @@ def _draw_centered_text_with_outline(
     return th
 
 
+def _norm_token(tok: str) -> str:
+    return "".join(ch for ch in tok.lower() if ch.isalnum())
+
+
+def _resolve_active_word_state(
+    word_timings: list[dict] | None,
+    t_local: float,
+    focus_keywords: list[str] | None = None,
+) -> tuple[str, float, float]:
+    """Return (active_word_text, word_progress_0_to_1, speech_pulse_0_to_1) at t_local."""
+    if not word_timings:
+        return "", 0.0, 0.0
+    n = len(word_timings)
+    focus_set = {_norm_token(k) for k in (focus_keywords or []) if _norm_token(k)}
+    for idx, w in enumerate(word_timings):
+        st = float(w.get("start_local", w.get("start", 0.0)))
+        en = float(w.get("end_local", w.get("end", st + 0.1)))
+        if st <= t_local <= en:
+            tok = str(w.get("text", ""))
+            span = max(0.04, en - st)
+            local_u = _clamp((t_local - st) / span)
+            pulse = math.sin(math.pi * local_u)
+            nt = _norm_token(tok)
+            if nt and (nt in focus_set or any(ch.isdigit() for ch in nt)):
+                pulse = min(1.0, pulse * 1.45)
+            return tok, (idx + 0.5) / max(1, n), pulse
+    # Before first word or after last word
+    first_st = float(word_timings[0].get("start_local", word_timings[0].get("start", 0.0)))
+    if t_local < first_st:
+        return "", 0.0, 0.0
+    return "", 1.0, 0.0
+
+
+def _draw_word_synced_caption_line(
+    draw: ImageDraw.ImageDraw,
+    line: str,
+    cx: float,
+    y: float,
+    font: ImageFont.FreeTypeFont,
+    base_fill: tuple[int, int, int, int],
+    highlight_fill: tuple[int, int, int, int],
+    outline: tuple[int, int, int, int],
+    stroke: int,
+    max_width: float,
+    *,
+    active_word: str,
+    line_word_start_idx: int,
+    total_caption_words: int,
+    word_progress: float,
+    bg_pill_fill: tuple[int, int, int, int] | None = None,
+) -> float:
+    """Render one caption line with word-level karaoke highlight synced to spoken Edge-TTS WordBoundary."""
+    fitted = _fit_font(font, line, max_width)
+    full_bbox = fitted.getbbox(line)
+    full_w = full_bbox[2] - full_bbox[0]
+    full_h = full_bbox[3] - full_bbox[1]
+    start_x = cx - full_w * 0.5
+
+    if bg_pill_fill is not None:
+        pad_x, pad_y = 18, 8
+        draw.rounded_rectangle(
+            [start_x - pad_x, y - pad_y, start_x + full_w + pad_x, y + full_h + pad_y + 4],
+            radius=12,
+            fill=bg_pill_fill,
+        )
+
+    words = line.split()
+    if not words or (not active_word and word_progress <= 0.0):
+        draw.text((start_x, y), line, font=fitted, fill=base_fill, stroke_width=stroke, stroke_fill=outline)
+        return full_h
+
+    norm_active = _norm_token(active_word)
+    prog_word_idx = int(round(word_progress * max(0, total_caption_words - 1)))
+    space_w = fitted.getlength(" ") if hasattr(fitted, "getlength") else 14.0
+    cur_x = start_x
+
+    for local_i, word in enumerate(words):
+        global_i = line_word_start_idx + local_i
+        is_exact = bool(norm_active and _norm_token(word) == norm_active)
+        is_cursor = (global_i == prog_word_idx) and (0.0 < word_progress < 0.999)
+        fill_c = highlight_fill if (is_exact or is_cursor) else base_fill
+        draw.text((cur_x, y), word, font=fitted, fill=fill_c, stroke_width=stroke, stroke_fill=outline)
+        w_adv = fitted.getlength(word) if hasattr(fitted, "getlength") else (fitted.getbbox(word)[2] - fitted.getbbox(word)[0])
+        cur_x += w_adv + space_w
+
+    return full_h
+
+
 def render_shot_frame(
     project: StickmanProject,
     shot: StickmanShot,
@@ -547,8 +998,13 @@ def render_shot_frame(
     fonts: dict[str, ImageFont.FreeTypeFont],
     width: int,
     height: int,
+    *,
+    word_timings: list[dict] | None = None,
+    silence_lead: float = 0.0,
+    frame_idx: int = 0,
+    fps: int = 30,
 ) -> Image.Image:
-    """Render one crisp 30fps frame for any ratio (9:16, 16:9, 1:1)."""
+    """Render one crisp 30fps frame with spring physics, line boil on 2s, word-sync & Story Grammar continuity."""
     preset = CODE_ENGINE_STYLES[project.style_id]
     frame = base_bg.copy()
     draw = ImageDraw.Draw(frame, "RGBA")
@@ -557,16 +1013,31 @@ def render_shot_frame(
     is_square = width == height
     scale = (width / 1080.0) if is_portrait else (height / 720.0)
 
-    # Camera shake offset
+    # Boil-on-2s quantization for hand-drawn styles (craft.md: TT = B * 2 / FPS)
+    boil_idx = (frame_idx // 2) if preset.boil_on_2s else 0
+    if preset.boil_on_2s:
+        step_sec = 2.0 / max(1, fps)
+        t_anim = math.floor(t_local / step_sec) * step_sec
+    else:
+        t_anim = t_local
+
+    # Spoken word-level sync state ("chia mốc theo miệng")
+    active_word, word_progress, speech_pulse = _resolve_active_word_state(
+        word_timings, t_local, getattr(shot, "focus_keywords", None)
+    )
+    in_pre_twist_silence = silence_lead >= 0.15 and t_local < silence_lead
+    t_post_silence = max(0.0, t_local - silence_lead)
+
+    # Camera shake offset (lands right out of silence on Twist!)
     shake_x = 0.0
     shake_y = 0.0
-    if shot.camera_motion == "shake" and t_local < 0.75:
-        decay = 1.0 - (t_local / 0.75)
-        shake_x = math.sin(t_local * 52.0) * 14.0 * decay * scale
-        shake_y = math.cos(t_local * 44.0) * 10.0 * decay * scale
+    if shot.camera_motion == "shake" and not in_pre_twist_silence and t_post_silence < 0.75:
+        decay = 1.0 - (t_post_silence / 0.75)
+        shake_x = math.sin(t_post_silence * 52.0) * 14.0 * decay * scale
+        shake_y = math.cos(t_post_silence * 44.0) * 10.0 * decay * scale
 
-    # Ambient floating particles on dark themes
-    if not preset.light_mode:
+    # Ambient floating particles on dark cinema themes (never on S8_MATH_STAGE!)
+    if not preset.light_mode and preset.style_id != "S8_MATH_STAGE":
         for i in range(24):
             px = ((i * 137 + t_global * (22 + (i % 4) * 9)) % (width + 40)) - 20
             py = ((i * 97 + t_global * (16 + (i % 3) * 7)) % (height + 40)) - 20
@@ -588,9 +1059,8 @@ def render_shot_frame(
             except Exception:
                 pass
 
-    # Stage positions (ratio-aware)
+    # Stage positions (ratio-aware, preserving The One Constant hero anchor!)
     if is_portrait:
-        # Clean balanced framing with right-edge TikTok UI protection
         hero_cx = width * 0.36 + shake_x
         hero_ground = height * 0.635 + shake_y
         prop_x = width * 0.65 + shake_x
@@ -611,7 +1081,6 @@ def render_shot_frame(
         prop_y = height * 0.48 + shake_y
         hero_scale = scale * 0.85
     else:
-        # 16:9 YouTube cinematic wide framing
         hero_cx = width * 0.33 + shake_x
         hero_ground = height * 0.76 + shake_y
         prop_x = width * 0.68 + shake_x
@@ -622,6 +1091,30 @@ def render_shot_frame(
             prop_y = hero_ground - 150 * scale
         hero_scale = scale * 0.82
 
+    # Story Grammar: "The End Is The Start Changed" — subtle transformed callback halo on closing cliffhanger
+    if (
+        getattr(project, "end_mirrors_start", True)
+        and shot.role == "cliffhanger"
+        and len(project.shots) >= 2
+    ):
+        cb_r = (145 + math.sin(t_anim * 3.0) * 12) * hero_scale
+        draw.ellipse(
+            [hero_cx - cb_r, hero_ground - 165 * hero_scale - cb_r, hero_cx + cb_r, hero_ground - 165 * hero_scale + cb_r],
+            outline=(*preset.accent_primary, 75),
+            width=max(3, int(5 * scale)),
+        )
+
+    # Payoff impact ring burst right out of silence on Twist!
+    if silence_lead >= 0.15 and 0.0 <= t_post_silence < 0.34:
+        u_hit = t_post_silence / 0.34
+        burst_r = (85 + u_hit * 340) * scale
+        burst_a = int(210 * (1.0 - u_hit))
+        draw.ellipse(
+            [hero_cx - burst_r, hero_ground - 160 * hero_scale - burst_r, hero_cx + burst_r, hero_ground - 160 * hero_scale + burst_r],
+            outline=(*preset.accent_primary, burst_a),
+            width=max(4, int(10 * scale * (1.0 - u_hit * 0.6))),
+        )
+
     # Subtle ground horizon line
     line_alpha = 65 if not preset.light_mode else 95
     draw.line(
@@ -631,13 +1124,42 @@ def render_shot_frame(
     )
 
     # Draw Aura behind hero if aura_rings, else prop beside hero
+    t_prop = 0.08 if in_pre_twist_silence else t_post_silence
     if shot.prop == "aura_rings":
-        _draw_prop(draw, shot.prop, shot.prop_label, prop_x, prop_y, hero_scale, t_local, shot_duration, preset, fonts["prop"], fonts["mono"])
-        _draw_stickman(draw, hero_cx, hero_ground, hero_scale, shot.pose, shot.emotion, t_local, preset, project.character)
+        _draw_prop(
+            draw, shot.prop, shot.prop_label, prop_x, prop_y, hero_scale, t_prop, shot_duration, preset,
+            fonts["prop"], fonts["mono"], boil_idx=boil_idx, speech_pulse=speech_pulse,
+        )
+        _draw_stickman(
+            draw, hero_cx, hero_ground, hero_scale, shot.pose, shot.emotion, t_anim, preset, project.character,
+            boil_idx=boil_idx, speech_pulse=0.0 if in_pre_twist_silence else speech_pulse,
+        )
     else:
-        _draw_stickman(draw, hero_cx, hero_ground, hero_scale, shot.pose, shot.emotion, t_local, preset, project.character)
+        _draw_stickman(
+            draw, hero_cx, hero_ground, hero_scale, shot.pose, shot.emotion, t_anim, preset, project.character,
+            boil_idx=boil_idx, speech_pulse=0.0 if in_pre_twist_silence else speech_pulse,
+        )
         if shot.prop and shot.prop != "none":
-            _draw_prop(draw, shot.prop, shot.prop_label, prop_x, prop_y, hero_scale, t_local, shot_duration, preset, fonts["prop"], fonts["mono"])
+            _draw_prop(
+                draw, shot.prop, shot.prop_label, prop_x, prop_y, hero_scale, t_prop, shot_duration, preset,
+                fonts["prop"], fonts["mono"], boil_idx=boil_idx, speech_pulse=speech_pulse,
+            )
+
+    # Pre-twist silence tension veil (brief dramatic hush before payoff!)
+    if in_pre_twist_silence:
+        draw.rectangle([0, 0, width, height], fill=(8, 8, 12, 42))
+
+    # Story Grammar "The One Constant" iris/anchor opening cue on shot entry (non-math styles)
+    if t_local < 0.20 and shot.shot_id > 1 and preset.style_id != "S8_MATH_STAGE":
+        u_iris = _ease_out_cubic(t_local / 0.20)
+        iris_r = (90 + u_iris * max(width, height) * 0.62)
+        iris_a = int(110 * (1.0 - u_iris))
+        if iris_a > 8:
+            draw.ellipse(
+                [hero_cx - iris_r, hero_ground - 150 * hero_scale - iris_r, hero_cx + iris_r, hero_ground - 150 * hero_scale + iris_r],
+                outline=(*preset.accent_primary, iris_a),
+                width=max(3, int(6 * scale)),
+            )
 
     # Progress bar (clean top bar inside Safe Zone)
     prog_y = int(height * (0.088 if is_portrait else 0.04))
@@ -652,10 +1174,12 @@ def render_shot_frame(
         fill=(*preset.accent_primary, 240),
     )
 
-    # Top Sub-Badge & Punchy Headline (Safe Zone: y = 11%..23% in portrait, auto-fit width!)
+    # Top Sub-Badge & Punchy Headline (Safe Zone: y = 11%..23% in portrait, spring settle!)
     text_cx = width * (0.48 if is_portrait else 0.50)
     safe_text_max_w = width * (0.76 if is_portrait else 0.88)
     outline_c = (8, 10, 16, 245) if not preset.light_mode else (255, 255, 255, 235)
+    head_spring = _smooth_manim(min(1.0, t_post_silence / 0.35)) if preset.style_id == "S8_MATH_STAGE" else _spring_step(t_post_silence, stiffness=210.0, damping=18.0)
+    slide_offset_y = (1.0 - min(1.04, head_spring)) * (22.0 * scale)
 
     badge_text = (shot.sub_badge or project.series_tag or "").strip().upper()
     if badge_text:
@@ -672,7 +1196,7 @@ def render_shot_frame(
         draw.text((text_cx - (bb[2] - bb[0]) * 0.5, by + int(7 * scale)), badge_text, font=fonts["badge"], fill=badge_fg)
 
     if shot.headline.strip():
-        hy = int(height * (0.168 if is_portrait else 0.135))
+        hy = int(height * (0.168 if is_portrait else 0.135) + slide_offset_y)
         _draw_centered_text_with_outline(
             draw,
             shot.headline.strip().upper(),
@@ -685,26 +1209,41 @@ def render_shot_frame(
             max_width=safe_text_max_w,
         )
 
-    # Bottom Captions — Strictly inside Safe Zone!
-    # Portrait: y = 69%..78% (bottom margin >= 21%, right margin >= 18%)
+    # Bottom Captions — Strictly inside Safe Zone with Word-Level Spoken Highlight!
     cap_lines = [ln.strip() for ln in (shot.caption or "").splitlines() if ln.strip()][:2]
     if cap_lines:
         cap_start_y = int(height * (0.695 if is_portrait else 0.805))
         line_gap = int(14 * scale)
         cur_y = cap_start_y
+        total_cap_words = sum(len(ln.split()) for ln in cap_lines)
+        running_word_idx = 0
+        # Manim S8_MATH_STAGE places captions on a 75% black BackgroundRectangle per STYLE.md
+        bg_pill = (10, 10, 14, 192) if preset.style_id == "S8_MATH_STAGE" else None
         for idx, line in enumerate(cap_lines):
-            c_fill = (*preset.text_primary, 255) if idx == 0 else (*preset.text_highlight, 255)
-            th = _draw_centered_text_with_outline(
+            base_c = (*preset.text_primary, 255) if idx == 0 else (*preset.text_highlight, 255)
+            hi_c = (*preset.text_highlight, 255) if idx == 0 else (*preset.accent_secondary, 255)
+            if preset.style_id == "S1_IFVERSE_NOIR" and idx == 1:
+                hi_c = (255, 255, 255, 255)
+            elif preset.style_id == "S6_CROSSHATCH_INK" and idx == 1:
+                hi_c = (*preset.text_primary, 255)
+            th = _draw_word_synced_caption_line(
                 draw,
                 line,
                 text_cx,
                 cur_y,
                 fonts["caption"],
-                fill=c_fill,
+                base_fill=base_c,
+                highlight_fill=hi_c,
                 outline=outline_c,
                 stroke=max(4, int(6 * scale)),
                 max_width=safe_text_max_w,
+                active_word="" if in_pre_twist_silence else active_word,
+                line_word_start_idx=running_word_idx,
+                total_caption_words=total_cap_words,
+                word_progress=0.0 if in_pre_twist_silence else word_progress,
+                bg_pill_fill=bg_pill,
             )
+            running_word_idx += len(line.split())
             cur_y += th + line_gap + int(10 * scale)
 
     return frame
@@ -922,6 +1461,10 @@ def render_stickman_video(
                     fonts=fonts,
                     width=width,
                     height=height,
+                    word_timings=active_timing.get("word_timings"),
+                    silence_lead=float(active_timing.get("silence_lead", 0.0)),
+                    frame_idx=frame_idx,
+                    fps=fps,
                 )
                 if frame_idx == mid_targets.get(shot.shot_id):
                     captured_qa.append((f"Shot {shot.shot_id} ({shot.role}) @ {t_global:.1f}s", frame.copy()))
@@ -948,6 +1491,7 @@ def render_stickman_video(
         "cover_intro_frames": intro_frames,
         "video_cover_timestamp_ms": TIKTOK_COVER_TIMESTAMP_MS if intro_frames > 0 else 1000,
         "preview_only": preview_only,
+        "audio_craft": audio_manifest.get("audio_craft", {}),
     }
 
     if not preview_only:

@@ -1237,11 +1237,11 @@ _COMBO_SEEDS: dict[str, list[dict[str, str]]] = {
 
 def _style_for_pillar(pillar: str, avoid_style: str | None = None) -> str:
     options = {
-        "what_if": ["S1_IFVERSE_NOIR", "S3_RETRO_TV"],
-        "explainer": ["S2_MINIMAL_WHITEBOARD", "S3_RETRO_TV"],
-        "prehistoric_satire": ["S5_PREHISTORIC_CAVE", "S2_MINIMAL_WHITEBOARD"],
-        "survival_clock": ["S4_SURVIVAL_CLOCK", "S1_IFVERSE_NOIR"],
-    }.get(pillar, ["S1_IFVERSE_NOIR", "S2_MINIMAL_WHITEBOARD"])
+        "what_if": ["S1_IFVERSE_NOIR", "S3_RETRO_TV", "S7_CUT_PAPER"],
+        "explainer": ["S8_MATH_STAGE", "S6_CROSSHATCH_INK", "S2_MINIMAL_WHITEBOARD", "S3_RETRO_TV"],
+        "prehistoric_satire": ["S5_PREHISTORIC_CAVE", "S7_CUT_PAPER", "S6_CROSSHATCH_INK"],
+        "survival_clock": ["S4_SURVIVAL_CLOCK", "S1_IFVERSE_NOIR", "S6_CROSSHATCH_INK"],
+    }.get(pillar, ["S1_IFVERSE_NOIR", "S6_CROSSHATCH_INK", "S8_MATH_STAGE"])
     for opt in options:
         if opt != avoid_style:
             return opt

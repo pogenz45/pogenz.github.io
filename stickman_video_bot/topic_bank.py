@@ -9,7 +9,12 @@ from zoneinfo import ZoneInfo
 from .config import CODE_ENGINE_STYLES, STICKMAN_DATA_ROOT, VOICE_PROFILES
 from .idea_generator import FRESH_EPISODE_BLUEPRINTS, generate_fresh_episode
 from .schemas import StickmanProject, StickmanShot
-from .story_engine import _attach_model_a_prompts, _character_for_style, _generate_title_variants
+from .story_engine import (
+    _attach_model_a_prompts,
+    _character_for_style,
+    _generate_title_variants,
+    enrich_project_story_grammar,
+)
 
 TOPIC_BANK_FILE = STICKMAN_DATA_ROOT / "stickman_topics_bank.json"
 SEEN_EPISODES_FILE = Path(__file__).resolve().parent / "data" / "seen_episodes.json"
@@ -364,5 +369,6 @@ def episode_to_project(
         pinned_comment=pinned_comment,
         created_at=datetime.now().strftime("%Y-%m-%d %H:%M"),
     )
+    enrich_project_story_grammar(project, story_format=episode.get("story_format"))
     _attach_model_a_prompts(project)
     return project

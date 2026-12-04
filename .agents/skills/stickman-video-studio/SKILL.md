@@ -14,6 +14,7 @@ Quy trình 4 bước độc lập hoàn toàn để sản xuất **video hoạt 
 
 > **Tài liệu & Mã nguồn nhánh độc lập:**
 > - Báo cáo nghiên cứu & phân tích giải pháp: [RESEARCH_AND_SOLUTION_ANALYSIS.md](../../../training_data/stickman_video_bot/RESEARCH_AND_SOLUTION_ANALYSIS.md)
+> - Skill Kịch bản, Story Grammar & Giữ chân nâng cao (Validation-First, 8 Story Formats, Silence→Payoff): [stickman-script-story-grammar](../stickman-script-story-grammar/SKILL.md)
 > - Mã nguồn CLI & Engine vẽ/âm thanh: [cli.py](../../../stickman_video_bot/cli.py), [story_engine.py](../../../stickman_video_bot/story_engine.py), [animator.py](../../../stickman_video_bot/animator.py), [audio_engine.py](../../../stickman_video_bot/audio_engine.py), [auditor.py](../../../stickman_video_bot/auditor.py)
 > - Thư mục xuất riêng biệt: `output/stickman_videos/<slug>/`
 
@@ -21,8 +22,8 @@ Quy trình 4 bước độc lập hoàn toàn để sản xuất **video hoạt 
 
 ## Nguyên tắc Bất biến của Nhánh Stickman
 1. **Cách ly tuyệt đối với nhánh game giả lập:** Không chỉnh sửa hay chia sẻ trạng thái runtime với `emulator_bot/`, `remotion_renderer/`, `custom_video_bot/`, `uploader_bot/`.
-2. **Song song 2 Động cơ (Dual-Engine chuẩn `kaomei`):**
-   - **Động cơ B — Code Engine cục bộ (`$0`):** Render trực tiếp Stickman 2D chuyển động 30fps + đạo cụ động + âm thanh 3 lớp (`Voice + Ambience + Synced SFX`) bằng Python Pillow + numpy + FFmpeg (`-14 LUFS`).
+2. **Song song 2 Động cơ (Dual-Engine chuẩn `kaomei` + nâng cấp `cth9191/animate` MIT):**
+   - **Động cơ B — Code Engine cục bộ (`$0`):** Render trực tiếp Stickman 2D chuyển động 30fps (**8 phong cách `S1`–`S8`**, tay áo/ống quần cutout rigging xoay theo khớp, **Line Boil on 2s** cho phong cách vẽ tay, **Closed-Form Spring Physics**, **WordBoundary** karaoke khớp từng từ theo giọng `NamMinhNeural`, và **Silence → Loudest Payoff** trước cú Twist) + âm thanh 3 lớp (`Voice + Ambience + Synced SFX`) bằng Python Pillow + numpy + FFmpeg (`-14 LUFS`).
    - **Động cơ A — Model Engine Prompt Pack (`model_a_prompts.md`):** Luôn xuất kèm bộ prompt 4 khối khóa nhân vật/phong cách để dán vào **Google Flow / Kling / Veo** khi cần bản AI Video điện ảnh.
 3. **Khóa giọng đọc chuẩn:**
    - **Tiếng Việt (`--lang vi`):** Khóa cứng **Nam miền Nam (`vi-VN-NamMinhNeural`, `+14%`)**, tuyệt đối cấm giọng nữ (`HoaiMy` / `gTTS`).
@@ -31,15 +32,18 @@ Quy trình 4 bước độc lập hoàn toàn để sản xuất **video hoạt 
 
 ---
 
-## 5 Phong cách Dựng Sẵn (Code Engine B)
+## 8 Phong cách Dựng Sẵn (Code Engine B)
 
-| Mã Style | Tên Phong cách | Tương đương `kaomei` / Kênh mẫu | Phù hợp Chủ đề |
-|---|---|---|---|
-| `S1_IFVERSE_NOIR` | Ifverse Dark "What If" Cinema | `A6 Amber Noir` / `@IfverseTales` | Giả định `"What If"` siêu năng lực, phản xạ 10x, 500 IQ, Infinite Aura |
-| `S2_MINIMAL_WHITEBOARD` | Minimal Sketch Whiteboard | `B1 Minimal Line Art` | Giải thích khoa học, tâm lý, quy luật 4%, công cụ AI |
-| `S3_RETRO_TV` | Retro CRT Broadcast Glow | `B3 Retro TV` | Sự thật lạ, bí ẩn ngắn, hành vi con người |
-| `S4_SURVIVAL_CLOCK` | Survival Thriller & Death Clock | `B4 Survival Thriller` | Đồng hồ đếm ngược tuổi thọ, sinh tồn, plot twist nghẹt thở |
-| `S5_PREHISTORIC_CAVE` | Prehistoric Cave Dark Comedy | `A3 Prehistoric Cave` / `@stickknowsmedia` | Châm biếm công sở, lịch sử hài đen, ngụ ngôn tiền sử |
+| Mã Style | Tên Phong cách | Nguồn tham chiếu | Chuyển động | Phù hợp Chủ đề |
+|---|---|---|---|---|
+| `S1_IFVERSE_NOIR` | Ifverse Dark "What If" Cinema | `A6 Amber Noir` / `@IfverseTales` | Smooth 1s + Spring | Giả định `"What If"` siêu năng lực, phản xạ 10x, 500 IQ, Infinite Aura |
+| `S2_MINIMAL_WHITEBOARD` | Minimal Sketch Whiteboard | `B1 Minimal Line Art` | **Boil on 2s** + Spring | Giải thích khoa học, tâm lý, quy luật 4%, công cụ AI |
+| `S3_RETRO_TV` | Retro CRT Broadcast Glow | `B3 Retro TV` | Smooth 1s + Scanline | Sự thật lạ, bí ẩn ngắn, hành vi con người |
+| `S4_SURVIVAL_CLOCK` | Survival Thriller & Death Clock | `B4 Survival Thriller` | Smooth 1s + Spring | Đồng hồ đếm ngược tuổi thọ, sinh tồn, plot twist nghẹt thở |
+| `S5_PREHISTORIC_CAVE` | Prehistoric Cave Dark Comedy | `A3 Prehistoric Cave` / `@stickknowsmedia` | **Boil on 2s** + Grain | Châm biếm công sở, lịch sử hài đen, ngụ ngôn tiền sử |
+| `S6_CROSSHATCH_INK` | Crosshatch Ink Sketchbook | `cth9191/animate` Crosshatch (MIT) | **Boil on 2s** + Hatch | Explainer sâu, lịch sử, phân tích hệ thống & quy trình |
+| `S7_CUT_PAPER` | Torn Cut-Paper Collage | `cth9191/animate` Cut Paper (MIT) | **Boil on 2s** + Drop Shadow | Kể chuyện ngụ ngôn, đời thường, châm biếm giàu cảm xúc |
+| `S8_MATH_STAGE` | Manim Math & Data Stage | `cth9191/animate` Math / Manim (MIT) | **Smooth 1s** (0 boil, 0 grain) | Khoa học, xác suất, tài chính, số liệu & YouTube View Ngoại `16:9` |
 
 ---
 

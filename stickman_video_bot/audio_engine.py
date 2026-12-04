@@ -5,6 +5,7 @@ import hashlib
 import json
 import math
 from pathlib import Path
+import re
 import subprocess
 import time
 import wave
@@ -12,10 +13,50 @@ import wave
 import edge_tts
 import numpy as np
 
-from .config import AUDIO_CACHE_DIR, CODE_ENGINE_STYLES, FORBIDDEN_VIETNAMESE_VOICES
+from .config import (
+    AUDIO_CACHE_DIR,
+    CODE_ENGINE_STYLES,
+    DEFAULT_SILENCE_BEFORE_TWIST_SEC,
+    DEFAULT_TWIST_SFX_GAIN,
+    FORBIDDEN_VIETNAMESE_VOICES,
+)
 from .schemas import StickmanProject
 
 SAMPLE_RATE = 44100
+
+
+def _estimate_word_timings(text: str, duration_sec: float, start_offset: float = 0.0) -> list[dict]:
+    """Deterministic syllable/punctuation-weighted word timings for word-level visual sync."""
+    tokens = [tok for tok in re.findall(r"\S+", (text or "").strip()) if tok]
+    if not tokens or duration_sec <= 0.0:
+        return []
+
+    weights: list[float] = []
+    for tok in tokens:
+        clean_len = max(1, len(re.sub(r"[^\w]", "", tok, flags=re.UNICODE)))
+        w = max(1.0, float(clean_len) ** 0.72)
+        if tok.endswith((",", ";", ":")):
+            w += 1.35
+        elif tok.endswith((".", "!", "?")):
+            w += 2.15
+        weights.append(w)
+
+    total_w = sum(weights) or 1.0
+    usable_dur = max(0.25, duration_sec * 0.96)
+    cur = start_offset + max(0.0, duration_sec * 0.02)
+    out: list[dict] = []
+    for tok, w in zip(tokens, weights):
+        seg = usable_dur * (w / total_w)
+        out.append(
+            {
+                "text": tok,
+                "start": round(cur, 3),
+                "end": round(cur + seg, 3),
+                "source": "estimated",
+            }
+        )
+        cur += seg
+    return out
 
 
 def _probe_duration(media_path: Path) -> float:
@@ -60,19 +101,78 @@ def _sanitize_tts_text(text: str, language: str = "vi") -> str:
     return " ".join(cleaned.split()).strip()
 
 
-async def _edge_tts_save(text: str, voice: str, rate: str, out_path: Path, language: str = "vi") -> None:
+async def _edge_tts_save_with_words(
+    text: str,
+    voice: str,
+    rate: str,
+    out_path: Path,
+    language: str = "vi",
+    boundary: str = "WordBoundary",
+) -> list[dict]:
+    """Stream Edge-TTS audio and capture exact WordBoundary (or SentenceBoundary) timestamps."""
+    cleaned = _sanitize_tts_text(text, language=language)
     comm = edge_tts.Communicate(
-        text=_sanitize_tts_text(text, language=language),
+        text=cleaned,
         voice=voice,
         rate=rate,
+        boundary=boundary,
         connect_timeout=10,
         receive_timeout=25,
     )
-    await comm.save(str(out_path))
+    audio_chunks: list[bytes] = []
+    word_events: list[dict] = []
+    sentence_events: list[dict] = []
+
+    async for chunk in comm.stream():
+        ctype = chunk.get("type")
+        if ctype == "audio":
+            data = chunk.get("data")
+            if data:
+                audio_chunks.append(data)
+        elif ctype == "WordBoundary":
+            off = float(chunk.get("offset", 0)) / 10_000_000.0
+            dur = float(chunk.get("duration", 0)) / 10_000_000.0
+            tok = str(chunk.get("text", "")).strip()
+            if tok:
+                word_events.append(
+                    {
+                        "text": tok,
+                        "start": round(off, 3),
+                        "end": round(max(off + 0.05, off + dur), 3),
+                        "source": "edge_word_boundary",
+                    }
+                )
+        elif ctype == "SentenceBoundary":
+            off = float(chunk.get("offset", 0)) / 10_000_000.0
+            dur = float(chunk.get("duration", 0)) / 10_000_000.0
+            sent = str(chunk.get("text", "")).strip()
+            if sent:
+                sentence_events.append((sent, off, max(0.15, dur)))
+
+    raw_bytes = b"".join(audio_chunks)
+    if len(raw_bytes) <= 1024:
+        raise RuntimeError("Edge-TTS returned empty audio stream.")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_bytes(raw_bytes)
+
+    if word_events:
+        return word_events
+    if sentence_events:
+        expanded: list[dict] = []
+        for sent, off, dur in sentence_events:
+            expanded.extend(_estimate_word_timings(sent, dur, start_offset=off))
+        return expanded
+    return []
 
 
-def synthesize_line_tts(text: str, voice: str, rate: str, language: str = "vi", retries: int = 10) -> Path:
-    """Synthesize a single narration line with Edge-TTS, strictly locking Vietnamese male voice."""
+def synthesize_line_tts_with_timings(
+    text: str,
+    voice: str,
+    rate: str,
+    language: str = "vi",
+    retries: int = 10,
+) -> tuple[Path, list[dict]]:
+    """Synthesize one line with Edge-TTS + exact WordBoundary timestamps (cached alongside MP3)."""
     if language == "vi":
         v_low = voice.strip().lower()
         if v_low in FORBIDDEN_VIETNAMESE_VOICES or "hoaimy" in v_low or "gtts" in v_low:
@@ -82,19 +182,61 @@ def synthesize_line_tts(text: str, voice: str, rate: str, language: str = "vi", 
     AUDIO_CACHE_DIR.mkdir(parents=True, exist_ok=True)
     fp = hashlib.sha256(f"stickman_edge_v3|{voice}|{rate}|{clean_text}".encode("utf-8")).hexdigest()[:20]
     cached_mp3 = AUDIO_CACHE_DIR / f"{fp}.mp3"
+    cached_words = AUDIO_CACHE_DIR / f"{fp}.words.json"
+
     if cached_mp3.exists() and cached_mp3.stat().st_size > 2048:
-        return cached_mp3
+        if cached_words.exists():
+            try:
+                loaded = json.loads(cached_words.read_text(encoding="utf-8"))
+                if isinstance(loaded, list) and loaded:
+                    return cached_mp3, loaded
+            except Exception:
+                pass
+        # Backfill estimated timings for previously cached MP3s without re-hitting network
+        dur = _probe_duration(cached_mp3)
+        est = _estimate_word_timings(clean_text, dur)
+        try:
+            cached_words.write_text(json.dumps(est, ensure_ascii=False), encoding="utf-8")
+        except Exception:
+            pass
+        return cached_mp3, est
 
     last_err: Exception | None = None
     for attempt in range(1, retries + 1):
+        # Prefer exact WordBoundary; fallback to SentenceBoundary on later retries if server throttles WordBoundary
+        boundary_mode = "WordBoundary" if attempt <= max(4, retries // 2) else "SentenceBoundary"
         try:
-            asyncio.run(_edge_tts_save(clean_text, voice, rate, cached_mp3, language=language))
+            words = asyncio.run(
+                _edge_tts_save_with_words(
+                    clean_text,
+                    voice,
+                    rate,
+                    cached_mp3,
+                    language=language,
+                    boundary=boundary_mode,
+                )
+            )
             if cached_mp3.exists() and cached_mp3.stat().st_size > 2048:
-                return cached_mp3
+                if not words:
+                    words = _estimate_word_timings(clean_text, _probe_duration(cached_mp3))
+                cached_words.write_text(json.dumps(words, ensure_ascii=False), encoding="utf-8")
+                return cached_mp3, words
         except Exception as exc:
             last_err = exc
             time.sleep(min(3.5, 0.7 * attempt))
     raise RuntimeError(f"Edge-TTS failed after {retries} attempts for voice '{voice}': {last_err}")
+
+
+def synthesize_line_tts(text: str, voice: str, rate: str, language: str = "vi", retries: int = 10) -> Path:
+    """Backward-compatible wrapper returning the synthesized MP3 path."""
+    clip_path, _ = synthesize_line_tts_with_timings(
+        text=text,
+        voice=voice,
+        rate=rate,
+        language=language,
+        retries=retries,
+    )
+    return clip_path
 
 
 def _write_mono_wav(path: Path, samples: np.ndarray, sample_rate: int = SAMPLE_RATE) -> Path:
@@ -206,6 +348,34 @@ def _synth_sfx_clip(sfx_name: str) -> np.ndarray:
         env = (t / dur) ** 1.6 * np.exp(-1.5 * np.maximum(0.0, t - 0.72) * 10.0)
         return (0.22 * np.sin(phase) * env).astype(np.float32)
 
+    if sfx_name == "payoff_stab":
+        # Craft payoff recipe (cth9191/animate craft.md): short crisp chord stab (~0.42s) + sub hit
+        dur = 0.58
+        t = np.linspace(0.0, dur, int(dur * SAMPLE_RATE), endpoint=False, dtype=np.float32)
+        sub_freq = 110.0 * np.exp(-7.0 * t) + 34.0
+        sub_phase = 2.0 * np.pi * np.cumsum(sub_freq) / SAMPLE_RATE
+        sub = 0.58 * np.sin(sub_phase) * np.exp(-5.0 * t)
+        chord_env = np.exp(-6.2 * t)
+        # Dramatic minor fifth + octave stab (A3 + E4 + A4)
+        chord = (
+            0.22 * np.sin(2.0 * np.pi * 220.0 * t)
+            + 0.18 * np.sin(2.0 * np.pi * 329.63 * t)
+            + 0.14 * np.sin(2.0 * np.pi * 440.0 * t)
+        ) * chord_env
+        transient = 0.16 * rng.normal(0.0, 1.0, len(t)).astype(np.float32) * np.exp(-32.0 * t)
+        return (sub + chord + transient).astype(np.float32)
+
+    if sfx_name == "paper_flip":
+        # Tactile hand-drawn paper / ink flip foley for Crosshatch & Cut-Paper styles
+        dur = 0.24
+        t = np.linspace(0.0, dur, int(dur * SAMPLE_RATE), endpoint=False, dtype=np.float32)
+        env = np.sin(np.pi * (t / dur)) ** 1.3 * np.exp(-6.0 * t)
+        noise = rng.normal(0.0, 1.0, len(t)).astype(np.float32)
+        # Mild band-emphasis by differencing smoothed noise
+        k = np.ones(6, dtype=np.float32) / 6.0
+        crisp = noise - np.convolve(noise, k, mode="same")
+        return (0.28 * crisp * env).astype(np.float32)
+
     # Default clean whoosh
     dur = 0.32
     t = np.linspace(0.0, dur, int(dur * SAMPLE_RATE), endpoint=False, dtype=np.float32)
@@ -217,6 +387,28 @@ def _synth_sfx_clip(sfx_name: str) -> np.ndarray:
     return (0.32 * smooth * env).astype(np.float32)
 
 
+def _apply_silence_dip(
+    bed: np.ndarray,
+    start_sec: float,
+    end_sec: float,
+    floor_gain: float = 0.04,
+) -> None:
+    """Cut sustained ambience pad cleanly during a pre-payoff silence beat (Silence -> Loudest Payoff)."""
+    n = len(bed)
+    s0 = max(0, int(round(start_sec * SAMPLE_RATE)))
+    s1 = min(n, int(round(end_sec * SAMPLE_RATE)))
+    if s1 <= s0 + 16:
+        return
+    ramp_down = min(int(0.035 * SAMPLE_RATE), (s1 - s0) // 3)
+    ramp_up = min(int(0.025 * SAMPLE_RATE), (s1 - s0) // 3)
+    env = np.full(s1 - s0, floor_gain, dtype=np.float32)
+    if ramp_down > 0:
+        env[:ramp_down] = np.linspace(1.0, floor_gain, ramp_down, dtype=np.float32)
+    if ramp_up > 0:
+        env[-ramp_up:] = np.linspace(floor_gain, 1.0, ramp_up, dtype=np.float32)
+    bed[s0:s1] *= env
+
+
 def build_project_audio(
     project: StickmanProject,
     work_dir: Path,
@@ -225,15 +417,32 @@ def build_project_audio(
     intro_lead_sec: float = 0.0,
     use_synthetic_voice: bool = False,
 ) -> dict:
-    """Build 3-layer mastered audio (Voice + Ambience + Synced SFX) and return exact shot timings."""
+    """Build 3-layer mastered audio (Voice + Word Timings + Ambience with Silence->Payoff + Synced SFX)."""
     work_dir.mkdir(parents=True, exist_ok=True)
     shot_clips: list[Path] = []
     timings: list[dict] = []
+    silence_windows: list[dict] = []
+    payoff_hits: list[dict] = []
 
     cursor = max(0.0, float(intro_lead_sec))
     pad_between = 0.22
+    total_words = 0
+    total_voice_sec = 0.0
 
-    for shot in project.shots:
+    has_twist_shot = any(s.role == "twist" for s in project.shots)
+    payoff_role = "twist" if has_twist_shot else "climax"
+
+    for shot_idx, shot in enumerate(project.shots):
+        # Determine pre-shot silence window (Silence -> Loudest Payoff before Twist, or Climax if no Twist!)
+        silence_lead = max(0.0, float(getattr(shot, "silence_lead_sec", 0.0) or 0.0))
+        if (
+            silence_lead <= 0.0
+            and getattr(project, "silence_before_twist", True)
+            and shot.role == payoff_role
+            and shot_idx > 0
+        ):
+            silence_lead = DEFAULT_SILENCE_BEFORE_TWIST_SEC
+
         if use_synthetic_voice:
             # Offline test mode: deterministic clean tone placeholder with duration_hint
             dur = max(1.5, float(shot.duration_hint))
@@ -241,8 +450,9 @@ def build_project_audio(
             t = np.linspace(0.0, dur, int(dur * SAMPLE_RATE), endpoint=False, dtype=np.float32)
             _write_mono_wav(clip_wav, 0.08 * np.sin(2.0 * np.pi * 220.0 * t))
             clip_path = clip_wav
+            local_words = _estimate_word_timings(shot.narration, dur)
         else:
-            clip_path = synthesize_line_tts(
+            clip_path, local_words = synthesize_line_tts_with_timings(
                 text=shot.narration,
                 voice=project.voice,
                 rate=project.rate,
@@ -250,22 +460,59 @@ def build_project_audio(
             )
             dur = _probe_duration(clip_path)
 
-        slot_dur = dur + pad_between
+        slot_dur = silence_lead + dur + pad_between
         if max_seconds is not None and cursor >= max_seconds:
             break
         if max_seconds is not None and (cursor + slot_dur) > max_seconds:
             remaining = max(1.2, max_seconds - cursor)
+            if silence_lead > remaining * 0.25:
+                silence_lead = 0.0
             slot_dur = remaining
+
+        voice_start = cursor + silence_lead
+        voice_dur = min(dur, max(0.5, slot_dur - silence_lead))
+        # Shift word timings relative to shot start (t_local) AND global timeline
+        shifted_words = [
+            {
+                "text": w["text"],
+                "start_local": round(silence_lead + float(w["start"]), 3),
+                "end_local": round(silence_lead + float(w["end"]), 3),
+                "start_global": round(voice_start + float(w["start"]), 3),
+                "end_global": round(voice_start + float(w["end"]), 3),
+                "source": w.get("source", "estimated"),
+            }
+            for w in local_words
+            if float(w["start"]) < voice_dur
+        ]
+        total_words += len(shifted_words)
+        total_voice_sec += voice_dur
+
+        is_payoff_shot = shot.role == payoff_role or silence_lead >= 0.25
+        if silence_lead >= 0.15:
+            silence_windows.append(
+                {
+                    "shot_id": shot.shot_id,
+                    "role": shot.role,
+                    "start": round(cursor, 3),
+                    "end": round(voice_start, 3),
+                    "duration_sec": round(silence_lead, 3),
+                }
+            )
 
         timings.append(
             {
                 "shot_id": shot.shot_id,
+                "role": shot.role,
                 "start": round(cursor, 3),
                 "end": round(cursor + slot_dur, 3),
                 "duration": round(slot_dur, 3),
-                "voice_duration": round(min(dur, slot_dur), 3),
+                "silence_lead": round(silence_lead, 3),
+                "voice_start": round(voice_start, 3),
+                "voice_duration": round(voice_dur, 3),
                 "sfx": shot.sfx,
+                "is_payoff": is_payoff_shot,
                 "clip_path": str(clip_path),
+                "word_timings": shifted_words,
             }
         )
         shot_clips.append(clip_path)
@@ -273,14 +520,14 @@ def build_project_audio(
 
     total_duration = max(1.5, round(cursor + 0.35, 3))
 
-    # Build continuous voice track via ffmpeg adelay + amix
+    # Build continuous voice track via ffmpeg adelay + amix (placed at voice_start after any silence lead!)
     voice_master_wav = work_dir / "voice_master.wav"
     cmd_v = ["ffmpeg", "-y"]
     filter_parts: list[str] = []
     mix_labels: list[str] = []
     for idx, item in enumerate(timings):
         cmd_v.extend(["-i", item["clip_path"]])
-        delay_ms = int(round(item["start"] * 1000))
+        delay_ms = int(round(item["voice_start"] * 1000))
         trim_d = item["voice_duration"]
         lbl = f"v{idx}"
         filter_parts.append(
@@ -310,11 +557,37 @@ def build_project_audio(
     )
     subprocess.run(cmd_v, capture_output=True, text=True, check=True)
 
-    # Layer 1 (Ambience) + Layer 2/3 (Synced SFX) in numpy -> soundbed.wav
+    # Layer 1 (Ambience) with hard silence dips before Twist/Payoff + Layer 2/3 (Synced SFX)
     preset = CODE_ENGINE_STYLES[project.style_id]
     bed = _generate_ambience(total_duration, preset.ambience_profile)
+
+    for win in silence_windows:
+        # Dip sustained ambience pad right before Twist/Payoff (leaving 40ms gap for the payoff stab!)
+        dip_end = max(win["start"] + 0.12, win["end"] - 0.04)
+        _apply_silence_dip(bed, win["start"], dip_end, floor_gain=0.04)
+
     for item in timings:
         sfx_name = item["sfx"]
+        is_payoff = bool(item.get("is_payoff"))
+        if is_payoff:
+            # Craft rule: single loudest payoff hit lands right out of silence before voice names the twist!
+            hit_sfx = sfx_name if sfx_name in ("impact_boom", "payoff_stab") else "payoff_stab"
+            sfx_wave = _synth_sfx_clip(hit_sfx) * float(DEFAULT_TWIST_SFX_GAIN)
+            hit_at = max(item["start"], item["voice_start"] - 0.05)
+            start_idx = int(round(hit_at * SAMPLE_RATE))
+            end_idx = min(len(bed), start_idx + len(sfx_wave))
+            if end_idx > start_idx:
+                bed[start_idx:end_idx] += sfx_wave[: end_idx - start_idx]
+            payoff_hits.append(
+                {
+                    "shot_id": item["shot_id"],
+                    "sfx": hit_sfx,
+                    "at_sec": round(hit_at, 3),
+                    "gain": float(DEFAULT_TWIST_SFX_GAIN),
+                }
+            )
+            continue
+
         if not sfx_name or sfx_name == "none":
             continue
         sfx_wave = _synth_sfx_clip(sfx_name)
@@ -350,6 +623,7 @@ def build_project_audio(
     ]
     subprocess.run(cmd_mix, capture_output=True, text=True, check=True)
 
+    avg_wps = round(total_words / max(0.5, total_voice_sec), 2) if total_words else 0.0
     manifest = {
         "audio_path": str(master_m4a),
         "total_duration": total_duration,
@@ -357,6 +631,13 @@ def build_project_audio(
         "voice": project.voice,
         "rate": project.rate,
         "ambience_profile": preset.ambience_profile,
+        "audio_craft": {
+            "silence_before_twist": bool(getattr(project, "silence_before_twist", True)),
+            "silence_windows": silence_windows,
+            "payoff_hits": payoff_hits,
+            "total_words_timed": total_words,
+            "avg_words_per_sec": avg_wps,
+        },
         "shot_timings": timings,
     }
     (work_dir / "audio_timings.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
