@@ -4,6 +4,7 @@ Completely isolated from stickman_video_bot, emulator_bot, custom_video_bot,
 uploader_bot, and publisher. Zero shared runtime state or output folders.
 """
 
+from .canvas_engine import render_canvas_motion_video
 from .schemas import ActorTrack, CameraTrack, MotionProject, MotionScene, WorldProp
 
 __all__ = [
@@ -12,4 +13,5 @@ __all__ = [
     "MotionProject",
     "MotionScene",
     "WorldProp",
+    "render_canvas_motion_video",
 ]
