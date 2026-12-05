@@ -14,6 +14,7 @@ Skill độc lập 100% vận hành nhánh **`dark_finance_bot/`** cho kênh **M
 
 > **Tài liệu gốc & kho kịch bản:**
 > - Brand Bible & lộ trình 30 ngày: [BRAND_BIBLE.md](../../../training_data/dark_finance_bot/BRAND_BIBLE.md)
+> - Thiết kế nâng cấp Đa dạng Hình ảnh & Animation Mượt (v2 Architecture — 4 Giải pháp): [MOTION_DIVERSITY_SOLUTIONS.md](../../../training_data/dark_finance_bot/MOTION_DIVERSITY_SOLUTIONS.md)
 > - 3 kịch bản mở màn JSON sẵn chạy: [pilot_scripts/](../../../training_data/dark_finance_bot/pilot_scripts)
 > - Dữ liệu phân tích gốc `@huynthanhkhoan.vtmarkets`: [lessons_learned.md](../../../training_data/channels/huynthanhkhoan_vtmarkets/lessons_learned.md)
 
