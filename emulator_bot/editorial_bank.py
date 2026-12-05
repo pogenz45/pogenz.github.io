@@ -10,6 +10,7 @@ from zoneinfo import ZoneInfo
 from custom_video_bot.auditor import audit_custom_script_rubric
 from emulator_bot.checker import SeenUpdatesStore
 from emulator_bot.config import (
+    DEFAULT_DAILY_TOTAL_CAP,
     DEFAULT_EDITORIAL_DAILY_LIMIT,
     DEFAULT_NEWS_DAILY_LIMIT,
     MUAZ_EDITORIAL_BANK_PATH,
@@ -25,6 +26,12 @@ from emulator_bot.schemas import (
 
 VN_TZ = ZoneInfo("Asia/Ho_Chi_Minh")
 EDITORIAL_PILLAR_ORDER: tuple[str, ...] = ("explainer_tip", "head_to_head", "impossible_story")
+QUALITY_PILLAR_WEIGHTED_CYCLE: tuple[str, ...] = (
+    "explainer_tip",
+    "head_to_head",
+    "explainer_tip",
+    "impossible_story",
+)
 NON_NEWS_SOURCE_IDS = {"muaz_editorial", "gta6_fallback"}
 
 
@@ -101,8 +108,41 @@ def count_today_slots(
     return counts
 
 
-def _pick_next_pillar(pillars_today: list[str]) -> str:
-    """Rotate cleanly across explainer_tip -> head_to_head -> impossible_story each day."""
+def _recent_editorial_pillars(store: SeenUpdatesStore) -> list[str]:
+    seen_map = store.data.get("seen", {}) if isinstance(store.data, dict) else {}
+    entries: list[tuple[str, str]] = []
+    for meta in seen_map.values():
+        if not isinstance(meta, dict):
+            continue
+        src = str(meta.get("source_id") or "").strip().lower()
+        slot_tag = str(meta.get("slot_type") or "").strip().lower()
+        if src == "muaz_editorial" or slot_tag == "editorial":
+            pillar = str(meta.get("pillar") or "").strip()
+            if pillar:
+                entries.append((str(meta.get("recorded_at") or ""), pillar))
+    entries.sort(key=lambda x: x[0])
+    return [p for _, p in entries]
+
+
+def _pick_next_pillar(
+    pillars_today: list[str],
+    *,
+    recent_pillars: list[str] | None = None,
+    quality_weighted: bool = False,
+) -> str:
+    """Rotate editorial pillars cleanly; under 2x quality mode bias ~75% toward explainer_tip & head_to_head."""
+    if quality_weighted:
+        history = list(recent_pillars or [])
+        cycle_idx = len(history) % len(QUALITY_PILLAR_WEIGHTED_CYCLE)
+        preferred = QUALITY_PILLAR_WEIGHTED_CYCLE[cycle_idx]
+        # Avoid duplicating the same pillar twice on the exact same day if possible
+        if preferred in pillars_today:
+            for offset in range(1, len(QUALITY_PILLAR_WEIGHTED_CYCLE)):
+                cand = QUALITY_PILLAR_WEIGHTED_CYCLE[(cycle_idx + offset) % len(QUALITY_PILLAR_WEIGHTED_CYCLE)]
+                if cand not in pillars_today:
+                    return cand
+        return preferred
+
     for pillar in EDITORIAL_PILLAR_ORDER:
         if pillar not in pillars_today:
             return pillar
@@ -115,43 +155,54 @@ def decide_daily_slot(
     now: datetime | None = None,
     news_daily_limit: int = DEFAULT_NEWS_DAILY_LIMIT,
     editorial_daily_limit: int = DEFAULT_EDITORIAL_DAILY_LIMIT,
+    total_daily_limit: int | None = None,
     slot_mode: Literal["auto", "news", "editorial"] = "auto",
     ignore_daily_quota: bool = False,
     reserve_news_for_daytime: bool = True,
 ) -> SlotDecision:
     """
-    Enforce the 1-News + 3-Editorial daily rule (4 slots/day at 02:00, 08:00, 14:00, 20:00 VN):
-    - At most `news_daily_limit` (1) fresh emulator/port news video per VN calendar day.
-    - The remaining `editorial_daily_limit` (3) runs produce @muaz_emulation-style 4-zone Editorial
-      Micro-Diagram videos rotating across: explainer_tip -> head_to_head -> impossible_story.
-    - At 02:00 VN (`hour < 6`), prefer an editorial slot first so 08:00 hunts the freshest daily news.
+    Decide today's slot under either:
+    - Quality 2x/day policy (`total_daily_limit=2`, `news_daily_limit=1`, `editorial_daily_limit=2`):
+      * Hard cap 2 videos/day total (`11:00` & `19:00` VN).
+      * Slot #1 (before 16:00 VN) always publishes a high-Save Guide/Tip or Comparison Editorial.
+      * Slot #2 (from 16:00 VN) checks for at most 1 Major News update (>= 85); if none qualifies,
+        pipeline switches seamlessly to Editorial #2 (~75-85% Guides/Comparisons overall).
+    - Legacy 1-News + 3-Editorial 4x/day policy (`total_daily_limit=None`, `editorial_daily_limit=3`):
+      * Preserved intact for backward compatibility when explicitly requested.
     """
     now_vn = (now or datetime.now(timezone.utc)).astimezone(VN_TZ)
     counts = count_today_slots(store, now=now_vn)
-    next_pillar = _pick_next_pillar(counts.editorial_pillars_today)
-    total_cap = news_daily_limit + editorial_daily_limit
+    total_cap = total_daily_limit if total_daily_limit is not None else (news_daily_limit + editorial_daily_limit)
+    is_quality_2x = (total_daily_limit is not None and total_daily_limit <= 2) or (
+        total_daily_limit is None and total_cap <= DEFAULT_DAILY_TOTAL_CAP
+    )
+    next_pillar = _pick_next_pillar(
+        counts.editorial_pillars_today,
+        recent_pillars=_recent_editorial_pillars(store),
+        quality_weighted=is_quality_2x,
+    )
 
     if slot_mode == "news":
-        if not ignore_daily_quota and counts.news_count >= news_daily_limit:
+        if not ignore_daily_quota and (counts.news_count >= news_daily_limit or counts.total_count >= total_cap):
             return SlotDecision(
                 slot_type="quota_reached",
                 preferred_pillar=next_pillar,
-                reason=f"Đã đạt trần tin mới hôm nay ({counts.news_count}/{news_daily_limit} tin/ngày).",
+                reason=f"Đã đạt trần tin mới hoặc tổng hạn mức hôm nay (tin={counts.news_count}/{news_daily_limit}, tổng={counts.total_count}/{total_cap}).",
                 counts=counts,
             )
         return SlotDecision(
             slot_type="news",
             preferred_pillar=None,
-            reason=f"Chế độ ép săn tin mới ({counts.news_count}/{news_daily_limit} hôm nay).",
+            reason=f"Chế độ ép săn tin lớn ({counts.news_count}/{news_daily_limit} hôm nay).",
             counts=counts,
         )
 
     if slot_mode == "editorial":
-        if not ignore_daily_quota and counts.editorial_count >= editorial_daily_limit:
+        if not ignore_daily_quota and (counts.editorial_count >= editorial_daily_limit or counts.total_count >= total_cap):
             return SlotDecision(
                 slot_type="quota_reached",
                 preferred_pillar=next_pillar,
-                reason=f"Đã đạt trần chủ đề Editorial hôm nay ({counts.editorial_count}/{editorial_daily_limit} video/ngày).",
+                reason=f"Đã đạt trần Editorial hoặc tổng hạn mức hôm nay (editorial={counts.editorial_count}/{editorial_daily_limit}, tổng={counts.total_count}/{total_cap}).",
                 counts=counts,
             )
         return SlotDecision(
@@ -161,7 +212,7 @@ def decide_daily_slot(
             counts=counts,
         )
 
-    # Auto mode under 1-News + 3-Editorial policy
+    # Auto mode: enforce daily total cap
     if not ignore_daily_quota and counts.total_count >= total_cap:
         return SlotDecision(
             slot_type="quota_reached",
@@ -173,20 +224,33 @@ def decide_daily_slot(
             counts=counts,
         )
 
-    # Hard cap: once 1 news video is done today, ALL remaining runs switch to @muaz_emulation Editorial topics
+    # Hard cap: once daily news limit is reached, ALL remaining runs switch to Editorial
     if counts.news_count >= news_daily_limit:
         return SlotDecision(
             slot_type="editorial",
             preferred_pillar=next_pillar,
             reason=(
-                f"Hôm nay đã đăng đủ {counts.news_count}/{news_daily_limit} video tin mới -> "
+                f"Hôm nay đã đăng đủ {counts.news_count}/{news_daily_limit} video tin lớn -> "
                 f"chuyển sang slot Editorial #{counts.editorial_count + 1}/{editorial_daily_limit} (trụ cột: {next_pillar})."
             ),
             counts=counts,
         )
 
-    # Early morning 02:00 run -> use editorial slot #1 first, reserve the 1 daily news slot for 08:00 morning scan
-    if reserve_news_for_daytime and now_vn.hour < 6 and counts.editorial_count < editorial_daily_limit:
+    # Under 2x/day quality policy: Slot #1 (morning/noon, before 16:00 VN) always publishes a high-Save Editorial Guide/Comparison first;
+    # Slot #2 (evening, >= 16:00 VN or after Editorial #1 is done) checks for a truly Major News update (>= 85) with Editorial fallback.
+    if is_quality_2x and counts.editorial_count == 0 and now_vn.hour < 16:
+        return SlotDecision(
+            slot_type="editorial",
+            preferred_pillar=next_pillar,
+            reason=(
+                f"Chính sách 2 bài/ngày chất lượng cao ({now_vn.strftime('%H:%M')} VN): "
+                f"ưu tiên Slot #1 là Hướng dẫn/Mẹo/So sánh ({next_pillar}), dành kiểm tra Tin Lớn (>=85) cho khung tối 19:00."
+            ),
+            counts=counts,
+        )
+
+    # Legacy 4x/day: Early morning 02:00 run -> use editorial slot #1 first, reserve news for 08:00 morning scan
+    if not is_quality_2x and reserve_news_for_daytime and now_vn.hour < 6 and counts.editorial_count < editorial_daily_limit:
         return SlotDecision(
             slot_type="editorial",
             preferred_pillar=next_pillar,
@@ -201,8 +265,8 @@ def decide_daily_slot(
         slot_type="news",
         preferred_pillar=next_pillar,
         reason=(
-            f"Suất tin mới duy nhất trong ngày ({counts.news_count}/{news_daily_limit}) — "
-            f"nếu không có tin >= min_score sẽ tự chuyển sang Editorial ({next_pillar})."
+            f"Suất kiểm tra Tin Lớn trong ngày ({counts.news_count}/{news_daily_limit}) — "
+            f"nếu không có bản phát hành lớn đạt ngưỡng sẽ tự chuyển sang Editorial ({next_pillar})."
         ),
         counts=counts,
     )

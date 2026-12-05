@@ -18,7 +18,9 @@ from emulator_bot.checker import (
     load_registry,
 )
 from emulator_bot.config import (
+    DEFAULT_DAILY_TOTAL_CAP,
     DEFAULT_EDITORIAL_DAILY_LIMIT,
+    DEFAULT_MAJOR_NEWS_MIN_SCORE,
     DEFAULT_NEWS_DAILY_LIMIT,
     DEFAULT_TTS_PROVIDER,
     DEFAULT_TTS_RATE,
@@ -195,19 +197,21 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("gta6-scan", help="Phân tích trực tiếp nguồn YouTube & Facebook về GTA 6 Easter Eggs / Tính năng hay")
 
-    p_slot = sub.add_parser("slot-status", help="Xem hạn mức ngày (1 tin mới + 3 chủ đề kiểu @muaz_emulation) & slot tiếp theo")
+    p_slot = sub.add_parser("slot-status", help="Xem hạn mức ngày (2 bài/ngày chất lượng cao: ưu tiên Hướng dẫn/So sánh + tối đa 1 Tin Lớn >=85)")
+    p_slot.add_argument("--total-daily-limit", type=int, default=DEFAULT_DAILY_TOTAL_CAP)
     p_slot.add_argument("--news-daily-limit", type=int, default=DEFAULT_NEWS_DAILY_LIMIT)
     p_slot.add_argument("--editorial-daily-limit", type=int, default=DEFAULT_EDITORIAL_DAILY_LIMIT)
 
-    p_run = sub.add_parser("run-once", help="Chạy 1 lượt theo luật 1 tin mới + 3 chủ đề Editorial kiểu @muaz_emulation / ngày")
+    p_run = sub.add_parser("run-once", help="Chạy 1 lượt theo luật 2 bài/ngày chất lượng cao (Hướng dẫn/So sánh @muaz_emulation + tối đa 1 Tin Lớn >=85)")
     p_run.add_argument("--uid", type=str, default=None, help="Chọn cụ thể 1 uid thay vì lấy theo lịch ngày")
-    p_run.add_argument("--daily-policy", choices=["1news_3editorial", "legacy_news_only"], default="1news_3editorial", help="Chính sách phân bổ trong ngày (mặc định: 1 tin mới + 3 chủ đề kiểu @muaz_emulation)")
-    p_run.add_argument("--slot-mode", choices=["auto", "news", "editorial"], default="auto", help="Chọn chế độ slot: auto (theo luật ngày) | news (ép săn tin mới) | editorial (ép chủ đề @muaz_emulation)")
-    p_run.add_argument("--news-daily-limit", type=int, default=DEFAULT_NEWS_DAILY_LIMIT, help="Số video tin mới tối đa/ngày (mặc định: 1)")
-    p_run.add_argument("--editorial-daily-limit", type=int, default=DEFAULT_EDITORIAL_DAILY_LIMIT, help="Số video chủ đề kiểu @muaz_emulation/ngày (mặc định: 3)")
-    p_run.add_argument("--ignore-daily-quota", action="store_true", help="Bỏ qua trần 4 video/ngày (chỉ dùng khi test thủ công)")
+    p_run.add_argument("--daily-policy", choices=["2x_quality", "1news_3editorial", "legacy_news_only"], default="2x_quality", help="Chính sách phân bổ trong ngày (mặc định: 2x_quality — 2 bài/ngày, 70-80%% Hướng dẫn/So sánh + tối đa 1 Tin Lớn >=85)")
+    p_run.add_argument("--slot-mode", choices=["auto", "news", "editorial"], default="auto", help="Chọn chế độ slot: auto (theo luật ngày) | news (ép săn tin lớn) | editorial (ép chủ đề @muaz_emulation)")
+    p_run.add_argument("--total-daily-limit", type=int, default=DEFAULT_DAILY_TOTAL_CAP, help="Tổng số video tối đa/ngày (mặc định: 2)")
+    p_run.add_argument("--news-daily-limit", type=int, default=DEFAULT_NEWS_DAILY_LIMIT, help="Số video tin lớn tối đa/ngày (mặc định: 1)")
+    p_run.add_argument("--editorial-daily-limit", type=int, default=DEFAULT_EDITORIAL_DAILY_LIMIT, help="Số video chủ đề Hướng dẫn/So sánh @muaz_emulation tối đa/ngày (mặc định: 2)")
+    p_run.add_argument("--ignore-daily-quota", action="store_true", help="Bỏ qua trần video/ngày (chỉ dùng khi test thủ công)")
     p_run.add_argument("--max-per-source", type=int, default=1, help="Số bản phát hành mới nhất đọc mỗi nguồn")
-    p_run.add_argument("--min-score", type=int, default=0, help="Ngưỡng điểm tối thiểu để dựng video (vd: 75 cho cron)")
+    p_run.add_argument("--min-score", type=int, default=DEFAULT_MAJOR_NEWS_MIN_SCORE, help="Ngưỡng điểm tối thiểu để dựng video tin mới (mặc định: 85 để lọc bỏ alpha/beta/vá nhỏ)")
     p_run.add_argument("--unseen-only", action="store_true", help="Chỉ dựng video nếu có tin mới chưa từng xử lý")
     p_run.add_argument("--no-gta6-fallback", action="store_true", help="Tắt chế độ tự chuyển sang GTA 6 Easter Eggs khi không có tin Switch/Port mới")
     p_run.add_argument("--force-gta6-fallback", action="store_true", help="Chạy thẳng chế độ GTA 6 Easter Eggs & Tính năng hay từ YouTube + Facebook")
@@ -268,11 +272,13 @@ def main(argv: list[str] | None = None) -> int:
             store,
             news_daily_limit=args.news_daily_limit,
             editorial_daily_limit=args.editorial_daily_limit,
+            total_daily_limit=args.total_daily_limit,
             slot_mode="auto",
         )
         c = decision.counts
         print(
-            f"Daily Policy (1 News + 3 Editorial) | Date (VN): {c.local_date}\n"
+            f"Daily Policy (2x Quality: Max {args.total_daily_limit}/day | Guide/Editorial priority + Max {args.news_daily_limit} Major News >= {DEFAULT_MAJOR_NEWS_MIN_SCORE}) | Date (VN): {c.local_date}\n"
+            f"  - Total today    : {c.total_count}/{args.total_daily_limit}\n"
             f"  - News today     : {c.news_count}/{args.news_daily_limit} {c.news_uids_today}\n"
             f"  - Editorial today: {c.editorial_count}/{args.editorial_daily_limit} {c.editorial_uids_today}\n"
             f"  - Pillars done   : {c.editorial_pillars_today}\n"
@@ -303,11 +309,17 @@ def main(argv: list[str] | None = None) -> int:
                 f"{chosen.item.uid} — {chosen.item.title}",
                 flush=True,
             )
-        elif args.uid is None and args.daily_policy == "1news_3editorial":
+        elif args.uid is None and args.daily_policy in ("2x_quality", "1news_3editorial"):
+            effective_total_cap = (
+                args.total_daily_limit
+                if args.daily_policy == "2x_quality"
+                else (args.news_daily_limit + args.editorial_daily_limit)
+            )
             decision = decide_daily_slot(
                 store,
                 news_daily_limit=args.news_daily_limit,
                 editorial_daily_limit=args.editorial_daily_limit,
+                total_daily_limit=effective_total_cap,
                 slot_mode=args.slot_mode,
                 ignore_daily_quota=args.ignore_daily_quota,
             )

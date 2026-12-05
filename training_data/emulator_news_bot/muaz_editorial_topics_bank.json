@@ -1,13 +1,16 @@
 {
-  "version": "1.0",
-  "updated_at": "2026-11-30",
+  "version": "1.1",
+  "updated_at": "2026-12-05",
   "reference_channel": "@muaz_emulation",
   "daily_policy": {
+    "total_daily_limit": 2,
     "news_daily_limit": 1,
-    "editorial_daily_limit": 3,
+    "editorial_daily_limit": 2,
+    "major_news_min_score": 85,
     "pillar_rotation": [
       "explainer_tip",
       "head_to_head",
+      "explainer_tip",
       "impossible_story"
     ]
   },
@@ -3790,6 +3793,840 @@
               "ctaPill2": "PORT HAY GIẢ LẬP? 💬",
               "closingPill": "Hẹn gặp ở video tiếp theo 👋",
               "deviceFooter": "Android & iOS Ports vs Emulation · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "guide_fix_fps_drop_overheat_switch_android",
+      "pillar": "explainer_tip",
+      "platform": "Android Emulation & AOT",
+      "title": "3 cài đặt fix tụt FPS & nóng máy khi chơi giả lập Switch trên Android",
+      "accent_color": "#22C55E",
+      "topic_pill": "Fix Tụt FPS Switch",
+      "topic_icon": "🛠️",
+      "hook_top_pill": "FIX TỤT FPS GIẢ LẬP",
+      "hook_bottom_pill": "Đổi đúng 3 nút này: chơi 30 phút vẫn mượt, hết nóng rát tay!",
+      "youtube_title": "3 cài đặt fix tụt FPS và nóng máy khi chơi giả lập Switch trên Android #shorts",
+      "tiktok_caption": "Chơi giả lập Switch 10 phút là tụt FPS vì nóng máy? Lưu ngay 3 nút chỉnh chuẩn này nhé!",
+      "hashtags": [
+        "gialapswitch",
+        "fixlagandroid",
+        "gialapandroid",
+        "toiuufps",
+        "androidgaming"
+      ],
+      "keyword_comment_prompt": "Fix FPS Switch",
+      "cover_poster": {
+        "appBadge": "Hướng dẫn Thực chiến",
+        "appIcon": "🛠️",
+        "headlineLine1": "FIX TỤT FPS",
+        "headlineLine2": "GIẢ LẬP SWITCH",
+        "headlineLine3": "CHỈ VỚI 3 NÚT!",
+        "headlineAccentLine": 2,
+        "ribbonText": "MÁT MÁY · ĐỀU KHUNG HÌNH",
+        "accentColor": "#22C55E",
+        "proofTitle": "3 tinh chỉnh giảm tải GPU lập tức",
+        "proofLines": [
+          "1. Resolution Scale: 0.75x cho màn hình điện thoại",
+          "2. Accuracy Level: Normal + Async Shaders ON",
+          "3. Khóa 30 FPS ổn định thay vì thả ga quá nhiệt"
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook 3 Nguyên Nhân Tụt FPS",
+          "card_style": "editorial_split_vs",
+          "banner_top": "FIX TỤT FPS GIẢ LẬP",
+          "banner_bottom": "Đổi đúng 3 nút này: chơi 30 phút vẫn mượt, hết nóng rát tay!",
+          "show_banner": true,
+          "card_title": "Mượt 5 phút đầu rồi giật?",
+          "callout_badge": "THROTTLING",
+          "bullets": [
+            "Đẩy 1x + thả ga FPS -> Máy chạm 45°C tụt xung",
+            "Chỉnh đúng 3 nút -> Giữ đều FPS suốt 30 phút"
+          ],
+          "narration": "Nhiều bạn mới cài giả lập Switch hay than mượt năm phút đầu rồi tụt khung hình thê thảm. Thủ phạm là ép máy chạy quá nhiệt, chỉ cần đổi đúng ba nút này là khác hẳn.",
+          "editorial": {
+            "headline": "Đừng ép máy chạm ngưỡng nhiệt",
+            "splitVs": {
+              "topTitle": "Mặc định 1x · Thả ga FPS",
+              "topSubtitle": "5 PHÚT ĐẦU 60 → PHÚT 10 CÒN 18 FPS",
+              "topMetric": "46°C · TỤT XUNG",
+              "topAccent": "#EF4444",
+              "bottomTitle": "0.75x + Async Shader + Khóa FPS",
+              "bottomSubtitle": "GIỮ PHẲNG KHUNG HÌNH SUỐT 30 PHÚT",
+              "bottomMetric": "38°C · ỔN ĐỊNH",
+              "bottomAccent": "#4ADE80",
+              "vsLabel": "VS",
+              "bottomNote": "Áp dụng cho Eden · Peanuts · Sudachi"
+            }
+          }
+        },
+        {
+          "label": "Đường Dẫn 3 Nút Cài Đặt",
+          "card_style": "editorial_settings_ui",
+          "show_banner": false,
+          "card_title": "Graphics Settings Chuẩn",
+          "callout_badge": "LƯU ĐƯỜNG DẪN",
+          "bullets": [
+            "Resolution: 0.75x (540p/810p sắc nét trên màn nhỏ)",
+            "Accuracy: Normal · Asynchronous Shaders: ON"
+          ],
+          "red_flash": true,
+          "narration": "Vào mục Graphics, hạ độ phân giải xuống không phẩy bảy lăm x — trên màn hình sáu phẩy bảy inch vẫn cực nét nhưng nhẹ GPU gần một nửa. Tiếp theo chọn Accuracy mức Normal và bật Asynchronous Shaders.",
+          "editorial": {
+            "headline": "Lưu ngay 3 nút này",
+            "settingsUi": {
+              "panelTitle": "Settings → Graphics → Performance",
+              "menuPath": "Graphics → Resolution 0.75x → Accuracy Normal → Async Shaders ON",
+              "stripHud": [
+                "SCALE 0.75X",
+                "ASYNC ON",
+                "ACCURACY NORMAL",
+                "MÁT HƠN 8°C"
+              ],
+              "rows": [
+                {
+                  "label": "Resolution Scale: 0.75x",
+                  "description": "Giảm ~44% điểm ảnh GPU phải vẽ, vẫn nét trên phone",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Asynchronous Shaders",
+                  "description": "Hết khựng đứng hình mỗi khi load hiệu ứng mới",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Disk Shader Cache + Normal Accuracy",
+                  "description": "Lưu cache sẵn cho lần chơi sau vào mượt ngay",
+                  "enabled": true,
+                  "animateToggle": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "label": "Biểu Đồ Ổn Định Frame Time",
+          "card_style": "editorial_frame_chart",
+          "show_banner": false,
+          "card_title": "Frame time sau 20 phút",
+          "callout_badge": "HẾT GIẬT KHỰNG",
+          "bullets": [
+            "Hết tụt xung đột ngột giữa trận",
+            "Giảm tải nhiệt rõ rệt cho máy tầm trung"
+          ],
+          "narration": "Sau khi hạ tải điểm ảnh và bật biên dịch bất đồng bộ, GPU không còn tăng vọt nhiệt độ nên đường frame time giữ phẳng thay vì giật cục sau mười phút.",
+          "editorial": {
+            "headline": "Hết tụt khung hình giữa trận",
+            "frameChart": {
+              "chartTitle": "Độ ổn định FPS sau 20 phút chơi",
+              "targetLabel": "Ổn định",
+              "beforeLabel": "Để mặc định 1x: tụt xung nóng máy",
+              "afterLabel": "Chỉnh 3 nút chuẩn: mượt đều cả trận",
+              "beforePoints": [
+                17,
+                19,
+                25,
+                34,
+                42,
+                39,
+                48,
+                44,
+                51,
+                47
+              ],
+              "afterPoints": [
+                16.9,
+                16.7,
+                16.8,
+                16.6,
+                16.8,
+                16.7,
+                16.6,
+                16.7,
+                16.8,
+                16.6
+              ],
+              "mode": "frame_time"
+            }
+          }
+        },
+        {
+          "label": "The Catch Lỗi Hình Ảnh Nhỏ",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Lưu ý nhỏ cần biết",
+          "callout_badge": "MỘT SỐ GAME CẦN HIGH",
+          "bullets": [
+            "Game nặng hiệu ứng như Zelda đôi khi cần Accuracy High",
+            "Nếu thấy chớp sáng lạ, chỉ cần bật lại Accuracy High riêng game đó"
+          ],
+          "narration": "Lưu ý nhỏ là một vài tựa game nặng hiệu ứng như Zelda có thể nhấp nháy nhẹ ở mức Normal. Nếu gặp cảnh lỗi ánh sáng, bạn chỉ cần chỉnh riêng game đó lên High là xong.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Tinh chỉnh theo từng tựa game",
+              "cardSubtitle": "Per-game settings trên Eden / Sudachi",
+              "stampText": "CHỈNH RIÊNG TỪNG GAME",
+              "caveats": [
+                "Nếu thấy lỗi nước/ánh sáng -> đổi riêng game đó sang Accuracy High",
+                "Máy RAM 8 GB nhớ tắt ứng dụng nền trước khi vào game"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Lưu 3 nút fix tụt FPS này!",
+          "card_subtitle": "test xong báo kết quả nhé",
+          "callout_badge": "LƯU & COMMENT CHIP",
+          "bullets": [
+            "Máy bạn đang chơi game Switch nào?"
+          ],
+          "narration": "Lưu ngay video này để chỉnh lại giả lập hôm nay, và bình luận tên máy kèm tựa game bạn đang bị giật để mình gửi bộ setting chuẩn nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "3 Nút Fix Tụt FPS Switch",
+              "line2": "mượt đều · hết nóng máy!",
+              "ctaPill1": "LƯU SETTING 🔖",
+              "ctaPill2": "COMMENT TÊN MÁY 💬",
+              "closingPill": "Hẹn gặp ở mẹo tối ưu tiếp theo 👋",
+              "deviceFooter": "Áp dụng cho Eden · Sudachi · Peanuts Native"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "guide_pick_turnip_driver_snapdragon_tier",
+      "pillar": "explainer_tip",
+      "platform": "Android Emulation & AOT",
+      "title": "Cách chọn đúng bản Turnip Driver cho từng đời Snapdragon để khỏi văng game",
+      "accent_color": "#06B6D4",
+      "topic_pill": "Chọn Đúng Turnip",
+      "topic_icon": "🧩",
+      "hook_top_pill": "CHỌN ĐÚNG TURNIP",
+      "hook_bottom_pill": "Đừng cứ tải bản mới nhất! Chọn sai đời Adreno là văng game ngay!",
+      "youtube_title": "Cách chọn đúng bản Turnip Driver cho Snapdragon 870, 8 Gen 2, 8 Gen 3 & Elite #shorts",
+      "tiktok_caption": "Cài Turnip mới nhất mà vẫn văng game? Lưu ngay bảng chọn đúng bản theo từng đời Snapdragon!",
+      "hashtags": [
+        "turnipdriver",
+        "snapdragon",
+        "gialapandroid",
+        "adreno",
+        "androidgaming"
+      ],
+      "keyword_comment_prompt": "Turnip theo chip",
+      "cover_poster": {
+        "appBadge": "Hướng dẫn Chọn Driver",
+        "appIcon": "🧩",
+        "headlineLine1": "CHỌN ĐÚNG",
+        "headlineLine2": "TURNIP DRIVER",
+        "headlineLine3": "KHỎI VĂNG GAME",
+        "headlineAccentLine": 2,
+        "ribbonText": "ADRENO 6XX · 7XX · 8 ELITE",
+        "accentColor": "#06B6D4",
+        "proofTags": [
+          {
+            "tag": "ADRENO 6XX",
+            "title": "Snap 865 / 870",
+            "color": "#38BDF8"
+          },
+          {
+            "tag": "ADRENO 7XX",
+            "title": "8 Gen 1 / 2 / 3",
+            "color": "#4ADE80"
+          },
+          {
+            "tag": "8 ELITE",
+            "title": "Adreno 830 (Chờ hỗ trợ)",
+            "color": "#F59E0B"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook Bảng 3 Đời Adreno",
+          "card_style": "editorial_categories",
+          "banner_top": "CHỌN ĐÚNG TURNIP",
+          "banner_bottom": "Đừng cứ tải bản mới nhất! Chọn sai đời Adreno là văng game ngay!",
+          "show_banner": true,
+          "card_title": "3 nhóm GPU Snapdragon",
+          "callout_badge": "XEM ĐÚNG ĐỜI MÁY",
+          "bullets": [
+            "Adreno 6xx -> Chọn bản ổn định v24/v25",
+            "Adreno 7xx -> Ưu tiên bản Turnip mới nhất",
+            "8 Elite (830) -> Dùng System Driver khi game lỗi"
+          ],
+          "narration": "Cài Turnip bản mới nhất không phải lúc nào cũng ngon nhất. Tùy máy bạn chạy Adreno đầu sáu, đầu bảy hay tám Elite mà phải chọn đúng nhánh driver kẻo văng game.",
+          "editorial": {
+            "headline": "Chia 3 nhóm Snapdragon rõ ràng",
+            "categories": [
+              {
+                "tag": "ADRENO 6XX",
+                "title": "Snap 865 · 870 · 778G",
+                "subtitle": "Chạy rất ổn với nhánh Turnip v24/v25 ổn định (A6xx)",
+                "color": "#38BDF8",
+                "badge": "01"
+              },
+              {
+                "tag": "ADRENO 7XX",
+                "title": "8 Gen 1 · 8 Gen 2 · 8 Gen 3",
+                "subtitle": "Hỗ trợ mạnh nhất: ưu tiên Turnip v25/v26 mới nhất",
+                "color": "#4ADE80",
+                "badge": "02"
+              },
+              {
+                "tag": "ADRENO 8XX",
+                "title": "Snapdragon 8 Elite (830)",
+                "subtitle": "Kiến trúc mới — luôn giữ sẵn System Driver dự phòng",
+                "color": "#F59E0B",
+                "badge": "03"
+              }
+            ]
+          }
+        },
+        {
+          "label": "Quy Tắc 2 File Dự Phòng",
+          "card_style": "editorial_settings_ui",
+          "show_banner": false,
+          "card_title": "Mẹo Giữ 2 Bản Driver",
+          "callout_badge": "ĐỔI TRONG 5 GIÂY",
+          "bullets": [
+            "Giữ sẵn 1 bản mới nhất + 1 bản ổn định (R17/R18)",
+            "Game văng hoặc đen hình -> chuyển qua bản còn lại"
+          ],
+          "red_flash": true,
+          "narration": "Mẹo của dân chơi lâu năm là luôn lưu sẵn hai file zip trong máy: một bản mới nhất để lấy hiệu năng cao, và một bản cũ ổn định để dự phòng khi game bị đen màn hình.",
+          "editorial": {
+            "headline": "Luôn giữ sẵn 2 bản dự phòng",
+            "settingsUi": {
+              "panelTitle": "GPU Driver Manager · Best Practice",
+              "menuPath": "App → GPU Driver → Giữ 1 bản Latest + 1 bản Stable",
+              "stripHud": [
+                "LATEST FAST",
+                "STABLE SAFE",
+                "ĐỔI 5 GIÂY",
+                "0 CẦN ROOT"
+              ],
+              "rows": [
+                {
+                  "label": "Turnip Latest (v26 / Revision mới)",
+                  "description": "Thử đầu tiên cho game mới & tối ưu Adreno 7xx",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Turnip Stable (v24/v25 ổn định)",
+                  "description": "Dự phòng khi bản mới bị vỡ màu hoặc crash trên 6xx",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "System Driver (Qualcomm gốc)",
+                  "description": "Dùng tạm cho Snapdragon 8 Elite / game tương thích sẵn",
+                  "enabled": false,
+                  "animateToggle": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "label": "Nhớ Xóa Shader Cache Khi Đổi Driver",
+          "card_style": "editorial_code_flow",
+          "show_banner": false,
+          "card_title": "Bước 90% hay quên",
+          "callout_badge": "CLEAR SHADER CACHE",
+          "bullets": [
+            "Đổi Driver -> Xóa Shader Cache cũ -> Hết lỗi màu"
+          ],
+          "narration": "Một bước chín mươi phần trăm người mới hay quên: sau khi đổi sang bản Turnip khác, nhớ xóa Shader Cache cũ của game đó để tránh xung đột gây văng ngay màn hình tải.",
+          "editorial": {
+            "headline": "Đổi Driver nhớ xóa Cache cũ",
+            "accentColor": "#06B6D4",
+            "bottomCaption": "Cache cũ tạo từ driver trước dễ gây crash khi đổi Turnip mới",
+            "codeFlow": {
+              "modeBadge": "CLEAN SWITCH",
+              "modeColor": "#06B6D4",
+              "metricBadge": "HẾT CRASH",
+              "inputLabel": "Cài bản Turnip .zip mới",
+              "inputCode": [
+                "Old Cache: Turnip_v24.bin (Xung đột)",
+                "New Driver: Turnip_v26.so"
+              ],
+              "actorIcon": "gear",
+              "actorLabel": "Bấm Remove Shader Cache",
+              "outputLabel": "Biên dịch lại sạch hoàn toàn",
+              "outputCode": [
+                "✓ Hết đứng hình màn loading",
+                "✓ Hết lỗi mất texture / nhòe màu"
+              ]
+            }
+          }
+        },
+        {
+          "label": "The Catch 8 Elite & Mali",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "2 dòng chip cần chú ý",
+          "callout_badge": "XEM KỸ TRƯỚC KHI CÀI",
+          "bullets": [
+            "Dimensity / Helio (Mali) không cài được Turnip",
+            "Snapdragon 8 Elite (Adreno 830) cần theo dõi bản vá riêng"
+          ],
+          "narration": "Cần lưu ý: chip MediaTek Mali hoàn toàn không dùng được Turnip, còn Snapdragon tám Elite dùng GPU tám ba mươi mới nên hãy kiểm tra kỹ ghi chú hỗ trợ trước khi cài.",
+          "editorial": {
+            "headline": "Điểm cần lưu ý",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Tránh cài nhầm gây văng app",
+              "cardSubtitle": "Adreno 6xx/7xx vs Adreno 830 & Mali",
+              "stampText": "CHECK ĐÚNG GPU TRƯỚC",
+              "caveats": [
+                "Máy Mali/Dimensity: dùng System Driver gốc của máy",
+                "Snapdragon 8 Elite: kiểm tra tag hỗ trợ A8xx trên GitHub"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Lưu bảng chọn Turnip này!",
+          "card_subtitle": "comment tên chip mình gợi ý bản chuẩn",
+          "callout_badge": "LƯU & COMMENT",
+          "bullets": [
+            "Máy bạn chạy Snapdragon đời nào?"
+          ],
+          "narration": "Lưu ngay video này để đỡ mò sai driver, và bình luận tên chip Snapdragon máy bạn bên dưới để mình gợi ý đúng bản Turnip ổn định nhất nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Chọn Đúng Turnip Theo Chip",
+              "line2": "hết văng · hết lỗi đồ họa!",
+              "ctaPill1": "LƯU BẢNG NÀY 🔖",
+              "ctaPill2": "COMMENT TÊN CHIP 💬",
+              "closingPill": "Hẹn gặp ở hướng dẫn tiếp theo 👋",
+              "deviceFooter": "Hướng dẫn chọn Mesa Turnip Driver · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "guide_best_settings_8gb_ram_eden_peanuts",
+      "pillar": "explainer_tip",
+      "platform": "Android Emulation & AOT",
+      "title": "Bộ cài đặt cứu cánh cho máy 8 GB RAM chơi Eden & Peanuts Native không văng",
+      "accent_color": "#F59E0B",
+      "topic_pill": "Setting Máy 8GB RAM",
+      "topic_icon": "⚡",
+      "hook_top_pill": "MÁY 8GB RAM ĐỪNG VỘI BỎ",
+      "hook_bottom_pill": "Chỉnh đúng 4 mục này để chơi Switch & AOT hết văng giữa chừng!",
+      "youtube_title": "Cài đặt giả lập Switch cho điện thoại 8 GB RAM hết văng game (Eden & Peanuts) #shorts",
+      "tiktok_caption": "Máy 8 GB RAM cứ vào game Switch 5 phút là tự văng? Lưu ngay bộ setting giảm RAM này nhé!",
+      "hashtags": [
+        "ram8gb",
+        "gialapswitch",
+        "peanutsnative",
+        "edenemulator",
+        "gialapandroid"
+      ],
+      "keyword_comment_prompt": "Setting 8GB RAM",
+      "cover_poster": {
+        "appBadge": "Tối ưu Máy Tầm Trung",
+        "appIcon": "⚡",
+        "headlineLine1": "MÁY 8 GB RAM",
+        "headlineLine2": "HẾT VĂNG GAME",
+        "headlineLine3": "GIẢ LẬP SWITCH",
+        "headlineAccentLine": 2,
+        "ribbonText": "CHỈNH ĐÚNG 4 MỤC GIẢM RAM",
+        "accentColor": "#F59E0B",
+        "proofTitle": "Cắt tràn bộ nhớ trên Android 8 GB",
+        "proofLines": [
+          "1. Tắt RAM ảo mở rộng nếu máy đọc chậm",
+          "2. Hạ độ phân giải 0.75x + ASTC Recompression BC1",
+          "3. Tắt app nền để giữ trống > 4.2 GB RAM thật"
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook Vì Sao Máy 8GB Bị Văng",
+          "card_style": "editorial_frame_chart",
+          "banner_top": "MÁY 8GB RAM ĐỪNG VỘI BỎ",
+          "banner_bottom": "Chỉnh đúng 4 mục này để chơi Switch & AOT hết văng giữa chừng!",
+          "show_banner": true,
+          "card_title": "Văng game không phải yếu chip",
+          "callout_badge": "TRÀN RAM (OOM)",
+          "bullets": [
+            "Android chiếm sẵn ~3.5 GB RAM hệ thống",
+            "Game Switch nặng vượt 4.5 GB -> Android tự tắt app"
+          ],
+          "narration": "Máy tám ghi RAM chơi giả lập bị văng ra màn hình chính thường không phải do chip yếu, mà do Android đã chiếm sẵn gần một nửa bộ nhớ khiến game vừa nạp bản đồ là tràn RAM.",
+          "editorial": {
+            "headline": "Hết RAM là Android tự đóng app",
+            "frameChart": {
+              "chartTitle": "Mức ngốn RAM khi vào game Switch",
+              "targetLabel": "Dưới 7.2 GB",
+              "beforeLabel": "Chưa nén Texture: chạm trần 8 GB -> Crash",
+              "afterLabel": "Bật nén ASTC BC1 + 0.75x: dư hơn 1.5 GB",
+              "beforePoints": [
+                20,
+                28,
+                35,
+                40,
+                46,
+                49,
+                52,
+                55,
+                58,
+                60
+              ],
+              "afterPoints": [
+                18,
+                19,
+                21,
+                20,
+                22,
+                21,
+                22,
+                21,
+                20,
+                21
+              ],
+              "mode": "ram_bar",
+              "ramBeforeLabel": "RAM trước khi tối ưu",
+              "ramAfterLabel": "Giảm chiếm RAM",
+              "ramFreedPct": 38
+            }
+          }
+        },
+        {
+          "label": "4 Nút Cài Đặt Cứu Máy 8GB",
+          "card_style": "editorial_settings_ui",
+          "show_banner": false,
+          "card_title": "4 Mục Cắt Giảm RAM",
+          "callout_badge": "ASTC BC1 CỰC QUAN TRỌNG",
+          "bullets": [
+            "ASTC Recompression: BC1 (giảm mạnh VRAM)",
+            "Resolution: 0.75x · Handheld Mode"
+          ],
+          "red_flash": true,
+          "narration": "Nút quan trọng nhất trên máy tám ghi RAM là bật nén ASTC sang chế độ BC1 hoặc BC3, đồng thời chuyển sang chế độ Handheld và hạ độ phân giải xuống không phẩy bảy lăm x.",
+          "editorial": {
+            "headline": "Bật ngay nén Texture ASTC",
+            "settingsUi": {
+              "panelTitle": "Eden / Sudachi → Graphics → Memory",
+              "menuPath": "Graphics → ASTC Recompression (BC1) → Handheld Mode → 0.75x",
+              "stripHud": [
+                "ASTC BC1",
+                "HANDHELD",
+                "SCALE 0.75X",
+                "TIẾT KIỆM 1.5GB"
+              ],
+              "rows": [
+                {
+                  "label": "ASTC Recompression: BC1 / BC3",
+                  "description": "Nén texture trong RAM, cắt tới 35–40% bộ nhớ đồ họa",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Use Handheld Mode (720p base)",
+                  "description": "Nhẹ RAM hơn hẳn so với chế độ Docked 1080p",
+                  "enabled": true,
+                  "animateToggle": true
+                },
+                {
+                  "label": "Force Maximum Clocks (Tắt khi nóng)",
+                  "description": "Tắt để giữ pin và hạn chế tụt xung nhiệt",
+                  "enabled": false,
+                  "animateToggle": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "label": "Mẹo Dọn Nền & Peanuts Native",
+          "card_style": "editorial_split_vs",
+          "show_banner": false,
+          "card_title": "Khi nào nên đổi sang AOT?",
+          "callout_badge": "NHẸ RAM HƠN",
+          "bullets": [
+            "Giả lập JIT -> Giữ bộ dịch trong RAM liên tục",
+            "Peanuts Native (AOT) -> Nhẹ RAM hơn với 80+ game hỗ trợ"
+          ],
+          "narration": "Ngoài việc đóng sạch app chạy nền trước khi chơi, với những tựa game nằm trong danh sách hỗ trợ của Peanuts Native, chạy bản AOT thường nhẹ RAM hơn giả lập truyền thống.",
+          "editorial": {
+            "headline": "Giả lập JIT vs Peanuts AOT trên 8GB",
+            "splitVs": {
+              "topTitle": "Giả lập truyền thống (JIT)",
+              "topSubtitle": "DỊCH MÃ TRỰC TIẾP TRONG RAM",
+              "topMetric": "NGỐN RAM CAO",
+              "topAccent": "#F59E0B",
+              "bottomTitle": "Peanuts Native (AOT)",
+              "bottomSubtitle": "BIÊN DỊCH SẴN SANG MÃ GỐC",
+              "bottomMetric": "NHẸ RAM HƠN",
+              "bottomAccent": "#4ADE80",
+              "vsLabel": "VS",
+              "bottomNote": "Nhớ giữ trống > 4 GB RAM trước khi mở game"
+            }
+          }
+        },
+        {
+          "label": "The Catch Giới Hạn Thực Tế",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Giới hạn thật của 8 GB RAM",
+          "callout_badge": "TRUNG THỰC PHẦN CỨNG",
+          "bullets": [
+            "Game cực nặng như Tears of the Kingdom vẫn rất khó ổn định trên 8 GB",
+            "Máy 8 GB đẹp nhất cho game tầm trung, indie, RPG và Mario/Persona"
+          ],
+          "narration": "Nói thẳng để anh em đỡ mất công: những bom tấn quá nặng như Tears of the Kingdom vẫn rất dễ tràn bộ nhớ trên tám ghi RAM. Máy tám ghi sẽ tỏa sáng nhất ở nhóm Mario, RPG và game tầm trung.",
+          "editorial": {
+            "headline": "Giới hạn thật cần biết",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Thực tế phần cứng 8 GB RAM",
+              "cardSubtitle": "8 GB RAM vs 12–16 GB RAM",
+              "stampText": "GAME SIÊU NẶNG CẦN 12GB",
+              "caveats": [
+                "Zelda TOTK / Hogwarts bản nặng dễ crash trên 8 GB",
+                "Rất mượt cho Mario Wonder, Persona 5, Hades, Sea of Stars"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Lưu ngay bộ setting 8GB RAM!",
+          "card_subtitle": "comment tên máy để test chung",
+          "callout_badge": "LƯU & COMMENT",
+          "bullets": [
+            "Máy bạn RAM 8 GB hay 12 GB?"
+          ],
+          "narration": "Lưu lại bộ cài đặt này nếu máy bạn đang là tám ghi RAM, và comment tên máy bên dưới để mình gợi ý danh sách game chạy mượt nhất nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Bộ Setting Cứu Máy 8GB RAM",
+              "line2": "bật ASTC BC1 · giảm văng rõ rệt!",
+              "ctaPill1": "LƯU SETTING 🔖",
+              "ctaPill2": "COMMENT MÁY BẠN 💬",
+              "closingPill": "Hẹn gặp ở video tối ưu tiếp theo 👋",
+              "deviceFooter": "Áp dụng cho máy Android 8 GB RAM · 1080×1920"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "head_to_head_cooler_vs_bare_phone_emulation",
+      "pillar": "head_to_head",
+      "platform": "Android Emulation & AOT",
+      "title": "Chơi giả lập trần máy vs gắn sò lạnh tản nhiệt: khác biệt FPS sau 20 phút!",
+      "accent_color": "#0EA5E9",
+      "topic_pill": "Trần Máy vs Sò Lạnh",
+      "topic_icon": "❄️",
+      "hook_top_pill": "TRẦN MÁY VS SÒ LẠNH",
+      "hook_bottom_pill": "Vì sao cùng 1 con chip Snapdragon mà máy gắn sò lạnh mượt gấp đôi?",
+      "youtube_title": "Chơi giả lập trần máy vs gắn sò lạnh tản nhiệt: chênh lệch FPS sau 20 phút #shorts",
+      "tiktok_caption": "Chip mạnh mà chơi giả lập 15 phút vẫn tụt FPS? Xem ngay sự khác biệt khi gắn sò lạnh tản nhiệt!",
+      "hashtags": [
+        "solanhtannhiet",
+        "gialapandroid",
+        "tannhietdienthoai",
+        "androidgaming",
+        "toiuufps"
+      ],
+      "keyword_comment_prompt": "Sò lạnh hay trần máy",
+      "cover_poster": {
+        "appBadge": "So sánh Thực chiến",
+        "appIcon": "❄️",
+        "headlineLine1": "TRẦN MÁY",
+        "headlineLine2": "VS SÒ LẠNH",
+        "headlineLine3": "SAU 20 PHÚT GIẢ LẬP",
+        "headlineAccentLine": 2,
+        "ribbonText": "CHỐNG TỤT XUNG · BẢO VỆ PIN",
+        "accentColor": "#0EA5E9",
+        "proofTitle": "Bài test nhiệt độ & tụt xung CPU/GPU",
+        "proofLines": [
+          "Trần máy: 45–48°C sau 15 phút -> ép giảm xung 40%",
+          "Sò lạnh 18W–27W: giữ 34–37°C -> giữ phẳng FPS",
+          "Cảnh báo: Không kẹp sò lạnh sai vị trí gây đọng sương"
+        ]
+      },
+      "beats": [
+        {
+          "label": "Hook Đối Đầu Nhiệt Độ",
+          "card_style": "editorial_split_vs",
+          "banner_top": "TRẦN MÁY VS SÒ LẠNH",
+          "banner_bottom": "Vì sao cùng 1 con chip Snapdragon mà máy gắn sò lạnh mượt gấp đôi?",
+          "show_banner": true,
+          "card_title": "Cùng 1 máy · 2 kết quả",
+          "callout_badge": "SAU 20 PHÚT CHƠI",
+          "bullets": [
+            "Trần máy -> Tụt xung mạnh sau 10–15 phút",
+            "Gắn sò lạnh -> Giữ trọn xung nhịp ban đầu"
+          ],
+          "narration": "Cùng một chiếc điện thoại chạy Snapdragon đầu tám, nhưng tại sao người chơi trần máy mười lăm phút đã giật tung, còn người kẹp sò lạnh lại giữ mượt cả tiếng?",
+          "editorial": {
+            "headline": "Kẻ thù số 1 của giả lập là Nhiệt",
+            "splitVs": {
+              "topTitle": "Chơi trần máy (Không tản nhiệt)",
+              "topSubtitle": "CHẠM 46°C → HỆ THỐNG BÓP XUNG 40%",
+              "topMetric": "60 → 24 FPS",
+              "topAccent": "#EF4444",
+              "bottomTitle": "Gắn sò lạnh bán dẫn (18W–27W)",
+              "bottomSubtitle": "GIỮ PIN & CHIP QUANH 35°C",
+              "bottomMetric": "GIỮ ĐỀU 55–60 FPS",
+              "bottomAccent": "#38BDF8",
+              "vsLabel": "VS",
+              "bottomNote": "Nhiệt giảm = Xung GPU không bị hạ"
+            }
+          }
+        },
+        {
+          "label": "Biểu Đồ Tụt Xung Sau 20 Phút",
+          "card_style": "editorial_frame_chart",
+          "show_banner": false,
+          "card_title": "Đường cong Frame time",
+          "callout_badge": "THERMAL THROTTLING",
+          "bullets": [
+            "Điện thoại không có quạt như máy PC/Switch",
+            "Nhiệt chạm 43–45°C sẽ tự động cắt công suất bảo vệ pin"
+          ],
+          "red_flash": true,
+          "narration": "Khác với Switch hay PC có quạt thổi bên trong, điện thoại tản nhiệt thụ động qua khung vỏ. Khi chạy giả lập PC hoặc Switch, nhiệt chạm bốn mươi lăm độ là máy lập tức tự bóp hiệu năng để cứu pin.",
+          "editorial": {
+            "headline": "Phút thứ 15 lộ rõ sự khác biệt",
+            "frameChart": {
+              "chartTitle": "Frame time phút 1 → phút 25",
+              "targetLabel": "16.6 ms",
+              "beforeLabel": "Trần máy: nóng dần -> giật tăng vọt",
+              "afterLabel": "Có sò lạnh: nhiệt phẳng -> khung hình đều",
+              "beforePoints": [
+                17,
+                18,
+                20,
+                24,
+                31,
+                37,
+                43,
+                46,
+                49,
+                52
+              ],
+              "afterPoints": [
+                16.8,
+                16.6,
+                16.7,
+                16.8,
+                16.6,
+                16.7,
+                16.9,
+                16.7,
+                16.8,
+                16.6
+              ],
+              "mode": "frame_time"
+            }
+          }
+        },
+        {
+          "label": "3 Tiêu Chí Chọn & Kẹp Đúng Cách",
+          "card_style": "editorial_categories",
+          "show_banner": false,
+          "card_title": "Chọn sò lạnh cho giả lập",
+          "callout_badge": "3 TIÊU CHÍ CHUẨN",
+          "bullets": [
+            "Công suất thật từ 15W–27W mới gánh nổi giả lập nặng",
+            "Kẹp đúng vị trí cụm CPU (thường cạnh cụm camera)"
+          ],
+          "narration": "Nếu định mua sò lạnh để cày giả lập, nhớ ba điểm này: chọn loại bán dẫn từ mười lăm watt trở lên, tháo ốp lưng dày khi chơi và kẹp đúng vùng nóng nhất ngay gần cụm camera.",
+          "editorial": {
+            "headline": "3 nguyên tắc dùng sò lạnh chuẩn",
+            "categories": [
+              {
+                "tag": "CÔNG SUẤT",
+                "title": "Từ 15W – 27W thật",
+                "subtitle": "Quạt thổi gió thường không đủ hạ nhiệt khi chạy Switch/PC",
+                "color": "#38BDF8",
+                "badge": "01"
+              },
+              {
+                "tag": "VỊ TRÍ KẸP",
+                "title": "Sát vùng đặt SoC / CPU",
+                "subtitle": "Tháo ốp dày, dán miếng từ dẫn nhiệt đúng điểm nóng nhất",
+                "color": "#4ADE80",
+                "badge": "02"
+              },
+              {
+                "tag": "NGUỒN ĐIỆN",
+                "title": "Dùng củ sạc riêng đủ Watt",
+                "subtitle": "Cấp đủ nguồn để sò chạy ổn định, tránh hút ngược pin máy",
+                "color": "#FACC15",
+                "badge": "03"
+              }
+            ]
+          }
+        },
+        {
+          "label": "The Catch Cảnh Báo Đọng Sương",
+          "card_style": "editorial_catch_stamp",
+          "show_banner": false,
+          "card_title": "Cẩn thận lỗi đọng hơi nước!",
+          "callout_badge": "KHÔNG BẬT LẠNH KHI MÁY NGHỈ",
+          "bullets": [
+            "Đừng bật sò lạnh chạy không tải khi máy đang mát",
+            "Nhiệt độ chênh quá lớn dễ gây đọng hơi ẩm bên trong lưng máy"
+          ],
+          "narration": "Cảnh báo cực quan trọng: tuyệt đối không bật sò lạnh công suất lớn khi máy đang tắt màn hình nghỉ, vì chênh lệch nhiệt quá sâu dễ gây đọng hơi ẩm trong thân máy. Chỉ bật khi bắt đầu vào game nặng.",
+          "editorial": {
+            "headline": "Lưu ý an toàn cho máy",
+            "accentColor": "#EF4444",
+            "catchStamp": {
+              "cardTitle": "Tránh đọng sương làm hỏng linh kiện",
+              "cardSubtitle": "Sò bán dẫn Peltier 18W–27W",
+              "stampText": "CHỈ BẬT KHI VÀO GAME",
+              "caveats": [
+                "Tắt sò ngay khi thoát game, không để máy lạnh sâu đóng tuyết",
+                "Ưu tiên sò có chế độ tự điều chỉnh nhiệt độ thông minh (AI/NTC)"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Outro",
+          "card_style": "editorial_outro",
+          "show_banner": false,
+          "card_title": "Bạn chơi trần hay có sò lạnh?",
+          "card_subtitle": "chia sẻ kinh nghiệm bên dưới nhé",
+          "callout_badge": "LƯU & COMMENT",
+          "bullets": [
+            "Bạn đang dùng sò lạnh mẫu nào?"
+          ],
+          "narration": "Bạn đang chơi giả lập trần máy hay có kẹp sò lạnh tản nhiệt? Lưu video lại kẻo dùng sai cách và bình luận mẫu sò bạn thấy ngon nhất bên dưới nhé!",
+          "editorial": {
+            "outro": {
+              "line1": "Trần Máy vs Sò Lạnh",
+              "line2": "giữ mát là giữ trọn FPS!",
+              "ctaPill1": "LƯU MẸO NÀY 🔖",
+              "ctaPill2": "COMMENT MẪU SÒ 💬",
+              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "deviceFooter": "Kinh nghiệm tản nhiệt giả lập Android · 1080×1920"
             }
           }
         }

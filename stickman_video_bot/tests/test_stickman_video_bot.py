@@ -411,3 +411,75 @@ def test_new_mit_animate_styles_story_grammar_and_audio_craft(tmp_path: Path) ->
         assert len(craft["silence_windows"]) >= 1
         assert len(craft["payoff_hits"]) >= 1
         assert craft["payoff_hits"][0]["gain"] >= 1.4
+
+
+def test_default_2x_daily_rotation_and_episode_specific_captions(tmp_path: Path) -> None:
+    from datetime import datetime
+    from stickman_video_bot.publisher_bridge import write_publish_manifest
+    from stickman_video_bot.topic_bank import (
+        DAILY_PILLAR_ROTATION,
+        DAILY_SLOT_TIMES,
+        DEFAULT_STICKMAN_DAILY_LIMIT,
+        SeenEpisodesStore,
+        decide_daily_stickman_slot,
+        episode_to_project,
+        load_topic_bank,
+    )
+
+    assert DEFAULT_STICKMAN_DAILY_LIMIT == 2
+    assert len(DAILY_SLOT_TIMES) == 2
+
+    # 2x/day must smoothly cover all 4 pillars over 2 consecutive days
+    store = SeenEpisodesStore(tmp_path / "seen_2x.json")
+    day1 = datetime(2026, 12, 5, 11, 45, 0)
+    day2 = datetime(2026, 12, 6, 11, 45, 0)
+
+    picked_2days: list[str] = []
+    for slot_num in range(1, 3):
+        s = decide_daily_stickman_slot(store, now_dt=day1)
+        assert s["limit_reached"] is False
+        assert s["daily_limit"] == 2
+        picked_2days.append(s["preferred_pillar"])
+        store.mark_seen(
+            f"d1_ep_{slot_num}",
+            {"archetype": s["preferred_pillar"], "style_id": f"S{slot_num}"},
+            produced_at=f"2026-12-05T{11 + slot_num * 4}:00:00",
+        )
+    # 3rd slot on Day 1 must hit the 2/2 daily cap
+    s3_day1 = decide_daily_stickman_slot(store, now_dt=day1)
+    assert s3_day1["limit_reached"] is True
+    assert s3_day1["count_today"] == 2
+
+    # Day 2 must continue to the remaining 2 pillars (prehistoric_satire, survival_clock)
+    for slot_num in range(1, 3):
+        s = decide_daily_stickman_slot(store, now_dt=day2)
+        assert s["limit_reached"] is False
+        picked_2days.append(s["preferred_pillar"])
+        store.mark_seen(
+            f"d2_ep_{slot_num}",
+            {"archetype": s["preferred_pillar"], "style_id": f"S{slot_num + 2}"},
+            produced_at=f"2026-12-06T{11 + slot_num * 4}:00:00",
+        )
+    assert tuple(picked_2days) == DAILY_PILLAR_ROTATION
+
+    # Every bank episode must emit a tailored caption/pinned_comment (never the old boilerplate)
+    old_boilerplate = "Bạn chọn số 1 hay số 2? Bình luận nhiều like nhất mình làm ngay Phần 2!"
+    seen_pinned: set[str] = set()
+    for ep in load_topic_bank():
+        proj = episode_to_project(ep, ratio="9:16", language="vi")
+        assert proj.pinned_comment != old_boilerplate
+        seen_pinned.add(proj.pinned_comment)
+        dummy_dir = tmp_path / ep["slug"]
+        dummy_dir.mkdir(parents=True, exist_ok=True)
+        dummy_mp4 = dummy_dir / "final_video.mp4"
+        dummy_mp4.write_bytes(b"00")
+        man_path = write_publish_manifest(proj, dummy_mp4, dummy_dir)
+        import json
+        man = json.loads(man_path.read_text(encoding="utf-8"))
+        cap = man["channel_overrides"]["tiktok_2"]["caption"]
+        assert old_boilerplate not in cap
+        assert len(cap) <= 245
+        if ep["uid"] == "what_if_never_sleep":
+            assert "(1)" in cap and "(2)" in cap
+            assert "ngủ nướng" in cap.lower()
+    assert len(seen_pinned) >= 7

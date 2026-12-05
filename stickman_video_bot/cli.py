@@ -181,9 +181,10 @@ def _cmd_slot_status(args: argparse.Namespace) -> int:
         "default_upload_channels": DEFAULT_STICKMAN_CHANNELS,
         "rule": ".agents/rules/stickman-auto-publish.md",
         "daily_schedule_vn": [
-            {"slot": idx + 1, "time": DAILY_SLOT_TIMES[idx], "pillar": DAILY_PILLAR_ROTATION[idx]}
-            for idx in range(len(DAILY_PILLAR_ROTATION))
+            {"slot": idx + 1, "time": DAILY_SLOT_TIMES[idx]}
+            for idx in range(len(DAILY_SLOT_TIMES))
         ],
+        "pillar_rotation_cycle": list(DAILY_PILLAR_ROTATION),
         "today": slot,
         "next_episode_preview": next_preview,
         "auto_generator_capacity": list_idea_pool_stats(),
@@ -598,11 +599,11 @@ def main(argv: list[str] | None = None) -> int:
 
     default_channels_csv = ",".join(DEFAULT_STICKMAN_CHANNELS)
     parser = argparse.ArgumentParser(
-        description="Stickman Video Bot Riêng Biệt (Độc lập 100% — 4 bài/ngày, tự sinh chủ đề mới mẻ, đăng tiktok_2 @stickman.what_if + yt_stickman)"
+        description="Stickman Video Bot Riêng Biệt (Độc lập 100% — 2 bài/ngày chất lượng cao, caption hỏi chọn phe riêng từng tập, đăng tiktok_2 @stickman.what_if + yt_stickman)"
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
-    p_doc = sub.add_parser("doctor", help="Kiểm tra FFmpeg, Pillow, numpy, edge-tts, font, hạn mức 4 bài/ngày & kho chủ đề")
+    p_doc = sub.add_parser("doctor", help="Kiểm tra FFmpeg, Pillow, numpy, edge-tts, font, hạn mức 2 bài/ngày & kho chủ đề")
     p_doc.set_defaults(func=_cmd_doctor)
 
     p_st = sub.add_parser("styles", help="Liệt kê 8 phong cách Code Engine B, 8 Story Formats & 9 phong cách Model Engine A")
@@ -613,7 +614,7 @@ def main(argv: list[str] | None = None) -> int:
     p_bank.add_argument("--seen-file", type=Path, default=SEEN_EPISODES_FILE)
     p_bank.set_defaults(func=_cmd_bank_list)
 
-    p_slot = sub.add_parser("slot-status", help="Xem trạng thái 4 bài/ngày hôm nay & xem trước tập kế tiếp sẽ chạy/tự sinh")
+    p_slot = sub.add_parser("slot-status", help="Xem trạng thái 2 bài/ngày hôm nay & xem trước tập kế tiếp sẽ chạy/tự sinh")
     p_slot.add_argument("--daily-limit", type=int, default=DEFAULT_STICKMAN_DAILY_LIMIT)
     p_slot.add_argument("--prefer-fresh", action="store_true", help="Xem trước tập tự sinh mới từ idea_generator.py")
     p_slot.add_argument("--bank-path", type=Path, default=TOPIC_BANK_FILE)
@@ -621,7 +622,7 @@ def main(argv: list[str] | None = None) -> int:
     p_slot.set_defaults(func=_cmd_slot_status)
 
     p_gen = sub.add_parser("gen-ideas", help="Tự động sinh N chủ đề Stickman mới mẻ, không trùng và tự kiểm duyệt Rubric >= 80")
-    p_gen.add_argument("--count", type=int, default=4, help="Số chủ đề mới muốn sinh (mặc định 4 cho đủ 1 ngày)")
+    p_gen.add_argument("--count", type=int, default=4, help="Số chủ đề mới muốn sinh (mặc định 4 để đủ 4 trụ cột)")
     p_gen.add_argument(
         "--pillar",
         choices=["all", "what_if", "explainer", "prehistoric_satire", "survival_clock"],
@@ -636,7 +637,7 @@ def main(argv: list[str] | None = None) -> int:
     p_gen.add_argument("--seen-file", type=Path, default=SEEN_EPISODES_FILE)
     p_gen.set_defaults(func=_cmd_gen_ideas)
 
-    p_run = sub.add_parser("run-once", help="Chạy tự động 1 tập Stickman mới (giới hạn 4 bài/ngày -> chọn/tự sinh -> QA -> Render -> tiktok_2)")
+    p_run = sub.add_parser("run-once", help="Chạy tự động 1 tập Stickman mới (giới hạn 2 bài/ngày -> chọn/tự sinh -> QA -> Render -> tiktok_2)")
     p_run.add_argument("--uid", default=None, help="Chỉ định 1 mã tập cụ thể trong kho hoặc fresh blueprints")
     p_run.add_argument("--topic", default=None, help="Hoặc nhập nhanh ý tưởng tùy chỉnh thay vì lấy từ kho/tự sinh")
     p_run.add_argument("--slug", default=None)
@@ -646,9 +647,9 @@ def main(argv: list[str] | None = None) -> int:
         "--pillar",
         choices=["auto", "what_if", "explainer", "prehistoric_satire", "survival_clock"],
         default="auto",
-        help="Trụ cột ưu tiên cho slot hôm nay (mặc định 'auto' tự xoay vòng 4 trụ cột/ngày)",
+        help="Trụ cột ưu tiên cho slot hôm nay (mặc định 'auto' xoay vòng đều đủ 4 trụ cột qua các ngày)",
     )
-    p_run.add_argument("--daily-limit", type=int, default=DEFAULT_STICKMAN_DAILY_LIMIT, help="Trần cứng số bài/ngày (mặc định 4, đặt 0 để tắt)")
+    p_run.add_argument("--daily-limit", type=int, default=DEFAULT_STICKMAN_DAILY_LIMIT, help="Trần cứng số bài/ngày (mặc định 2, đặt 0 để tắt)")
     p_run.add_argument("--force-daily-limit", action="store_true", help="Bỏ qua trần ngày nếu muốn chạy thêm thủ công")
     p_run.add_argument("--prefer-fresh", action="store_true", help="Bỏ qua kho tĩnh và ép tự sinh chủ đề hoàn toàn mới từ idea_generator.py")
     p_run.add_argument("--ratio", choices=list(RATIO_DIMENSIONS), default="9:16")

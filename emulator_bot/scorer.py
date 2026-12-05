@@ -1,9 +1,25 @@
 from __future__ import annotations
 
+import re
 from datetime import datetime, timezone
 
 from emulator_bot.config import PLATFORM_HEAT_WEIGHTS
 from emulator_bot.schemas import ScoreBreakdown, ScoredUpdate, UpdateItem
+
+MINOR_PRERELEASE_RE = re.compile(
+    r"(?:alpha|beta|nightly|canary|dev|rc\d*|pre\d*|hotfix|wip|preview|testbuild)",
+    re.IGNORECASE,
+)
+MICRO_ZERO_VERSION_RE = re.compile(r"^v?0\.\d+(?:\.\d+)?(?:[-_.]\d+)?$", re.IGNORECASE)
+AAA_OR_BREAKTHROUGH_KEYWORDS = (
+    "pirate warriors", "final fantasy", "batman", "arkham", "mafia", "disco elysium",
+    "mario", "zelda", "pokemon", "pokémon", "hogwarts", "nier", "witcher", "gta",
+    "resident evil", "death stranding", "assassin", "hitman", "no man's sky", "red dead",
+    "hollow knight", "silksong", "dark souls", "elden ring", "cyberpunk", "god of war",
+    "60 fps", "60fps", "120 fps", "frame gen", "frame generation", "mali", "powervr",
+    "exynos", "mediatek", "dimensity", "switch 2",
+)
+NOISY_MINOR_SOURCES = frozenset({"nx2android_x", "eden_nightly", "banana_native_unofficial"})
 
 USER_VALUE_SIGNALS: list[tuple[tuple[str, ...], int, str]] = [
     (("60 fps", "60fps", "120 fps", "fps boost", "performance boost", "faster", "mượt", "speedup"), 7, "Tăng FPS / Hiệu năng"),
@@ -65,7 +81,33 @@ def score_update(item: UpdateItem, *, now: datetime | None = None) -> ScoreBreak
         visual_proof += 3
     visual_proof = min(15, visual_proof)
 
-    total = min(100, freshness + platform_heat + user_value + visual_proof)
+    # 5. Minor / Alpha / Beta / Micro-Patch Anti-Spam Filter
+    # Penalize repetitive alpha/beta/nightly/small indie port patches so only truly major releases (>= 85) trigger news videos
+    version_title_blob = f"{item.version} {item.title}".strip()
+    is_minor_prerelease = bool(
+        item.extra.get("prerelease")
+        or item.source_id in NOISY_MINOR_SOURCES
+        or MINOR_PRERELEASE_RE.search(version_title_blob)
+    )
+    has_major_breakthrough = any(kw in lower_blob for kw in AAA_OR_BREAKTHROUGH_KEYWORDS)
+    is_small_apkvision_port = (
+        item.source_id == "apkvision_ports"
+        and not has_major_breakthrough
+        and (
+            bool(MINOR_PRERELEASE_RE.search(version_title_blob))
+            or bool(MICRO_ZERO_VERSION_RE.match(item.version.strip()))
+            or len(item.highlights) < 4
+        )
+    )
+    noise_penalty = 0
+    if is_minor_prerelease and not (has_major_breakthrough and len(item.highlights) >= 5):
+        noise_penalty += 18
+        matched_signals.append("Bản alpha/beta/nightly nhỏ (-18, ưu tiên Editorial)")
+    elif is_small_apkvision_port:
+        noise_penalty += 16
+        matched_signals.append("Port nhỏ chưa chạm game AAA (-16, tránh spam changelog)")
+
+    total = max(0, min(100, freshness + platform_heat + user_value + visual_proof - noise_penalty))
     return ScoreBreakdown(
         freshness=freshness,
         platform_heat=platform_heat,

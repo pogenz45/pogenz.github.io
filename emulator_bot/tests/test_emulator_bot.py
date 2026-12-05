@@ -272,8 +272,8 @@ def test_daily_slot_policy_enforces_1_news_and_3_editorial_rotating_pillars(tmp_
     vn = ZoneInfo("Asia/Ho_Chi_Minh")
     store = SeenUpdatesStore(tmp_path / "seen.json")
 
-    # 1) 02:00 sáng VN -> chạy Editorial #1 (explainer_tip), dành suất 1 tin mới cho 08:00 sáng
-    d1 = decide_daily_slot(store, now=datetime(2026, 12, 1, 2, 0, tzinfo=vn))
+    # 1) 02:00 sáng VN -> chạy Editorial #1 (explainer_tip), dành suất 1 tin mới cho 08:00 sáng (chế độ legacy 1+3)
+    d1 = decide_daily_slot(store, now=datetime(2026, 12, 1, 2, 0, tzinfo=vn), news_daily_limit=1, editorial_daily_limit=3)
     assert d1.slot_type == "editorial"
     assert d1.preferred_pillar == "explainer_tip"
 
@@ -286,7 +286,7 @@ def test_daily_slot_policy_enforces_1_news_and_3_editorial_rotating_pillars(tmp_
     store.data["seen"][ed1.item.uid]["recorded_at"] = datetime(2026, 12, 1, 2, 2, tzinfo=vn).astimezone(timezone.utc).isoformat()
 
     # 2) 08:00 sáng VN -> mở suất duy nhất 1 tin mới/ngày
-    d2 = decide_daily_slot(store, now=datetime(2026, 12, 1, 8, 0, tzinfo=vn))
+    d2 = decide_daily_slot(store, now=datetime(2026, 12, 1, 8, 0, tzinfo=vn), news_daily_limit=1, editorial_daily_limit=3)
     assert d2.slot_type == "news"
     news_item = UpdateItem(
         uid="peanuts_native:v0.2.0",
@@ -302,7 +302,7 @@ def test_daily_slot_policy_enforces_1_news_and_3_editorial_rotating_pillars(tmp_
     store.data["seen"][news_item.uid]["recorded_at"] = datetime(2026, 12, 1, 8, 3, tzinfo=vn).astimezone(timezone.utc).isoformat()
 
     # 3) 14:00 chiều VN -> đã đủ 1/1 tin mới -> khóa tin mới, xoay sang Editorial #2 (head_to_head)
-    d3 = decide_daily_slot(store, now=datetime(2026, 12, 1, 14, 0, tzinfo=vn))
+    d3 = decide_daily_slot(store, now=datetime(2026, 12, 1, 14, 0, tzinfo=vn), news_daily_limit=1, editorial_daily_limit=3)
     assert d3.slot_type == "editorial"
     assert d3.preferred_pillar == "head_to_head"
     ed2 = select_editorial_topic_candidate(seen_uids=set(store.data["seen"].keys()), preferred_pillar=d3.preferred_pillar)
@@ -311,7 +311,7 @@ def test_daily_slot_policy_enforces_1_news_and_3_editorial_rotating_pillars(tmp_
     store.data["seen"][ed2.item.uid]["recorded_at"] = datetime(2026, 12, 1, 14, 2, tzinfo=vn).astimezone(timezone.utc).isoformat()
 
     # 4) 20:00 tối VN -> Editorial #3 (impossible_story)
-    d4 = decide_daily_slot(store, now=datetime(2026, 12, 1, 20, 0, tzinfo=vn))
+    d4 = decide_daily_slot(store, now=datetime(2026, 12, 1, 20, 0, tzinfo=vn), news_daily_limit=1, editorial_daily_limit=3)
     assert d4.slot_type == "editorial"
     assert d4.preferred_pillar == "impossible_story"
     ed3 = select_editorial_topic_candidate(seen_uids=set(store.data["seen"].keys()), preferred_pillar=d4.preferred_pillar)
@@ -320,7 +320,99 @@ def test_daily_slot_policy_enforces_1_news_and_3_editorial_rotating_pillars(tmp_
     store.data["seen"][ed3.item.uid]["recorded_at"] = datetime(2026, 12, 1, 20, 2, tzinfo=vn).astimezone(timezone.utc).isoformat()
 
     # 5) Lượt thứ 5 trong cùng ngày -> chạm trần 4 video/ngày (quota_reached)
-    d5 = decide_daily_slot(store, now=datetime(2026, 12, 1, 23, 0, tzinfo=vn))
+    d5 = decide_daily_slot(store, now=datetime(2026, 12, 1, 23, 0, tzinfo=vn), news_daily_limit=1, editorial_daily_limit=3)
     assert d5.slot_type == "quota_reached"
     assert d5.counts.news_count == 1
     assert d5.counts.editorial_count == 3
+
+
+def test_quality_2x_daily_policy_alpha_filter_dynamic_captions_and_all_editorial_bank(tmp_path: Path) -> None:
+    from zoneinfo import ZoneInfo
+    from emulator_bot.config import DEFAULT_DAILY_TOTAL_CAP, DEFAULT_MAJOR_NEWS_MIN_SCORE
+    from emulator_bot.editorial_bank import (
+        build_editorial_video_script,
+        decide_daily_slot,
+        load_editorial_topics_bank,
+        select_editorial_topic_candidate,
+    )
+
+    assert DEFAULT_DAILY_TOTAL_CAP == 2
+    assert DEFAULT_MAJOR_NEWS_MIN_SCORE == 85
+
+    # 1) Alpha/beta & small indie APKVision patches must be penalized below 85 to stop changelog spam
+    now = datetime(2026, 12, 5, 4, 0, tzinfo=timezone.utc)
+    alpha_noise = UpdateItem(
+        uid="nx2android_x:v0.4.1-alpha05",
+        source_id="nx2android_x",
+        group="native_aot",
+        source_name="nx2androidX",
+        platform="Android",
+        title="nx2androidX v0.4.1-alpha05",
+        version="v0.4.1-alpha05",
+        published_at=now - timedelta(hours=2),
+        url="https://github.com/example/nx2androidX/releases/tag/v0.4.1-alpha05",
+        raw_summary="Minor build fix for Android test",
+        highlights=["Minor crash fix", "Updated build scripts"],
+        assets=[{"name": "app.apk", "size": 123456}],
+        extra={"prerelease": True},
+    )
+    small_apk = UpdateItem(
+        uid="apkvision_ports:indie_0_2",
+        source_id="apkvision_ports",
+        group="apkvision",
+        source_name="APKVision",
+        platform="Android",
+        title="Random Indie Puzzle v0.2",
+        version="v0.2",
+        published_at=now - timedelta(hours=3),
+        url="https://apkvision.org/games/random-indie",
+        raw_summary="Android port v0.2 minor fix",
+        highlights=["Initial Android port v0.2", "Touch controls"],
+    )
+    assert score_update(alpha_noise, now=now).total < DEFAULT_MAJOR_NEWS_MIN_SCORE
+    assert score_update(small_apk, now=now).total < DEFAULT_MAJOR_NEWS_MIN_SCORE
+
+    # 2) News captions must be dynamic & non-repetitive (no old boilerplate!)
+    sc_alpha = build_video_script(rank_updates([alpha_noise], now=now)[0])
+    sc_apk = build_video_script(rank_updates([small_apk], now=now)[0])
+    assert "vừa ra mắt — máy bạn dùng chip gì, test chung nhé!" not in sc_alpha.tiktok_caption
+    assert "vừa ra mắt — máy bạn dùng chip gì, test chung nhé!" not in sc_apk.tiktok_caption
+    assert sc_alpha.tiktok_caption != sc_apk.tiktok_caption
+    assert sc_alpha.rubric.passed is True
+    assert sc_apk.rubric.passed is True
+
+    # 3) 2x/day quality policy: 11:00 -> Editorial #1 (explainer_tip), 19:00 -> Major News check (fallback Editorial), 3rd -> quota_reached
+    vn = ZoneInfo("Asia/Ho_Chi_Minh")
+    store = SeenUpdatesStore(tmp_path / "seen_2x.json")
+    s1 = decide_daily_slot(store, now=datetime(2026, 12, 5, 11, 0, tzinfo=vn), total_daily_limit=2)
+    assert s1.slot_type == "editorial"
+    assert s1.preferred_pillar == "explainer_tip"
+
+    ed1 = select_editorial_topic_candidate(seen_uids=set(), preferred_pillar=s1.preferred_pillar)
+    assert ed1 is not None
+    store.mark_seen(ed1.item, extra={"slot_type": "editorial", "pillar": s1.preferred_pillar})
+    store.data["seen"][ed1.item.uid]["recorded_at"] = datetime(2026, 12, 5, 11, 5, tzinfo=vn).astimezone(timezone.utc).isoformat()
+
+    s2 = decide_daily_slot(store, now=datetime(2026, 12, 5, 19, 0, tzinfo=vn), total_daily_limit=2)
+    assert s2.slot_type == "news"
+    assert s2.preferred_pillar == "head_to_head"
+    ed2 = select_editorial_topic_candidate(seen_uids=set(store.data["seen"].keys()), preferred_pillar=s2.preferred_pillar)
+    assert ed2 is not None
+    store.mark_seen(ed2.item, extra={"slot_type": "editorial", "pillar": s2.preferred_pillar})
+    store.data["seen"][ed2.item.uid]["recorded_at"] = datetime(2026, 12, 5, 19, 5, tzinfo=vn).astimezone(timezone.utc).isoformat()
+
+    s3 = decide_daily_slot(store, now=datetime(2026, 12, 5, 22, 0, tzinfo=vn), total_daily_limit=2)
+    assert s3.slot_type == "quota_reached"
+    assert s3.counts.total_count == 2
+
+    # 4) All 24 editorial topics (including the 4 new practical guides) must pass Rubric >= 90
+    all_topics = load_editorial_topics_bank()
+    assert len(all_topics) >= 24
+    seen_ids: set[str] = set()
+    for t in all_topics:
+        cand = select_editorial_topic_candidate(seen_uids=seen_ids, preferred_pillar=t["pillar"])
+        assert cand is not None
+        sc = build_editorial_video_script(cand)
+        assert sc.rubric.passed is True, f"Editorial {cand.item.uid} failed: {sc.rubric.fatal_errors}"
+        assert sc.rubric.total_score >= 90
+        seen_ids.add(cand.item.uid)

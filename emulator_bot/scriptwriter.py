@@ -600,6 +600,32 @@ def _build_gta6_fallback_script(item: UpdateItem) -> tuple[str, str, list[Storyb
     return hook_top, hook_bottom, beats, "GTA 6"
 
 
+def _build_dynamic_news_caption(item: UpdateItem, short_name: str) -> str:
+    """Build a crisp, non-repetitive, Save/Comment-oriented TikTok caption (6–17 words) tailored to the exact release."""
+    raw_hl = (item.highlights[0] if item.highlights else item.title).strip()
+    clean_hl = re.sub(r"^[•\-\*\d\.\)\s]+", "", raw_hl)
+    clean_hl = re.sub(r"\s+", " ", clean_hl).strip()
+    hl_words = clean_hl.split()
+    snippet = " ".join(hl_words[:6]).rstrip(".,;:-") if hl_words else item.version
+
+    low = f"{item.title} {clean_hl}".lower()
+    if item.source_id == "apkvision_ports":
+        game_title = item.title.split(" Full ")[0].split(" Update ")[0].strip()
+        game_short = " ".join(game_title.split()[:5])
+        return f"Lưu ngay bản port Android {game_short} {item.version} — máy bạn kéo nổi không?"
+    if item.group == "ios_ports" or item.source_id == "android_ports_news":
+        plat = "iPhone/iPad" if item.group == "ios_ports" else "Android"
+        title_short = " ".join(item.title.split()[:6]).rstrip(".,;:-")
+        return f"{title_short} lên {plat}: lưu lại để test trên máy bạn nhé!"
+    if any(k in low for k in ("60 fps", "60fps", "fps", "performance", "speedup", "mượt")):
+        return f"{short_name} {item.version} tối ưu FPS cực đã: {snippet} — lưu lại cập nhật ngay!"
+    if any(k in low for k in ("shader", "vulkan", "turnip", "mali", "adreno", "driver")):
+        return f"Điểm nâng cấp đồ họa trên {short_name} {item.version}: lưu lại kẻo cấu hình nhầm nhé!"
+    if any(k in low for k in ("fix", "crash", "sound", "thermal", "heat")):
+        return f"{short_name} {item.version} vá lỗi {snippet} — bạn còn bị văng game không?"
+    return f"Có gì mới trên {short_name} {item.version}: {snippet} — lưu lại check trước khi lên bản!"
+
+
 def build_video_script(scored: ScoredUpdate) -> VideoScript:
     """Sinh kịch bản hoàn chỉnh + tự kiểm duyệt Rubric >= 80/100 cho một bản cập nhật."""
     item = scored.item
@@ -658,7 +684,7 @@ def build_video_script(scored: ScoredUpdate) -> VideoScript:
     elif item.group == "ios_ports" or item.source_id == "android_ports_news":
         platform_tag = "iOS Port" if item.group == "ios_ports" else "Android Port"
         yt_title = f"{platform_tag} Mới: {item.title[:68]} #shorts"[:100]
-        tt_caption = f"Tin nóng {platform_tag}: bạn đã thử tựa game này trên điện thoại chưa?"
+        tt_caption = _build_dynamic_news_caption(item, short_name)
         yt_desc = (
             f"Tin mới về {platform_tag}: {item.title} ({item.platform}).\n"
             f"Nguồn tin công khai: {item.url}\n\n"
@@ -671,7 +697,7 @@ def build_video_script(scored: ScoredUpdate) -> VideoScript:
         template_name = "Template A — Tin Game Port Android / iOS (TOFU)"
     else:
         yt_title = f"{short_name} {item.version}: Cập nhật mới cực hot cho mobile #shorts"[:100]
-        tt_caption = f"{short_name} {item.version} vừa ra mắt — máy bạn dùng chip gì, test chung nhé!"
+        tt_caption = _build_dynamic_news_caption(item, short_name)
         yt_desc = (
             f"Tổng hợp nhanh bản cập nhật {item.title} ({item.platform}).\n"
             f"Nguồn chính thức đã xác minh: {item.url}\n\n"

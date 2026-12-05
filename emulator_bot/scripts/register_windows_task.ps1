@@ -1,6 +1,6 @@
 param(
     [string]$TaskName = "AI_Video_TikTok_EmulatorNews_4xDaily",
-    [string[]]$Times = @("02:00", "08:00", "14:00", "20:00")
+    [string[]]$Times = @("11:00", "19:00")
 )
 
 $ErrorActionPreference = "Stop"
@@ -33,7 +33,7 @@ $principal = New-ScheduledTaskPrincipal `
     -LogonType Interactive `
     -RunLevel Limited
 
-$desc = "Tu dong quet tin gia lap/APKVision, dung video Remotion v4 (Rubric >= 80) va tu dong dang len YouTube + TikTok luc 02:00, 08:00, 14:00, 20:00 hang ngay."
+$desc = "Tu dong chay 2 video/ngay chat luong cao (11:00, 19:00 VN): uu tien 70-80% Huong dan/Meo/So sanh @muaz_emulation + toi da 1 Tin Lon (>=85, cat alpha/beta nho), dung Remotion v4 va dang len YouTube + TikTok (@gialap.game)."
 $RegisteredName = $TaskName
 
 try {

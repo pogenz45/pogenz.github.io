@@ -269,6 +269,93 @@ def _attach_model_a_prompts(project: StickmanProject) -> None:
         )
 
 
+def _parse_dilemma_options(shot: StickmanShot) -> tuple[str | None, str | None, str | None]:
+    """Extract concrete (lead_question, option_1, option_2) from a cliffhanger shot caption."""
+    raw = (shot.caption or "").strip()
+    if not raw:
+        return None, None, None
+    # Support both newline-separated ("1: A\n2: B") and inline pipe ("Question?\n1: A | 2: B")
+    normalized = raw.replace(" | ", "\n").replace("|", "\n")
+    lines = [ln.strip() for ln in normalized.splitlines() if ln.strip()]
+    opt1: str | None = None
+    opt2: str | None = None
+    lead_lines: list[str] = []
+    for ln in lines:
+        m1 = re.match(r"^(?:\(1\)|1[\.:)\-])\s*(.+)$", ln)
+        m2 = re.match(r"^(?:\(2\)|2[\.:)\-])\s*(.+)$", ln)
+        if m1 and opt1 is None:
+            opt1 = m1.group(1).strip().rstrip(".!?")
+        elif m2 and opt2 is None:
+            opt2 = m2.group(1).strip().rstrip(".!?")
+        else:
+            lead_lines.append(ln)
+    lead = " ".join(lead_lines).strip() or None
+    return lead, opt1, opt2
+
+
+def build_episode_comment_cta(
+    *,
+    title: str,
+    shots: list[StickmanShot],
+    archetype: str,
+    language: str = "vi",
+    explicit_pinned_comment: str | None = None,
+) -> tuple[str, str]:
+    """Build an episode-specific, non-repetitive (pinned_comment, tiktok_caption) pair from the final shot."""
+    clean_title = title.strip()
+    cliff_shot = next((s for s in reversed(shots) if s.role == "cliffhanger"), shots[-1] if shots else None)
+
+    if explicit_pinned_comment and explicit_pinned_comment.strip():
+        pinned = explicit_pinned_comment.strip()
+    elif cliff_shot is not None:
+        lead, opt1, opt2 = _parse_dilemma_options(cliff_shot)
+        if opt1 and opt2:
+            if language == "en":
+                pinned = f"Your call: (1) {opt1} or (2) {opt2}? Drop 1 or 2 below!"
+            elif archetype == "survival_clock":
+                pinned = f"Nếu là bạn: (1) {opt1} hay (2) {opt2}? Chọn 1 hoặc 2 bên dưới!"
+            elif archetype == "prehistoric_satire":
+                pinned = f"Thú thật đi: bạn chọn phe (1) {opt1} hay phe (2) {opt2}? Gõ 1 hoặc 2 nha!"
+            elif archetype == "explainer":
+                prefix = f"{lead} " if lead and lead.endswith("?") else "Bạn chọn hướng nào: "
+                pinned = f"{prefix}(1) {opt1} hay (2) {opt2}? Bình luận số của bạn nhé!"
+            else:
+                pinned = f"Bạn chọn (1) {opt1} hay (2) {opt2}? Gõ 1 hoặc 2 — phe đông hơn có Phần 2!"
+        else:
+            single_cap = re.sub(r"\s+", " ", (cliff_shot.caption or "").replace("\n", " ")).strip()
+            if single_cap and len(single_cap) >= 12:
+                pinned = single_cap
+            elif cliff_shot.narration.strip():
+                # Take the final sentence/question of the cliffhanger narration
+                parts = [p.strip() for p in re.split(r"(?<=[.!?])\s+", cliff_shot.narration.strip()) if p.strip()]
+                pinned = parts[-1] if parts else clean_title
+            else:
+                pinned = (
+                    "What would you do here? Drop your take below!"
+                    if language == "en"
+                    else "Nếu rơi vào tình huống này, bạn xử lý sao? Bình luận bên dưới nhé!"
+                )
+    else:
+        pinned = (
+            "What would you do here? Drop your take below!"
+            if language == "en"
+            else "Nếu là bạn, bạn chọn cách nào? Bình luận bên dưới nhé!"
+        )
+
+    # Compose TikTok caption cleanly without duplicating the title or dropping the concrete choices
+    if pinned.lower() in clean_title.lower():
+        tiktok_caption = clean_title
+    else:
+        sep = " " if clean_title.endswith(("?", "!", ".")) else " — "
+        tiktok_caption = f"{clean_title}{sep}{pinned}"
+    if len(tiktok_caption) > 240:
+        # Keep the full dilemma CTA intact and trim title gently if needed
+        max_title = max(40, 236 - len(pinned))
+        trimmed_title = clean_title[:max_title].rstrip(" ,;:-") + "…"
+        tiktok_caption = f"{trimmed_title} {pinned}"
+    return pinned, tiktok_caption
+
+
 def _generate_title_variants(topic: str, archetype: str, lang: str, series_tag: str) -> list[str]:
     clean_topic = topic.strip().rstrip(".!?")
     if lang == "en":
@@ -959,19 +1046,14 @@ def build_project_from_topic(
         if language == "en"
         else ["#hoathinhnguoique", "#stickman", "#dieugixayraneu", "#khampha", "#kechuyen"]
     )
-    description = (
-        f"{title_variants[0]}\n\n"
-        f"Premise: {clean_topic}. Comment 1 or 2 below if you want Part 2!\n"
-        + " ".join(hashtags)
-        if language == "en"
-        else f"{title_variants[0]}\n\n"
-        f"Giả định hôm nay: {clean_topic}. Bạn chọn số 1 hay số 2? Comment bên dưới để mình làm Phần 2 nhé!\n"
-        + " ".join(hashtags)
+    pinned_comment, _ = build_episode_comment_cta(
+        title=title_variants[0],
+        shots=shots,
+        archetype=archetype,
+        language=language,
     )
-    pinned_comment = (
-        "Would you take this power? Comment 1 (YES) or 2 (NO) — top voted idea becomes Part 2!"
-        if language == "en"
-        else "Nếu là bạn, bạn chọn số 1 hay số 2? Comment ngay — ý tưởng nhiều like nhất mình dựng thành Phần 2!"
+    description = (
+        f"{title_variants[0]}\n\n{pinned_comment}\n" + " ".join(hashtags)
     )
 
     project = StickmanProject(

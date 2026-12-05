@@ -13,13 +13,14 @@ from .story_engine import (
     _attach_model_a_prompts,
     _character_for_style,
     _generate_title_variants,
+    build_episode_comment_cta,
     enrich_project_story_grammar,
 )
 
 TOPIC_BANK_FILE = STICKMAN_DATA_ROOT / "stickman_topics_bank.json"
 SEEN_EPISODES_FILE = Path(__file__).resolve().parent / "data" / "seen_episodes.json"
 
-DEFAULT_STICKMAN_DAILY_LIMIT = 4
+DEFAULT_STICKMAN_DAILY_LIMIT = 2
 DEFAULT_TIMEZONE = "Asia/Ho_Chi_Minh"
 DAILY_PILLAR_ROTATION: tuple[str, ...] = (
     "what_if",
@@ -27,7 +28,7 @@ DAILY_PILLAR_ROTATION: tuple[str, ...] = (
     "prehistoric_satire",
     "survival_clock",
 )
-DAILY_SLOT_TIMES: tuple[str, ...] = ("08:30", "12:00", "17:30", "21:00")
+DAILY_SLOT_TIMES: tuple[str, ...] = ("11:45", "20:00")
 
 
 def _now_in_tz(tz_name: str = DEFAULT_TIMEZONE, now_dt: datetime | None = None) -> datetime:
@@ -133,17 +134,34 @@ def decide_daily_stickman_slot(
     tz_name: str = DEFAULT_TIMEZONE,
     now_dt: datetime | None = None,
 ) -> dict[str, Any]:
-    """Decide today's Stickman daily quota status & next content pillar (4 posts/day rotation)."""
+    """Decide today's Stickman daily quota status & next content pillar (2 posts/day default, rotating all 4 pillars across days)."""
     counts = count_today_episodes(store, tz_name=tz_name, now_dt=now_dt)
     count_today = int(counts["count_today"])
     limit_reached = (daily_limit > 0) and (count_today >= daily_limit)
     slot_index = count_today + 1
 
-    pillars_done = set(counts["pillars_today"])
-    preferred_pillar = next(
-        (p for p in DAILY_PILLAR_ROTATION if p not in pillars_done),
-        DAILY_PILLAR_ROTATION[count_today % len(DAILY_PILLAR_ROTATION)],
-    )
+    pillars_done_today = set(counts["pillars_today"])
+    if 0 < daily_limit < len(DAILY_PILLAR_ROTATION):
+        # Rotate smoothly across all 4 pillars over multi-day cycles (e.g. Day 1: what_if + explainer, Day 2: prehistoric_satire + survival_clock)
+        hist = store.history()
+        last_pillar = str(hist[-1].get("archetype") or "") if hist else ""
+        if last_pillar in DAILY_PILLAR_ROTATION:
+            start_idx = (DAILY_PILLAR_ROTATION.index(last_pillar) + 1) % len(DAILY_PILLAR_ROTATION)
+        else:
+            start_idx = 0
+        ordered_cycle = [
+            DAILY_PILLAR_ROTATION[(start_idx + offset) % len(DAILY_PILLAR_ROTATION)]
+            for offset in range(len(DAILY_PILLAR_ROTATION))
+        ]
+        preferred_pillar = next(
+            (p for p in ordered_cycle if p not in pillars_done_today),
+            ordered_cycle[0],
+        )
+    else:
+        preferred_pillar = next(
+            (p for p in DAILY_PILLAR_ROTATION if p not in pillars_done_today),
+            DAILY_PILLAR_ROTATION[count_today % len(DAILY_PILLAR_ROTATION)],
+        )
     avoid_style = store.last_style_id()
     slot_time_hint = DAILY_SLOT_TIMES[min(count_today, len(DAILY_SLOT_TIMES) - 1)]
 
@@ -340,12 +358,18 @@ def episode_to_project(
         "#kechuyen",
     ]
     main_title = str(episode.get("title") or title_variants[0])
+    pinned_comment, _ = build_episode_comment_cta(
+        title=main_title,
+        shots=shots,
+        archetype=archetype,
+        language=language,
+        explicit_pinned_comment=episode.get("pinned_comment"),
+    )
     description = (
         f"{main_title}\n\n"
-        f"Bạn chọn phương án nào? Bình luận bên dưới để mình dựng ngay Phần 2 nhé!\n"
+        f"{pinned_comment}\n"
         + " ".join(hashtags)
     )
-    pinned_comment = "Bạn chọn số 1 hay số 2? Bình luận nhiều like nhất mình làm ngay Phần 2!"
 
     project = StickmanProject(
         slug=str(episode["slug"]),

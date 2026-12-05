@@ -1,7 +1,8 @@
 param(
     [switch]$ScanOnly,
     [switch]$DryRun,
-    [int]$MinScore = 75,
+    [int]$MinScore = 85,
+    [int]$TotalDailyLimit = 2,
     [ValidateSet("smart", "manifest", "now")]
     [string]$UploadSchedule = "smart",
     [int]$NetworkWaitSeconds = 45
@@ -201,9 +202,10 @@ try {
             "-u",
             (Join-Path $ProjectRoot "emulator_bot\pipeline.py"),
             "run-once",
-            "--daily-policy", "1news_3editorial",
+            "--daily-policy", "2x_quality",
+            "--total-daily-limit", "$TotalDailyLimit",
             "--news-daily-limit", "1",
-            "--editorial-daily-limit", "3",
+            "--editorial-daily-limit", "2",
             "--max-per-source", "1",
             "--min-score", "$MinScore",
             "--unseen-only",

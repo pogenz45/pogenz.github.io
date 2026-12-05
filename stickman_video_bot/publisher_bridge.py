@@ -10,6 +10,7 @@ from typing import Any
 
 from .config import STICKMAN_OUTPUT_ROOT, TIKTOK_COVER_TIMESTAMP_MS, WORKSPACE_ROOT
 from .schemas import StickmanProject
+from .story_engine import build_episode_comment_cta
 
 DEFAULT_STICKMAN_CHANNELS = ["tiktok_2", "yt_stickman"]
 FORBIDDEN_EMULATOR_CHANNELS = frozenset({"yt_main", "tiktok_1"})
@@ -49,9 +50,13 @@ def write_publish_manifest(
     clean_tags = _clean_hashtag_names(project.hashtags)
     sched_dt = (datetime.now() + timedelta(minutes=30)).replace(second=0, microsecond=0).isoformat()
 
-    short_caption = f"{project.title} — {project.pinned_comment}"
-    if len(short_caption) > 190:
-        short_caption = project.title
+    _, short_caption = build_episode_comment_cta(
+        title=project.title,
+        shots=project.shots,
+        archetype=project.story_archetype,
+        language=project.language,
+        explicit_pinned_comment=project.pinned_comment,
+    )
 
     is_vertical_short = project.ratio == "9:16"
     base_title = project.title.strip()
