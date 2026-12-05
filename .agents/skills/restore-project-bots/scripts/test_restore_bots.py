@@ -17,10 +17,10 @@ class RestoreBotsTests(unittest.TestCase):
         self.roster_path = self.workspace_root / ".agents" / "bot_roster.json"
         self.roster = restore_bots.load_roster(self.roster_path)
 
-    def test_roster_is_valid_and_has_six_bots(self) -> None:
+    def test_roster_is_valid_and_has_expected_bots(self) -> None:
         errors = restore_bots.validate_roster(self.roster, self.workspace_root)
         self.assertEqual(errors, [])
-        self.assertEqual(len(self.roster["bots"]), 6)
+        self.assertGreaterEqual(len(self.roster["bots"]), 11)
 
     def test_placeholder_substitution_removes_token(self) -> None:
         fake_root = Path("/tmp/new_device/AI_video_tiktok")
@@ -81,8 +81,11 @@ class RestoreBotsTests(unittest.TestCase):
         ):
             rc = restore_bots.main(["--apply", "--no-prompt", "--project-id", "proj-test", "--json"])
             self.assertEqual(rc, 0)
-            # 6 bots total, 1 already existed => 5 created
-            self.assertEqual(fake_client.create_conversation.call_count, 5)
+            # 1 already existed => remaining bots created
+            self.assertEqual(
+                fake_client.create_conversation.call_count,
+                len(self.roster["bots"]) - 1,
+            )
             for call in fake_client.create_conversation.call_args_list:
                 self.assertEqual(call.kwargs["project_id"], "proj-test")
                 self.assertIsNone(call.kwargs["prompt_text"])

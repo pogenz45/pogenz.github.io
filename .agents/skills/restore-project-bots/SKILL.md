@@ -11,7 +11,7 @@ description: >-
 
 # Restore Project Bot Conversations (`restore-project-bots`)
 
-Khôi phục nhanh toàn bộ **6 Bot Conversation chuyên biệt** của dự án `AI_video_tiktok` trên sidebar Antigravity khi mở dự án trên thiết bị mới (hoặc sau khi cài lại máy), dựa trên danh bạ phiên bản hóa trong Git tại [.agents/bot_roster.json](../../bot_roster.json).
+Khôi phục nhanh toàn bộ **11 Bot Conversation chuyên biệt** của dự án `AI_video_tiktok` trên sidebar Antigravity khi mở dự án trên thiết bị mới (hoặc sau khi cài lại máy), dựa trên danh bạ phiên bản hóa trong Git tại [.agents/bot_roster.json](../../bot_roster.json).
 
 > **Nguyên tắc an toàn & chống trùng:**
 > - **Mặc định DRY-RUN:** Luôn kiểm tra danh sách conversation hiện có trước để không bao giờ tạo trùng bot đã tồn tại.
@@ -21,7 +21,7 @@ Khôi phục nhanh toàn bộ **6 Bot Conversation chuyên biệt** của dự �
 
 ---
 
-## Danh sách 6 Bot trong `.agents/bot_roster.json`
+## Danh sách 11 Bot trong `.agents/bot_roster.json`
 
 | `bot_id` | Tên hiển thị trên Sidebar | Vai trò chính |
 |---|---|---|
@@ -33,6 +33,9 @@ Khôi phục nhanh toàn bộ **6 Bot Conversation chuyên biệt** của dự �
 | `bot_stickman_video_studio` | `Bot_stickman_video_studio` | Bot độc lập hoạt hình Stickman cho `tiktok_2` (`@stickman.what_if`) |
 | `bot_ai_daily_life_studio` | `Bot_ai_daily_life_studio` | Bot độc lập 100% phân tích & sản xuất video AI đời thường / gia đình (`@linhmitdaily`, skill `ai-daily-life-family-video`, Tool Flow `Daily Life AI Studio (Auto-Gen)`) |
 | `bot_mit_family_auto_publisher` | `Bot_mit_family_auto_publisher` | Bot độc lập 100% đăng tự động 4 bài/ngày (`07:30`, `11:45`, `18:15`, `20:45`) cho kênh TikTok `@mit.family.vlog` (`mit_family_uploader_bot`) |
+| `bot_dark_finance_studio` | `Bot_dark_finance_studio` | Bot độc lập 100% viết kịch bản, chấm Rubric & render video Đồ họa 2D Nền Tối Tài chính — Kinh tế `9:16` & `16:9` cho kênh Minh Dòng Tiền (`dark_finance_bot`, skill `dark-starry-finance-video`) |
+| `bot_stickman_motion_studio` | `Bot_stickman_motion_studio` | Bot độc lập 100% sản xuất phim hoạt hình Stickman 60fps chuyển động mượt (Skia HTML5 Canvas + 2-Bone IK + Parallax + Lip-Sync) cho Lịch sử & Kể chuyện/Sinh tồn (`stickman_motion_bot`) |
+| `bot_mini_build_asmr_studio` | `Bot_mini_build_asmr_studio` | Bot độc lập 100% sản xuất kịch bản & prompt nối xích khung hình mô hình mini ASMR trên Google Flow Ultra (`ai-miniature-construction-asmr`, Tool `Mini Build ASMR Studio`) |
 
 ---
 
