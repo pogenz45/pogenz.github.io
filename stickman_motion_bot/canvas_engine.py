@@ -46,8 +46,15 @@ def _pick_free_port() -> int:
         return int(s.getsockname()[1])
 
 
-def _load_canvas_template_js() -> str:
-    js_path = Path(__file__).resolve().parent / "canvas_scenes.js"
+CANVAS_THEME_FILES: dict[str, str] = {
+    "bach_dang_938": "canvas_scenes.js",
+    "white_room_72h": "canvas_story_white_room.js",
+}
+
+
+def _load_canvas_template_js(canvas_theme: str = "bach_dang_938") -> str:
+    fname = CANVAS_THEME_FILES.get(canvas_theme, "canvas_scenes.js")
+    js_path = Path(__file__).resolve().parent / fname
     return js_path.read_text(encoding="utf-8")
 
 
@@ -68,6 +75,7 @@ def build_standalone_scene_html(
         "eraBadge": project.era_badge,
         "thumbnailHeadline": project.thumbnail_headline,
         "thumbnailSubline": project.thumbnail_subline,
+        "canvasTheme": getattr(project, "canvas_theme", "bach_dang_938"),
         "scenes": [
             {
                 "scene_id": sc.scene_id,
@@ -86,7 +94,7 @@ def build_standalone_scene_html(
         ],
         "timings": audio_meta["scene_timings"],
     }
-    scene_js = _load_canvas_template_js()
+    scene_js = _load_canvas_template_js(getattr(project, "canvas_theme", "bach_dang_938"))
     data_json = json.dumps(payload, ensure_ascii=False)
     return f"""<!doctype html>
 <html lang="vi">

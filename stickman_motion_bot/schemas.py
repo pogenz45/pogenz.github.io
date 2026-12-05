@@ -185,6 +185,7 @@ class MotionProject:
     boil_on_2s: bool = True
     supersample: int = 2
     silence_before_twist: bool = True
+    canvas_theme: str = "bach_dang_938"
     scenes: list[MotionScene] = field(default_factory=list)
     hashtags: list[str] = field(default_factory=list)
 
@@ -213,6 +214,7 @@ class MotionProject:
             boil_on_2s=bool(raw.get("boil_on_2s", True)),
             supersample=int(raw.get("supersample", 2)),
             silence_before_twist=bool(raw.get("silence_before_twist", True)),
+            canvas_theme=str(raw.get("canvas_theme", "bach_dang_938")),
             scenes=[MotionScene.from_dict(s) for s in raw.get("scenes", [])],
             hashtags=[str(h) for h in raw.get("hashtags", [])],
         )

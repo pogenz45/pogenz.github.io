@@ -203,6 +203,30 @@ def _generate_historical_ambience(duration_sec: float) -> np.ndarray:
     return sig.astype(np.float32)
 
 
+def _generate_modern_thriller_ambience(duration_sec: float) -> np.ndarray:
+    """Clean minimalist lab hum + subtle tense psychological pulse (0% Content ID risk)."""
+    n = int(math.ceil(duration_sec * SAMPLE_RATE))
+    t = np.linspace(0.0, duration_sec, n, endpoint=False, dtype=np.float32)
+    lfo = 0.65 + 0.35 * np.sin(2.0 * np.pi * 0.18 * t)
+    # Sterile modern sub-synth pad (C2=65.4Hz, G2=98Hz, subtle glassy 196Hz harmonic)
+    pad = (
+        0.044 * np.sin(2.0 * np.pi * 65.41 * t)
+        + 0.024 * np.sin(2.0 * np.pi * 98.00 * t) * lfo
+        + 0.008 * np.sin(2.0 * np.pi * 196.00 * t + 0.6) * lfo
+    )
+    # Subtle soft 60 BPM clock-like low pulse
+    tick_env = np.maximum(0.0, np.sin(np.pi * 1.0 * t)) ** 24
+    tick = 0.018 * np.sin(2.0 * np.pi * 840.0 * t) * tick_env
+    sig = pad + tick
+    fade = min(int(0.5 * SAMPLE_RATE), n // 4)
+    if fade > 0:
+        env = np.ones(n, dtype=np.float32)
+        env[:fade] = np.linspace(0.0, 1.0, fade, dtype=np.float32)
+        env[-fade:] = np.linspace(1.0, 0.0, fade, dtype=np.float32)
+        sig *= env
+    return sig.astype(np.float32)
+
+
 def _synth_historical_sfx(sfx_name: str) -> np.ndarray:
     rng = np.random.default_rng(abs(hash(sfx_name)) % (2**32))
 
@@ -262,6 +286,61 @@ def _synth_historical_sfx(sfx_name: str) -> np.ndarray:
             + 0.10 * np.sin(2.0 * np.pi * 587.33 * t)
         ) * env
         return brass.astype(np.float32)
+
+    if sfx_name == "hydraulic_door":
+        dur = 0.72
+        t = np.linspace(0.0, dur, int(dur * SAMPLE_RATE), endpoint=False, dtype=np.float32)
+        hiss = 0.16 * rng.normal(0, 1, len(t)).astype(np.float32) * np.exp(-3.8 * t)
+        thud_t = np.maximum(0.0, t - 0.34)
+        thud_mask = (t >= 0.34).astype(np.float32)
+        thud_f = 120.0 * np.exp(-10.0 * thud_t) + 38.0
+        thud = 0.48 * np.sin(2.0 * np.pi * np.cumsum(thud_f * thud_mask) / SAMPLE_RATE) * np.exp(-8.5 * thud_t) * thud_mask
+        latch = 0.18 * np.sin(2.0 * np.pi * 960.0 * thud_t) * np.exp(-24.0 * thud_t) * thud_mask
+        return (hiss + thud + latch).astype(np.float32)
+
+    if sfx_name == "clock_tick_echo":
+        dur = 0.55
+        t = np.linspace(0.0, dur, int(dur * SAMPLE_RATE), endpoint=False, dtype=np.float32)
+        sig = np.zeros_like(t)
+        for off, amp in ((0.0, 0.34), (0.18, 0.16), (0.36, 0.08)):
+            dt = np.maximum(0.0, t - off)
+            m = (t >= off).astype(np.float32)
+            sig += amp * (np.sin(2.0 * np.pi * 1650.0 * dt) + 0.5 * np.sin(2.0 * np.pi * 3100.0 * dt)) * np.exp(-42.0 * dt) * m
+        return sig.astype(np.float32)
+
+    if sfx_name == "heartbeat_pulse":
+        dur = 0.80
+        t = np.linspace(0.0, dur, int(dur * SAMPLE_RATE), endpoint=False, dtype=np.float32)
+        sig = np.zeros_like(t)
+        for off, amp, f0 in ((0.02, 0.46, 72.0), (0.24, 0.34, 62.0)):
+            dt = np.maximum(0.0, t - off)
+            m = (t >= off).astype(np.float32)
+            sig += amp * np.sin(2.0 * np.pi * f0 * dt) * np.exp(-11.0 * dt) * m
+        return sig.astype(np.float32)
+
+    if sfx_name == "neural_shock":
+        # High-impact psychological twist hit: sub drop + crisp electric synapse burst!
+        dur = 0.85
+        t = np.linspace(0.0, dur, int(dur * SAMPLE_RATE), endpoint=False, dtype=np.float32)
+        sub_f = 140.0 * np.exp(-7.2 * t) + 34.0
+        sub = 0.62 * np.sin(2.0 * np.pi * np.cumsum(sub_f) / SAMPLE_RATE) * np.exp(-4.2 * t)
+        zap = (
+            0.22 * np.sin(2.0 * np.pi * (880.0 + 420.0 * np.sin(2.0 * np.pi * 38.0 * t)) * t) * np.exp(-10.0 * t)
+            + 0.18 * rng.normal(0, 1, len(t)).astype(np.float32) * np.exp(-18.0 * t)
+        )
+        return (sub + zap).astype(np.float32)
+
+    if sfx_name == "door_sunlight":
+        dur = 0.95
+        t = np.linspace(0.0, dur, int(dur * SAMPLE_RATE), endpoint=False, dtype=np.float32)
+        env = np.sin(np.pi * np.clip(t / dur, 0.0, 1.0)) ** 0.75
+        chord = (
+            0.18 * np.sin(2.0 * np.pi * 261.63 * t)
+            + 0.15 * np.sin(2.0 * np.pi * 329.63 * t)
+            + 0.13 * np.sin(2.0 * np.pi * 392.00 * t)
+            + 0.09 * np.sin(2.0 * np.pi * 523.25 * t)
+        ) * env
+        return chord.astype(np.float32)
 
     # Default cinematic whoosh
     dur = 0.34
@@ -387,15 +466,18 @@ def build_motion_audio(
     cmd_v.extend(["-filter_complex", ";".join(filters), "-map", "[vout]", "-t", f"{total_duration:.3f}", "-ar", str(SAMPLE_RATE), "-ac", "1", str(voice_master)])
     subprocess.run(cmd_v, capture_output=True, text=True, check=True)
 
-    # Layer 1 ambience + silence dips + Layer 2/3 historical SFX
-    bed = _generate_historical_ambience(total_duration)
+    # Layer 1 ambience + silence dips + Layer 2/3 themed SFX
+    if getattr(project, "canvas_theme", "bach_dang_938") == "white_room_72h":
+        bed = _generate_modern_thriller_ambience(total_duration)
+    else:
+        bed = _generate_historical_ambience(total_duration)
     for win in silence_windows:
         _apply_silence_dip(bed, win["start"], max(win["start"] + 0.12, win["end"] - 0.04), floor_gain=0.04)
 
     for item in timings:
         sfx_name = item["sfx"]
         if item.get("is_payoff"):
-            hit_sfx = sfx_name if sfx_name in ("wood_crash", "war_drum_boom") else "wood_crash"
+            hit_sfx = sfx_name if sfx_name in ("wood_crash", "war_drum_boom", "neural_shock") else "wood_crash"
             wave_s = _synth_historical_sfx(hit_sfx) * DEFAULT_TWIST_SFX_GAIN
             at_sec = max(item["start"], item["voice_start"] - 0.05)
             s0 = int(round(at_sec * SAMPLE_RATE))
