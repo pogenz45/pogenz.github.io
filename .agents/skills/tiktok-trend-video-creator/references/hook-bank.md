@@ -1,6 +1,6 @@
 # Ngân hàng Mẫu Hook 0–3s Thực chiến (`hook-bank.md`)
 
-> **Nguồn dữ liệu kiểm chứng:** `@tam_thefox` (Đợt 1 — 19/248 video, `median_views = 58,000`) & `@muaz_emulation` (109/109 video lưới + 9 video mổ xẻ 10 trục, `median_views = 863`).  
+> **Nguồn dữ liệu kiểm chứng:** `@tam_thefox` (Đợt 1 — 19/248 video, `median_views = 58,000`), `@muaz_emulation` (109/109 video lưới + 9 video mổ xẻ 10 trục, `median_views = 863`), `@loglee846` & `@marketingthucchien` (3 link Case-Study & Photo Carousel), và `@huynthanhkhoan.vtmarkets` (22/22 video lưới + 15 video mổ xẻ 10 trục, `1.53M` views trong 13 ngày, `median_views = 9,616`).  
 > **Nguyên tắc sử dụng:** Chọn đúng nhóm Hook khớp mục tiêu phễu (TOFU vs BOFU) hoặc nhánh Faceless Công nghệ, luôn ghép đủ **3 lớp (Visual + Banner/Text + Lời thoại)** và kiểm tra phần **Cảnh báo Anti-Hooks** ở cuối file.
 
 ---
@@ -89,6 +89,8 @@
 | **Nhật ký cá nhân / Lý thuyết học thuật tối màu** | `#37` (`5,010`, `"giờ mình ra sân bay"`), `#245` (`3,407`, `"thì gần như là không có"` / USP) | Tự quy chiếu bản thân hoặc quá hàn lâm, ánh sáng tối, không liên quan nỗi đau cấp bách của người lạ. | Đóng gói lại hậu trường/lý thuyết thành 1 bài học cụ thể cho người xem (`"1 lỗi 90% học viên gặp khi quay..."`). |
 | **Repost ngang 16:9 dài > 2 phút + nút `SUBSCRIBED ✓` của YouTube** | `@muaz_emulation #1` (`286` views, `OS 0.33x`, `137s`, `0` comments) | Khung ngang để 2 khoảng đen lớn khiến chữ siêu nhỏ trên màn hình dọc; thời lượng dài + CTA sai nền tảng làm tụt phân phối (`0.61x` median cho nhóm nhắc YouTube). | Cắt dựng lại chuẩn dọc `9:16` trong `35–50s`, giữ đồ họa 3D/FPS nhưng đổi sang Loop mượt hoặc CTA bản địa TikTok. |
 | **Cảnh báo sợ hãi / mã độc (`Scam alert`, `#Malware`) lệch cảm xúc cốt lõi** | `@muaz_emulation #17` (`131` views, `OS 0.15x`, `0` likes, `0` comments) | Lệch cảm xúc háo hức công nghệ của tệp gamer, hiển nhiên quá mức và chạm từ khóa nhạy cảm (`scam`, `malware`, `powershell`). | Xoay cùng từ khóa hot (`GTA 6`) về góc kỹ thuật thật (`#25` *GTA 6 trên giả lập PS5?* đạt `1,376` views — gấp `10.5x`). |
+| **Bài giảng kỹ thuật Trading khô khan / Đạo lý chung chung** | `@huynthanhkhoan.vtmarkets #20` (*5 tín hiệu canh bán*, `1,532`, `OS 0.16x`), `#9` (*Nỗ lực vẫn đứng yên*, `2,355`, `OS 0.24x`), `#12` (`2,818`) | Kén tệp ngoài dân chuyên môn, thiếu tò mò đại chúng và nghe giống sách giáo khoa/đạo lý đã cũ (thua nhóm Tài chính ngầm `66.8x–74.1x`). | Đổi sang góc bí mật hậu trường (`#19` *Trader Phố Wall ngồi viết code* `16.3K`), bí mật người giàu (`#14` `178.6K`) hoặc kịch tính hóa thành nhân vật Việt (`#6` `260.6K`). |
+| **Tắt bình luận trên video Câu hỏi lựa chọn & Bỏ hoang Seeding (`🥰🥰🥰`)** | `@huynthanhkhoan.vtmarkets #18` (`239.8K`, tắt comment), toàn kênh Follow/View chỉ `0.24%` | Chặt đứt vòng lặp tranh luận ở chính clip đặt câu hỏi 3 phương án và bỏ phí hàng trăm câu hỏi `343–580` likes làm mất chuyển đổi Follow. | Giữ nội dung vùng an toàn giáo dục để mở bình luận; ghim câu hỏi chọn phe + trả lời top comment bằng video phần tiếp theo (`[R-09]`). |
 
 ---
 
@@ -111,3 +113,22 @@
   1. **Hook Bằng chứng Giao diện Kênh Thật + Chữ 2 Dòng Trắng/Vàng (`@loglee846` Link 1 — `62.2%` Save/Like):** Thẻ trắng YouTube mở sẵn tab `Popular` hiện `4.6M / 4w ago` + con trỏ đỏ-trắng chỉ thẳng con số + chữ đáy **`Hoạt hình`** (trắng) / **`người que`** (vàng) → *"Kênh đơn giản này chỉ 32 video đã đạt 4,6 triệu view trong 4 tuần."*
   2. **Hook Đối lập Cú Bẻ Lái Pareto (`@loglee846` Link 2 — `40.4%` Save/Like, đã vá lỗi mở đầu trống chữ):** Cắt ngay từ loạt video `< 1.000` view sang khung đỏ **`159.000 / 7 ngày`** kèm chữ **`Từ 100 view / lên 159K trong 7 ngày`** ngay giây `00:01`.
   3. **Hook 3 Lợi ích Xóa Rào cản + Lưới 6 Ảnh Chứng thực (`@marketingthucchien` Link 3 — `73.0%` Save/Like, `100%` lead comment):** Badge đỏ `Mã Nguồn Mở · Video Hoạt Hình` + Headline 3 dòng với dòng giữa bọc khối đỏ `#DC2626` (`Biến Kịch Bản` / `[Thành Video Người Que]` / `Không Cần Lộ Mặt`) đặt trên lưới `2×3` gồm `6` ảnh đầu ra thật.
+
+---
+
+## Nhóm 8 — Dark Vector Tài chính / "Ngựa thành Troy" Tò mò & Giả định Kịch tính (`@huynthanhkhoan.vtmarkets`)
+*Phù hợp cho kênh tài chính, kinh tế, thương hiệu faceless dùng đồ họa 2D nền sao tối `#060911` (`70–274s`), tối ưu độ phủ đại chúng (`140K–535K` ngay từ tuần đầu), Like `6.6%–9.1%` và Save/Like `27%–32%`.*
+
+- **Mẫu điền khuyết đã kiểm chứng:**
+  1. **Nghịch lý Bảo vệ Tài sản / Lách luật Giới Siêu giàu (`71–76s`, Hit Rate `100%` > `140K`):**
+     - Ảnh bìa Quote-Border: `“Muốn giữ trọn [TÀI SẢN] / Đừng [HÀNH ĐỘNG AI CŨNG LÀM]”` hoặc `“Vì sao người giàu / Mê [MÓN ĐỒ XA XỈ CÓ GIÁ CỤ THỂ]?”`
+     - Bằng chứng: `#14` (*Quỹ tín thác — Đừng đứng tên*, `178.6K`, Like `7.61%`), `#10` (*G Wagon 4,5 tỷ giảm thuế*, `143.8K`).
+  2. **Nhân vật Tên Việt + Con số Lớn + Ẩn dụ Kinh tế Ngầm (`71s`, Đỉnh Like `9.09%`):**
+     - Mở đầu: `"[TÊN NHÂN VẬT VIỆT] / RẮC RỐI LỚN"` + ẩn dụ vật thể mạnh (máy giặt quay tiền đỏ, 10 tỷ → còn 7 tỷ).
+     - Bằng chứng: `#6` (*Tại sao tội phạm phải rửa tiền?*, `260.6K`, Like **`9.09%`**, Share `1.41%`).
+  3. **Giả định Tình huống Tiền lớn + 3 Lựa chọn Đạo đức (`What-If Thriller`, 2 tập đăng cùng ngày):**
+     - Mở đầu: `"[SỐ TIỀN LỚN QUY ĐỔI VND] — Bạn sẽ [LỰA CHỌN 1], [LỰA CHỌN 2] hay [LỰA CHỌN 3]?"` + kết Cliffhanger đồng hồ/cửa phòng (`11:58 CHUÔNG REO`).
+     - Bằng chứng: `#18` (`239.8K`) + `#17` (`63.5K` — giữ `26.5%` người xem sang Tập 2 cùng ngày).
+  4. **FOMO Dự báo Tương lai / Tỷ phú Công nghệ (`Long-Form 3–4.5 phút`, Đỉnh View & Save `27.7%–32.2%`):**
+     - Mở đầu: `"ĐỪNG BỊ / BỎ LẠI"` + tên nhân vật tỷ phú + mốc thời gian rút ngắn (`2–3 năm` / `20 năm tới`) + mệnh đề gây tranh luận kinh tế (*robot làm hết việc*).
+     - Bằng chứng: `#4` (`535K`, `OS 55.64x`, `9,820` saves = `27.7%` S/L), `#3` (`20.2K`, `27.9%` S/L), `#2` (`11.4K`, `32.2%` S/L).

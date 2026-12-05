@@ -8,12 +8,13 @@ description: >-
 
 # Quy chuẩn Sản xuất Nội dung TikTok (`tiktok-content-rules`)
 
-> **Phiên bản:** `v1.2` (Cập nhật: `2026-12-02`)  
+> **Phiên bản:** `v1.3` (Cập nhật: `2026-12-05`)  
 > **Nguyên tắc bảo toàn (Additive Only):** Mọi phiên training kênh mới chỉ được **bổ sung quy tắc mới, nối thêm dẫn chứng hoặc mở rộng biến thể** — tuyệt đối KHÔNG tự ý xóa hoặc ghi đè các quy tắc cũ đang hoạt động.  
 > **Nguồn dữ liệu đã tích hợp:**
 > - `@tam_thefox` (*Tâm Thefox*, 495.7K followers, `median_views = 58,000` trên 248 video quét lưới, Đợt 1: 19 video mổ xẻ chi tiết tại `training_data/channels/tam_thefox/`).
 > - `@muaz_emulation` (*MEmulation*, 491 followers, `median_views = 863`, `mean_views = 2,573.3`, 9 Mega Outlier `8.7K–34.8K` trên **109/109 video quét lưới**, Đợt 1: 9 video mổ xẻ 10 trục tại `training_data/channels/muaz_emulation/`).
 > - `@loglee846` (*Minh Vương Creator / LongLEE*, 2 video case-study mổ xẻ kênh YouTube hoạt hình người que `Save/Like = 62.2%` & `40.4%`) & `@marketingthucchien` (*Hoàng Mạnh Cường Marketing*, bộ Photo Carousel 6 slide giới thiệu repo `kaomei/stickman-video-director` `Save/Like = 73.0%`, `100%` bình luận `"Quan tâm"`) tại `training_data/deep_format_analyzer/faceless_stickman_youtube_ecosystem/`.
+> - `@huynthanhkhoan.vtmarkets` (*Huyền Thanh Khoản*, 3,689 followers, `90.8K` likes, **`1,538,622` views sau 13 ngày**, `median_views = 9,616` trên **22/22 video quét lưới**, 15 video mổ xẻ sâu 10 trục bao phủ `99.88%` tổng lượt thích tại `training_data/channels/huynthanhkhoan_vtmarkets/`).
 
 ---
 
@@ -128,3 +129,12 @@ Trước khi chốt bất kỳ kịch bản hoặc bản dựng nào, bắt bu�
   - **Khóa cứng Safe Zone đáy `>= 22%` (`y <= 1495px` trên khung `1080×1920`):** Mọi hàng ảnh, thẻ số cuối và dải pill thông số trên Photo Carousel BẮT BUỘC kết thúc trên mốc `y = 78%` để hoàn toàn không bị dải chấm slide (`• • • • • •`), tên tác giả và caption TikTok che khuất.
   - **Vận hành Lead 24h (`[R-09]`):** Bắt buộc chèn CTA từ khóa ở Slide 6, dùng `4–5` hashtag ngách sạch (không chỉ 2 tag thương hiệu) và phản hồi 100% bình luận `"Quan tâm"` trong 2–6 giờ đầu.
 - **Lý do & Bằng chứng (`@marketingthucchien`):** Bài Photo Carousel 6 slide `7704991299694251282` (*Stickman Video Director* — `kaomei/stickman-video-director`) đạt **`1,125` likes · `821` saves (`73.0%` Save/Like!) · `152` shares (`13.5%` Share/Like) · `100%` (6/6) bình luận là `"Quan tâm"`**, caption chuẩn giúp TikTok AI Search lập chỉ mục chính xác 100%, nhưng có lỗi đè đáy ~15–20% trên 5/6 slide và bỏ trống 0/6 phản hồi khách hàng.
+
+---
+
+## [R-17] Chiến lược "Ngựa thành Troy" cho Kênh Tài chính/Giáo dục Faceless & Định dạng Dark Starry Vector (`70–274s`)
+- **Quy tắc bắt buộc (áp dụng cho nhánh kênh tài chính, kinh tế, thương hiệu faceless dùng đồ họa 2D nền tối — giữ nguyên toàn bộ `[R-01]`–`[R-16]`):**
+  - **Tỷ trọng nội dung "Ngựa thành Troy" (`45%` Tài chính ngầm/Bí mật giới siêu giàu + `30%` Giả định What-If tiền bạc 2 tập + `25%` Dự báo vĩ mô AI/Tỷ phú):** Tuyệt đối KHÔNG khởi động kênh mới bằng bài giảng kỹ thuật khô khan (*"5 tín hiệu canh bán"*, *"toán gỡ lỗ 50%"*) hay đạo lý chung chung. Nếu cần lồng kiến thức chuyên môn/thương hiệu, chỉ bọc trong câu chuyện nhân vật cụ thể (`Tuấn`, `Bob`) hoặc bí mật hậu trường ngược lầm tưởng (`"Trader Phố Wall giỏi nhất ngồi viết code"`), giữ logo thương hiệu nhỏ góc trên phải và không bán hàng thô.
+  - **Hệ Thiết kế Dark Starry Vector nhất quán từ Video #1:** Nền đêm sao tối `#060911`, đường chân trời cố định `y ≈ 72%` giữ sạch vùng caption đáy, Header 2 góc (`Nguồn: Mạng xã hội` + logo thương hiệu), Mascot 2D dạng Pose-Rig (8–12 dáng cố định, không cần lip-sync), vật thể nét mảnh `1.5–2px` + 1 điểm nhấn phát sáng màu duy nhất, **thay phụ đề từng câu bằng Kinetic Callout Headline `2 dòng × 2–4 từ` ở góc trên trái (`y ≈ 22–33%`)** đổi mỗi `4–7s`, và khóa cứng **Ảnh bìa Lưới Profile Quote-Border 5 màu luân phiên** (đặt nhãn `TẬP 1/3` ở góc trên phải để tránh bị số view TikTok đáy trái đè lên).
+  - **Nhịp thời lượng & Cụm Series + Vá lỗ hổng chuyển đổi Follow:** Dùng `70–80s` cho giải thích cơ chế ngầm/bí mật người giàu, `120–135s` cho truyện giả định 2 tập, và `180–275s` cho series vĩ mô kéo Save (`27%–32%` Save/Like); đăng liền các tập trong cùng ngày (`Cluster Posting`), đồng thời **bắt buộc tạo Playlist, ghim 2–3 video đỉnh, giữ mở bình luận, trả lời comment top like & chèn CTA 3s cuối** để kéo tỷ lệ Follow/View vượt xa mức `0.24%` của kênh gốc.
+- **Lý do & Bằng chứng (`@huynthanhkhoan.vtmarkets` — 22/22 video, 13 ngày đạt `1,538,622` views):** Chỉ `8/22` video (`36.4%`) thuộc 3 trụ cột đại chúng tò mò (`#4` Elon Musk `535K` / `274s` / `9,820` saves = `27.7%` S/L; `#6` Rửa tiền `260.6K` / `71s` / Like `9.09%`; `#18` 5 Bitcoin P1 `239.8K`; `#14` Quỹ tín thác `178.6K` / Like `7.61%`; `#10` G Wagon `143.8K`; `#17` 5 BTC P2 `63.5K`; `#3` `20.2K`; `#2` `11.4K` / `32.2%` S/L) tạo ra **`94.43%`** tổng lượt xem (`1,452,900` views), cao hơn nhóm dạy trading thuần túy (`#20` `1,532`, `#12` `2,818`, `#7` `3,513` — TB `2,621` views) tới **`74.1x`**. Tuy nhiên việc chỉ thả `🥰🥰🥰`, `0` trả lời bình luận, `0` Playlist, `0` Video ghim và tắt bình luận ở `#18/#17` khiến Follow/View bị kẹt ở **`0.24%`** (`3,689` followers / `1.53M` views).
