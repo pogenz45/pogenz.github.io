@@ -26,13 +26,28 @@ $Settings = New-ScheduledTaskSettingsSet `
     -StartWhenAvailable `
     -MultipleInstances IgnoreNew
 
-Register-ScheduledTask `
-    -TaskName $TaskName `
-    -Action $Action `
-    -Trigger $Triggers `
-    -Settings $Settings `
-    -Description "Bot Stickman tu dong 4 bai/ngay (08:30, 12:00, 17:30, 21:00) cho kenh tiktok_2 (@stickman.what_if) - tu sinh chu de moi me, doc lap 100% voi emulator_bot." `
-    -Force | Out-Null
+$Desc = "Bot Stickman tu dong 4 bai/ngay (08:30, 12:00, 17:30, 21:00) cho kenh tiktok_2 (@stickman.what_if) + yt_stickman - tu sinh chu de moi me, doc lap 100% voi emulator_bot."
+$RegisteredName = $TaskName
 
-$modeText = if ($DryRun) { "DRY-RUN (chay mo phong an toan)" } else { "LIVE 4 bai/ngay (tu dong dang len tiktok_2 @stickman.what_if)" }
-Write-Output "Da dang ky lich Windows Task Scheduler '$TaskName' vao 4 khung gio: $($Times -join ', ') | Che do: $modeText"
+try {
+    Register-ScheduledTask `
+        -TaskName $RegisteredName `
+        -Action $Action `
+        -Trigger $Triggers `
+        -Settings $Settings `
+        -Description $Desc `
+        -Force -ErrorAction Stop | Out-Null
+} catch {
+    # Neu task ten goc thuoc user khac (Access denied), dang ky ten rieng cho user hien tai
+    $RegisteredName = "${TaskName}_$($env:USERNAME)"
+    Register-ScheduledTask `
+        -TaskName $RegisteredName `
+        -Action $Action `
+        -Trigger $Triggers `
+        -Settings $Settings `
+        -Description $Desc `
+        -Force -ErrorAction Stop | Out-Null
+}
+
+$modeText = if ($DryRun) { "DRY-RUN (chay mo phong an toan)" } else { "LIVE 4 bai/ngay (tu dong dang len tiktok_2 @stickman.what_if + yt_stickman)" }
+Write-Output "Da dang ky lich Windows Task Scheduler '$RegisteredName' cho user '$env:USERNAME' vao 4 khung gio: $($Times -join ', ') | Che do: $modeText"

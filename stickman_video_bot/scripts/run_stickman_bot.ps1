@@ -60,18 +60,54 @@ function Wait-ForNetworkReady {
     return $false
 }
 
+function Resolve-StickmanPython {
+    param([string]$RootDir)
+    $candidates = @()
+    if ($env:LOCALAPPDATA) {
+        $candidates += (Join-Path $env:LOCALAPPDATA "Programs\Python\Python311\python.exe")
+        $candidates += (Join-Path $env:LOCALAPPDATA "Programs\Python\Python312\python.exe")
+        $candidates += (Join-Path $env:LOCALAPPDATA "Programs\Python\Python310\python.exe")
+    }
+    $candidates += (Join-Path $RootDir ".venv\Scripts\python.exe")
+    foreach ($cmdName in @("python", "python3")) {
+        $cmd = Get-Command $cmdName -ErrorAction SilentlyContinue
+        if ($cmd -and $cmd.Source) {
+            $candidates += $cmd.Source
+        }
+    }
+
+    $seen = @{}
+    foreach ($cand in $candidates) {
+        if (-not $cand -or $seen.ContainsKey($cand)) { continue }
+        $seen[$cand] = $true
+        $exists = $false
+        try { $exists = Test-Path $cand -ErrorAction Stop } catch { $exists = $false }
+        if (-not $exists) { continue }
+        try {
+            & $cand -c "import PIL, numpy, edge_tts" 2>$null | Out-Null
+            if ($LASTEXITCODE -eq 0) {
+                return $cand
+            }
+        } catch {}
+    }
+    throw "Khong tim thay Python kha dung (can PIL, numpy, edge_tts) cho user '$env:USERNAME'."
+}
+
 $ProjectRoot = "d:\Project\AI_video_tiktok"
-$PythonExe = "C:\Users\nghialt2\AppData\Local\Programs\Python\Python310\python.exe"
+$PythonExe = Resolve-StickmanPython -RootDir $ProjectRoot
+$PythonDir = Split-Path -Parent $PythonExe
 $LogDir = Join-Path $ProjectRoot "output\stickman_videos\logs"
 $LockFile = Join-Path $LogDir ".stickman.lock"
 
 $RequiredDirs = @(
-    "C:\Users\nghialt2\AppData\Local\Programs\Python\Python310",
-    "C:\Users\nghialt2\AppData\Local\Programs\Python\Python310\Scripts",
+    $PythonDir,
+    (Join-Path $PythonDir "Scripts"),
     "D:\App\ffmpeg\ffmpeg-8.0.1-essentials_build\bin"
 )
 foreach ($d in $RequiredDirs) {
-    if ((Test-Path $d) -and ($env:PATH -notlike "*$d*")) {
+    $okDir = $false
+    try { $okDir = Test-Path $d -ErrorAction Stop } catch { $okDir = $false }
+    if ($okDir -and ($env:PATH -notlike "*$d*")) {
         $env:PATH = "$d;$env:PATH"
     }
 }
