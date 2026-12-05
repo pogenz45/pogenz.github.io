@@ -1,0 +1,119 @@
+{
+  "episode_id": "ep02_50_billion_bank_error_p1",
+  "slug": "ep02_50_billion_bank_error_p1",
+  "pillar": "what_if",
+  "pillar_label": "Giả Định Tình Huống Tiền Bạc (What If)",
+  "playlist": "Giả Định Tiền Bạc",
+  "title": "Tập 1/2: Sáng mai tài khoản tự dưng cộng nhầm 50 tỷ — Rút tiền, mua vàng hay khóa app?",
+  "aspect_ratio": "9:16",
+  "accent_color": "red",
+  "source_label": "Nguồn: Giả định phân tích",
+  "brand_label": "MINH DÒNG TIỀN",
+  "episode_badge": "TẬP 1/2",
+  "bgm_mood": "thriller_pulse",
+  "voice": "vi-VN-NamMinhNeural",
+  "voice_rate": "+8%",
+  "cover": {
+    "line1": "Tài khoản tự dưng cộng nhầm",
+    "line2": "50 tỷ — Bạn làm gì?",
+    "visual_type": "bank_phone",
+    "highlight_badge": "+50.000.000.000 đ",
+    "accent_color": "red"
+  },
+  "caption": "Tập 1/2: Giả sử 7 giờ sáng mở app ngân hàng thấy tài khoản bất ngờ cộng nhầm 50 tỷ đồng. Bạn sẽ chọn phương án 1, 2 hay 3?",
+  "hashtags": [
+    "#minhdongtien",
+    "#giadinhtaichinh",
+    "#nganhang",
+    "#kienthucphapluat",
+    "#dongtien"
+  ],
+  "pinned_comment": "Thật lòng nhé: Giây đầu tiên thấy +50 tỷ trong tài khoản, bạn sẽ chọn (1) Báo ngân hàng ngay, (2) Để im xem vài ngày, hay (3) Thử chuyển sang tài khoản khác? Tập 2 ra ngay trong hôm nay!",
+  "followup_part2_hook": "Tập 2/2: Điều gì xảy ra từng phút một nếu Nam quyết định chuyển thử 5 tỷ sang tài khoản khác lúc 09:14 sáng?",
+  "scenes": [
+    {
+      "id": "s1_hook",
+      "headline_line1": "7 GIỜ SÁNG MỞ APP",
+      "headline_line2": "+50 TỶ ĐỒNG",
+      "accent_color": "red",
+      "visual_type": "bank_phone",
+      "mascot_pose": "hold_phone",
+      "mascot_side": "left",
+      "callout_value": "+50.000.000.000 đ",
+      "callout_sub": "Không rõ người gửi · Số dư khả dụng thật",
+      "narration": "Bảy giờ sáng, Nam mở điện thoại như mọi ngày. Màn hình hiện một tin nhắn biến động số dư khiến tay cậu khựng lại: tài khoản vừa được cộng thêm đúng năm mươi tỷ đồng, không hề có nội dung chuyển khoản."
+    },
+    {
+      "id": "s2_illusion",
+      "headline_line1": "CON SỐ KHÔNG PHẢI",
+      "headline_line2": "LỖI HIỂN THỊ",
+      "accent_color": "amber",
+      "visual_type": "cash_stack",
+      "mascot_pose": "think",
+      "mascot_side": "left",
+      "callout_value": "50 TỶ ≈ 100.000 TỜ 500K",
+      "callout_sub": "Đủ nghỉ hưu ngay lập tức nếu là tiền của bạn",
+      "narration": "Nam thoát ra vào lại ba lần. Con số năm mươi tỷ vẫn nằm im ở mục số dư khả dụng. Với một nhân viên văn phòng lương mười lăm triệu, đó là số tiền cậu làm việc không ăn không tiêu suốt hai trăm bảy mươi năm mới chạm tới."
+    },
+    {
+      "id": "s3_choice_1",
+      "headline_line1": "LỰA CHỌN SỐ 1",
+      "headline_line2": "RÚT TIỀN HOẶC MUA VÀNG",
+      "accent_color": "red",
+      "visual_type": "checklist_audit",
+      "mascot_pose": "alert",
+      "mascot_side": "left",
+      "callout_value": "MỌI DÒNG TIỀN ĐỀU CÓ DẤU VẾT",
+      "callout_sub": "Hạn mức chuyển · KYC · Camera quầy",
+      "narration": "Ý nghĩ đầu tiên vụt qua trong đầu: chuyển thật nhanh sang tài khoản khác, mua vàng hoặc rút hết tiền mặt rồi biến mất. Nhưng hệ thống ngân hàng ghi lại từng mã giao dịch theo mili giây, kèm định danh căn cước và toàn bộ tài khoản trung gian."
+    },
+    {
+      "id": "s4_choice_2",
+      "headline_line1": "LỰA CHỌN SỐ 2",
+      "headline_line2": "ĐỂ IM VÀ KHÔNG ĐỘNG VÀO",
+      "accent_color": "cyan",
+      "visual_type": "vault_lock",
+      "mascot_pose": "compare",
+      "mascot_side": "left",
+      "callout_value": "KHÔNG TIÊU = AN TOÀN NHẤT",
+      "callout_sub": "Giữ nguyên trạng chờ tra soát chính thức",
+      "narration": "Phương án thứ hai là đứng yên hoàn toàn, không tiêu một đồng nào và chờ ngân hàng tự liên hệ. Trên thực tế, rất nhiều chiêu lừa đảo cố tình chuyển nhầm một khoản tiền rồi giả danh người gửi yêu cầu bạn chuyển trả sang một tài khoản lạ để gài bẫy."
+    },
+    {
+      "id": "s5_choice_3",
+      "headline_line1": "LỰA CHỌN SỐ 3",
+      "headline_line2": "CHỦ ĐỘNG RA QUẦY",
+      "accent_color": "emerald",
+      "visual_type": "vs_balance",
+      "mascot_pose": "explain",
+      "mascot_side": "left",
+      "callout_value": "TỰ CHUYỂN TRẢ: RỦI RO | TRA SOÁT QUẦY: CHUẨN",
+      "callout_sub": "Chỉ hoàn trả qua biên bản chính thức của ngân hàng",
+      "narration": "Đó là lý do phương án thứ ba an toàn nhất về mặt pháp lý là không tự bấm chuyển trả cho bất kỳ số tài khoản lạ nào gọi tới, mà mang căn cước ra trực tiếp chi nhánh ngân hàng lập biên bản tra soát và chỉ hoàn tiền qua hệ thống chính thức."
+    },
+    {
+      "id": "s6_cliffhanger",
+      "headline_line1": "09:14 SÁNG",
+      "headline_line2": "ĐIỆN THOẠI BẤT NGỜ RUNG",
+      "accent_color": "red",
+      "visual_type": "clock_alert",
+      "mascot_pose": "hold_phone",
+      "mascot_side": "left",
+      "callout_value": "09:14 · CUỘC GỌI ĐẦU TIÊN",
+      "callout_sub": "Giả sử Nam lỡ bấm chuyển thử 5 tỷ... điều gì xảy ra?",
+      "narration": "Nhưng trong kịch bản giả định của chúng ta, đúng chín giờ mười bốn phút sáng, điện thoại của Nam bất ngờ rung lên từ một số lạ — và cậu đã lỡ bấm thử một lệnh chuyển năm tỷ trước đó đúng ba phút."
+    },
+    {
+      "id": "s7_poll_cta",
+      "headline_line1": "NẾU LÀ NAM",
+      "headline_line2": "BẠN CHỌN 1, 2 HAY 3?",
+      "accent_color": "amber",
+      "visual_type": "poll_cta",
+      "mascot_pose": "cta_invite",
+      "mascot_side": "left",
+      "callout_value": "(1) BÁO QUẦY NGAY | (2) ĐỂ IM CHỜ | (3) CHUYỂN THỬ",
+      "callout_sub": "Bình luận số bạn chọn · Follow xem Tập 2/2 ngay hôm nay",
+      "narration": "Nếu là Nam ở giây đầu tiên nhìn thấy năm mươi tỷ, thật lòng bạn sẽ chọn phương án một, hai hay ba? Bình luận con số bên dưới và theo dõi Minh Dòng Tiền để xem diễn biến từng phút ở tập hai nhé."
+    }
+  ]
+}

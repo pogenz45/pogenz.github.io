@@ -1,0 +1,119 @@
+{
+  "episode_id": "ep01_billionaire_1_dollar_salary",
+  "slug": "ep01_billionaire_1_dollar_salary",
+  "pillar": "dark_finance",
+  "pillar_label": "Bí Mật Giới Siêu Giàu & Dòng Tiền Ngầm",
+  "playlist": "Bí Mật Giới Siêu Giàu",
+  "title": "Tại sao tỷ phú chỉ nhận lương 1 đô la nhưng tiêu hàng trăm triệu đô?",
+  "aspect_ratio": "9:16",
+  "accent_color": "amber",
+  "source_label": "Nguồn: Tổng hợp",
+  "brand_label": "MINH DÒNG TIỀN",
+  "episode_badge": null,
+  "bgm_mood": "luxury_piano",
+  "voice": "vi-VN-NamMinhNeural",
+  "voice_rate": "+8%",
+  "cover": {
+    "line1": "Lương một đô một năm",
+    "line2": "Tiêu trăm triệu đô?",
+    "visual_type": "salary_vs_wealth",
+    "highlight_badge": "LƯƠNG: $1 / NĂM",
+    "accent_color": "amber"
+  },
+  "caption": "Tại sao nhiều tỷ phú chỉ nhận lương 1 đô la mỗi năm nhưng vẫn mua du thuyền, chuyên cơ mà gần như không đóng thuế thu nhập?",
+  "hashtags": [
+    "#minhdongtien",
+    "#taichinhcanhan",
+    "#kinhtehoc",
+    "#bimatnguoigiau",
+    "#kienthuctaichinh"
+  ],
+  "pinned_comment": "Theo bạn, cơ chế vay thế chấp cổ phiếu kiểu này là quá thông minh hay là lỗ hổng cần siết thuế? Chọn (1) Quá thông minh hoặc (2) Lỗ hổng bất công nhé!",
+  "followup_part2_hook": "Ở Việt Nam người giàu có dùng cách vay thế chấp tài sản thay vì bán để tối ưu dòng tiền giống tỷ phú Mỹ không?",
+  "scenes": [
+    {
+      "id": "s1_hook",
+      "headline_line1": "LƯƠNG MỘT ĐÔ",
+      "headline_line2": "NHƯNG TIÊU TRĂM TRIỆU",
+      "accent_color": "amber",
+      "visual_type": "salary_vs_wealth",
+      "mascot_pose": "think",
+      "mascot_side": "left",
+      "callout_value": "$1 / NĂM",
+      "callout_sub": "Thuế thu nhập: 0%",
+      "narration": "Steve Jobs, Mark Zuckerberg hay Larry Page từng có lúc chỉ nhận đúng một đô la tiền lương mỗi năm. Nghe thì tưởng họ khiêm tốn, nhưng thật ra đó lại là nước cờ tài chính giúp họ giữ lại hàng tỷ đô tiền thuế."
+    },
+    {
+      "id": "s2_tax_trap",
+      "headline_line1": "BÁN CỔ PHIẾU",
+      "headline_line2": "MẤT NGAY PHẦN LỚN",
+      "accent_color": "red",
+      "visual_type": "tax_shield",
+      "mascot_pose": "alert",
+      "mascot_side": "left",
+      "callout_value": "-37% THUẾ",
+      "callout_sub": "Nếu nhận lương cao hoặc bán thẳng",
+      "narration": "Nếu một tỷ phú tự trả cho mình mức lương một trăm triệu đô, thuế thu nhập cá nhân ở Mỹ sẽ lập tức cắt đi gần bốn mươi phần trăm. Còn nếu họ bán cổ phiếu công ty ra tiền mặt, vừa mất thuế lãi vốn, vừa khiến thị trường hoảng loạn vì tưởng ông chủ đang tháo chạy."
+    },
+    {
+      "id": "s3_secret_name",
+      "headline_line1": "CHIẾN LƯỢC 3 BƯỚC",
+      "headline_line2": "MUA, VAY VÀ GIỮ",
+      "accent_color": "cyan",
+      "visual_type": "borrow_loop",
+      "mascot_pose": "point_up",
+      "mascot_side": "left",
+      "callout_value": "BUY · BORROW · DIE",
+      "callout_sub": "Vòng lặp dòng tiền giới siêu giàu",
+      "narration": "Vậy họ lấy đâu ra tiền mua biệt thự và chuyên cơ? Giới tài chính gọi cách này bằng ba từ: Mua, Vay, và Giữ trọn đời. Họ giữ nguyên cổ phiếu đang tăng giá, rồi mang chính cổ phiếu đó đi thế chấp tại ngân hàng tư nhân để vay ra tiền mặt."
+    },
+    {
+      "id": "s4_loan_not_income",
+      "headline_line1": "TIỀN ĐI VAY",
+      "headline_line2": "KHÔNG PHẢI THU NHẬP",
+      "accent_color": "emerald",
+      "visual_type": "vs_balance",
+      "mascot_pose": "compare",
+      "mascot_side": "left",
+      "callout_value": "LƯƠNG: BỊ ĐÁNH THUẾ | VAY: 0% THUẾ",
+      "callout_sub": "Khoản nợ không tính là thu nhập chịu thuế",
+      "narration": "Điểm thiên tài nằm ở chỗ luật thuế chỉ đánh trên thu nhập, chứ không đánh thuế trên tiền đi vay. Ngân hàng thì cực kỳ thích cho tỷ phú vay với lãi suất siêu thấp, chỉ quanh vài phần trăm, thấp hơn rất nhiều so với mức thuế thu nhập phải nộp."
+    },
+    {
+      "id": "s5_growth_beats_debt",
+      "headline_line1": "TÀI SẢN TĂNG NHANH",
+      "headline_line2": "HƠN TIỀN LÃI VAY",
+      "accent_color": "amber",
+      "visual_type": "asset_pyramid",
+      "mascot_pose": "explain",
+      "mascot_side": "left",
+      "callout_value": "CỔ PHIẾU +12% > LÃI VAY 4%",
+      "callout_sub": "Càng vay, tài sản ròng càng nở ra",
+      "narration": "Trong khi họ tiêu tiền vay để sống xa hoa, khối cổ phiếu mang đi thế chấp vẫn tiếp tục tăng giá mỗi năm, thường cao hơn cả tiền lãi ngân hàng. Tới kỳ đáo hạn, họ lại dùng khối tài sản lớn hơn đó để vay khoản mới trả khoản cũ."
+    },
+    {
+      "id": "s6_the_catch",
+      "headline_line1": "NHƯNG CÁI GIÁ THẬT",
+      "headline_line2": "LÀ RỦI RO SẬP GIÁ",
+      "accent_color": "red",
+      "visual_type": "vault_lock",
+      "mascot_pose": "shrug",
+      "mascot_side": "left",
+      "callout_value": "MARGIN CALL",
+      "callout_sub": "Chỉ an toàn khi tài sản cực lớn & vay tỷ lệ nhỏ",
+      "narration": "Nghe thì như phép màu, nhưng cách này có một cái bẫy chết người nếu người thường bắt chước: nếu giá cổ phiếu lao dốc mạnh, ngân hàng sẽ lập tức đòi nộp thêm tài sản hoặc bán giải chấp toàn bộ. Chỉ những người vay tỷ lệ rất nhỏ trên khối tài sản khổng lồ mới đủ sức chơi trò chơi này."
+    },
+    {
+      "id": "s7_poll_cta",
+      "headline_line1": "THEO BẠN CÁCH NÀY",
+      "headline_line2": "THÔNG MINH HAY LỖ HỔNG?",
+      "accent_color": "amber",
+      "visual_type": "poll_cta",
+      "mascot_pose": "cta_invite",
+      "mascot_side": "left",
+      "callout_value": "(1) QUÁ THÔNG MINH | (2) LỖ HỔNG CẦN SIẾT",
+      "callout_sub": "Bình luận số 1 hoặc 2 · Follow Minh Dòng Tiền",
+      "narration": "Một bên coi đây là đỉnh cao quản trị dòng tiền hợp pháp, bên kia gọi nó là lỗ hổng thuế lớn nhất của giới siêu giàu. Theo bạn, bạn chọn số một hay số hai? Bình luận bên dưới và bấm theo dõi để xem tiếp cách cơ chế này diễn ra ở Việt Nam nhé."
+    }
+  ]
+}
