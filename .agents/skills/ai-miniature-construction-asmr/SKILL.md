@@ -22,6 +22,7 @@ Quy trình thực chiến **7 bước** để thiết kế kịch bản **3 hồ
 > - Quy chuẩn **Khung hình `9:16` Static 45° Studio Macro**, **Khóa `DIORAMA_WORLD_DNA` & Mỏ neo**, **Pipeline Google Flow Ultra (`Nano Banana 2.1` + `Omni 1.2 Flash 720p 10s` / `Veo 3.1 - Lite 8s`)**, **Kỹ thuật `Lưu khung hình` & `Bắt đầu ⇄ Kết thúc`**, **Công thức cắt ghép CapCut/FFmpeg** & **5 bản vá chống nhão/giật**: [visual-and-production-spec.md](./references/visual-and-production-spec.md)
 > - **4 Khung Kịch bản Triệu View (`M1–M4`)**, **Master Prompt Đẻ Ý tưởng & Kịch bản 6–8 Cảnh**, **Kho `12` Đề tài Mô hình Mini**, **Caption & `4–5` Hashtag Sạch Toàn cầu/Việt Nam**: [script-and-hook-blueprints.md](./references/script-and-hook-blueprints.md)
 > - **Bộ Prompt Tập 01 Hoàn chỉnh (Sẵn Copy-Paste Test Ngay):** *Cầu Gỗ Mục Nát Bị Sập → Cầu Gạch Đỏ Bê Tông Mini Bắc Qua Suối (Nghiệm thu Vịt Bơi & Xe Chạy Thử)*: [episode_01_mini_bridge_over_stream.md](./examples/episode_01_mini_bridge_over_stream.md)
+> - **Tool Google Flow Ultra đã lưu & ghim Dock (`0` tín dụng):** **`Mini Build ASMR Studio`** — `https://flow.google.com/project/7cb212b9-4141-4846-9e49-bf95e4112997/tool/9a76d023-3dbd-4375-bb9e-fbbe7a841003?mode=APP` (`ID: 9a76d023-3dbd-4375-bb9e-fbbe7a841003`, 9 tệp nguồn đã kiểm toán sạch `0` lỗi build, khóa model `Nano Banana 2.1` + `Omni 1.2 Flash 720p 10s` / `Veo 3.1 - Lite 8s`, không chứa `Omni 1.1 Flash`)
 
 ---
 
