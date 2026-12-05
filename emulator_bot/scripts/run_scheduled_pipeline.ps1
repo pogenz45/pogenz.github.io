@@ -54,22 +54,103 @@ function Wait-ForNetworkReady {
     return $false
 }
 
+function Resolve-EmulatorPython {
+    param([string]$RootDir)
+    $candidates = @(
+        (Join-Path $RootDir ".venv\Scripts\python.exe")
+    )
+    if ($env:LOCALAPPDATA) {
+        $candidates += (Join-Path $env:LOCALAPPDATA "Programs\Python\Python310\python.exe")
+        $candidates += (Join-Path $env:LOCALAPPDATA "Programs\Python\Python311\python.exe")
+        $candidates += (Join-Path $env:LOCALAPPDATA "Programs\Python\Python312\python.exe")
+    }
+    foreach ($cmdName in @("python", "python3")) {
+        $cmd = Get-Command $cmdName -ErrorAction SilentlyContinue
+        if ($cmd -and $cmd.Source) {
+            $candidates += $cmd.Source
+        }
+    }
+
+    $seen = @{}
+    foreach ($cand in $candidates) {
+        if (-not $cand -or $seen.ContainsKey($cand)) { continue }
+        $seen[$cand] = $true
+        $exists = $false
+        try { $exists = Test-Path $cand -ErrorAction Stop } catch { $exists = $false }
+        if (-not $exists) { continue }
+        try {
+            & $cand -c "import pydantic, edge_tts, PIL, requests, rich" 2>$null | Out-Null
+            if ($LASTEXITCODE -eq 0) {
+                return $cand
+            }
+        } catch {}
+    }
+    throw "Khong tim thay Python kha dung (can pydantic, edge_tts, PIL, requests, rich) cho user '$env:USERNAME'."
+}
+
+function Resolve-EmulatorNodeDir {
+    $candidates = @()
+    if ($env:NODE_DIR) {
+        $candidates += $env:NODE_DIR
+    }
+    if ($env:LOCALAPPDATA) {
+        $programsDir = Join-Path $env:LOCALAPPDATA "Programs"
+        try {
+            if (Test-Path $programsDir -ErrorAction Stop) {
+                Get-ChildItem -Path $programsDir -Directory -Filter "nodejs*" -ErrorAction SilentlyContinue |
+                    Sort-Object Name -Descending |
+                    ForEach-Object { $candidates += $_.FullName }
+            }
+        } catch {}
+    }
+    $cmd = Get-Command node -ErrorAction SilentlyContinue
+    if ($cmd -and $cmd.Source) {
+        $candidates += (Split-Path -Parent $cmd.Source)
+    }
+    $candidates += "C:\Program Files\nodejs"
+
+    $seen = @{}
+    foreach ($dir in $candidates) {
+        if (-not $dir -or $seen.ContainsKey($dir)) { continue }
+        $seen[$dir] = $true
+        $nodeBin = Join-Path $dir "node.exe"
+        $npxBin = Join-Path $dir "npx.cmd"
+        $ok = $false
+        try {
+            $ok = (Test-Path $nodeBin -ErrorAction Stop) -and (Test-Path $npxBin -ErrorAction Stop)
+        } catch {
+            $ok = $false
+        }
+        if ($ok) {
+            return $dir
+        }
+    }
+    return $null
+}
+
 $ProjectRoot = "d:\Project\AI_video_tiktok"
-$PythonExe = "C:\Users\nghialt2\AppData\Local\Programs\Python\Python310\python.exe"
+$PythonExe = Resolve-EmulatorPython -RootDir $ProjectRoot
+$PythonDir = Split-Path -Parent $PythonExe
+$NodeDir = Resolve-EmulatorNodeDir
 $LogDir = Join-Path $ProjectRoot "output\emulator_news\logs"
 $LockFile = Join-Path $LogDir ".pipeline.lock"
 
 # Ensure tool binaries are always resolvable inside Windows Task Scheduler's minimal environment
 $RequiredDirs = @(
-    "C:\Users\nghialt2\AppData\Local\Programs\Python\Python310",
-    "C:\Users\nghialt2\AppData\Local\Programs\Python\Python310\Scripts",
-    "C:\Program Files\nodejs",
+    $NodeDir,
+    $PythonDir,
+    (Join-Path $PythonDir "Scripts"),
     "D:\App\ffmpeg\ffmpeg-8.0.1-essentials_build\bin"
-)
+) | Where-Object { $_ }
 foreach ($d in $RequiredDirs) {
-    if ((Test-Path $d) -and ($env:PATH -notlike "*$d*")) {
+    $okDir = $false
+    try { $okDir = Test-Path $d -ErrorAction Stop } catch { $okDir = $false }
+    if ($okDir -and ($env:PATH -notlike "*$d*")) {
         $env:PATH = "$d;$env:PATH"
     }
+}
+if ($NodeDir) {
+    $env:NODE_DIR = $NodeDir
 }
 
 $env:PYTHONIOENCODING = "utf-8"

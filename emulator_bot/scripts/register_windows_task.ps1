@@ -23,6 +23,7 @@ foreach ($t in $Times) {
 $settings = New-ScheduledTaskSettingsSet `
     -AllowStartIfOnBatteries `
     -DontStopIfGoingOnBatteries `
+    -WakeToRun `
     -StartWhenAvailable `
     -MultipleInstances IgnoreNew `
     -ExecutionTimeLimit (New-TimeSpan -Minutes 45)
@@ -32,20 +33,37 @@ $principal = New-ScheduledTaskPrincipal `
     -LogonType Interactive `
     -RunLevel Limited
 
-Register-ScheduledTask `
-    -TaskName $TaskName `
-    -Action $action `
-    -Trigger $triggers `
-    -Settings $settings `
-    -Principal $principal `
-    -Description "Tu dong quet tin gia lap/APKVision, dung video Remotion v4 (Rubric >= 80) va tu dong dang len YouTube + TikTok luc 02:00, 08:00, 14:00, 20:00 hang ngay." `
-    -Force | Out-Null
+$desc = "Tu dong quet tin gia lap/APKVision, dung video Remotion v4 (Rubric >= 80) va tu dong dang len YouTube + TikTok luc 02:00, 08:00, 14:00, 20:00 hang ngay."
+$RegisteredName = $TaskName
 
-$task = Get-ScheduledTask -TaskName $TaskName
-$info = Get-ScheduledTaskInfo -TaskName $TaskName
+try {
+    Register-ScheduledTask `
+        -TaskName $RegisteredName `
+        -Action $action `
+        -Trigger $triggers `
+        -Settings $settings `
+        -Principal $principal `
+        -Description $desc `
+        -Force -ErrorAction Stop | Out-Null
+} catch {
+    # Neu task ten goc thuoc user khac (Access denied), dang ky ten rieng cho user hien tai
+    $RegisteredName = "${TaskName}_$($env:USERNAME)"
+    Register-ScheduledTask `
+        -TaskName $RegisteredName `
+        -Action $action `
+        -Trigger $triggers `
+        -Settings $settings `
+        -Principal $principal `
+        -Description $desc `
+        -Force -ErrorAction Stop | Out-Null
+}
+
+$task = Get-ScheduledTask -TaskName $RegisteredName
+$info = Get-ScheduledTaskInfo -TaskName $RegisteredName
 
 [PSCustomObject]@{
     TaskName      = $task.TaskName
+    User          = $env:USERNAME
     State         = $task.State
     NextRunTime   = $info.NextRunTime
     TriggerCount  = $task.Triggers.Count

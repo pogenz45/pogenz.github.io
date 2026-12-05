@@ -151,6 +151,64 @@ def find_remotion_chrome() -> Path | None:
     return None
 
 
+def find_npx() -> Path:
+    """Resolve accessible npx binary (npx.cmd on Windows), avoiding broken/foreign junctions."""
+    npx_names = ("npx.cmd", "npx") if os.name == "nt" else ("npx",)
+
+    def _accessible_file(p: Path) -> bool:
+        try:
+            return p.is_file()
+        except OSError:
+            return False
+
+    env_npx = os.getenv("NPX_BIN", "").strip()
+    if env_npx and _accessible_file(Path(env_npx)):
+        return Path(env_npx)
+
+    env_node_dir = os.getenv("NODE_DIR", "").strip()
+    candidate_dirs: list[Path] = []
+    if env_node_dir:
+        candidate_dirs.append(Path(env_node_dir))
+
+    # User-local Node installs first (e.g., %LOCALAPPDATA%\Programs\nodejs_v20)
+    local_app = os.getenv("LOCALAPPDATA", "").strip()
+    if local_app:
+        programs_dir = Path(local_app) / "Programs"
+        try:
+            if programs_dir.is_dir():
+                for sub in sorted(programs_dir.glob("nodejs*"), reverse=True):
+                    candidate_dirs.append(sub)
+        except OSError:
+            pass
+
+    for name in npx_names:
+        found = shutil.which(name)
+        if found:
+            fp = Path(found)
+            if _accessible_file(fp):
+                # Also verify sibling node.exe is accessible on Windows
+                if os.name != "nt" or _accessible_file(fp.parent / "node.exe"):
+                    return fp
+
+    if os.name == "nt":
+        candidate_dirs.append(Path(r"C:\Program Files\nodejs"))
+
+    for d in candidate_dirs:
+        try:
+            if not d.is_dir():
+                continue
+        except OSError:
+            continue
+        if os.name == "nt" and not _accessible_file(d / "node.exe"):
+            continue
+        for name in npx_names:
+            cand = d / name
+            if _accessible_file(cand):
+                return cand
+
+    raise RuntimeError("Không tìm thấy `npx` / Node.js khả dụng trong PATH hoặc %LOCALAPPDATA%\\Programs\\nodejs*.")
+
+
 def is_remotion_ready() -> bool:
     """Return True if remotion_renderer/node_modules and package.json are installed."""
     return (REMOTION_DIR / "package.json").exists() and (REMOTION_DIR / "node_modules" / "remotion").exists()

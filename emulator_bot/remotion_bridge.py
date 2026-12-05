@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import re
 import shutil
 import subprocess
@@ -20,6 +21,7 @@ from emulator_bot.config import (
     REMOTION_DIR,
     VIDEO_FPS,
     find_ffmpeg,
+    find_npx,
     find_remotion_chrome,
     is_remotion_ready,
 )
@@ -423,7 +425,11 @@ def render_remotion_video(
 
     # 4. Invoke Remotion CLI to render 1080x1920 30fps H.264 raw master
     raw_mp4 = work_dir / f"{slug}_remotion_raw.mp4"
-    npx_bin = shutil.which("npx.cmd") or shutil.which("npx") or "npx"
+    npx_path = find_npx()
+    npx_bin = str(npx_path)
+    remotion_env = os.environ.copy()
+    node_dir_str = str(npx_path.parent)
+    remotion_env["PATH"] = f"{node_dir_str}{os.pathsep}{remotion_env.get('PATH', '')}"
     render_cmd = [
         npx_bin,
         "remotion",
@@ -441,7 +447,7 @@ def render_remotion_video(
     ]
     cover_png_path: Path | None = None
     try:
-        proc = subprocess.run(render_cmd, cwd=str(REMOTION_DIR), capture_output=True, text=True)
+        proc = subprocess.run(render_cmd, cwd=str(REMOTION_DIR), env=remotion_env, capture_output=True, text=True)
         if proc.returncode != 0:
             raise RuntimeError(
                 f"Remotion render thất bại (exit={proc.returncode}):\n{proc.stderr[-1800:]}\n{proc.stdout[-800:]}"
@@ -460,7 +466,7 @@ def render_remotion_video(
                 f"--props={cover_props_json.resolve()}",
                 "--log=error",
             ]
-            proc_still = subprocess.run(still_cmd, cwd=str(REMOTION_DIR), capture_output=True, text=True)
+            proc_still = subprocess.run(still_cmd, cwd=str(REMOTION_DIR), env=remotion_env, capture_output=True, text=True)
             if proc_still.returncode != 0:
                 cover_png_path = None
     finally:
