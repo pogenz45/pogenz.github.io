@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from .schemas import ActorTrack, CameraTrack, MotionProject, MotionScene, VOICE_PROFILES, WorldProp
 from .series_bunker_s1 import build_bunker_s1_ep01
+from .series_bunker_s1_episodes import BUNKER_S1_EPISODES_2_TO_7
 
 
 def build_bach_dang_938_demo(*, ratio: str = "9:16", language: str = "vi") -> MotionProject:
@@ -470,4 +471,5 @@ DEMO_BUILDERS = {
     "bach_dang_938": build_bach_dang_938_demo,
     "white_room_72h": build_white_room_72h_demo,
     "bunker_s1_ep01": build_bunker_s1_ep01,
+    **BUNKER_S1_EPISODES_2_TO_7,
 }

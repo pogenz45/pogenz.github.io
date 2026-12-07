@@ -113,6 +113,48 @@ def _cmd_render_json(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_render_series(args: argparse.Namespace) -> int:
+    ep_nums: list[int] = []
+    for part in str(args.episodes).split(","):
+        part = part.strip()
+        if not part:
+            continue
+        if "-" in part:
+            lo, hi = part.split("-", 1)
+            ep_nums.extend(range(int(lo), int(hi) + 1))
+        else:
+            ep_nums.append(int(part))
+    ratios = [r.strip() for r in str(args.ratios).split(",") if r.strip()]
+    results: list[dict] = []
+    for ep in ep_nums:
+        key = f"bunker_s1_ep{ep:02d}"
+        if key not in DEMO_BUILDERS:
+            raise ValueError(f"Không tìm thấy tập '{key}' trong DEMO_BUILDERS.")
+        for ratio in ratios:
+            proj = DEMO_BUILDERS[key](ratio=ratio, language=args.lang)
+            out_dir = Path(args.output_root) / proj.slug
+            mp4 = out_dir / "demo_video_60fps.mp4"
+            if args.skip_existing and mp4.exists() and mp4.stat().st_size > 1_000_000:
+                print(f"[SKIP] {proj.slug} đã tồn tại ({mp4.stat().st_size / 1_048_576:.2f} MB)", flush=True)
+                results.append({"slug": proj.slug, "skipped": True, "video_path": str(mp4)})
+                continue
+            print(f"[RENDER] {proj.slug} ({ratio} @ {args.fps}fps)...", flush=True)
+            res = render_canvas_motion_video(
+                proj,
+                out_dir,
+                fps=args.fps,
+                workers=args.workers,
+                use_synthetic_voice=args.synthetic_voice,
+            )
+            print(
+                f"[DONE] {proj.slug}: {res['duration_sec']:.2f}s | {res['resolution']} | {res['total_frames']}f",
+                flush=True,
+            )
+            results.append(res)
+    print(json.dumps({"rendered_count": len(results), "items": results}, ensure_ascii=False, indent=2))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -148,6 +190,17 @@ def main(argv: list[str] | None = None) -> int:
     p_js.add_argument("--output-root", type=Path, default=None)
     p_js.add_argument("--synthetic-voice", action="store_true")
     p_js.set_defaults(func=_cmd_render_json)
+
+    p_ser = sub.add_parser("render-series", help="Render hàng loạt nhiều tập Series Hầm Trú Ẩn Số 7 cho cả TikTok & YouTube")
+    p_ser.add_argument("--episodes", default="1-7", help="Dải tập, ví dụ '2-7' hoặc '2,3,4'")
+    p_ser.add_argument("--ratios", default="9:16,16:9-hd", help="Danh sách tỷ lệ, ví dụ '9:16,16:9-hd'")
+    p_ser.add_argument("--lang", choices=["vi", "en"], default="vi")
+    p_ser.add_argument("--fps", type=int, default=60)
+    p_ser.add_argument("--workers", type=int, default=4)
+    p_ser.add_argument("--skip-existing", action="store_true")
+    p_ser.add_argument("--synthetic-voice", action="store_true")
+    p_ser.add_argument("--output-root", type=Path, default=MOTION_OUTPUT_ROOT)
+    p_ser.set_defaults(func=_cmd_render_series)
 
     args = parser.parse_args(argv)
     return int(args.func(args))

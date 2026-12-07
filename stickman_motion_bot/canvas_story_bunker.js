@@ -276,6 +276,79 @@
       ctx.moveTo(-11 * sc, -4 * sc); ctx.lineTo(11 * sc, -4 * sc);
       ctx.moveTo(-11 * sc, 4 * sc); ctx.lineTo(6 * sc, 4 * sc);
       ctx.stroke();
+    } else if (prop === "nfc_meal_box") {
+      ctx.rotate(Math.sin(t * 3.5) * 0.04);
+      roundRect(-24 * sc, -16 * sc, 48 * sc, 28 * sc, 5 * sc);
+      ctx.fillStyle = "#ea580c";
+      ctx.fill();
+      ctx.strokeStyle = "#0f172a";
+      ctx.lineWidth = 2.2 * sc;
+      ctx.stroke();
+      // Glowing cyan NFC chip badge
+      ctx.save();
+      ctx.fillStyle = "#38bdf8";
+      ctx.shadowColor = "#38bdf8";
+      ctx.shadowBlur = 10 * sc;
+      roundRect(-10 * sc, -10 * sc, 20 * sc, 16 * sc, 3 * sc);
+      ctx.fill();
+      ctx.restore();
+      ctx.fillStyle = "#0f172a";
+      ctx.font = `900 ${Math.round(9 * sc)}px "Consolas", monospace`;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("NFC", 0, -2 * sc);
+    } else if (prop === "water_bottle") {
+      ctx.rotate(f * 0.12);
+      ctx.save();
+      ctx.shadowColor = "rgba(52,211,153,0.65)";
+      ctx.shadowBlur = 12 * sc;
+      roundRect(-9 * sc, -22 * sc, 18 * sc, 34 * sc, 5 * sc);
+      ctx.fillStyle = "rgba(52,211,153,0.85)";
+      ctx.fill();
+      ctx.restore();
+      ctx.strokeStyle = "#0f172a";
+      ctx.lineWidth = 2 * sc;
+      ctx.stroke();
+      ctx.fillStyle = "#e2e8f0";
+      ctx.fillRect(-5 * sc, -28 * sc, 10 * sc, 6 * sc);
+    } else if (prop === "vent_map") {
+      ctx.rotate(-0.1 + Math.sin(t * 3) * 0.04);
+      ctx.save();
+      ctx.shadowColor = "rgba(56,189,248,0.6)";
+      ctx.shadowBlur = 12 * sc;
+      roundRect(-24 * sc, -16 * sc, 48 * sc, 32 * sc, 4 * sc);
+      ctx.fillStyle = "#0c4a6e";
+      ctx.fill();
+      ctx.restore();
+      ctx.strokeStyle = "#38bdf8";
+      ctx.lineWidth = 2 * sc;
+      ctx.stroke();
+      ctx.strokeStyle = "#bae6fd";
+      ctx.lineWidth = 1.6 * sc;
+      ctx.beginPath();
+      ctx.moveTo(-16 * sc, -6 * sc); ctx.lineTo(14 * sc, -6 * sc); ctx.lineTo(14 * sc, 8 * sc);
+      ctx.moveTo(-4 * sc, -6 * sc); ctx.lineTo(-4 * sc, 10 * sc);
+      ctx.stroke();
+    } else if (prop === "ballot_tablet") {
+      roundRect(-16 * sc, -22 * sc, 32 * sc, 42 * sc, 5 * sc);
+      ctx.fillStyle = "#0f172a";
+      ctx.fill();
+      ctx.strokeStyle = "#facc15";
+      ctx.lineWidth = 2.2 * sc;
+      ctx.stroke();
+      ctx.fillStyle = "#38bdf8";
+      ctx.fillRect(-10 * sc, -14 * sc, 20 * sc, 24 * sc);
+    } else if (prop === "gold_keycard") {
+      ctx.save();
+      ctx.shadowColor = "rgba(250,204,21,0.8)";
+      ctx.shadowBlur = 14 * sc;
+      roundRect(-18 * sc, -11 * sc, 36 * sc, 22 * sc, 4 * sc);
+      ctx.fillStyle = "#facc15";
+      ctx.fill();
+      ctx.restore();
+      ctx.strokeStyle = "#78350f";
+      ctx.lineWidth = 2 * sc;
+      ctx.stroke();
     }
     ctx.restore();
   }
@@ -702,14 +775,17 @@
     const isNight = roomType === "bunker_night_corridor";
     const isTwist = roomType === "bunker_twist_blueprint";
     const isCafe = roomType === "bunker_cafeteria";
+    const isInterrog = roomType === "bunker_interrogation";
+    const isBlackout = roomType === "bunker_blackout";
+    const isVault = roomType === "bunker_core_vault";
 
     // Palette per bunker room
-    const ceilTop = isTwist ? "#050a18" : isNight ? "#060c19" : isCafe ? "#172030" : "#111827";
-    const ceilBot = isTwist ? "#0b1730" : isNight ? "#0d1a30" : isCafe ? "#243044" : "#1e293b";
-    const wallSide0 = isTwist ? "#071022" : isNight ? "#081224" : "#151f30";
-    const wallSide1 = isTwist ? "#0f1e3b" : isNight ? "#12213b" : "#273449";
-    const back0 = isTwist ? "#0e2040" : isNight ? "#10213d" : isCafe ? "#2d3b52" : "#263347";
-    const back1 = isTwist ? "#071124" : isNight ? "#091326" : "#172031";
+    const ceilTop = isBlackout ? "#02040a" : isTwist ? "#050a18" : isVault ? "#120d05" : isNight ? "#060c19" : isCafe ? "#172030" : "#111827";
+    const ceilBot = isBlackout ? "#050a14" : isTwist ? "#0b1730" : isVault ? "#231909" : isNight ? "#0d1a30" : isCafe ? "#243044" : "#1e293b";
+    const wallSide0 = isBlackout ? "#030711" : isTwist ? "#071022" : isVault ? "#181207" : isNight ? "#081224" : "#151f30";
+    const wallSide1 = isBlackout ? "#071020" : isTwist ? "#0f1e3b" : isVault ? "#2c200d" : isNight ? "#12213b" : "#273449";
+    const back0 = isBlackout ? "#060e1c" : isTwist ? "#0e2040" : isVault ? "#291e0c" : isInterrog ? "#222e42" : isNight ? "#10213d" : isCafe ? "#2d3b52" : "#263347";
+    const back1 = isBlackout ? "#02050c" : isTwist ? "#071124" : isVault ? "#120c04" : isNight ? "#091326" : "#172031";
 
     // Ceiling
     const gC = ctx.createLinearGradient(0, 0, 0, by);
@@ -905,6 +981,78 @@
       ctx.lineTo(scanX - 95 * S, floorLine + 40 * S);
       ctx.closePath();
       ctx.fill();
+      ctx.restore();
+    }
+
+    // Interrogation Chamber Reinforced Center Glass Divider (Ep 4!)
+    if (isInterrog) {
+      const gx = W * 0.5;
+      ctx.save();
+      const gGlass = ctx.createLinearGradient(gx - 18 * S, by, gx + 18 * S, floorLine + 95 * S);
+      gGlass.addColorStop(0, "rgba(56,189,248,0.28)");
+      gGlass.addColorStop(0.5, "rgba(186,230,253,0.14)");
+      gGlass.addColorStop(1, "rgba(56,189,248,0.34)");
+      ctx.fillStyle = gGlass;
+      ctx.fillRect(gx - 12 * S, by + 20 * S, 24 * S, floorLine - by + 85 * S);
+      ctx.strokeStyle = "#38bdf8";
+      ctx.lineWidth = 3 * S;
+      ctx.beginPath();
+      ctx.moveTo(gx, by + 20 * S);
+      ctx.lineTo(gx, floorLine + 105 * S);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    // Blackout 1m² Glowing Neon Safe Floor Tiles (Ep 5!)
+    if (isBlackout) {
+      const tiles = cue.floor_tiles || [240, 500, 760];
+      const tileY = floorLine + (IS_PORTRAIT ? 65 : 22) * S;
+      tiles.forEach((txW, idx) => {
+        const tx = worldToStageX(txW);
+        const isDanger = cue.danger_tile_idx === idx;
+        const tCol = isDanger ? "#ef4444" : "#22d3ee";
+        ctx.save();
+        ctx.strokeStyle = tCol;
+        ctx.shadowColor = tCol;
+        ctx.shadowBlur = 18 * S;
+        ctx.lineWidth = 3.5 * S;
+        ctx.beginPath();
+        ctx.moveTo(tx - 62 * S, tileY - 18 * S);
+        ctx.lineTo(tx + 62 * S, tileY - 18 * S);
+        ctx.lineTo(tx + 82 * S, tileY + 18 * S);
+        ctx.lineTo(tx - 82 * S, tileY + 18 * S);
+        ctx.closePath();
+        ctx.fillStyle = isDanger ? "rgba(239,68,68,0.16)" : "rgba(34,211,238,0.14)";
+        ctx.fill();
+        ctx.stroke();
+        ctx.restore();
+      });
+    }
+
+    // Grand Core Vault Golden Spotlights & Central Emblem (Ep 6-7!)
+    if (isVault) {
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const gSpot = ctx.createLinearGradient(W * 0.5, by, W * 0.5, floorLine + 80 * S);
+      gSpot.addColorStop(0, "rgba(250,204,21,0.30)");
+      gSpot.addColorStop(0.7, "rgba(250,204,21,0.08)");
+      gSpot.addColorStop(1, "rgba(250,204,21,0)");
+      ctx.fillStyle = gSpot;
+      ctx.beginPath();
+      ctx.moveTo(W * 0.35, by);
+      ctx.lineTo(W * 0.65, by);
+      ctx.lineTo(W * 0.85, floorLine + 80 * S);
+      ctx.lineTo(W * 0.15, floorLine + 80 * S);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+      // Giant Golden Vault Ring on back wall
+      ctx.save();
+      ctx.strokeStyle = "rgba(250,204,21,0.34)";
+      ctx.lineWidth = 5 * S;
+      ctx.beginPath();
+      ctx.arc(W * 0.5, floorLine - (IS_PORTRAIT ? 155 : 105) * S, (IS_PORTRAIT ? 128 : 88) * S, 0, Math.PI * 2);
+      ctx.stroke();
       ctx.restore();
     }
 
@@ -1162,7 +1310,7 @@
       ctx.font = `800 ${Math.round((IS_PORTRAIT ? 18 : 14) * S)}px "Consolas", monospace`;
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
-      ctx.fillText("🔍 PHÓNG TO DÒNG CHỮ NHỎ GÓC BẢNG LUẬT", 0, -ch * 0.25);
+      ctx.fillText(cue.twist_badge_title || "🔍 PHÓNG TO DÒNG CHỮ NHỎ GÓC BẢNG LUẬT", 0, -ch * 0.25);
 
       ctx.fillStyle = "#facc15";
       let fLine = Math.round((IS_PORTRAIT ? 23 : 19) * S);
@@ -1176,8 +1324,253 @@
       ctx.fillText(txt, 0, ch * 0.16);
       ctx.restore();
 
-      const curDb = 95 - Math.abs(Math.sin(t * 18)) * 4;
-      drawDecibelMeter(cx, midY + (IS_PORTRAIT ? 132 : 70) * S, (IS_PORTRAIT ? 620 : 520) * S, (IS_PORTRAIT ? 88 : 56) * S, curDb, 60, t);
+      const subMode = cue.twist_sub_widget || "db";
+      if (subMode === "db") {
+        const curDb = 95 - Math.abs(Math.sin(t * 18)) * 4;
+        drawDecibelMeter(cx, midY + (IS_PORTRAIT ? 132 : 70) * S, (IS_PORTRAIT ? 620 : 520) * S, (IS_PORTRAIT ? 88 : 56) * S, curDb, 60, t);
+      } else if (cue.twist_sub_banner) {
+        const spB = springStep(t - 0.5, 195, 17);
+        const bw2 = (IS_PORTRAIT ? 620 : 560) * S;
+        const bh2 = (IS_PORTRAIT ? 66 : 46) * S;
+        ctx.save();
+        ctx.translate(cx, midY + (IS_PORTRAIT ? 124 : 68) * S);
+        ctx.scale(spB, spB);
+        roundRect(-bw2 / 2, -bh2 / 2, bw2, bh2, 14 * S);
+        ctx.fillStyle = cue.twist_sub_color || "#dc2626";
+        ctx.fill();
+        ctx.strokeStyle = "#fde047";
+        ctx.lineWidth = 2.4 * S;
+        ctx.stroke();
+        ctx.fillStyle = "#ffffff";
+        ctx.font = `900 ${Math.round((IS_PORTRAIT ? 24 : 18) * S)}px "Segoe UI", sans-serif`;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(cue.twist_sub_banner, 0, 1 * S);
+        ctx.restore();
+      }
+    } else if (wType === "ration_counter") {
+      // Ep 2: 50 NFC Meal Boxes vs 74 Survivors progress bar + status pill
+      const totalNeed = cue.ration_need || 74;
+      const avail = cue.ration_avail_end != null
+        ? Math.round(lerp(cue.ration_avail ?? 50, cue.ration_avail_end, easeOutCubic(clamp(u * 1.4))))
+        : (cue.ration_avail ?? 50);
+      const ratio = clamp(avail / Math.max(1, totalNeed));
+      const bw = (IS_PORTRAIT ? 660 : 580) * S;
+      const bh = (IS_PORTRAIT ? 96 : 66) * S;
+      ctx.save();
+      roundRect(cx - bw / 2, midY - (IS_PORTRAIT ? 10 : 12) * S - bh / 2, bw, bh, 14 * S);
+      ctx.fillStyle = "rgba(9,13,24,0.94)";
+      ctx.fill();
+      ctx.strokeStyle = ratio < 0.75 ? "#ef4444" : "#10b981";
+      ctx.lineWidth = 2.8 * S;
+      ctx.stroke();
+
+      const barX = cx - bw / 2 + 24 * S;
+      const barW = bw - 48 * S;
+      const barY = midY - (IS_PORTRAIT ? 10 : 12) * S + (IS_PORTRAIT ? 8 : 6) * S;
+      const barH = (IS_PORTRAIT ? 24 : 18) * S;
+      roundRect(barX, barY, barW, barH, 8 * S);
+      ctx.fillStyle = "rgba(239,68,68,0.28)";
+      ctx.fill();
+      roundRect(barX, barY, Math.max(16 * S, barW * ratio), barH, 8 * S);
+      ctx.fillStyle = ratio < 0.75 ? "#f97316" : "#10b981";
+      ctx.fill();
+
+      ctx.fillStyle = "#facc15";
+      ctx.font = `900 ${Math.round((IS_PORTRAIT ? 28 : 21) * S)}px "Consolas", monospace`;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "middle";
+      ctx.fillText(`SUẤT CƠM NFC: ${avail} / ${totalNeed}`, barX, barY - (IS_PORTRAIT ? 24 : 18) * S);
+      ctx.textAlign = "right";
+      ctx.fillStyle = "#ef4444";
+      ctx.fillText(cue.ration_tag || `THIẾU ${Math.max(0, totalNeed - avail)} SUẤT!`, barX + barW, barY - (IS_PORTRAIT ? 24 : 18) * S);
+      ctx.restore();
+
+      if (cue.rule_sub) {
+        const sp = springStep(t - 0.5, 190, 17);
+        ctx.save();
+        ctx.translate(cx, midY + (IS_PORTRAIT ? 96 : 56) * S);
+        ctx.scale(sp, sp);
+        roundRect(-300 * S, -24 * S, 600 * S, 48 * S, 24 * S);
+        ctx.fillStyle = "rgba(127,29,29,0.92)";
+        ctx.fill();
+        ctx.strokeStyle = "#f97316";
+        ctx.lineWidth = 2.2 * S;
+        ctx.stroke();
+        ctx.fillStyle = "#ffffff";
+        ctx.font = `800 ${Math.round((IS_PORTRAIT ? 21 : 16) * S)}px "Segoe UI", sans-serif`;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(cue.rule_sub, 0, 1 * S);
+        ctx.restore();
+      }
+    } else if (wType === "sleep_bpm_monitor") {
+      // Ep 3: Live 60 FPS ECG Heartbeat / Sleep Detector Monitor
+      const bpm = Math.round(lerp(cue.bpm_start ?? 74, cue.bpm_end ?? 48, easeInOutSine(u)) + Math.sin(t * 5) * 1.5);
+      const danger = bpm <= 54;
+      const accent = danger ? "#ef4444" : "#22d3ee";
+      const mw = (IS_PORTRAIT ? 660 : 580) * S;
+      const mh = (IS_PORTRAIT ? 124 : 84) * S;
+      const mx = cx - mw / 2;
+      const my = midY + (IS_PORTRAIT ? 4 : -4) * S - mh / 2;
+      ctx.save();
+      roundRect(mx, my, mw, mh, 16 * S);
+      ctx.fillStyle = "rgba(9,13,24,0.95)";
+      ctx.fill();
+      ctx.strokeStyle = accent;
+      ctx.lineWidth = 2.8 * S;
+      ctx.stroke();
+
+      // ECG waveform left 62%
+      const traceW = mw * 0.60;
+      const midEcg = my + mh * 0.54;
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(mx + 14 * S, my + 10 * S, traceW, mh - 20 * S);
+      ctx.clip();
+      ctx.strokeStyle = accent;
+      ctx.shadowColor = accent;
+      ctx.shadowBlur = 10 * S;
+      ctx.lineWidth = 3 * S;
+      ctx.beginPath();
+      const freq = danger ? 1.0 : 1.7;
+      for (let px = 0; px <= traceW; px += 4 * S) {
+        const ph = ((px / (130 * S)) - t * freq) % 1.0;
+        const pN = ph < 0 ? ph + 1 : ph;
+        let yo = 0;
+        if (pN > 0.22 && pN < 0.26) yo = 10 * S;
+        else if (pN >= 0.26 && pN < 0.31) yo = -(IS_PORTRAIT ? 38 : 26) * S * Math.sin(((pN - 0.26) / 0.05) * Math.PI);
+        else if (pN >= 0.31 && pN < 0.35) yo = 12 * S;
+        if (px === 0) ctx.moveTo(mx + 14 * S + px, midEcg + yo);
+        else ctx.lineTo(mx + 14 * S + px, midEcg + yo);
+      }
+      ctx.stroke();
+      ctx.restore();
+
+      ctx.textAlign = "right";
+      ctx.textBaseline = "middle";
+      ctx.fillStyle = accent;
+      ctx.font = `900 ${Math.round((IS_PORTRAIT ? 40 : 30) * S)}px "Consolas", monospace`;
+      ctx.fillText(`${bpm} BPM`, mx + mw - 20 * S, my + mh * 0.38);
+      ctx.fillStyle = danger ? "#fca5a5" : "#94a3b8";
+      ctx.font = `800 ${Math.round((IS_PORTRAIT ? 18 : 13) * S)}px "Segoe UI", sans-serif`;
+      ctx.fillText(cue.bpm_label || (danger ? "CẢNH BÁO NGỦ GỤC!" : "TRẠNG THÁI TỈNH"), mx + mw - 20 * S, my + mh * 0.74);
+      ctx.restore();
+
+      if (cue.rule_sub) {
+        const sp = springStep(t - 0.4, 190, 17);
+        ctx.save();
+        ctx.translate(cx, midY + (IS_PORTRAIT ? 112 : 66) * S);
+        ctx.scale(sp, sp);
+        roundRect(-290 * S, -22 * S, 580 * S, 44 * S, 22 * S);
+        ctx.fillStyle = danger ? "rgba(220,38,38,0.92)" : "rgba(15,23,42,0.92)";
+        ctx.fill();
+        ctx.strokeStyle = accent;
+        ctx.lineWidth = 2 * S;
+        ctx.stroke();
+        ctx.fillStyle = "#ffffff";
+        ctx.font = `800 ${Math.round((IS_PORTRAIT ? 20 : 15) * S)}px "Segoe UI", sans-serif`;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(cue.rule_sub, 0, 1 * S);
+        ctx.restore();
+      }
+    } else if (wType === "dilemma_matrix") {
+      // Ep 4 & Ep 7: 2-Choice Game-Theory Matrix (Hợp Tác vs Phản Bội / Chia Đều vs Độc Chiếm)
+      const rows = cue.matrix_rows || [
+        { left: "CẢ HAI HỢP TÁC", right: "CÙNG QUA ẢI", color: "#10b981" },
+        { left: "1 PHẢN · 1 HỢP", right: "KẺ PHẢN LẤY THẺ MIỄN TỬ", color: "#facc15" },
+        { left: "CẢ HAI PHẢN BỘI", right: "LOẠI CẢ HAI NGAY!", color: "#ef4444" },
+      ];
+      const cw = (IS_PORTRAIT ? 680 : 610) * S;
+      const rowH = (IS_PORTRAIT ? 64 : 42) * S;
+      const gap = (IS_PORTRAIT ? 12 : 8) * S;
+      const startY = topY + (IS_PORTRAIT ? 74 : 44) * S;
+      rows.slice(0, 3).forEach((rw, idx) => {
+        const sp = springStep(t - (0.3 + idx * 0.45), 195, 17);
+        if (sp <= 0.01) return;
+        const ry = startY + idx * (rowH + gap) + rowH / 2;
+        ctx.save();
+        ctx.translate(cx, ry);
+        ctx.scale(sp, sp);
+        roundRect(-cw / 2, -rowH / 2, cw, rowH, 12 * S);
+        ctx.fillStyle = "rgba(9,13,24,0.94)";
+        ctx.fill();
+        ctx.strokeStyle = rw.color || "#38bdf8";
+        ctx.lineWidth = 2.6 * S;
+        ctx.stroke();
+        ctx.textBaseline = "middle";
+        ctx.textAlign = "left";
+        ctx.fillStyle = "#ffffff";
+        ctx.font = `900 ${Math.round((IS_PORTRAIT ? 22 : 16) * S)}px "Segoe UI", sans-serif`;
+        ctx.fillText(rw.left || "", -cw / 2 + 22 * S, 1 * S);
+        ctx.textAlign = "right";
+        ctx.fillStyle = rw.color || "#facc15";
+        ctx.font = `900 ${Math.round((IS_PORTRAIT ? 22 : 16) * S)}px "Segoe UI", sans-serif`;
+        ctx.fillText(rw.right || "", cw / 2 - 22 * S, 1 * S);
+        ctx.restore();
+      });
+    } else if (wType === "blackout_radar") {
+      // Ep 5: 12h Blackout + 30s Out-of-Square Countdown Card
+      const bw = (IS_PORTRAIT ? 660 : 580) * S;
+      const bh = (IS_PORTRAIT ? 114 : 78) * S;
+      ctx.save();
+      roundRect(cx - bw / 2, midY - (IS_PORTRAIT ? 4 : 8) * S - bh / 2, bw, bh, 15 * S);
+      ctx.fillStyle = "rgba(3,7,18,0.95)";
+      ctx.fill();
+      ctx.strokeStyle = "#22d3ee";
+      ctx.lineWidth = 2.8 * S;
+      ctx.stroke();
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillStyle = "#22d3ee";
+      ctx.font = `900 ${Math.round((IS_PORTRAIT ? 30 : 22) * S)}px "Consolas", monospace`;
+      ctx.fillText(cue.rule_title || "MẤT ĐIỆN 12 GIỜ · Ô SÁNG 1m²", cx, midY - (IS_PORTRAIT ? 24 : 20) * S);
+      ctx.fillStyle = "#ef4444";
+      ctx.font = `800 ${Math.round((IS_PORTRAIT ? 22 : 16) * S)}px "Segoe UI", sans-serif`;
+      ctx.fillText(cue.rule_sub || "RỜI KHỎI Ô QUÁ 30 GIÂY = LOẠI NGAY!", cx, midY + (IS_PORTRAIT ? 20 : 12) * S);
+      ctx.restore();
+    } else if (wType === "vote_scoreboard") {
+      // Ep 6: Animated Secret Ballot Faction Scoreboard (8 vs 7 -> Faction Collapse!)
+      const vA = Math.round(lerp(cue.votes_a_start ?? 8, cue.votes_a_end ?? 8, easeOutCubic(clamp(u * 1.3))));
+      const vB = Math.round(lerp(cue.votes_b_start ?? 7, cue.votes_b_end ?? 7, easeOutCubic(clamp(u * 1.3))));
+      const bw = (IS_PORTRAIT ? 670 : 590) * S;
+      const bh = (IS_PORTRAIT ? 148 : 102) * S;
+      const bx0 = cx - bw / 2;
+      const by0 = midY + (IS_PORTRAIT ? 16 : 6) * S - bh / 2;
+      ctx.save();
+      roundRect(bx0, by0, bw, bh, 16 * S);
+      ctx.fillStyle = "rgba(9,13,24,0.94)";
+      ctx.fill();
+      ctx.strokeStyle = "#facc15";
+      ctx.lineWidth = 2.6 * S;
+      ctx.stroke();
+
+      const bars = [
+        { lbl: cue.faction_a_label || "PHE HÙNG (#42)", val: vA, col: "#ef4444", y: by0 + bh * 0.32 },
+        { lbl: cue.faction_b_label || "PHE MINH (#07)", val: vB, col: "#38bdf8", y: by0 + bh * 0.72 },
+      ];
+      bars.forEach((b) => {
+        ctx.textAlign = "left";
+        ctx.textBaseline = "middle";
+        ctx.fillStyle = "#ffffff";
+        ctx.font = `800 ${Math.round((IS_PORTRAIT ? 21 : 16) * S)}px "Segoe UI", sans-serif`;
+        ctx.fillText(b.lbl, bx0 + 22 * S, b.y);
+        const trackX = bx0 + bw * 0.38;
+        const trackW = bw * 0.44;
+        const barH = (IS_PORTRAIT ? 24 : 18) * S;
+        roundRect(trackX, b.y - barH / 2, trackW, barH, 6 * S);
+        ctx.fillStyle = "rgba(255,255,255,0.12)";
+        ctx.fill();
+        roundRect(trackX, b.y - barH / 2, Math.max(12 * S, trackW * clamp(b.val / 10)), barH, 6 * S);
+        ctx.fillStyle = b.col;
+        ctx.fill();
+        ctx.textAlign = "right";
+        ctx.fillStyle = b.col;
+        ctx.font = `900 ${Math.round((IS_PORTRAIT ? 25 : 19) * S)}px "Consolas", monospace`;
+        ctx.fillText(`${b.val} PHIẾU`, bx0 + bw - 20 * S, b.y);
+      });
+      ctx.restore();
     } else if (wType === "cliffhanger_poll") {
       // Next Episode Teaser Banner + 2 Interactive Poll Option Cards!
       const bw = (IS_PORTRAIT ? 690 : 610) * S;
@@ -1347,6 +1740,82 @@
           ctx.lineWidth = 1.8 * S;
           ctx.stroke();
         }
+        ctx.restore();
+      } else if (p.prop_type === "ration_crates") {
+        const smashed = p.state === "smashed";
+        const ty = charY - 76 * S;
+        for (let k = 0; k < 3; k++) {
+          ctx.save();
+          ctx.translate(px + (k - 1) * 44 * S, ty - (k === 1 ? 16 * S : 0));
+          if (smashed) ctx.rotate((k - 1) * 0.45);
+          roundRect(-22 * S, -14 * S, 44 * S, 26 * S, 4 * S);
+          ctx.fillStyle = smashed ? "#7f1d1d" : "#ea580c";
+          ctx.fill();
+          ctx.strokeStyle = smashed ? "#ef4444" : "#38bdf8";
+          ctx.lineWidth = 2.2 * S;
+          ctx.stroke();
+          ctx.restore();
+        }
+      } else if (p.prop_type === "choice_pedestals") {
+        const py = charY - 82 * S;
+        [
+          { x: worldToStageX(360), col: "#10b981", lbl: p.label ? p.label.split("|")[0] : "HỢP TÁC" },
+          { x: worldToStageX(640), col: "#ef4444", lbl: p.label && p.label.includes("|") ? p.label.split("|")[1] : "PHẢN BỘI" },
+        ].forEach((b) => {
+          ctx.save();
+          ctx.fillStyle = "#1e293b";
+          ctx.strokeStyle = "#475569";
+          ctx.lineWidth = 2.4 * S;
+          roundRect(b.x - 36 * S, py, 72 * S, 82 * S, 6 * S);
+          ctx.fill(); ctx.stroke();
+          ctx.fillStyle = b.col;
+          ctx.shadowColor = b.col;
+          ctx.shadowBlur = 16 * S;
+          roundRect(b.x - 24 * S, py - 12 * S, 48 * S, 16 * S, 6 * S);
+          ctx.fill();
+          ctx.shadowBlur = 0;
+          ctx.fillStyle = "#ffffff";
+          ctx.font = `900 ${Math.round((IS_PORTRAIT ? 14 : 11) * S)}px "Segoe UI", sans-serif`;
+          ctx.textAlign = "center";
+          ctx.fillText(b.lbl.trim(), b.x, py + 32 * S);
+          ctx.restore();
+        });
+      } else if (p.prop_type === "vent_hatch") {
+        ctx.save();
+        ctx.strokeStyle = "#22d3ee";
+        ctx.shadowColor = "#22d3ee";
+        ctx.shadowBlur = 16 * S;
+        ctx.fillStyle = "rgba(8,51,68,0.88)";
+        ctx.lineWidth = 3 * S;
+        roundRect(px - 58 * S, charY - 14 * S, 116 * S, 24 * S, 5 * S);
+        ctx.fill(); ctx.stroke();
+        ctx.restore();
+      } else if (p.prop_type === "organizer_screen") {
+        const sw = (IS_PORTRAIT ? 280 : 210) * S;
+        const sh = (IS_PORTRAIT ? 185 : 122) * S;
+        const sx = W * 0.5 - sw / 2;
+        const sy = room.floorLine - sh - (IS_PORTRAIT ? 45 : 25) * S;
+        ctx.save();
+        roundRect(sx, sy, sw, sh, 12 * S);
+        ctx.fillStyle = "#04070f";
+        ctx.fill();
+        ctx.strokeStyle = "#facc15";
+        ctx.lineWidth = 3.2 * S;
+        ctx.stroke();
+        // Mysterious hooded organizer silhouette + glowing eyes
+        ctx.fillStyle = "#1e293b";
+        ctx.beginPath(); ctx.arc(W * 0.5, sy + sh * 0.42, sh * 0.22, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath();
+        ctx.moveTo(W * 0.5 - sh * 0.34, sy + sh * 0.92);
+        ctx.quadraticCurveTo(W * 0.5, sy + sh * 0.52, W * 0.5 + sh * 0.34, sy + sh * 0.92);
+        ctx.closePath(); ctx.fill();
+        ctx.fillStyle = "#facc15";
+        ctx.shadowColor = "#facc15";
+        ctx.shadowBlur = 10 * S;
+        ctx.beginPath();
+        ctx.ellipse(W * 0.5 - 12 * S, sy + sh * 0.42, 6 * S, 3 * S, 0, 0, Math.PI * 2);
+        ctx.ellipse(W * 0.5 + 12 * S, sy + sh * 0.42, 6 * S, 3 * S, 0, 0, Math.PI * 2);
+        ctx.fill();
         ctx.restore();
       }
     });
@@ -1605,11 +2074,15 @@
     }
   }
 
-  // --- High-CTR Cover Poster (9:16 TikTok Grid & 16:9 YouTube Thumbnail!) ---
+  // --- High-CTR Cover Poster (Data-Driven for Ep 1..7 on BOTH 9:16 TikTok & 16:9 YouTube!) ---
   function renderCover() {
-    const room = drawBunkerRoom("bunker_hall", { door_mode: "locked_red", alert_level: 0.65, crowd_silhouettes: 8 }, 2.0, 10.0);
+    const firstCue = (DATA.scenes && DATA.scenes[0] && DATA.scenes[0].visual_cue) || {};
+    const cSpec = firstCue.cover_spec || null;
+    const roomName = (cSpec && cSpec.room) || "bunker_hall";
+    const roomCue = (cSpec && cSpec.room_cue) || { door_mode: "locked_red", alert_level: 0.65, crowd_silhouettes: 8 };
+    const room = drawBunkerRoom(roomName, roomCue, 2.0, 10.0);
 
-    // Clean top gradient scrim drawn BEFORE widgets & cover text so 88 dB glows at 100% brightness!
+    // Clean top gradient scrim drawn BEFORE widgets & cover text so hero banner glows at 100% brightness!
     const topScrim = ctx.createLinearGradient(0, 0, 0, H * (IS_PORTRAIT ? 0.27 : 0.34));
     topScrim.addColorStop(0, "rgba(4,7,15,0.94)");
     topScrim.addColorStop(0.76, "rgba(9,13,24,0.72)");
@@ -1617,40 +2090,65 @@
     ctx.fillStyle = topScrim;
     ctx.fillRect(0, 0, W, H * (IS_PORTRAIT ? 0.27 : 0.34));
 
-    // Dramatic bright-red decibel bar mounted clearly beneath subline pill!
+    // Dramatic Center Banner Widget beneath subline pill
     const dbY = IS_PORTRAIT ? room.by + 148 * S : room.by + 168 * S;
-    drawDecibelMeter(W * 0.5, dbY, (IS_PORTRAIT ? 640 : 540) * S, (IS_PORTRAIT ? 104 : 74) * S, 88, 60, 1.4);
+    if (!cSpec || cSpec.banner_type === "db") {
+      drawDecibelMeter(W * 0.5, dbY, (IS_PORTRAIT ? 640 : 540) * S, (IS_PORTRAIT ? 104 : 74) * S, 88, 60, 1.4);
+    } else {
+      // Custom glowing episode hook banner (Rations / Sleep BPM / Dilemma / Blackout / Votes / 10B Finale)
+      const bw = (IS_PORTRAIT ? 660 : 560) * S;
+      const bh = (IS_PORTRAIT ? 104 : 74) * S;
+      const bCol = cSpec.accent || "#ef4444";
+      ctx.save();
+      ctx.shadowColor = bCol;
+      ctx.shadowBlur = 22 * S;
+      roundRect(W * 0.5 - bw / 2, dbY - bh / 2, bw, bh, 16 * S);
+      ctx.fillStyle = "rgba(9,13,24,0.94)";
+      ctx.fill();
+      ctx.shadowBlur = 0;
+      ctx.strokeStyle = bCol;
+      ctx.lineWidth = 3.2 * S;
+      ctx.stroke();
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillStyle = bCol;
+      ctx.font = `900 ${Math.round((IS_PORTRAIT ? 34 : 26) * S)}px "Consolas", monospace`;
+      ctx.fillText(cSpec.banner_big || "", W * 0.5, dbY - (IS_PORTRAIT ? 14 : 11) * S);
+      ctx.fillStyle = "#e2e8f0";
+      ctx.font = `800 ${Math.round((IS_PORTRAIT ? 20 : 15) * S)}px "Segoe UI", sans-serif`;
+      ctx.fillText(cSpec.banner_sub || "", W * 0.5, dbY + (IS_PORTRAIT ? 24 : 18) * S);
+      ctx.restore();
+    }
 
-    // Dramatic Face-Off: Minh (07 - Hero Orange) vs Hùng (42 - Bully Red) in foreground!
+    // Dramatic Face-Off Actors on Cover
     const fy = room.floorLine + (IS_PORTRAIT ? 75 : 26) * S;
     const scHero = (IS_PORTRAIT ? 1.18 : 0.96) * S;
-    drawBunkerStickman({
-      x: W * (IS_PORTRAIT ? 0.34 : 0.28),
-      y: fy,
-      scale: scHero,
-      facing: 1,
-      costume: "hero_07",
-      roleLabel: "07",
-      action: "shush_finger",
-      t: 1.2,
-      emotion: "focused",
-      wristband: "green",
-      lookDx: 260,
-    });
-    drawBunkerStickman({
-      x: W * (IS_PORTRAIT ? 0.66 : 0.72),
-      y: fy,
-      scale: scHero,
-      facing: -1,
-      costume: "bully_42",
-      roleLabel: "42",
-      action: "smirk_provoke",
-      t: 1.2,
-      emotion: "fierce",
-      handProp: "steel_tray",
-      wristband: "red",
-      lookDx: -260,
-      emote: "exclaim",
+    const coverActors = (cSpec && cSpec.actors) || [
+      {
+        xFracP: 0.34, xFracL: 0.28, facing: 1, costume: "hero_07", roleLabel: "07",
+        action: "shush_finger", emotion: "focused", handProp: "none", wristband: "green", lookDx: 260, emote: "none",
+      },
+      {
+        xFracP: 0.66, xFracL: 0.72, facing: -1, costume: "bully_42", roleLabel: "42",
+        action: "smirk_provoke", emotion: "fierce", handProp: "steel_tray", wristband: "red", lookDx: -260, emote: "exclaim",
+      },
+    ];
+    coverActors.forEach((ca) => {
+      drawBunkerStickman({
+        x: W * (IS_PORTRAIT ? ca.xFracP : ca.xFracL),
+        y: fy,
+        scale: scHero * (ca.scale || 1.0),
+        facing: ca.facing || 1,
+        costume: ca.costume || "hero_07",
+        roleLabel: ca.roleLabel || "07",
+        action: ca.action || "idle_talk",
+        t: 1.2,
+        emotion: ca.emotion || "focused",
+        handProp: ca.handProp || "none",
+        wristband: ca.wristband || "green",
+        lookDx: ca.lookDx ?? 200,
+        emote: ca.emote || "none",
+      });
     });
 
     // Top-left Series Pill
@@ -1669,7 +2167,7 @@
     ctx.textBaseline = "middle";
     ctx.fillText(seriesTag, 69 * S, 48 * S + sh / 2 + 1 * S);
 
-    // Top-Right Episode Pill ("TẬP 1/7" — never covered by TikTok bottom-left view count!)
+    // Top-Right Episode Pill ("TẬP 1/7" .. "TẬP 7/7" — never covered by TikTok bottom-left view count!)
     const epTag = (DATA.episodeLabel || "TẬP 1/7").toUpperCase();
     ctx.font = `900 ${Math.round((IS_PORTRAIT ? 26 : 24) * S)}px "Segoe UI", sans-serif`;
     const ew = ctx.measureText(epTag).width + 42 * S;
@@ -1683,9 +2181,13 @@
     ctx.textAlign = "center";
     ctx.fillText(epTag, W - 48 * S - ew / 2, 48 * S + sh / 2 + 1 * S);
 
-    // Giant Auto-Fitted Cover Power Headline (preserve exact scientific 'dB' casing!)
+    // Giant Auto-Fitted Cover Power Headline (preserve exact scientific 'dB', '10s', '1m²' casing!)
     const maxW = W * 0.88;
-    const head = (DATA.thumbnailHeadline || "QUÁ 60 dB LÀ LOẠI!").toUpperCase().replace(/\bDB\b/g, "dB");
+    const head = (DATA.thumbnailHeadline || "QUÁ 60 dB LÀ LOẠI!")
+      .toUpperCase()
+      .replace(/\bDB\b/g, "dB")
+      .replace(/(\d+)S\b/g, "$1s")
+      .replace(/(\d+)M²/g, "$1m²");
     let fHead = Math.round((IS_PORTRAIT ? 106 : 86) * S);
     ctx.font = `900 ${fHead}px "Segoe UI", system-ui, sans-serif`;
     const hw = ctx.measureText(head).width;

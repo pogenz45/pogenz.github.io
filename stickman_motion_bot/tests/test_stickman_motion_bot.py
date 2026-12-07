@@ -12,7 +12,7 @@ if str(WORKSPACE_ROOT) not in sys.path:
 
 from stickman_motion_bot.canvas_engine import find_headless_browser, render_canvas_motion_video
 from stickman_motion_bot.cli import main as cli_main
-from stickman_motion_bot.demo_scripts import build_bach_dang_938_demo, build_white_room_72h_demo
+from stickman_motion_bot.demo_scripts import DEMO_BUILDERS, build_bach_dang_938_demo, build_white_room_72h_demo
 from stickman_motion_bot.series_bunker_s1 import SERIES_BIBLE_S1, build_bunker_s1_ep01, export_series_bible_markdown
 from stickman_motion_bot.ik_rig import compute_actor_world_pos, solve_2bone_ik
 from stickman_motion_bot.renderer import render_motion_frame, render_motion_video, resolve_speech_state
@@ -177,3 +177,33 @@ def test_bunker_s1_ep01_dual_ratio_json_driven_canvas_render(tmp_path: Path) -> 
         assert Path(res["qa_motion_strip_path"]).exists()
         assert res["audio_craft"]["payoff_hits"][0]["sfx"] == "alarm_siren_burst"
         assert res["audio_craft"]["silence_windows"][0]["duration_sec"] == 0.42
+
+
+def test_bunker_s1_all_episodes_2_to_7_dual_ratio_offline_render(tmp_path: Path) -> None:
+    for ep in range(2, 8):
+        key = f"bunker_s1_ep{ep:02d}"
+        assert key in DEMO_BUILDERS
+        for ratio in ("9:16", "16:9"):
+            proj = DEMO_BUILDERS[key](ratio=ratio, language="vi")
+            assert proj.canvas_theme == "bunker_series"
+            assert proj.voice == "vi-VN-NamMinhNeural"
+            assert proj.episode_label == f"TẬP {ep}/7"
+            assert len(proj.scenes) == 9
+            for sc in proj.scenes:
+                sc.duration_hint = 0.55
+            out_dir = tmp_path / f"ep{ep:02d}_{ratio.replace(':', 'x')}"
+            res = render_canvas_motion_video(
+                proj,
+                out_dir,
+                fps=4,
+                workers=2,
+                use_synthetic_voice=True,
+            )
+            assert res["scenes_rendered"] == 9
+            assert Path(res["video_path"]).exists()
+            assert Path(res["video_path"]).stat().st_size > 15_000
+            assert Path(res["cover_path"]).exists()
+            assert Path(res["qa_motion_strip_path"]).exists()
+            assert len(res["audio_craft"]["silence_windows"]) == 1
+            assert res["audio_craft"]["silence_windows"][0]["duration_sec"] == 0.42
+            assert len(res["audio_craft"]["payoff_hits"]) == 1
