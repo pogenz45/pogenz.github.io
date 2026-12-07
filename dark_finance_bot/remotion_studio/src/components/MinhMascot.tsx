@@ -28,17 +28,19 @@ export const MinhMascot: React.FC<MinhMascotProps> = ({
   const frame = useCurrentFrame();
   const palette = ACCENT_PALETTES[accentColor];
 
-  // Organic breathing + voice-driven expressiveness
+  // Calm executive breathing + smoothly low-pass-filtered voice gestures (zero twitch!)
   const v = Math.min(1, Math.max(0, voiceLevel));
-  const breathY = Math.sin(frame * 0.08) * 2.2 - v * 1.4;
-  const headTilt = Math.sin(frame * 0.055) * 1.6 + Math.sin(frame * 0.22) * v * 2.8;
-  const rightArmRot = Math.sin(frame * 0.26) * v * 8.5 + Math.sin(frame * 0.07) * 1.4;
-  const leftArmRot = -Math.sin(frame * 0.21 + 0.8) * v * 5.0;
+  const breathY = Math.sin(frame * 0.045) * 1.5;
+  const headTilt = Math.sin(frame * 0.042) * 1.1 + Math.sin(frame * 0.095) * v * 1.6;
+  const rightArmRot = Math.sin(frame * 0.095) * (1.2 + v * 4.2);
+  const leftArmRot = -Math.sin(frame * 0.08 + 0.8) * (0.8 + v * 2.4);
 
-  // Natural blink every ~3.8 seconds
-  const blinkPhase = frame % 114;
-  const isBlinking = blinkPhase >= 109 && blinkPhase <= 112;
-  const isSpeakingOpen = v > 0.38 && Math.sin(frame * 0.62) > 0.1;
+  // Natural blink every ~4.2 seconds (6-frame smooth closed blink)
+  const blinkPhase = frame % 126;
+  const isBlinking = blinkPhase >= 121 && blinkPhase <= 124;
+  // Smooth continuous mouth openness (zero 10Hz binary strobe)
+  const talkWave = 0.5 + 0.5 * Math.sin(frame * 0.26);
+  const mouthOpen = v > 0.22 ? Math.min(1, (v - 0.22) * 1.6) * talkWave : 0;
 
   // Arm path coordinates based on 10 distinct poses
   let leftArm = "M76 122 L54 168 L62 198";
@@ -217,21 +219,21 @@ export const MinhMascot: React.FC<MinhMascotProps> = ({
           />
           <path d="M84 37 Q100 32 116 39" fill="none" stroke="#475569" strokeWidth={1.6} strokeLinecap="round" />
 
-          {/* Eyebrows */}
+          {/* Calm eyebrows (no per-frame voice twitch) */}
           <line
             x1={86}
-            y1={58 + browOffset - v * 1.2}
+            y1={58 + browOffset}
             x2={95}
-            y2={57 + browOffset - v * 1.2}
+            y2={57 + browOffset}
             stroke="#1E293B"
             strokeWidth={2.4}
             strokeLinecap="round"
           />
           <line
             x1={105}
-            y1={57 + browOffset - v * 1.2}
+            y1={57 + browOffset}
             x2={114}
-            y2={58 + browOffset - v * 1.2}
+            y2={58 + browOffset}
             stroke="#1E293B"
             strokeWidth={2.4}
             strokeLinecap="round"
@@ -252,13 +254,19 @@ export const MinhMascot: React.FC<MinhMascotProps> = ({
             </>
           )}
 
-          {/* Nose & audio-reactive mouth */}
+          {/* Nose & smoothly interpolated speaking mouth */}
           <path d="M100 71 L98 76 L101 77" fill="none" stroke="#C59373" strokeWidth={1.7} strokeLinecap="round" />
-          {isSpeakingOpen ? (
-            <ellipse cx={100} cy={85} rx={6.5} ry={3.4} fill="#7C2D12" />
-          ) : (
-            <path d={mouthPath} fill="none" stroke="#7C2D12" strokeWidth={2.2} strokeLinecap="round" />
-          )}
+          <path d={mouthPath} fill="none" stroke="#7C2D12" strokeWidth={2.2} strokeLinecap="round" opacity={1 - mouthOpen * 0.85} />
+          {mouthOpen > 0.04 ? (
+            <ellipse
+              cx={100}
+              cy={85.2}
+              rx={(4.2 + mouthOpen * 2.4).toFixed(2)}
+              ry={(0.9 + mouthOpen * 2.3).toFixed(2)}
+              fill="#7C2D12"
+              opacity={Math.min(1, mouthOpen * 1.4)}
+            />
+          ) : null}
         </g>
       </g>
     </svg>

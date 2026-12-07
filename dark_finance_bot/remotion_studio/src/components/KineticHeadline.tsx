@@ -1,5 +1,5 @@
 import React from "react";
-import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { Easing, interpolate, useCurrentFrame } from "remotion";
 import { ACCENT_PALETTES, FONT_FAMILY, TEXT_PRIMARY } from "../theme";
 import { AccentColor, LayoutMode, SubBeatCue } from "../types";
 
@@ -8,50 +8,75 @@ interface KineticHeadlineProps {
   line2: string;
   accentColor: AccentColor;
   isLandscape: boolean;
+  durationFrames: number;
   layoutMode?: LayoutMode;
   subBeats?: SubBeatCue[];
 }
 
+/**
+ * Rock-Solid Jitter-Free Kinetic Headline.
+ * Uses critically-smooth cubic-bezier curves (zero spring ringing/overshoot), snaps to
+ * `transform: none` after 16 frames (zero subpixel font re-hinting), uses GPU `scaleX`
+ * for the accent bar (zero width layout reflow), and cleanly crossfades beat tags.
+ */
 export const KineticHeadline: React.FC<KineticHeadlineProps> = ({
   line1,
   line2,
   accentColor,
   isLandscape,
-  layoutMode = "classic",
+  durationFrames,
   subBeats = [],
 }) => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
   const palette = ACCENT_PALETTES[accentColor];
 
-  const enter1 = spring({
-    frame,
-    fps,
-    config: { damping: 16, stiffness: 150, mass: 0.7 },
+  const smoothOut = Easing.bezier(0.22, 1, 0.36, 1);
+
+  const enter1 = interpolate(frame, [0, 14], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: smoothOut,
   });
-  const enter2 = spring({
-    frame: Math.max(0, frame - 4),
-    fps,
-    config: { damping: 16, stiffness: 145, mass: 0.75 },
+  const enter2 = interpolate(frame, [4, 18], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: smoothOut,
+  });
+  const exitOpacity = interpolate(frame, [Math.max(1, durationFrames - 9), durationFrames], [1, 0], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: Easing.bezier(0.4, 0, 0.2, 1),
   });
 
-  const y1 = interpolate(enter1, [0, 1], [24, 0]);
-  const y2 = interpolate(enter2, [0, 1], [28, 0]);
-  const barWidth = interpolate(enter2, [0, 1], [0, isLandscape ? 132 : 112]);
+  const y1 = interpolate(enter1, [0, 1], [18, 0]);
+  const y2 = interpolate(enter2, [0, 1], [20, 0]);
 
-  // Active Word-Synced sub-beat label (refreshes every 3-4.5s as narrator hits trigger words)
-  let activeBeat: SubBeatCue | null = null;
-  for (const sb of subBeats) {
-    if (frame >= sb.triggerFrame && sb.label) {
-      activeBeat = sb;
+  // Active Word-Synced sub-beat label with zero-overshoot fade/slide in & out
+  let activeIdx = -1;
+  for (let i = 0; i < subBeats.length; i++) {
+    if (frame >= subBeats[i].triggerFrame && subBeats[i].label) {
+      activeIdx = i;
     }
   }
-  const beatAge = activeBeat ? Math.max(0, frame - activeBeat.triggerFrame) : 0;
-  const beatPop = activeBeat
-    ? spring({ frame: beatAge, fps, config: { damping: 15, stiffness: 160, mass: 0.65 } })
-    : 0;
+  const activeBeat = activeIdx >= 0 ? subBeats[activeIdx] : null;
+  const nextBeat = activeIdx >= 0 && activeIdx + 1 < subBeats.length ? subBeats[activeIdx + 1] : null;
 
-  const isCentered = !isLandscape && (layoutMode === "macro_zoom" || layoutMode === "split_reveal");
+  const beatEnter = activeBeat
+    ? interpolate(frame, [activeBeat.triggerFrame, activeBeat.triggerFrame + 12], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+        easing: smoothOut,
+      })
+    : 0;
+  const beatExit =
+    activeBeat && nextBeat
+      ? interpolate(frame, [Math.max(activeBeat.triggerFrame + 12, nextBeat.triggerFrame - 6), nextBeat.triggerFrame], [1, 0], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        })
+      : 1;
+  const beatAlpha = beatEnter * beatExit;
+  const beatY = interpolate(beatEnter, [0, 1], [8, 0]);
 
   return (
     <div
@@ -59,11 +84,11 @@ export const KineticHeadline: React.FC<KineticHeadlineProps> = ({
         position: "absolute",
         top: isLandscape ? 108 : 308,
         left: isLandscape ? 72 : 64,
-        right: isLandscape ? undefined : isCentered ? 184 : undefined,
-        maxWidth: isLandscape ? "54%" : "76%", // Strictly keeps >= 18% right TikTok icon rail clear
-        textAlign: isCentered ? "left" : "left",
+        maxWidth: isLandscape ? "54%" : "76%",
+        textAlign: "left",
         fontFamily: FONT_FAMILY,
-        zIndex: 20,
+        opacity: exitOpacity,
+        zIndex: 25,
       }}
     >
       <div
@@ -75,7 +100,8 @@ export const KineticHeadline: React.FC<KineticHeadlineProps> = ({
           color: TEXT_PRIMARY,
           textTransform: "uppercase",
           opacity: enter1,
-          transform: `translateY(${y1}px)`,
+          transform: enter1 >= 1 ? "none" : `translate3d(0, ${y1.toFixed(2)}px, 0)`,
+          WebkitFontSmoothing: "antialiased",
         }}
       >
         {line1}
@@ -90,23 +116,26 @@ export const KineticHeadline: React.FC<KineticHeadlineProps> = ({
           color: palette.main,
           textTransform: "uppercase",
           marginTop: 4,
-          textShadow: `0 0 28px ${palette.glow}`,
+          textShadow: `0 0 24px ${palette.glow}`,
           opacity: enter2,
-          transform: `translateY(${y2}px)`,
+          transform: enter2 >= 1 ? "none" : `translate3d(0, ${y2.toFixed(2)}px, 0)`,
+          WebkitFontSmoothing: "antialiased",
         }}
       >
         {line2}
       </div>
 
-      {/* Minimalist glowing accent bar + Word-Synced live beat tag */}
-      <div style={{ display: "flex", alignItems: "center", gap: 14, marginTop: 14 }}>
+      {/* GPU scaleX glowing accent bar + smooth zero-overshoot Word-Synced beat tag */}
+      <div style={{ display: "flex", alignItems: "center", gap: 14, marginTop: 14, minHeight: 40 }}>
         <div
           style={{
             height: 4,
-            width: barWidth,
+            width: isLandscape ? 132 : 112,
             borderRadius: 4,
             background: `linear-gradient(90deg, ${palette.main}, transparent)`,
             boxShadow: `0 0 12px ${palette.glow}`,
+            transformOrigin: "left center",
+            transform: enter2 >= 1 ? "none" : `scaleX(${enter2.toFixed(4)})`,
             flexShrink: 0,
           }}
         />
@@ -121,12 +150,9 @@ export const KineticHeadline: React.FC<KineticHeadlineProps> = ({
               fontSize: isLandscape ? 18 : 21,
               fontWeight: 700,
               letterSpacing: "0.02em",
-              opacity: beatPop,
-              transform: `translateY(${interpolate(beatPop, [0, 1], [10, 0])}px) scale(${interpolate(
-                beatPop,
-                [0, 1],
-                [0.94, 1]
-              )})`,
+              opacity: beatAlpha,
+              transform: beatEnter >= 1 ? "none" : `translate3d(0, ${beatY.toFixed(2)}px, 0)`,
+              WebkitFontSmoothing: "antialiased",
             }}
           >
             ● {activeBeat.label}

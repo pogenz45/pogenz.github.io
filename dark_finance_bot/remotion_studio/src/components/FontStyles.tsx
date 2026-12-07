@@ -23,6 +23,16 @@ export const FontStyles: React.FC = () => {
           font-weight: 900;
           font-style: normal;
         }
+        * {
+          -webkit-font-smoothing: antialiased;
+          -moz-osx-font-smoothing: grayscale;
+        }
+        svg text {
+          text-rendering: geometricPrecision;
+        }
+        svg path, svg line, svg rect, svg circle, svg ellipse, svg polygon {
+          shape-rendering: geometricPrecision;
+        }
       `}
     </style>
   );

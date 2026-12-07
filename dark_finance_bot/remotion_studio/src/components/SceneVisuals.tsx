@@ -33,9 +33,9 @@ export const SceneVisuals: React.FC<SceneVisualsProps> = ({
         fps,
         config: { damping: 16, stiffness: 120, mass: 0.8 },
       });
-  const pulse = staticComplete ? 1 : 0.78 + 0.22 * Math.sin(frame * 0.11);
-  const floatY = staticComplete ? 0 : Math.sin(frame * 0.065) * 5;
-  const dashFlow = staticComplete ? 0 : -(frame * 2.2) % 36;
+  const pulse = staticComplete ? 1 : 0.84 + 0.16 * Math.sin(frame * 0.075);
+  const floatY = staticComplete ? 0 : Math.sin(frame * 0.048) * 3.5;
+  const dashFlow = staticComplete ? 0 : -(frame * 1.8);
 
   const renderGraphic = () => {
     switch (visualType) {

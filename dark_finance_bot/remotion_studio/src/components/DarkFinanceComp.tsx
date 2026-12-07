@@ -2,12 +2,11 @@ import React from "react";
 import {
   AbsoluteFill,
   Audio,
+  Easing,
   Sequence,
   interpolate,
-  spring,
   staticFile,
   useCurrentFrame,
-  useVideoConfig,
 } from "remotion";
 import { Ep01CustomScenes } from "../episodes/ep01/Ep01CustomScenes";
 import { ACCENT_PALETTES, FONT_FAMILY } from "../theme";
@@ -30,7 +29,6 @@ const SceneSlide: React.FC<{
   episodeBadge: string;
 }> = ({ scene, width, height, sourceLabel, brandLabel, episodeBadge }) => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
   const isLandscape = width > height;
   const horizonRatio = isLandscape ? 0.78 : 0.71;
   const horizonY = Math.round(height * horizonRatio);
@@ -45,57 +43,52 @@ const SceneSlide: React.FC<{
       ? voiceEnvelope[Math.min(voiceEnvelope.length - 1, Math.max(0, frame))] ?? 0
       : 0;
 
-  // Trigger camera micro-shake on crash/slice/alert sub-beats
   const impactBeat = subBeats.find((s) =>
     ["crash_chart", "slice_tax", "margin_stamp"].includes(s.action)
   );
   const shakeFrame = impactBeat ? impactBeat.triggerFrame : null;
 
-  const slideIn = spring({
-    frame,
-    fps,
-    config: { damping: 17, stiffness: 130, mass: 0.85 },
+  // Zero-overshoot smooth entry for classic mode
+  const slideIn = interpolate(frame, [0, 16], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: Easing.bezier(0.22, 1, 0.36, 1),
   });
-  const mascotXOffset = interpolate(slideIn, [0, 1], [-48, 0]);
-  const visualScale = interpolate(slideIn, [0, 1], [0.95, 1]);
+  const mascotXOffset = interpolate(slideIn, [0, 1], [-40, 0]);
+  const visualScale = interpolate(slideIn, [0, 1], [0.96, 1]);
 
   const hasCustomScene = Boolean(scene.customSceneKey && scene.customSceneKey.startsWith("ep01_"));
 
   return (
-    <CameraStage
-      durationFrames={scene.durationFrames}
-      cameraMotion={cameraMotion}
-      transitionIn={transitionIn}
-      accentColor={scene.accentColor}
-      shakeFrame={shakeFrame}
-    >
-      <AbsoluteFill style={{ fontFamily: FONT_FAMILY }}>
-        <StarryBackdrop
-          accentColor={scene.accentColor}
-          horizonRatio={horizonRatio}
-          width={width}
-          height={height}
-        />
+    <AbsoluteFill style={{ fontFamily: FONT_FAMILY }}>
+      {/* Rock-solid TopHeader & KineticHeadline OUTSIDE CameraStage -> ZERO subpixel text jitter! */}
+      <TopHeader
+        sourceLabel={sourceLabel}
+        brandLabel={brandLabel}
+        episodeBadge={episodeBadge}
+        accentColor={scene.accentColor}
+        isLandscape={isLandscape}
+      />
 
-        <TopHeader
-          sourceLabel={sourceLabel}
-          brandLabel={brandLabel}
-          episodeBadge={episodeBadge}
-          accentColor={scene.accentColor}
-          isLandscape={isLandscape}
-        />
+      <KineticHeadline
+        line1={scene.headlineLine1}
+        line2={scene.headlineLine2}
+        accentColor={scene.accentColor}
+        isLandscape={isLandscape}
+        durationFrames={scene.durationFrames}
+        layoutMode={layoutMode}
+        subBeats={subBeats}
+      />
 
-        <KineticHeadline
-          line1={scene.headlineLine1}
-          line2={scene.headlineLine2}
-          accentColor={scene.accentColor}
-          isLandscape={isLandscape}
-          layoutMode={layoutMode}
-          subBeats={subBeats}
-        />
-
+      {/* CameraStage wraps ONLY the animated graphic storytelling stage */}
+      <CameraStage
+        durationFrames={scene.durationFrames}
+        cameraMotion={cameraMotion}
+        transitionIn={transitionIn}
+        accentColor={scene.accentColor}
+        shakeFrame={shakeFrame}
+      >
         {hasCustomScene ? (
-          /* v2 Bespoke Full-Stage Story Choreography (strictly inside TikTok Safe Zone: x <= 82%, y <= 71%) */
           <div
             style={{
               position: "absolute",
@@ -119,7 +112,6 @@ const SceneSlide: React.FC<{
             />
           </div>
         ) : (
-          /* Backward-compatible layout engine for ep02/ep03 & standard episodes (with audio-reactive Mascot!) */
           <>
             <div
               style={{
@@ -138,7 +130,7 @@ const SceneSlide: React.FC<{
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                transform: `scale(${visualScale})`,
+                transform: slideIn >= 1 ? "none" : `scale(${visualScale.toFixed(4)})`,
                 opacity: slideIn,
                 zIndex: 14,
               }}
@@ -167,7 +159,7 @@ const SceneSlide: React.FC<{
                   position: "absolute",
                   left: isLandscape ? 115 : 24,
                   top: horizonY - Math.round(312 * (isLandscape ? 1.24 : 1.02)),
-                  transform: `translateX(${mascotXOffset}px)`,
+                  transform: slideIn >= 1 ? "none" : `translate3d(${mascotXOffset.toFixed(2)}px, 0, 0)`,
                   opacity: slideIn,
                   zIndex: 16,
                 }}
@@ -182,8 +174,8 @@ const SceneSlide: React.FC<{
             ) : null}
           </>
         )}
-      </AbsoluteFill>
-    </CameraStage>
+      </CameraStage>
+    </AbsoluteFill>
   );
 };
 
@@ -192,17 +184,28 @@ export const DarkFinanceComp: React.FC<DarkFinanceProps> = (props) => {
   const { width, height, totalFrames, coverFlashFrames, scenes, audioFile } = props;
   const isLandscape = width > height;
   const horizonRatio = isLandscape ? 0.78 : 0.71;
-  const progressPct = Math.min(100, Math.max(0, (frame / Math.max(1, totalFrames)) * 100));
+  const progressRatio = Math.min(1, Math.max(0, frame / Math.max(1, totalFrames)));
 
   const activeScene =
     scenes.find((s) => frame >= s.startFrame && frame < s.startFrame + s.durationFrames) ?? scenes[0];
-  const pal = ACCENT_PALETTES[activeScene?.accentColor ?? props.accentColor];
+  const activeAccent = activeScene?.accentColor ?? props.accentColor;
+  const pal = ACCENT_PALETTES[activeAccent];
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#060911", fontFamily: FONT_FAMILY }}>
       <FontStyles />
 
       {audioFile ? <Audio src={staticFile(audioFile)} /> : null}
+
+      {/* Single continuous StarryBackdrop across all scenes -> stars & horizon NEVER jump or reset! */}
+      {frame >= coverFlashFrames ? (
+        <StarryBackdrop
+          accentColor={activeAccent}
+          horizonRatio={horizonRatio}
+          width={width}
+          height={height}
+        />
+      ) : null}
 
       {/* Embedded 0.20s (6 frames) Cover Poster Flash for crisp native TikTok/Shorts grid thumbnail */}
       {coverFlashFrames > 0 ? (
@@ -211,7 +214,7 @@ export const DarkFinanceComp: React.FC<DarkFinanceProps> = (props) => {
         </Sequence>
       ) : null}
 
-      {/* Narrative Beat Scenes with Seamless Transitions & Virtual Camera */}
+      {/* Narrative Beat Scenes */}
       {scenes.map((scene) => (
         <Sequence key={scene.id} from={scene.startFrame} durationInFrames={scene.durationFrames}>
           <SceneSlide
@@ -225,7 +228,7 @@ export const DarkFinanceComp: React.FC<DarkFinanceProps> = (props) => {
         </Sequence>
       ))}
 
-      {/* Subtle reading progress bar tucked right on the horizon floor (y=71%, clear of bottom 25% TikTok UI) */}
+      {/* GPU scaleX reading progress bar tucked cleanly on horizon floor (zero width reflow jitter!) */}
       {frame >= coverFlashFrames ? (
         <div
           style={{
@@ -242,8 +245,10 @@ export const DarkFinanceComp: React.FC<DarkFinanceProps> = (props) => {
         >
           <div
             style={{
-              width: `${progressPct}%`,
+              width: "100%",
               height: "100%",
+              transformOrigin: "left center",
+              transform: `scaleX(${progressRatio.toFixed(4)})`,
               background: pal.main,
               boxShadow: `0 0 12px ${pal.glow}`,
             }}

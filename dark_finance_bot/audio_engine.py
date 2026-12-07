@@ -218,12 +218,19 @@ def extract_voice_envelope(wav_path: Path, num_frames: int, fps: int = VIDEO_FPS
     ref_peak = max(1e-4, sorted_vals[int(len(sorted_vals) * 0.92)])
     norm = [min(1.0, v / ref_peak) for v in raw_rms]
 
-    # 3-frame moving average for silky gesture animation
+    # 11-frame triangular-weighted low-pass filter (~0.37s inertia -> silky human gesture motion, zero twitch)
     smooth: list[float] = []
+    radius = 5
     for i in range(len(norm)):
-        lo = max(0, i - 1)
-        hi = min(len(norm), i + 2)
-        smooth.append(round(sum(norm[lo:hi]) / (hi - lo), 2))
+        w_sum = 0.0
+        v_sum = 0.0
+        for d in range(-radius, radius + 1):
+            j = i + d
+            if 0 <= j < len(norm):
+                w = float(radius + 1 - abs(d))
+                w_sum += w
+                v_sum += norm[j] * w
+        smooth.append(round(v_sum / max(1e-6, w_sum), 3))
     return smooth
 
 

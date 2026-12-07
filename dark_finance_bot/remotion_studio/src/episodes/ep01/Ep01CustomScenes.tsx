@@ -1,5 +1,5 @@
 import React from "react";
-import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { Easing, interpolate, useCurrentFrame } from "remotion";
 import { ACCENT_PALETTES, FONT_FAMILY, LINE_MUTED, LINE_STROKE, TEXT_PRIMARY } from "../../theme";
 import { AccentColor, SubBeatCue } from "../../types";
 import { MinhMascot } from "../../components/MinhMascot";
@@ -40,11 +40,11 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
   height,
 }) => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
   const pal = ACCENT_PALETTES[accentColor];
-  const floatY = Math.sin(frame * 0.065) * 4.5;
-  const pulse = 0.78 + 0.22 * Math.sin(frame * 0.12);
-  const dashFlow = -(frame * 2.6) % 36;
+  const floatY = Math.sin(frame * 0.048) * 3.5;
+  const pulse = 0.84 + 0.16 * Math.sin(frame * 0.075);
+  // Continuous unbounded dash offset -> ZERO modulo wrap jump on any strokeDasharray period!
+  const dashFlow = -(frame * 1.8);
 
   const renderContent = () => {
     switch (sceneKey) {
@@ -55,7 +55,7 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
         const bSign = getBeatFrame(subBeats, "sign_check", 90);
         const bWealth = getBeatFrame(subBeats, "wealth_tower", 215);
 
-        const enter = spring({ frame, fps, config: { damping: 16, stiffness: 120 } });
+        const enter = beatProgress(frame, 0, 20);
         const signT = beatProgress(frame, bSign, 36);
         const wealthT = beatProgress(frame, bWealth, 32);
 
@@ -63,7 +63,10 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
         const checkScale = interpolate(wealthT, [0, 1], [1, 0.84]);
         const sigDash = interpolate(signT, [0, 1], [220, 0]);
         const penX = interpolate(signT, [0, 1], [475, 650]);
-        const penY = 398 + Math.sin(signT * Math.PI * 5) * 7;
+        const penY = 398 + Math.sin(signT * Math.PI * 4) * 5.5;
+        const penOpacity =
+          interpolate(signT, [0, 0.12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) *
+          interpolate(signT, [0.85, 1], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
         const billionCount = Math.round(interpolate(wealthT, [0, 1], [1, 100]));
 
         const founders = ["STEVE JOBS", "MARK ZUCKERBERG", "LARRY PAGE"];
@@ -128,7 +131,7 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
             {/* Beat 0: Founders Name Pills */}
             <g opacity={interpolate(wealthT, [0, 0.5], [1, 0], { extrapolateRight: "clamp" })}>
               {founders.map((name, idx) => {
-                const pillPop = spring({ frame: Math.max(0, frame - idx * 14), fps, config: { damping: 15, stiffness: 140 } });
+                const pillPop = beatProgress(frame, idx * 10, 18);
                 return (
                   <g
                     key={name}
@@ -226,9 +229,9 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
                 strokeDashoffset={sigDash}
               />
 
-              {/* Animated golden fountain pen gliding while signing */}
-              {signT > 0.02 && signT < 0.98 ? (
-                <g transform={`translate(${penX}, ${penY}) rotate(-32)`}>
+              {/* Animated golden fountain pen smoothly fading in/out while signing */}
+              {penOpacity > 0.01 ? (
+                <g transform={`translate(${penX.toFixed(2)}, ${penY.toFixed(2)}) rotate(-32)`} opacity={penOpacity}>
                   <polygon points="0,0 14,-6 62,-6 62,6 14,6" fill={pal.main} stroke="#060911" strokeWidth={1.5} />
                   <circle cx={0} cy={0} r={4} fill="#FFFFFF" />
                 </g>
@@ -271,11 +274,11 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
           <g>
             {/* Upper Half: $100M Salary Stack + Physical Tax Slicing */}
             <g transform={`translate(0, ${topPanelShiftY})`}>
-              {/* Bottom 6 blocks (Remaining 63%) */}
+              {/* Bottom 6 blocks (Remaining 63%) with smooth staggered fade-in */}
               <g transform="translate(120, 224)">
                 {[0, 1, 2, 3, 4, 5].map((i) => {
                   const y = 216 - i * 32;
-                  const blockVis = buildT > i * 0.08 ? 1 : 0;
+                  const blockVis = beatProgress(frame, i * 3, 12);
                   return (
                     <rect
                       key={i}
@@ -296,49 +299,55 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
                 </text>
               </g>
 
-              {/* Top 4 blocks (The 37% slice that physically detaches and falls into Tax Chute!) */}
+              {/* Top 4 blocks (The 37% slice that smoothly detaches into Tax Chute!) */}
               <g
-                transform={`translate(${120 + detachedX}, ${96 + detachedY}) rotate(${detachedRot} 105 64)`}
+                transform={`translate(${(120 + detachedX).toFixed(2)}, ${(96 + detachedY).toFixed(2)}) rotate(${detachedRot.toFixed(2)} 105 64)`}
               >
-                {[0, 1, 2, 3].map((i) => (
-                  <rect
-                    key={i}
-                    x={0}
-                    y={96 - i * 32}
-                    width={210}
-                    height={24}
-                    rx={6}
-                    fill={sliceT > 0.1 ? "rgba(255,77,90,0.28)" : "rgba(245,158,11,0.2)"}
-                    stroke={sliceT > 0.1 ? "#FF4D5A" : "#F59E0B"}
-                    strokeWidth={2.2}
-                    opacity={buildT > 0.55 ? 1 : 0}
-                  />
-                ))}
-                {sliceT > 0.2 ? (
-                  <g transform="translate(22, 22)">
-                    <rect x={0} y={0} width={166} height={46} rx={10} fill="#1E0A10" stroke="#FF4D5A" strokeWidth={2.4} />
-                    <text x={83} y={31} textAnchor="middle" fill="#FF4D5A" fontSize={25} fontWeight={900} fontFamily={FONT_FAMILY}>
-                      -$37 TRIỆU
-                    </text>
-                  </g>
-                ) : null}
+                {[0, 1, 2, 3].map((i) => {
+                  const topBlockVis = beatProgress(frame, 18 + i * 3, 12);
+                  return (
+                    <rect
+                      key={i}
+                      x={0}
+                      y={96 - i * 32}
+                      width={210}
+                      height={24}
+                      rx={6}
+                      fill={sliceT > 0.15 ? "rgba(255,77,90,0.28)" : "rgba(245,158,11,0.2)"}
+                      stroke={sliceT > 0.15 ? "#FF4D5A" : "#F59E0B"}
+                      strokeWidth={2.2}
+                      opacity={topBlockVis}
+                    />
+                  );
+                })}
+                <g transform="translate(22, 22)" opacity={beatProgress(frame, bSlice + 6, 14)}>
+                  <rect x={0} y={0} width={166} height={46} rx={10} fill="#1E0A10" stroke="#FF4D5A" strokeWidth={2.4} />
+                  <text x={83} y={31} textAnchor="middle" fill="#FF4D5A" fontSize={25} fontWeight={900} fontFamily={FONT_FAMILY}>
+                    -$37 TRIỆU
+                  </text>
+                </g>
               </g>
 
-              {/* Glowing Crimson Laser Slice Beam sweeping horizontally */}
-              {sliceT > 0.02 && sliceT < 0.96 ? (
-                <g>
-                  <line
-                    x1={60}
-                    y1={232}
-                    x2={laserX}
-                    y2={232}
-                    stroke="#FF4D5A"
-                    strokeWidth={5}
-                    strokeLinecap="round"
-                  />
-                  <circle cx={laserX} cy={232} r={12} fill="#FFFFFF" stroke="#FF4D5A" strokeWidth={4} />
-                </g>
-              ) : null}
+              {/* Glowing Crimson Laser Slice Beam smoothly fading in & out */}
+              {(() => {
+                const beamOp =
+                  interpolate(sliceT, [0, 0.12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) *
+                  interpolate(sliceT, [0.82, 1], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+                return beamOp > 0.01 ? (
+                  <g opacity={beamOp}>
+                    <line
+                      x1={60}
+                      y1={232}
+                      x2={laserX}
+                      y2={232}
+                      stroke="#FF4D5A"
+                      strokeWidth={5}
+                      strokeLinecap="round"
+                    />
+                    <circle cx={laserX} cy={232} r={12} fill="#FFFFFF" stroke="#FF4D5A" strokeWidth={4} />
+                  </g>
+                ) : null;
+              })()}
 
               {/* Right Tax Funnel Card receiving sliced 37% */}
               <g opacity={dropT} transform={`translate(462, ${210 + (1 - dropT) * 20})`}>
@@ -411,9 +420,14 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
 
         const loopT = beatProgress(frame, bLoop, 40);
         const flowT = beatProgress(frame, bFlow, 45);
-        const packetT = ((frame - bFlow) % 68) / 68;
+        const packetT = frame >= bFlow ? ((frame - bFlow) % 72) / 72 : 0;
         const packetX = frame >= bFlow ? interpolate(packetT, [0, 1], [160, 660]) : 160;
         const packetY = 556 - Math.sin(packetT * Math.PI) * 74;
+        const packetOpacity =
+          frame >= bFlow
+            ? interpolate(packetT, [0, 0.14], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) *
+              interpolate(packetT, [0.84, 1], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+            : 0;
 
         const steps = [
           { num: "01", title: "MUA", sub: "Giữ tài sản tăng giá", x: 264, y: 120 },
@@ -449,17 +463,20 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
             />
             {steps.map((st, idx) => {
               const sPop = beatProgress(frame, bLoop + idx * 12, 18);
+              const stepGlow = 0.5 + 0.5 * Math.sin(frame * 0.08 - idx * 2.1);
               return (
                 <g key={st.num} transform={`translate(${st.x}, ${st.y})`} opacity={sPop}>
+                  <rect x={0} y={0} width={198} height={92} rx={14} fill="#081020" stroke={LINE_STROKE} strokeWidth={2} />
                   <rect
                     x={0}
                     y={0}
                     width={198}
                     height={92}
                     rx={14}
-                    fill="#081020"
-                    stroke={idx === Math.floor((frame / 36) % 3) ? pal.main : LINE_STROKE}
-                    strokeWidth={2.4}
+                    fill="none"
+                    stroke={pal.main}
+                    strokeWidth={2.6}
+                    opacity={stepGlow}
                   />
                   <text x={18} y={36} fill={pal.main} fontSize={23} fontWeight={900} fontFamily={FONT_FAMILY}>
                     {st.num} · {st.title}
@@ -518,9 +535,9 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
                   Chi tiêu 0% thuế
                 </text>
               </g>
-              {/* Moving luminous packet flying along the mortgage curve */}
-              {frame >= bFlow ? (
-                <g transform={`translate(${packetX}, ${packetY})`}>
+              {/* Moving luminous packet smoothly fading at track endpoints */}
+              {packetOpacity > 0.01 ? (
+                <g transform={`translate(${packetX.toFixed(2)}, ${packetY.toFixed(2)})`} opacity={packetOpacity}>
                   <circle cx={0} cy={0} r={16} fill={packetT > 0.5 ? "rgba(16,185,129,0.35)" : pal.glow} />
                   <circle cx={0} cy={0} r={8} fill={packetT > 0.5 ? "#10B981" : pal.main} />
                 </g>
@@ -742,7 +759,7 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
         const bStamp = getBeatFrame(subBeats, "margin_stamp", 235);
 
         const crashT = beatProgress(frame, bCrash, 36);
-        const stampT = spring({ frame: Math.max(0, frame - bStamp), fps, config: { damping: 12, stiffness: 180 } });
+        const stampT = beatProgress(frame, bStamp, 18);
         const crashDash = interpolate(crashT, [0, 1], [620, 0]);
 
         return (
@@ -782,16 +799,23 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
               strokeDasharray={620}
               strokeDashoffset={crashDash}
             />
-            {crashT > 0.6 ? (
-              <text x={690} y={336} textAnchor="end" fill="#FF4D5A" fontSize={36} fontWeight={900} fontFamily={FONT_FAMILY}>
-                -55% ↘
-              </text>
-            ) : null}
+            <text
+              x={690}
+              y={336}
+              textAnchor="end"
+              fill="#FF4D5A"
+              fontSize={36}
+              fontWeight={900}
+              fontFamily={FONT_FAMILY}
+              opacity={beatProgress(frame, bCrash + 18, 14)}
+            >
+              -55% ↘
+            </text>
 
-            {/* Beat 2: Bold Slammed Crimson MARGIN CALL Stamp */}
-            {frame >= bStamp ? (
+            {/* Beat 2: Bold Smoothly Settled Crimson MARGIN CALL Stamp */}
+            {stampT > 0.01 ? (
               <g
-                transform={`translate(410, 212) scale(${interpolate(stampT, [0, 1], [1.45, 1])}) rotate(-8) translate(-220, -46)`}
+                transform={`translate(410, 212) scale(${interpolate(stampT, [0, 1], [1.26, 1]).toFixed(4)}) rotate(-8) translate(-220, -46)`}
                 opacity={stampT}
               >
                 <rect x={0} y={0} width={440} height={92} rx={14} fill="rgba(20,5,10,0.94)" stroke="#FF4D5A" strokeWidth={4.5} />
@@ -848,21 +872,25 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
         const s1T = beatProgress(frame, 0, 24);
         const s2T = beatProgress(frame, bSide2, 24);
         const voteT = beatProgress(frame, bVote, 24);
-        const activeSide = Math.floor((frame / 30) % 2);
+        // Smooth sinusoidal cross-glow between Card 1 and Card 2 (zero binary border flicker!)
+        const glow1 = voteT * (0.5 + 0.5 * Math.sin(frame * 0.085));
+        const glow2 = voteT * (0.5 - 0.5 * Math.sin(frame * 0.085));
 
         return (
           <g>
             {/* Card 1 glides in from left */}
-            <g transform={`translate(${54 - (1 - s1T) * 90}, 76)`} opacity={s1T}>
+            <g transform={`translate(${(54 - (1 - s1T) * 76).toFixed(2)}, 76)`} opacity={s1T}>
+              <rect x={0} y={0} width={338} height={244} rx={22} fill="#0A1322" stroke={LINE_STROKE} strokeWidth={2} />
               <rect
                 x={0}
                 y={0}
                 width={338}
                 height={244}
                 rx={22}
-                fill={activeSide === 0 && voteT > 0.3 ? "rgba(16,185,129,0.16)" : "#0A1322"}
-                stroke={activeSide === 0 && voteT > 0.3 ? "#10B981" : LINE_STROKE}
-                strokeWidth={activeSide === 0 && voteT > 0.3 ? 3.2 : 2}
+                fill="rgba(16,185,129,0.16)"
+                stroke="#10B981"
+                strokeWidth={3}
+                opacity={glow1}
               />
               <circle cx={169} cy={62} r={30} fill="rgba(16,185,129,0.18)" stroke="#10B981" strokeWidth={2.5} />
               <text x={169} y={73} textAnchor="middle" fill="#6EE7B7" fontSize={32} fontWeight={900} fontFamily={FONT_FAMILY}>
@@ -880,16 +908,18 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
             </g>
 
             {/* Card 2 glides in from right */}
-            <g transform={`translate(${428 + (1 - s2T) * 90}, 76)`} opacity={s2T}>
+            <g transform={`translate(${(428 + (1 - s2T) * 76).toFixed(2)}, 76)`} opacity={s2T}>
+              <rect x={0} y={0} width={338} height={244} rx={22} fill="#0A1322" stroke={LINE_STROKE} strokeWidth={2} />
               <rect
                 x={0}
                 y={0}
                 width={338}
                 height={244}
                 rx={22}
-                fill={activeSide === 1 && voteT > 0.3 ? "rgba(255,77,90,0.16)" : "#0A1322"}
-                stroke={activeSide === 1 && voteT > 0.3 ? "#FF4D5A" : LINE_STROKE}
-                strokeWidth={activeSide === 1 && voteT > 0.3 ? 3.2 : 2}
+                fill="rgba(255,77,90,0.16)"
+                stroke="#FF4D5A"
+                strokeWidth={3}
+                opacity={glow2}
               />
               <circle cx={169} cy={62} r={30} fill="rgba(255,77,90,0.18)" stroke="#FF4D5A" strokeWidth={2.5} />
               <text x={169} y={73} textAnchor="middle" fill="#FDA4AF" fontSize={32} fontWeight={900} fontFamily={FONT_FAMILY}>

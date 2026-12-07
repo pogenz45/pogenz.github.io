@@ -13,15 +13,18 @@ interface StarryBackdropProps {
 }
 
 const STARS = Array.from({ length: 64 }, (_, i) => {
-  // Deterministic pseudo-random star layout (zero flicker across renders)
   const x = ((i * 73.13 + 19.7) % 98) + 1;
   const y = ((i * 41.87 + 7.3) % 86) + 2;
-  const r = i % 7 === 0 ? 2.4 : i % 3 === 0 ? 1.6 : 1.05;
+  const r = i % 7 === 0 ? 2.2 : i % 3 === 0 ? 1.5 : 1.0;
   const phase = (i * 1.17) % (Math.PI * 2);
-  const speed = 0.03 + (i % 5) * 0.012;
+  const speed = 0.022 + (i % 5) * 0.008;
   return { x, y, r, phase, speed };
 });
 
+/**
+ * Continuous Starry Night Backdrop (rendered once at root so stars never reset or teleport
+ * between scenes; pure opacity twinkle with integer star positions eliminates subpixel crawl).
+ */
 export const StarryBackdrop: React.FC<StarryBackdropProps> = ({
   accentColor,
   horizonRatio,
@@ -33,7 +36,7 @@ export const StarryBackdrop: React.FC<StarryBackdropProps> = ({
   const frame = useCurrentFrame();
   const palette = ACCENT_PALETTES[accentColor];
   const horizonY = Math.round(height * horizonRatio);
-  const breathe = 0.88 + 0.12 * Math.sin(frame * 0.045);
+  const breathe = 0.9 + 0.1 * Math.sin(frame * 0.032);
 
   return (
     <AbsoluteFill
@@ -53,13 +56,12 @@ export const StarryBackdrop: React.FC<StarryBackdropProps> = ({
             height: Math.round(height * 0.42),
             transform: "translate(-50%, -50%)",
             background: `radial-gradient(ellipse at center, ${palette.glow} 0%, rgba(6,9,17,0) 70%)`,
-            opacity: 0.48 * breathe,
+            opacity: 0.46 * breathe,
             pointerEvents: "none",
           }}
         />
       )}
 
-      {/* Subtle architectural vertical spotlight cone */}
       {showSpotlight && (
         <svg
           width={width}
@@ -78,15 +80,14 @@ export const StarryBackdrop: React.FC<StarryBackdropProps> = ({
             fill="url(#coneGrad)"
             opacity={breathe}
           />
-          {/* Procedural twinkling starfield */}
+          {/* Stationary twinkling stars at exact positions (zero 0.15px subpixel crawl jitter) */}
           {STARS.map((s, idx) => {
-            const twinkle = 0.22 + 0.52 * (0.5 + 0.5 * Math.sin(frame * s.speed + s.phase));
-            const driftY = ((s.y + frame * 0.008) % 88);
+            const twinkle = 0.2 + 0.5 * (0.5 + 0.5 * Math.sin(frame * s.speed + s.phase));
             return (
               <circle
                 key={idx}
-                cx={(s.x / 100) * width}
-                cy={(driftY / 100) * height}
+                cx={Math.round((s.x / 100) * width)}
+                cy={Math.round((s.y / 100) * height)}
                 r={s.r}
                 fill={idx % 11 === 0 ? palette.soft : "#E2E8F0"}
                 opacity={twinkle}
@@ -94,7 +95,6 @@ export const StarryBackdrop: React.FC<StarryBackdropProps> = ({
             );
           })}
 
-          {/* Crisp baseline horizon floor at y = 71% (keeps TikTok bottom 25% 100% clear) */}
           {showHorizon && (
             <>
               <line
@@ -114,7 +114,6 @@ export const StarryBackdrop: React.FC<StarryBackdropProps> = ({
                 strokeWidth={2}
                 opacity={0.35 * breathe}
               />
-              {/* Subtle dotted floor accent ticks */}
               <line
                 x1={Math.round(width * 0.08)}
                 y1={horizonY + 12}
