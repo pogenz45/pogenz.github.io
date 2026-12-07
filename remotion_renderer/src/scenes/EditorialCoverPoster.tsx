@@ -16,7 +16,19 @@ export const EditorialCoverPoster: React.FC<CoverPosterProps> = (props) => {
   const lines = [props.headlineLine1, props.headlineLine2, props.headlineLine3].filter(Boolean) as string[];
   const maxChars = Math.max(...lines.map((l) => l.length), 8);
   const headlineSize =
-    maxChars > 16 ? 78 : maxChars > 13 ? 88 : maxChars > 10 ? 102 : lines.length >= 3 ? 112 : 128;
+    maxChars > 24
+      ? 58
+      : maxChars > 20
+        ? 66
+        : maxChars > 16
+          ? 74
+          : maxChars > 13
+            ? 86
+            : maxChars > 10
+              ? 100
+              : lines.length >= 3
+                ? 110
+                : 124;
   const defaultTags = props.proofTags || [];
 
   return (
@@ -83,9 +95,11 @@ export const EditorialCoverPoster: React.FC<CoverPosterProps> = (props) => {
                 fontSize: headlineSize,
                 fontWeight: 900,
                 lineHeight: 1.06,
-                letterSpacing: -1.8,
+                letterSpacing: -1.4,
                 textTransform: "uppercase",
-                whiteSpace: "nowrap",
+                maxWidth: "100%",
+                whiteSpace: "normal",
+                wordBreak: "keep-all",
                 color: isAccent ? "#FACC15" : "#FFFFFF",
                 textShadow: isAccent
                   ? "0 10px 34px rgba(250, 204, 21, 0.4)"

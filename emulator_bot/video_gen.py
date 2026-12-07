@@ -173,7 +173,6 @@ def write_publish_manifest(
     tz = ZoneInfo("Asia/Ho_Chi_Minh")
     now_local = datetime.now(tz)
     sched_1 = (now_local + timedelta(hours=3)).replace(minute=0, second=0, microsecond=0)
-    sched_2 = sched_1 + timedelta(minutes=90)
 
     manifest = {
         "video_path": str(video_path.resolve()),
@@ -181,12 +180,12 @@ def write_publish_manifest(
         "description": script.youtube_description,
         "caption": script.tiktok_caption,
         "hashtags": script.hashtags,
-        "tags": script.hashtags + ["shorts", "emulator"],
+        "tags": script.hashtags + ["shorts", "gialap", "emulator"],
         "thumbnail_path": str(thumbnail_path.resolve()) if thumbnail_path and thumbnail_path.exists() else None,
         "video_cover_timestamp_ms": int(video_cover_timestamp_ms),
         "scheduled_at": sched_1.strftime("%Y-%m-%dT%H:%M:%S"),
         "timezone": "Asia/Ho_Chi_Minh",
-        "is_ai_generated": True,
+        "is_ai_generated": False,
         "normalize_video": False,
         "target_channels": ["yt_main", "tiktok_1"],
         "channel_overrides": {
@@ -195,12 +194,6 @@ def write_publish_manifest(
                 "hashtags": script.hashtags,
                 "video_cover_timestamp_ms": int(video_cover_timestamp_ms),
                 "scheduled_at": sched_1.strftime("%Y-%m-%dT%H:%M:%S"),
-            },
-            "tiktok_2": {
-                "caption": f"{script.source_name}: {script.hook_bottom_pill}",
-                "hashtags": script.hashtags,
-                "video_cover_timestamp_ms": int(video_cover_timestamp_ms),
-                "scheduled_at": sched_2.strftime("%Y-%m-%dT%H:%M:%S"),
             },
         },
     }

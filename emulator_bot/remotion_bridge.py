@@ -12,12 +12,14 @@ from typing import Any
 
 import requests
 
+from emulator_bot.bgm import synthesize_tech_bgm
 from emulator_bot.config import (
     CHANNEL_NAME,
     DEFAULT_TTS_PROVIDER,
     DEFAULT_TTS_RATE,
     DEFAULT_TTS_VOICE,
     OUTPUT_ROOT,
+    PROJECT_ROOT,
     REMOTION_DIR,
     VIDEO_FPS,
     find_ffmpeg,
@@ -36,8 +38,29 @@ from emulator_bot.video_gen import (
 )
 
 BUFFER_FRAMES = 6
-OUTRO_HOLD_FRAMES = 34
+OUTRO_HOLD_FRAMES = 8
+EDITORIAL_MEDIA_DIR = PROJECT_ROOT / "training_data" / "emulator_news_bot" / "media"
 BLOCKED_SCREENSHOT_HOSTS = ("starforgejo.dev", "git.ryujinx.app", "dolphin-emu.org")
+
+
+def _find_local_editorial_media(slug: str, uid: str) -> Path | None:
+    """Locate optional local real gameplay/app screenshot matching an editorial topic."""
+    if not EDITORIAL_MEDIA_DIR.is_dir():
+        return None
+    topic_key = uid.split(":", 1)[-1].lower()
+    slug_low = slug.lower()
+    exts = (".png", ".jpg", ".jpeg", ".webp")
+    for stem in (slug_low, topic_key):
+        for ext in exts:
+            cand = EDITORIAL_MEDIA_DIR / f"{stem}{ext}"
+            if cand.is_file():
+                return cand
+    for f in sorted(EDITORIAL_MEDIA_DIR.iterdir()):
+        if f.is_file() and f.suffix.lower() in exts:
+            token = f.stem.lower()
+            if len(token) >= 4 and (token in slug_low or token in topic_key):
+                return f
+    return None
 
 
 def _speech_weight(chunk: str) -> int:
@@ -317,6 +340,12 @@ def render_remotion_video(
         )
         if capture_release_screenshot(script.source_url, job_pub_dir / shot_name):
             release_shot_rel = f"{job_rel_dir}/{shot_name}"
+    else:
+        local_media = _find_local_editorial_media(slug, script.uid)
+        if local_media is not None:
+            dest_media = job_pub_dir / f"editorial_proof{local_media.suffix.lower()}"
+            shutil.copy2(local_media, dest_media)
+            release_shot_rel = f"{job_rel_dir}/{dest_media.name}"
 
     effective_channel = channel_name
     if channel_name == CHANNEL_NAME:
@@ -379,10 +408,10 @@ def render_remotion_video(
         effective_cover_poster = dict(script.cover_poster)
     else:
         first_bullets = [b.lstrip("•-▸ ").strip() for b in (script.beats[0].bullets[:3] if script.beats else []) if b.strip()]
-        line1 = _trim_words(script.source_name or script.hook_top_pill, 16)
-        line2 = _trim_words(script.hook_bottom_pill or script.version or "CẬP NHẬT MỚI", 18)
+        line1 = _trim_words(script.source_name.split("—")[0].strip() or script.hook_top_pill, 20)
+        line2 = _trim_words(script.hook_bottom_pill or script.version or "CẬP NHẬT MỚI", 24)
         effective_cover_poster = {
-            "appBadge": _trim_words(f"{script.source_name} {script.version}", 26),
+            "appBadge": _trim_words(f"{script.source_name.split('—')[0].strip()} {script.version}", 28),
             "appIcon": script.topic_icon or "🎮",
             "headlineLine1": line1,
             "headlineLine2": line2,
@@ -472,27 +501,68 @@ def render_remotion_video(
     finally:
         shutil.rmtree(job_pub_dir, ignore_errors=True)
 
-    # 5. Fast FFmpeg audio loudnorm (-14 LUFS) + +faststart pass (copies video stream losslessly!)
+    # 5. Fast FFmpeg audio master pass: mix subtle ducked tech BGM (-22 dB) + loudnorm (-14 LUFS) + +faststart (lossless video copy!)
     final_mp4 = out_dir / f"{slug}.mp4"
-    norm_cmd = [
-        str(ffmpeg_bin),
-        "-y",
-        "-i",
-        str(raw_mp4.resolve()),
-        "-c:v",
-        "copy",
-        "-c:a",
-        "aac",
-        "-b:a",
-        "128k",
-        "-ar",
-        "48000",
-        "-af",
-        "loudnorm=I=-14:TP=-1.5:LRA=11",
-        "-movflags",
-        "+faststart",
-        str(final_mp4.resolve()),
-    ]
+    use_bgm = os.getenv("EMULATOR_BOT_DISABLE_BGM", "").strip() not in ("1", "true", "yes")
+    if use_bgm:
+        raw_meta = probe_video_ffprobe(raw_mp4)
+        bgm_wav = synthesize_tech_bgm(
+            work_dir / "tech_bgm.wav",
+            duration_sec=float(raw_meta["duration_seconds"]),
+            seed_offset=sum(ord(c) for c in slug),
+        )
+        filter_complex = (
+            "[0:a]aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[v_main][v_sc];"
+            "[1:a]volume=0.085,aformat=sample_rates=48000:channel_layouts=stereo[bgm_pre];"
+            "[bgm_pre][v_sc]sidechaincompress=threshold=0.03:ratio=3.5:attack=35:release=260:makeup=1[bgm_ducked];"
+            "[v_main][bgm_ducked]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,"
+            "loudnorm=I=-14:TP=-1.5:LRA=11[aout]"
+        )
+        norm_cmd = [
+            str(ffmpeg_bin),
+            "-y",
+            "-i",
+            str(raw_mp4.resolve()),
+            "-i",
+            str(bgm_wav.resolve()),
+            "-filter_complex",
+            filter_complex,
+            "-map",
+            "0:v:0",
+            "-map",
+            "[aout]",
+            "-c:v",
+            "copy",
+            "-c:a",
+            "aac",
+            "-b:a",
+            "128k",
+            "-ar",
+            "48000",
+            "-movflags",
+            "+faststart",
+            str(final_mp4.resolve()),
+        ]
+    else:
+        norm_cmd = [
+            str(ffmpeg_bin),
+            "-y",
+            "-i",
+            str(raw_mp4.resolve()),
+            "-c:v",
+            "copy",
+            "-c:a",
+            "aac",
+            "-b:a",
+            "128k",
+            "-ar",
+            "48000",
+            "-af",
+            "loudnorm=I=-14:TP=-1.5:LRA=11",
+            "-movflags",
+            "+faststart",
+            str(final_mp4.resolve()),
+        ]
     proc_norm = subprocess.run(norm_cmd, capture_output=True, text=True)
     if proc_norm.returncode != 0:
         raise RuntimeError(f"FFmpeg loudnorm pass thất bại:\n{proc_norm.stderr[-1200:]}")

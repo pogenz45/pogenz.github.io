@@ -26,9 +26,82 @@ def _format_ass_time(seconds: float) -> str:
     return f"{h}:{m:02d}:{s:02d}.{cs:02d}"
 
 
+_DISPLAY_NUMBER_RULES: tuple[tuple[str, str], ...] = (
+    (r"\bmột trăm phần trăm\b", "100%"),
+    (r"\bchín mươi phần trăm\b", "90%"),
+    (r"\bsáu mươi khung hình\b", "60 FPS"),
+    (r"\bba mươi khung hình\b", "30 FPS"),
+    (r"\bsáu mươi\b", "60"),
+    (r"\bba mươi hai mê RAM\b", "32 MB RAM"),
+    (r"\bmười hai ghi RAM\b", "12 GB RAM"),
+    (r"\btám ghi RAM\b", "8 GB RAM"),
+    (r"\bsáu ghi RAM\b", "6 GB RAM"),
+    (r"\bba mươi phút\b", "30 phút"),
+    (r"\bSnapdragon tám Elite\b", "Snapdragon 8 Elite"),
+    (r"\bGPU tám ba mươi\b", "GPU Adreno 830"),
+)
+
+# Vietnamese glue/prefix tokens that should not dangle at the very end of a subtitle chunk
+_AVOID_TRAILING_WORDS: set[str] = {
+    "và",
+    "của",
+    "cho",
+    "với",
+    "là",
+    "bị",
+    "để",
+    "nhưng",
+    "hoặc",
+    "nên",
+    "thì",
+    "mà",
+    "từ",
+    "trên",
+    "trong",
+    "về",
+    "tại",
+    "như",
+    "khi",
+    "nếu",
+    "nằm",
+    "bình",
+    "bất",
+    "kỳ",
+    "rất",
+    "quá",
+    "cực",
+    "một",
+    "hai",
+    "ba",
+    "các",
+    "những",
+    "không",
+    "chưa",
+    "đang",
+    "sẽ",
+    "vẫn",
+    "ở",
+    "cấu",
+    "thời",
+    "điện",
+    "phiên",
+    "giả",
+    "còn",
+}
+
+
+def format_subtitle_display(text: str) -> str:
+    """Normalize spelled-out Vietnamese TTS numbers into crisp visual metrics (60 FPS, 12 GB RAM, 100%)."""
+    out = text
+    for pattern, repl in _DISPLAY_NUMBER_RULES:
+        out = re.sub(pattern, repl, out, flags=re.IGNORECASE)
+    return out
+
+
 def split_narration_chunks(text: str, max_words: int = 7) -> list[str]:
-    """Split Vietnamese narration into crisp 4-7 word subtitle chunks at natural pauses."""
-    clauses = [c.strip() for c in re.split(r"(?<=[,;:.!?])\s+", text.strip()) if c.strip()]
+    """Split Vietnamese narration into natural 4-7 word subtitle chunks without awkward mid-phrase cuts."""
+    clean_text = format_subtitle_display(text.strip())
+    clauses = [c.strip() for c in re.split(r"(?<=[,;:.!?—])\s+", clean_text) if c.strip()]
     chunks: list[str] = []
     for clause in clauses:
         words = clause.split()
@@ -42,6 +115,13 @@ def split_narration_chunks(text: str, max_words: int = 7) -> list[str]:
                     chunks.append(" ".join(words[idx:]))
                     break
                 take = max_words if remaining - max_words >= 3 else max(3, remaining // 2)
+                # Shift break point slightly left/right to avoid leaving dangling glue words ("nằm", "bình", "và"...)
+                end_word = words[idx + take - 1].lower().strip(",.;:!?()\"'")
+                if end_word in _AVOID_TRAILING_WORDS:
+                    if take + 1 <= max_words + 1 and (remaining - (take + 1)) >= 2:
+                        take += 1
+                    elif take - 1 >= 3:
+                        take -= 1
                 chunks.append(" ".join(words[idx : idx + take]))
                 idx += take
     return chunks

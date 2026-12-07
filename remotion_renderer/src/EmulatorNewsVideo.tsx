@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Series, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, Series, staticFile, useCurrentFrame } from "remotion";
 import { EditorialSceneShell } from "./components/EditorialSceneShell";
 import { SceneShell } from "./components/SceneShell";
 import { EditorialCoverPoster } from "./scenes/EditorialCoverPoster";
@@ -98,14 +98,32 @@ export const EmulatorNewsVideo: React.FC<EmulatorVideoProps> = (props) => {
 
   // New @muaz_emulation 4-Zone Editorial Micro-Diagram Canvas [R-11]
   if (isEditorial) {
+    const sweepX = ((frame * 5.5) % 1600) - 300;
     return (
       <AbsoluteFill
         style={{
           background: `radial-gradient(ellipse at 16% 14%, ${accentColor}38 0%, transparent 50%), radial-gradient(ellipse at 86% 76%, ${accentColor}26 0%, transparent 52%), #0A0D14`,
           color: "#F8FAFC",
           fontFamily: vietnameseFontFamily,
+          overflow: "hidden",
         }}
       >
+        {/* Optional subtle real-game / app screenshot backdrop so canvas feels alive */}
+        {props.releaseScreenshotFile ? (
+          <AbsoluteFill style={{ opacity: 0.14, pointerEvents: "none" }}>
+            <Img
+              src={staticFile(props.releaseScreenshotFile)}
+              style={{ width: "100%", height: "100%", objectFit: "cover", filter: "blur(5px) saturate(1.2)" }}
+            />
+            <AbsoluteFill
+              style={{
+                background:
+                  "linear-gradient(180deg, rgba(10,13,20,0.78) 0%, rgba(10,13,20,0.45) 48%, rgba(10,13,20,0.88) 100%)",
+              }}
+            />
+          </AbsoluteFill>
+        ) : null}
+
         {/* Subtle ambient glow orb */}
         <div
           style={{
@@ -115,7 +133,21 @@ export const EmulatorNewsVideo: React.FC<EmulatorVideoProps> = (props) => {
             width: 520,
             height: 520,
             borderRadius: "50%",
-            background: `radial-gradient(circle, ${accentColor}24 0%, transparent 70%)`,
+            background: `radial-gradient(circle, ${accentColor}28 0%, transparent 70%)`,
+            pointerEvents: "none",
+          }}
+        />
+
+        {/* Living diagonal kinetic shimmer sweep */}
+        <div
+          style={{
+            position: "absolute",
+            top: -200,
+            left: sweepX,
+            width: 240,
+            height: 2400,
+            transform: "rotate(18deg)",
+            background: `linear-gradient(90deg, transparent 0%, ${accentColor}12 50%, transparent 100%)`,
             pointerEvents: "none",
           }}
         />

@@ -219,7 +219,7 @@
               "line2": "giờ bạn đã rõ!",
               "ctaPill1": "LƯU LẠI 🔖",
               "ctaPill2": "COMMENT Ý KIẾN 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Faceless Tech Explainer · 1080×1920"
             }
           }
@@ -429,7 +429,7 @@
               "line2": "mát máy & mượt gấp đôi!",
               "ctaPill1": "LƯU MẸO NÀY 🔖",
               "ctaPill2": "COMMENT CHIP 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Áp dụng cho GameHub · GameNative · Lemon"
             }
           }
@@ -628,7 +628,7 @@
               "line2": "cài 1 chạm, không cần Root!",
               "ctaPill1": "LƯU LẠI 🔖",
               "ctaPill2": "COMMENT TÊN CHIP 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Hỗ trợ Adreno 6xx / 7xx (Snapdragon)"
             }
           }
@@ -829,7 +829,7 @@
               "line2": "bỏ qua lớp phiên dịch CPU!",
               "ctaPill1": "LƯU KIẾN THỨC 🔖",
               "ctaPill2": "SWITCH HAY PC? 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Giải mã Kiến trúc Giả lập · 1080×1920"
             }
           }
@@ -1044,7 +1044,7 @@
               "line2": "hết khựng trên mọi giả lập!",
               "ctaPill1": "LƯU ĐƯỜNG DẪN 🔖",
               "ctaPill2": "COMMENT GAME 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Áp dụng Eden · Lemon · Hokkaido · Peanuts"
             }
           }
@@ -1171,7 +1171,7 @@
           "editorial": {
             "headline": "Giảm tải CPU rõ rệt",
             "frameChart": {
-              "chartTitle": "Độ ổn định Frame time (my benchmark)",
+              "chartTitle": "Mô phỏng độ ổn định Frame time (JIT vs AOT)",
               "targetLabel": "16.7 ms",
               "beforeLabel": "JIT vừa chơi vừa dịch (hay tụt 1% Low)",
               "afterLabel": "AOT chạy thẳng (1% Low sát 56–60 FPS)",
@@ -1245,7 +1245,7 @@
               "line2": "bạn đang dùng bên nào?",
               "ctaPill1": "LƯU SO SÁNH 🔖",
               "ctaPill2": "JIT HAY AOT? 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Peanuts Native · Banana Native · Eden"
             }
           }
@@ -1456,7 +1456,7 @@
               "line2": "hết văng trên máy 8 GB RAM!",
               "ctaPill1": "LƯU CÀI ĐẶT 🔖",
               "ctaPill2": "MÁY BẠN MẤY GB? 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Mẹo tối ưu giả lập Android · 1080×1920"
             }
           }
@@ -1662,7 +1662,7 @@
               "line2": "bạn chọn phe nào?",
               "ctaPill1": "LƯU BẢNG CHỌN 🔖",
               "ctaPill2": "PEANUTS HAY EDEN? 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "So sánh Switch Android · 1080×1920"
             }
           }
@@ -1873,7 +1873,7 @@
               "line2": "bạn đang dùng app nào?",
               "ctaPill1": "LƯU BẢNG NÀY 🔖",
               "ctaPill2": "COMMENT APP 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "PC Gaming trên Android · 1080×1920"
             }
           }
@@ -2079,7 +2079,7 @@
               "line2": "máy bạn đang dùng chip gì?",
               "ctaPill1": "LƯU BẢNG NÀY 🔖",
               "ctaPill2": "COMMENT TÊN CHIP 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Cập nhật tương thích GPU Android · 1080×1920"
             }
           }
@@ -2296,7 +2296,7 @@
               "line2": "máy bạn đủ 12 GB RAM chưa?",
               "ctaPill1": "LƯU THEO DÕI 🔖",
               "ctaPill2": "COMMENT CẤU HÌNH 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Theo dõi tiến độ Switch 2 AOT · 1080×1920"
             }
           }
@@ -2508,7 +2508,7 @@
               "line2": "game PS2 tuổi thơ của bạn là gì?",
               "ctaPill1": "LƯU TOP 3 🔖",
               "ctaPill2": "COMMENT TÊN GAME 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "PS2 trên Android · 1080×1920 Safe Zone"
             }
           }
@@ -2669,7 +2669,7 @@
               "line2": "bạn hóng game nào nhất?",
               "ctaPill1": "LƯU THEO DÕI 🔖",
               "ctaPill2": "COMMENT GAME PS4/5 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Bản tin kỹ thuật trung thực · 1080×1920"
             }
           }
@@ -2830,7 +2830,7 @@
               "line2": "bạn thuộc phe nào?",
               "ctaPill1": "LƯU SO SÁNH 🔖",
               "ctaPill2": "OFFLINE HAY CLOUD? 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Góc nhìn thực chiến · 1080×1920"
             }
           }
@@ -2980,7 +2980,7 @@
               "line2": "PS2 thật liệu có gánh nổi?",
               "ctaPill1": "LƯU THEO DÕI 🔖",
               "ctaPill2": "COMMENT DỰ ĐOÁN 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Chuyện công nghệ Homebrew · 1080×1920"
             }
           }
@@ -3130,7 +3130,7 @@
               "line2": "theo bạn mất bao lâu nữa?",
               "ctaPill1": "LƯU THEO DÕI 🔖",
               "ctaPill2": "COMMENT DỰ ĐOÁN 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Phân tích kỹ thuật khách quan · 1080×1920"
             }
           }
@@ -3315,7 +3315,7 @@
               "line2": "bạn chọn phương án nào?",
               "ctaPill1": "LƯU GỢI Ý 🔖",
               "ctaPill2": "COMMENT Ý KIẾN 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Android Handheld Ecosystem · 1080×1920"
             }
           }
@@ -3468,7 +3468,7 @@
               "line2": "bạn ủng hộ hay lo ngại?",
               "ctaPill1": "LƯU TIN NÀY 🔖",
               "ctaPill2": "COMMENT Ý KIẾN 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Bảo tồn & Công nghệ Game · 1080×1920"
             }
           }
@@ -3630,7 +3630,7 @@
               "line2": "bạn chọn cách giữ mát nào?",
               "ctaPill1": "LƯU KINH NGHIỆM 🔖",
               "ctaPill2": "COMMENT Ý KIẾN 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Phần cứng cho Giả lập Android · 1080×1920"
             }
           }
@@ -3791,7 +3791,7 @@
               "line2": "bạn thích bên nào hơn?",
               "ctaPill1": "LƯU VIDEO 🔖",
               "ctaPill2": "PORT HAY GIẢ LẬP? 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Android & iOS Ports vs Emulation · 1080×1920"
             }
           }
@@ -3998,7 +3998,7 @@
               "line2": "mượt đều · hết nóng máy!",
               "ctaPill1": "LƯU SETTING 🔖",
               "ctaPill2": "COMMENT TÊN MÁY 💬",
-              "closingPill": "Hẹn gặp ở mẹo tối ưu tiếp theo 👋",
+              "closingPill": "Lưu lại test thử trên máy bạn 🔖",
               "deviceFooter": "Áp dụng cho Eden · Sudachi · Peanuts Native"
             }
           }
@@ -4215,7 +4215,7 @@
               "line2": "hết văng · hết lỗi đồ họa!",
               "ctaPill1": "LƯU BẢNG NÀY 🔖",
               "ctaPill2": "COMMENT TÊN CHIP 💬",
-              "closingPill": "Hẹn gặp ở hướng dẫn tiếp theo 👋",
+              "closingPill": "Comment tên chip để mình check 👇",
               "deviceFooter": "Hướng dẫn chọn Mesa Turnip Driver · 1080×1920"
             }
           }
@@ -4425,7 +4425,7 @@
               "line2": "bật ASTC BC1 · giảm văng rõ rệt!",
               "ctaPill1": "LƯU SETTING 🔖",
               "ctaPill2": "COMMENT MÁY BẠN 💬",
-              "closingPill": "Hẹn gặp ở video tối ưu tiếp theo 👋",
+              "closingPill": "Lưu ngay để tối ưu FPS 🔖",
               "deviceFooter": "Áp dụng cho máy Android 8 GB RAM · 1080×1920"
             }
           }
@@ -4625,7 +4625,7 @@
               "line2": "giữ mát là giữ trọn FPS!",
               "ctaPill1": "LƯU MẸO NÀY 🔖",
               "ctaPill2": "COMMENT MẪU SÒ 💬",
-              "closingPill": "Hẹn gặp ở video tiếp theo 👋",
+              "closingPill": "Lưu lại để đỡ chỉnh sai 🔖",
               "deviceFooter": "Kinh nghiệm tản nhiệt giả lập Android · 1080×1920"
             }
           }

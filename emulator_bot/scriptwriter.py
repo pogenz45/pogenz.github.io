@@ -187,35 +187,107 @@ def _translate_peanuts_script(item: UpdateItem) -> tuple[str, str, list[Storyboa
     return hook_top, hook_bottom, beats, keyword
 
 
+def _summarize_changelog_vi(item: UpdateItem, short_name: str) -> tuple[str, str, str, str]:
+    """Translate raw English/mixed changelog highlights into natural, non-repetitive Vietnamese beats."""
+    raw_text = " ".join([item.title] + (item.highlights or [])).lower()
+
+    detected: list[tuple[str, str]] = []
+    if any(k in raw_text for k in ("60 fps", "60fps", "fps", "frame gen", "performance", "speedup", "faster", "mượt")):
+        detected.append(("tối ưu tốc độ khung hình và giảm khựng giật khi chơi nặng", "Tối ưu FPS & độ mượt"))
+    if any(k in raw_text for k in ("shader", "vulkan", "turnip", "mali", "adreno", "gles", "gpu", "driver", "render")):
+        detected.append(("cải thiện bộ xử lý đồ họa, giúp hình ảnh ổn định hơn trên nhiều dòng chip", "Cải tiến đồ họa / GPU"))
+    if any(k in raw_text for k in ("setup", "install", "build", "save", "backup", "data", "update")):
+        detected.append(("khắc phục lỗi thiết lập ban đầu để dữ liệu game cũ không bị mất khi lên bản mới", "Sửa lỗi setup & giữ dữ liệu"))
+    if any(k in raw_text for k in ("crash", "freeze", "hang", "fix", "bug", "boot", "stability", "văng")):
+        detected.append(("vá lỗi văng game đột ngột và tăng độ ổn định khi vào màn chơi", "Vá crash & tăng ổn định"))
+    if any(k in raw_text for k in ("audio", "sound", "controller", "gamepad", "touch", "input")):
+        detected.append(("tinh chỉnh âm thanh và thao tác tay cầm cho cảm giác điều khiển nhạy hơn", "Tối ưu âm thanh & tay cầm"))
+    if any(k in raw_text for k in ("ram", "memory", "vram", "thermal", "heat", "battery", "pin")):
+        detected.append(("giảm áp lực bộ nhớ RAM và hạn chế nóng máy khi chơi lâu", "Giảm ngốn RAM & nhiệt độ"))
+
+    if item.source_id == "apkvision_ports":
+        hook_summary = (
+            f"Bản port Android của {short_name} vừa lên phiên bản {item.version}, "
+            + (f"nổi bật với nâng cấp {detected[0][0]}." if detected else "cho phép chơi trực tiếp ngay trên điện thoại không cần giả lập nặng.")
+        )
+        detail_summary = (
+            f"Điểm ăn tiền của bản port này là gói cài đặt gọn nhẹ, "
+            + (f"tập trung {detected[1][0]}." if len(detected) > 1 else "chạy trực tiếp bằng phần cứng điện thoại nên nhẹ hơn giả lập truyền thống rất nhiều.")
+            + " Nhờ vậy máy tầm trung vẫn có cơ hội kéo mượt hơn rõ rệt."
+        )
+        checklist_summary = (
+            f"Trước khi cài {short_name} {item.version}, bạn nhớ kiểm tra dung lượng bộ nhớ trống, dòng GPU máy đang dùng và chọn đúng bản đồ họa phù hợp để tránh lỗi đen màn hình."
+        )
+        cta_summary = (
+            f"Máy bạn chạy {short_name} {item.version} được bao nhiêu khung hình? Lưu lại và comment tên chip bên dưới để anh em cùng so sánh!"
+        )
+    else:
+        lead_fix = detected[0][0] if detected else "cải thiện độ tương thích game và vá lỗi từ bản trước"
+        second_fix = detected[1][0] if len(detected) > 1 else "giúp mở game ổn định hơn trên các dòng máy phổ thông"
+        hook_summary = f"{short_name} vừa tung bản {item.version}. Điểm nâng cấp lớn nhất là {lead_fix}."
+        detail_summary = (
+            f"So với bản trước, đội ngũ phát triển còn {second_fix}. "
+            f"Nếu máy bạn từng gặp lỗi văng game hay tụt khung ở bản cũ, đây là điểm thay đổi đáng kiểm tra đầu tiên."
+        )
+        checklist_summary = (
+            f"Tuy nhiên trước khi cài đè {short_name} {item.version}, anh em nhớ sao lưu file save cũ, đọc kỹ ghi chú dòng chip được hỗ trợ và chỉ tải từ trang phát hành chính chủ."
+        )
+        cta_summary = (
+            f"Bạn đã lên {short_name} {item.version} chưa, máy Snapdragon hay Dimensity chạy ổn không? Lưu video và comment chip máy bạn bên dưới nhé!"
+        )
+    return hook_summary, detail_summary, checklist_summary, cta_summary
+
+
+def _build_dynamic_news_title(item: UpdateItem, short_name: str) -> str:
+    """Generate a specific, non-repetitive YouTube Shorts title (NEVER copy-paste template)."""
+    raw_text = " ".join([item.title] + (item.highlights or [])).lower()
+    if item.source_id == "apkvision_ports":
+        game_title = item.title.split(" Full ")[0].split(" Update ")[0].strip()
+        return f"Game Port Android: {game_title} {item.version} đã lên mobile! #shorts"[:100]
+    if any(k in raw_text for k in ("60 fps", "60fps", "fps", "frame gen", "performance", "speedup")):
+        angle = "Tối ưu FPS & giảm giật lag trên Android"
+    elif any(k in raw_text for k in ("shader", "vulkan", "turnip", "mali", "adreno", "driver")):
+        angle = "Nâng cấp đồ họa & mở rộng hỗ trợ chip"
+    elif any(k in raw_text for k in ("setup", "build", "save", "data")):
+        angle = "Sửa lỗi setup & không mất game đã build"
+    elif any(k in raw_text for k in ("crash", "fix", "bug", "stability")):
+        angle = "Vá lỗi văng game & tăng độ ổn định"
+    else:
+        angle = "Những điểm thay đổi đáng chú ý trên Android"
+    return f"{short_name} {item.version}: {angle} #shorts"[:100]
+
+
 def _build_generic_script(item: UpdateItem) -> tuple[str, str, list[StoryboardBeat], str]:
-    """Fallback template-driven TOFU script cho mọi nguồn UpdateItem khác."""
+    """Vietnamese-native, non-repetitive TOFU script cho tin cập nhật lớn (0 câu tiếng Anh cắt cụt)."""
     if item.source_id == "apkvision_ports":
         short_name = item.title.split(" Full ")[0].split(" Update ")[0].strip()
     else:
         short_name = item.source_name.split("—")[0].strip()
+    plat_short = item.platform.split("(")[0].strip()
     hook_top = f"{short_name.upper()} {item.version.upper()}"[:28]
     hook_bottom = (
-        f"Port Android mới trên APKVision!"
+        f"Port Android mới • {item.version}"
         if item.source_id == "apkvision_ports"
-        else f"Cập nhật mới trên {item.platform.split('(')[0].strip()}"
+        else f"Bản {item.version} trên {plat_short}"
     )[:48]
     highlights = item.highlights or [item.title]
+    hook_narration, detail_narration, checklist_narration, cta_narration = _summarize_changelog_vi(item, short_name)
 
     b1_lines = [f"• {h[:76]}" for h in highlights[:4]]
     b2_lines = [
-        f"Phiên bản mới: {item.version}",
+        f"Phiên bản: {item.version}",
         f"Nền tảng: {item.platform}",
-        f"Cải tiến 1: {highlights[0][:68]}",
-        f"Cải tiến 2: {(highlights[1] if len(highlights) > 1 else item.title)[:68]}",
+        f"Điểm mới 1: {highlights[0][:68]}",
+        f"Điểm mới 2: {(highlights[1] if len(highlights) > 1 else item.title)[:68]}",
     ]
-    b3_lines = [f"{h[:42]}|Xác minh changelog" for h in highlights[:4]]
+    b3_lines = [f"{h[:42]}|Ghi chú bản {item.version}" for h in highlights[:4]]
     while len(b3_lines) < 3:
         b3_lines.append(f"{short_name} {item.version}|Nguồn chính thức")
 
     beats = [
         StoryboardBeat(
             beat_index=1,
-            label="00:00-00:08 · Hook 3 Lớp",
+            label="00:00-00:09 · Hook 3 Lớp",
             card_style="hook_release",
             banner_top=hook_top,
             banner_bottom=hook_bottom,
@@ -225,86 +297,53 @@ def _build_generic_script(item: UpdateItem) -> tuple[str, str, list[StoryboardBe
             callout_badge=f"MỚI {item.version}",
             bullets=b1_lines,
             highlight_index=0,
-            narration=(
-                f"{short_name} vừa tung bản cập nhật {item.version} dành cho {item.platform.split('(')[0].strip()}. "
-                f"Điểm đáng chú ý nhất là {highlights[0][:90]}."
-            ),
+            narration=hook_narration,
         ),
         StoryboardBeat(
             beat_index=2,
-            label="00:08-00:22 · Điểm nâng cấp chính",
+            label="00:09-00:20 · Điểm nâng cấp chính",
             card_style="comparison",
             banner_top=hook_top,
-            banner_bottom="Tóm tắt thay đổi xác minh từ nguồn chính thức",
+            banner_bottom="Chi tiết xác minh từ trang phát hành chính thức",
             show_banner=True,
-            card_title=f"CHI TIẾT BẢN {item.version}",
+            card_title=f"CÓ GÌ MỚI Ở {item.version}?",
             card_subtitle=item.title[:60],
             callout_badge="CHANGELOG THẬT",
             bullets=b2_lines,
             highlight_index=2,
-            narration=(
-                f"Theo thông tin phát hành chính thức, bản {item.version} tập trung vào nâng cấp trải nghiệm người dùng "
-                f"và khả năng tương thích thiết bị. Đây là bản cập nhật rất đáng thử nếu máy bạn từng gặp giật lag."
-            ),
+            narration=detail_narration,
         ),
         StoryboardBeat(
             beat_index=3,
-            label="00:22-00:35 · Pattern Interrupt",
+            label="00:20-00:31 · Pattern Interrupt & Lưu ý phần cứng",
             card_style="game_grid",
-            banner_top="ĐIỂM NỔI BẬT",
-            banner_bottom="Tổng hợp các thay đổi quan trọng nhất",
+            banner_top="CHECKLIST TRƯỚC KHI CÀI",
+            banner_bottom="Kiểm tra đúng bản & sao lưu dữ liệu trước khi lên",
             show_banner=True,
-            card_title=f"{short_name.upper()} — CHECKLIST",
+            card_title=f"{short_name.upper()} — LƯU Ý",
             card_subtitle="Ghi nhận trực tiếp từ changelog công khai",
-            callout_badge="PATTERN INTERRUPT",
+            callout_badge="CHECK TRƯỚC KHI CÀI",
             bullets=b3_lines,
             highlight_index=0,
             red_flash=True,
-            narration=(
-                f"Nhìn nhanh vào bảng tóm tắt này để xem bản {item.version} có sửa đúng lỗi bạn đang gặp không. "
-                f"Nhớ kiểm tra đúng phiên bản và yêu cầu phần cứng trước khi cài đặt."
-            ),
+            narration=checklist_narration,
         ),
         StoryboardBeat(
             beat_index=4,
-            label="00:35-00:46 · Hướng dẫn cập nhật an toàn",
-            card_style="steps_guide",
-            banner_top="CÁCH CẬP NHẬT AN TOÀN",
-            banner_bottom="Tải đúng nguồn chính chủ, sao lưu dữ liệu trước",
-            show_banner=True,
-            card_title="3 BƯỚC CẬP NHẬT CHUẨN",
-            card_subtitle=item.url.replace("https://", "")[:62],
-            callout_badge="AN TOÀN & HỢP PHÁP",
-            bullets=[
-                "1. Sao lưu file save trước khi cài đè phiên bản mới",
-                "2. Kiểm tra link phát hành chính chủ đúng hash/tag",
-                "3. Dùng bản dump/game hợp pháp của riêng bạn",
-            ],
-            highlight_index=1,
-            narration=(
-                "Trước khi cập nhật, anh em nhớ sao lưu lại dữ liệu game cũ và kiểm tra kỹ trang phát hành chính chủ "
-                "để tránh tải nhầm file giả mạo."
-            ),
-        ),
-        StoryboardBeat(
-            beat_index=5,
-            label="00:46-00:54 · Comment Loop & CTA",
+            label="00:31-00:39 · Comment Loop & CTA",
             card_style="comment_cta",
             banner_top="",
             banner_bottom="",
             show_banner=False,
-            card_title="MÁY BẠN ĐANG DÙNG CHIP NÀO?",
-            card_subtitle=f"Lưu video lại để theo dõi các bản {short_name} tiếp theo",
-            callout_badge=f"BÌNH LUẬN {short_name.upper()}",
+            card_title="MÁY BẠN CHẠY BẢN NÀY ỔN KHÔNG?",
+            card_subtitle=f"Lưu lại để theo dõi các bản {short_name} tiếp theo",
+            callout_badge=f"COMMENT CHIP MÁY",
             bullets=[
-                f"Bạn đã thử {short_name} {item.version} chưa?",
-                "Để lại tên máy & chip bên dưới nhé!",
+                f"Đã test {short_name} {item.version} trên máy bạn chưa?",
+                "Comment tên chip Snapdragon / Dimensity bên dưới!",
             ],
             highlight_index=0,
-            narration=(
-                f"Bạn đã thử {short_name} {item.version} trên máy của mình chưa? "
-                f"Bình luận tên máy hoặc chip bên dưới để mọi người cùng tham khảo nhé!"
-            ),
+            narration=cta_narration,
         ),
     ]
     return hook_top, hook_bottom, beats, short_name
@@ -601,14 +640,9 @@ def _build_gta6_fallback_script(item: UpdateItem) -> tuple[str, str, list[Storyb
 
 
 def _build_dynamic_news_caption(item: UpdateItem, short_name: str) -> str:
-    """Build a crisp, non-repetitive, Save/Comment-oriented TikTok caption (6–17 words) tailored to the exact release."""
+    """Build a crisp, 100% Vietnamese, non-repetitive TikTok caption (6–17 words) tailored to the release."""
     raw_hl = (item.highlights[0] if item.highlights else item.title).strip()
-    clean_hl = re.sub(r"^[•\-\*\d\.\)\s]+", "", raw_hl)
-    clean_hl = re.sub(r"\s+", " ", clean_hl).strip()
-    hl_words = clean_hl.split()
-    snippet = " ".join(hl_words[:6]).rstrip(".,;:-") if hl_words else item.version
-
-    low = f"{item.title} {clean_hl}".lower()
+    low = f"{item.title} {raw_hl}".lower()
     if item.source_id == "apkvision_ports":
         game_title = item.title.split(" Full ")[0].split(" Update ")[0].strip()
         game_short = " ".join(game_title.split()[:5])
@@ -618,12 +652,14 @@ def _build_dynamic_news_caption(item: UpdateItem, short_name: str) -> str:
         title_short = " ".join(item.title.split()[:6]).rstrip(".,;:-")
         return f"{title_short} lên {plat}: lưu lại để test trên máy bạn nhé!"
     if any(k in low for k in ("60 fps", "60fps", "fps", "performance", "speedup", "mượt")):
-        return f"{short_name} {item.version} tối ưu FPS cực đã: {snippet} — lưu lại cập nhật ngay!"
+        return f"{short_name} {item.version} tối ưu FPS cực đã — lưu lại trước khi cập nhật!"
     if any(k in low for k in ("shader", "vulkan", "turnip", "mali", "adreno", "driver")):
-        return f"Điểm nâng cấp đồ họa trên {short_name} {item.version}: lưu lại kẻo cấu hình nhầm nhé!"
+        return f"Nâng cấp đồ họa & chip mới trên {short_name} {item.version}: lưu lại kẻo chỉnh nhầm!"
+    if any(k in low for k in ("setup", "install", "build", "save", "data")):
+        return f"{short_name} {item.version} sửa lỗi setup & giữ dữ liệu game — lưu lại lên bản ngay!"
     if any(k in low for k in ("fix", "crash", "sound", "thermal", "heat")):
-        return f"{short_name} {item.version} vá lỗi {snippet} — bạn còn bị văng game không?"
-    return f"Có gì mới trên {short_name} {item.version}: {snippet} — lưu lại check trước khi lên bản!"
+        return f"{short_name} {item.version} vá lỗi văng game — máy bạn đã hết lag chưa?"
+    return f"Những điểm đáng chú ý trên {short_name} {item.version}: lưu lại check trước khi cài!"
 
 
 def build_video_script(scored: ScoredUpdate) -> VideoScript:
@@ -696,7 +732,7 @@ def build_video_script(scored: ScoredUpdate) -> VideoScript:
         ]
         template_name = "Template A — Tin Game Port Android / iOS (TOFU)"
     else:
-        yt_title = f"{short_name} {item.version}: Cập nhật mới cực hot cho mobile #shorts"[:100]
+        yt_title = _build_dynamic_news_title(item, short_name)
         tt_caption = _build_dynamic_news_caption(item, short_name)
         yt_desc = (
             f"Tổng hợp nhanh bản cập nhật {item.title} ({item.platform}).\n"

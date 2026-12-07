@@ -536,8 +536,8 @@ export const EditorialFrameChartScene: React.FC<{ scene: SceneData }> = ({ scene
         boxSizing: "border-box",
       }}
     >
-      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-        <div style={{ fontSize: 32, fontWeight: 900, color: "#FFFFFF" }}>{fc.chartTitle}</div>
+      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 16 }}>
+        <div style={{ fontSize: 30, fontWeight: 900, color: "#FFFFFF", lineHeight: 1.2 }}>{fc.chartTitle}</div>
         <div
           style={{
             padding: "6px 18px",
@@ -548,6 +548,8 @@ export const EditorialFrameChartScene: React.FC<{ scene: SceneData }> = ({ scene
             fontSize: 24,
             fontWeight: 900,
             fontFamily: monoFontFamily,
+            flexShrink: 0,
+            whiteSpace: "nowrap",
           }}
         >
           {fc.targetLabel}
@@ -948,12 +950,17 @@ export const EditorialOutroScene: React.FC<{ scene: SceneData; accentColor: stri
 
   const outro = scene.editorial?.outro || {
     line1: scene.cardTitle || "Tóm gọn 1 câu",
-    line2: scene.cardSubtitle || "giờ bạn đã rõ",
+    line2: scene.cardSubtitle || "bạn chọn bên nào?",
     ctaPill1: "LƯU LẠI 🔖",
     ctaPill2: "COMMENT CHIP 💬",
-    closingPill: "Hẹn gặp ở video tiếp theo 👋",
+    closingPill: "Lưu lại test thử ngay 🔖",
     deviceFooter: "",
   };
+  // Never render retention-killing goodbye phrases ("Hẹn gặp ở video tiếp theo...")
+  const safeClosingPill =
+    outro.closingPill && !outro.closingPill.toLowerCase().includes("hẹn gặp")
+      ? outro.closingPill
+      : "Comment chip máy bạn bên dưới 👇";
 
   const p1 = spring({ frame: Math.max(0, frame - 4), fps, config: { damping: 16, stiffness: 160 } });
   const p2 = spring({ frame: Math.max(0, frame - 12), fps, config: { damping: 16, stiffness: 160 } });
@@ -1012,7 +1019,7 @@ export const EditorialOutroScene: React.FC<{ scene: SceneData; accentColor: stri
         </div>
       </div>
 
-      {/* Warm Yellow Friendly Sign-off Pill */}
+      {/* High-Retention Prompt Pill (replaces retention-killing sign-off) */}
       <div
         style={{
           padding: "16px 34px",
@@ -1024,7 +1031,7 @@ export const EditorialOutroScene: React.FC<{ scene: SceneData; accentColor: stri
           boxShadow: "0 14px 34px rgba(250, 204, 21, 0.4)",
         }}
       >
-        {outro.closingPill}
+        {safeClosingPill}
       </div>
 
       {outro.deviceFooter ? (

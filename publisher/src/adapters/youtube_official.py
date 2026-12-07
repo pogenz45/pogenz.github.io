@@ -137,6 +137,12 @@ class YouTubeOfficialAdapter(BasePublisherAdapter):
             "description": payload.description[:5000],
             "categoryId": str(payload.extra.get("category_id", "22")),
         }
+        default_lang = str(payload.extra.get("default_language", "")).strip()
+        if default_lang:
+            snippet["defaultLanguage"] = default_lang
+        default_audio_lang = str(payload.extra.get("default_audio_language", "")).strip()
+        if default_audio_lang:
+            snippet["defaultAudioLanguage"] = default_audio_lang
         if payload.tags:
             snippet["tags"] = payload.tags[:30]
 

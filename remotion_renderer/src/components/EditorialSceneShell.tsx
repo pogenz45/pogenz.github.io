@@ -13,6 +13,17 @@ interface EditorialSceneShellProps {
   children: React.ReactNode;
 }
 
+const getContrastTextColor = (hexColor: string): string => {
+  const clean = (hexColor || "").replace("#", "").trim();
+  if (clean.length !== 6) return "#FFFFFF";
+  const r = parseInt(clean.slice(0, 2), 16);
+  const g = parseInt(clean.slice(2, 4), 16);
+  const b = parseInt(clean.slice(4, 6), 16);
+  if (Number.isNaN(r) || Number.isNaN(g) || Number.isNaN(b)) return "#FFFFFF";
+  const luminance = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+  return luminance > 0.62 ? "#090C12" : "#FFFFFF";
+};
+
 const pickActiveCueText = (scene: SceneData, frame: number): { text: string; age: number } => {
   if (scene.cues.length > 0) {
     const matched = scene.cues.find((c) => frame >= c.startFrame && frame <= c.endFrame);
@@ -69,7 +80,7 @@ export const EditorialSceneShell: React.FC<EditorialSceneShellProps> = ({
     <AbsoluteFill style={{ opacity: exitOpacity }}>
       <Audio src={staticFile(scene.audioFile)} />
 
-      {/* ZONE 1: Persistent Topic / Version Pill (y = 212px, locked to single episode accentColor [R-11]) */}
+      {/* ZONE 1: Persistent Topic / Version Pill (y = 212px, auto-contrast ink for bright yellow/cyan pills) */}
       <div
         style={{
           position: "absolute",
@@ -89,7 +100,7 @@ export const EditorialSceneShell: React.FC<EditorialSceneShellProps> = ({
             padding: "12px 30px",
             borderRadius: 999,
             background: accentColor || "#8B5CF6",
-            color: "#FFFFFF",
+            color: getContrastTextColor(accentColor || "#8B5CF6"),
             fontSize: 28,
             fontWeight: 900,
             letterSpacing: 0.3,

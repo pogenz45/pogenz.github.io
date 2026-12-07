@@ -88,7 +88,7 @@ export const editorialOutroSchema = z.object({
   line2: z.string(),
   ctaPill1: z.string().default("LƯU LẠI 🔖"),
   ctaPill2: z.string().default("COMMENT CHIP 💬"),
-  closingPill: z.string().default("Hẹn gặp ở video tiếp theo 👋"),
+  closingPill: z.string().default("Lưu lại test thử ngay 🔖"),
   deviceFooter: z.string().optional(),
 });
 
