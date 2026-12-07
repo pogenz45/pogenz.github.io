@@ -20,7 +20,7 @@ from .story_engine import (
 TOPIC_BANK_FILE = STICKMAN_DATA_ROOT / "stickman_topics_bank.json"
 SEEN_EPISODES_FILE = Path(__file__).resolve().parent / "data" / "seen_episodes.json"
 
-DEFAULT_STICKMAN_DAILY_LIMIT = 2
+DEFAULT_STICKMAN_DAILY_LIMIT = 4
 DEFAULT_TIMEZONE = "Asia/Ho_Chi_Minh"
 DAILY_PILLAR_ROTATION: tuple[str, ...] = (
     "what_if",
@@ -28,7 +28,7 @@ DAILY_PILLAR_ROTATION: tuple[str, ...] = (
     "prehistoric_satire",
     "survival_clock",
 )
-DAILY_SLOT_TIMES: tuple[str, ...] = ("11:45", "20:00")
+DAILY_SLOT_TIMES: tuple[str, ...] = ("08:30", "12:00", "17:30", "21:00")
 
 
 def _now_in_tz(tz_name: str = DEFAULT_TIMEZONE, now_dt: datetime | None = None) -> datetime:
@@ -134,7 +134,7 @@ def decide_daily_stickman_slot(
     tz_name: str = DEFAULT_TIMEZONE,
     now_dt: datetime | None = None,
 ) -> dict[str, Any]:
-    """Decide today's Stickman daily quota status & next content pillar (2 posts/day default, rotating all 4 pillars across days)."""
+    """Decide today's Stickman daily quota status & next content pillar (4 posts/day default covering all 4 pillars daily)."""
     counts = count_today_episodes(store, tz_name=tz_name, now_dt=now_dt)
     count_today = int(counts["count_today"])
     limit_reached = (daily_limit > 0) and (count_today >= daily_limit)

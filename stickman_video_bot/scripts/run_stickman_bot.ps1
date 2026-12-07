@@ -2,7 +2,7 @@ param(
     [switch]$DryRun,
     [switch]$Live,
     [switch]$PreferFresh,
-    [int]$DailyLimit = 2,
+    [int]$DailyLimit = 4,
     [string]$Uid = "",
     [string]$Style = "",
     [ValidateSet("auto", "what_if", "explainer", "prehistoric_satire", "survival_clock")]
@@ -146,7 +146,7 @@ try {
     } catch {}
 
     Set-Location $ProjectRoot
-    "=== Stickman Bot 2xDaily Run ($Channels | DailyLimit=$DailyLimit) started at $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz') ===" | Out-File -FilePath $LogFile -Encoding UTF8
+    "=== Stickman Bot 4xDaily Run ($Channels | DailyLimit=$DailyLimit | Engine=$Engine @ ${Fps}fps) started at $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz') ===" | Out-File -FilePath $LogFile -Encoding UTF8
 
     if ($NetworkWaitSeconds -gt 0) {
         Wait-ForNetworkReady -TimeoutSeconds $NetworkWaitSeconds -LogPath $LogFile | Out-Null

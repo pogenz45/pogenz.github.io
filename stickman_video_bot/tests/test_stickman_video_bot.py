@@ -430,17 +430,17 @@ def test_default_2x_daily_rotation_and_episode_specific_captions(tmp_path: Path)
         load_topic_bank,
     )
 
-    assert DEFAULT_STICKMAN_DAILY_LIMIT == 2
-    assert len(DAILY_SLOT_TIMES) == 2
+    assert DEFAULT_STICKMAN_DAILY_LIMIT == 4
+    assert DAILY_SLOT_TIMES == ("08:30", "12:00", "17:30", "21:00")
 
-    # 2x/day must smoothly cover all 4 pillars over 2 consecutive days
+    # Explicit daily_limit=2 must still smoothly cover all 4 pillars over 2 consecutive days
     store = SeenEpisodesStore(tmp_path / "seen_2x.json")
     day1 = datetime(2026, 12, 5, 11, 45, 0)
     day2 = datetime(2026, 12, 6, 11, 45, 0)
 
     picked_2days: list[str] = []
     for slot_num in range(1, 3):
-        s = decide_daily_stickman_slot(store, now_dt=day1)
+        s = decide_daily_stickman_slot(store, daily_limit=2, now_dt=day1)
         assert s["limit_reached"] is False
         assert s["daily_limit"] == 2
         picked_2days.append(s["preferred_pillar"])
@@ -449,14 +449,14 @@ def test_default_2x_daily_rotation_and_episode_specific_captions(tmp_path: Path)
             {"archetype": s["preferred_pillar"], "style_id": f"S{slot_num}"},
             produced_at=f"2026-12-05T{11 + slot_num * 4}:00:00",
         )
-    # 3rd slot on Day 1 must hit the 2/2 daily cap
-    s3_day1 = decide_daily_stickman_slot(store, now_dt=day1)
+    # 3rd slot on Day 1 must hit the 2/2 cap when daily_limit=2
+    s3_day1 = decide_daily_stickman_slot(store, daily_limit=2, now_dt=day1)
     assert s3_day1["limit_reached"] is True
     assert s3_day1["count_today"] == 2
 
     # Day 2 must continue to the remaining 2 pillars (prehistoric_satire, survival_clock)
     for slot_num in range(1, 3):
-        s = decide_daily_stickman_slot(store, now_dt=day2)
+        s = decide_daily_stickman_slot(store, daily_limit=2, now_dt=day2)
         assert s["limit_reached"] is False
         picked_2days.append(s["preferred_pillar"])
         store.mark_seen(
