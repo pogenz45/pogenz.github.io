@@ -58,12 +58,20 @@ def _cmd_doctor(_args: argparse.Namespace) -> int:
             checks[exe] = True
         except Exception:
             checks[exe] = False
-    for mod in ("PIL", "numpy", "edge_tts"):
+    for mod in ("PIL", "numpy", "edge_tts", "aiohttp"):
         try:
             __import__(mod)
             checks[mod] = True
         except Exception:
             checks[mod] = False
+    try:
+        from stickman_video_bot.canvas_renderer import find_headless_browser
+
+        browser_path = find_headless_browser()
+        checks["headless_browser"] = browser_path is not None
+    except Exception:
+        browser_path = None
+        checks["headless_browser"] = False
     for fkind in ("display", "bold", "mono"):
         try:
             checks[f"font_{fkind}"] = resolve_font_path(fkind).exists()
@@ -78,6 +86,8 @@ def _cmd_doctor(_args: argparse.Namespace) -> int:
     payload = {
         "ok": all(checks.values()),
         "checks": checks,
+        "default_render_engine": "canvas (Skia HTML5 60fps)" if checks.get("headless_browser") and checks.get("aiohttp") else "pillow (30fps fallback)",
+        "headless_browser_path": str(browser_path) if browser_path else "",
         "voices": VOICE_PROFILES,
         "default_upload_channels": DEFAULT_STICKMAN_CHANNELS,
         "daily_rule": {
@@ -339,6 +349,9 @@ def _cmd_preview(args: argparse.Namespace) -> int:
         preview_only=True,
         preview_seconds=args.seconds,
         use_synthetic_voice=args.synthetic_voice,
+        render_engine=args.engine,
+        fps_override=args.fps,
+        workers=args.workers,
     )
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0
@@ -358,6 +371,9 @@ def _cmd_render(args: argparse.Namespace) -> int:
         output_dir=out_dir,
         preview_only=False,
         use_synthetic_voice=args.synthetic_voice,
+        render_engine=args.engine,
+        fps_override=args.fps,
+        workers=args.workers,
     )
     manifest_path = write_publish_manifest(
         project,
@@ -398,6 +414,9 @@ def _cmd_quick(args: argparse.Namespace) -> int:
         preview_only=True,
         preview_seconds=args.preview_seconds,
         use_synthetic_voice=args.synthetic_voice,
+        render_engine=args.engine,
+        fps_override=args.fps,
+        workers=args.workers,
     )
     summary = {"slug": project.slug, "rubric_score": audit.total_score, "preview": preview_res}
     if args.full:
@@ -406,6 +425,9 @@ def _cmd_quick(args: argparse.Namespace) -> int:
             output_dir=proj_dir,
             preview_only=False,
             use_synthetic_voice=args.synthetic_voice,
+            render_engine=args.engine,
+            fps_override=args.fps,
+            workers=args.workers,
         )
         manifest_path = write_publish_manifest(
             project,
@@ -487,6 +509,9 @@ def _cmd_run_once(args: argparse.Namespace) -> int:
             preview_only=True,
             preview_seconds=args.preview_seconds,
             use_synthetic_voice=args.synthetic_voice,
+            render_engine=args.engine,
+            fps_override=args.fps,
+            workers=args.workers,
         )
 
     full_res = render_stickman_video(
@@ -494,6 +519,9 @@ def _cmd_run_once(args: argparse.Namespace) -> int:
         output_dir=proj_dir,
         preview_only=False,
         use_synthetic_voice=args.synthetic_voice,
+        render_engine=args.engine,
+        fps_override=args.fps,
+        workers=args.workers,
     )
     target_channels = _parse_channels(args.channels)
     manifest_path = write_publish_manifest(
@@ -664,6 +692,9 @@ def main(argv: list[str] | None = None) -> int:
     p_run.add_argument("--upload-live", action="store_true", help="Đăng thật lên kênh đích Stickman (mặc định tiktok_2,yt_stickman)")
     p_run.add_argument("--upload-schedule", choices=["now", "smart", "manifest"], default="now")
     p_run.add_argument("--upload-privacy", choices=["public", "private"], default=None)
+    p_run.add_argument("--engine", choices=["canvas", "pillow"], default="canvas", help="Engine đồ họa: 'canvas' (Chrome Skia 60fps mượt, mặc định) hoặc 'pillow'")
+    p_run.add_argument("--fps", type=int, default=None, help="Mặc định 60 cho canvas, 30 cho pillow")
+    p_run.add_argument("--workers", type=int, default=4, help="Số tab Chrome Skia render song song (mặc định 4)")
     p_run.add_argument("--synthetic-voice", action="store_true")
     p_run.add_argument("--bank-path", type=Path, default=TOPIC_BANK_FILE)
     p_run.add_argument("--seen-file", type=Path, default=SEEN_EPISODES_FILE)
@@ -702,12 +733,18 @@ def main(argv: list[str] | None = None) -> int:
     p_prev.add_argument("project_json", type=Path)
     p_prev.add_argument("--seconds", type=float, default=PREVIEW_MAX_SECONDS)
     p_prev.add_argument("--allow-low-rubric", action="store_true")
+    p_prev.add_argument("--engine", choices=["canvas", "pillow"], default="canvas")
+    p_prev.add_argument("--fps", type=int, default=None)
+    p_prev.add_argument("--workers", type=int, default=4)
     p_prev.add_argument("--synthetic-voice", action="store_true")
     p_prev.set_defaults(func=_cmd_preview)
 
     p_ren = sub.add_parser("render", help="Bước 4: Render full video MP4 + Thumbnail + QA Sheet + publish_manifest.json (tiktok_2,yt_stickman)")
     p_ren.add_argument("project_json", type=Path)
     p_ren.add_argument("--channels", default=default_channels_csv)
+    p_ren.add_argument("--engine", choices=["canvas", "pillow"], default="canvas")
+    p_ren.add_argument("--fps", type=int, default=None)
+    p_ren.add_argument("--workers", type=int, default=4)
     p_ren.add_argument("--allow-low-rubric", action="store_true")
     p_ren.add_argument("--synthetic-voice", action="store_true")
     p_ren.set_defaults(func=_cmd_render)
@@ -725,6 +762,9 @@ def main(argv: list[str] | None = None) -> int:
     p_qk.add_argument("--channels", default=default_channels_csv)
     p_qk.add_argument("--preview-seconds", type=float, default=PREVIEW_MAX_SECONDS)
     p_qk.add_argument("--full", action="store_true")
+    p_qk.add_argument("--engine", choices=["canvas", "pillow"], default="canvas")
+    p_qk.add_argument("--fps", type=int, default=None)
+    p_qk.add_argument("--workers", type=int, default=4)
     p_qk.add_argument("--synthetic-voice", action="store_true")
     p_qk.add_argument("--output-root", type=Path, default=STICKMAN_OUTPUT_ROOT)
     p_qk.set_defaults(func=_cmd_quick)

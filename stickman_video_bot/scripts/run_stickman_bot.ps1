@@ -10,6 +10,10 @@ param(
     [ValidateSet("now", "smart", "manifest")]
     [string]$UploadSchedule = "now",
     [string]$Channels = "tiktok_2,yt_stickman",
+    [ValidateSet("canvas", "pillow")]
+    [string]$Engine = "canvas",
+    [int]$Fps = 60,
+    [int]$Workers = 4,
     [int]$NetworkWaitSeconds = 45
 )
 
@@ -84,6 +88,12 @@ function Resolve-StickmanPython {
         try { $exists = Test-Path $cand -ErrorAction Stop } catch { $exists = $false }
         if (-not $exists) { continue }
         try {
+            & $cand -c "import PIL, numpy, edge_tts, aiohttp" 2>$null | Out-Null
+            if ($LASTEXITCODE -eq 0) {
+                return $cand
+            }
+        } catch {}
+        try {
             & $cand -c "import PIL, numpy, edge_tts" 2>$null | Out-Null
             if ($LASTEXITCODE -eq 0) {
                 return $cand
@@ -150,6 +160,9 @@ try {
         "--pillar", $Pillar,
         "--ratio", "9:16",
         "--lang", "vi",
+        "--engine", $Engine,
+        "--fps", "$Fps",
+        "--workers", "$Workers",
         "--channels", $Channels,
         "--commit-seen",
         "--skip-preview",

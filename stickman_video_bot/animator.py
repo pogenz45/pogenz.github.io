@@ -1359,14 +1359,35 @@ def render_stickman_video(
     preview_seconds: float = 20.0,
     embed_cover_intro: bool = True,
     use_synthetic_voice: bool = False,
+    render_engine: str = "canvas",
+    fps_override: int | None = None,
+    workers: int = 4,
 ) -> dict[str, Any]:
-    """End-to-end Code Engine B renderer: 0.20s Cover Poster Intro + 3-layer Audio + 30fps Stickman Animation -> MP4."""
+    """End-to-end Stickman renderer: defaults to smooth 60 FPS Chrome Skia Canvas with automatic Pillow fallback."""
+    if render_engine == "canvas":
+        try:
+            from .canvas_renderer import find_headless_browser, render_canvas_stickman_video
+
+            if find_headless_browser() is not None:
+                return render_canvas_stickman_video(
+                    project=project,
+                    output_dir=output_dir,
+                    preview_only=preview_only,
+                    preview_seconds=preview_seconds,
+                    embed_cover_intro=embed_cover_intro,
+                    use_synthetic_voice=use_synthetic_voice,
+                    fps_override=fps_override,
+                    workers=workers,
+                )
+        except ImportError:
+            pass
+
     output_dir.mkdir(parents=True, exist_ok=True)
     work_dir = output_dir / "_work"
     work_dir.mkdir(parents=True, exist_ok=True)
 
     width, height = RATIO_DIMENSIONS[project.ratio]
-    fps = int(project.fps or 30)
+    fps = int(fps_override if fps_override is not None else (project.fps or 30))
     intro_frames = max(0, int(round(COVER_INTRO_SECONDS * fps))) if embed_cover_intro else 0
     intro_lead_sec = round(intro_frames / fps, 3)
 

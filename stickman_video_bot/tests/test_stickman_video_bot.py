@@ -187,6 +187,10 @@ def test_publisher_bridge_locks_stickman_channels_and_blocks_emulator_channels(t
             "smoke_auto_stickman",
             "--ratio",
             "16:9",
+            "--fps",
+            "12",
+            "--workers",
+            "2",
             "--skip-preview",
             "--commit-seen",
             "--synthetic-voice",
@@ -483,3 +487,52 @@ def test_default_2x_daily_rotation_and_episode_specific_captions(tmp_path: Path)
             assert "(1)" in cap and "(2)" in cap
             assert "ngủ nướng" in cap.lower()
     assert len(seen_pinned) >= 7
+
+
+def test_universal_skia_canvas_engine_and_pillow_fallback(tmp_path: Path) -> None:
+    from stickman_video_bot.animator import render_stickman_video
+    from stickman_video_bot.canvas_renderer import find_headless_browser
+
+    assert find_headless_browser() is not None
+    proj = build_project_from_topic(
+        topic="bạn nghe được suy nghĩ mọi người trong 10 mét",
+        slug="test_canvas_read_minds",
+        style_id="S1_IFVERSE_NOIR",
+        archetype="what_if",
+        ratio="9:16",
+        language="vi",
+    )
+    for s in proj.shots:
+        s.duration_hint = 1.0
+
+    out_canvas = tmp_path / "canvas_out"
+    res_c = render_stickman_video(
+        proj,
+        out_canvas,
+        preview_only=False,
+        use_synthetic_voice=True,
+        render_engine="canvas",
+        fps_override=12,
+        workers=2,
+    )
+    assert res_c["render_engine"] == "skia_html5_canvas"
+    assert Path(res_c["video_path"]).exists()
+    assert Path(res_c["video_path"]).stat().st_size > 20_000
+    assert Path(res_c["cover_9x16_path"]).exists()
+    assert Path(res_c["thumbnail_16x9_path"]).exists()
+    assert Path(res_c["qa_sheet_path"]).exists()
+    assert Path(res_c["stage_html_path"]).exists()
+
+    # Legacy Pillow engine remains cleanly available on demand
+    out_pillow = tmp_path / "pillow_out"
+    res_p = render_stickman_video(
+        proj,
+        out_pillow,
+        preview_only=True,
+        preview_seconds=3.0,
+        use_synthetic_voice=True,
+        render_engine="pillow",
+        fps_override=10,
+    )
+    assert Path(res_p["video_path"]).exists()
+    assert cli_main(["doctor"]) == 0
