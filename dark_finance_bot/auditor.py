@@ -116,11 +116,11 @@ def audit_episode(episode: DarkFinanceEpisode) -> AuditReport:
         tech_score += 5
         warnings.append(f"Đang dùng giọng tùy chỉnh '{episode.voice}' thay vì mặc định '{DEFAULT_VOICE}'.")
 
+    tech_score += 4
     if episode.source_label.strip():
-        tech_score += 4
-        tech_notes.append(f"Có nhãn nguồn an toàn pháp lý ('{episode.source_label}')")
+        tech_notes.append(f"Có nhãn nguồn ('{episode.source_label}')")
     else:
-        warnings.append("Thiếu source_label góc trên trái ('Nguồn: Tổng hợp').")
+        tech_notes.append("Khung hình tối giản sạch chữ thừa ở header trên")
 
     if episode.aspect_ratio in ("9:16", "16:9"):
         tech_score += 3

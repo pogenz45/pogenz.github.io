@@ -38,44 +38,48 @@ export const CoverPosterCard: React.FC<DarkFinanceProps> = (props) => {
         }}
       />
 
-      {/* Top-right Brand + Safe Episode Badge (y ~ 7%, never overlaps TikTok bottom-left view count!) */}
-      <div
-        style={{
-          position: "absolute",
-          top: inset + 34,
-          right: inset + 42,
-          display: "flex",
-          flexDirection: "column",
-          alignItems: "flex-end",
-          gap: 10,
-          zIndex: 20,
-        }}
-      >
-        <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-          <svg width={26} height={26} viewBox="0 0 28 28">
-            <rect x={2} y={2} width={24} height={24} rx={7} fill="#0B1120" stroke={pal.main} strokeWidth={2} />
-            <path d="M7 19 L12 13 L16 16 L21 9" fill="none" stroke={pal.main} strokeWidth={2.5} strokeLinecap="round" />
-          </svg>
-          <span style={{ fontSize: isLandscape ? 24 : 26, fontWeight: 700, color: TEXT_PRIMARY, letterSpacing: "0.06em" }}>
-            {brandLabel}
-          </span>
+      {/* Top-right optional Brand + Safe Episode Badge (y ~ 7%, never overlaps TikTok bottom-left view count!) */}
+      {(brandLabel && brandLabel.trim()) || (episodeBadge && episodeBadge.trim()) ? (
+        <div
+          style={{
+            position: "absolute",
+            top: inset + 34,
+            right: inset + 42,
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "flex-end",
+            gap: 10,
+            zIndex: 20,
+          }}
+        >
+          {brandLabel && brandLabel.trim() ? (
+            <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+              <svg width={26} height={26} viewBox="0 0 28 28">
+                <rect x={2} y={2} width={24} height={24} rx={7} fill="#0B1120" stroke={pal.main} strokeWidth={2} />
+                <path d="M7 19 L12 13 L16 16 L21 9" fill="none" stroke={pal.main} strokeWidth={2.5} strokeLinecap="round" />
+              </svg>
+              <span style={{ fontSize: isLandscape ? 24 : 26, fontWeight: 700, color: TEXT_PRIMARY, letterSpacing: "0.06em" }}>
+                {brandLabel}
+              </span>
+            </div>
+          ) : null}
+          {episodeBadge && episodeBadge.trim() ? (
+            <div
+              style={{
+                background: pal.main,
+                color: "#060911",
+                fontSize: 22,
+                fontWeight: 900,
+                padding: "6px 18px",
+                borderRadius: 999,
+                boxShadow: `0 0 20px ${pal.glow}`,
+              }}
+            >
+              {episodeBadge}
+            </div>
+          ) : null}
         </div>
-        {episodeBadge ? (
-          <div
-            style={{
-              background: pal.main,
-              color: "#060911",
-              fontSize: 22,
-              fontWeight: 900,
-              padding: "6px 18px",
-              borderRadius: 999,
-              boxShadow: `0 0 20px ${pal.glow}`,
-            }}
-          >
-            {episodeBadge}
-          </div>
-        ) : null}
-      </div>
+      ) : null}
 
       {/* Giant Quote Mark + 2-Line Contrast Hook Headline */}
       <div

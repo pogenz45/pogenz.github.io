@@ -14,8 +14,8 @@ const DEFAULT_PROPS: DarkFinanceProps = {
   totalFrames: 300,
   coverFlashFrames: 6,
   accentColor: "amber",
-  sourceLabel: "Nguồn: Tổng hợp",
-  brandLabel: "MINH DÒNG TIỀN",
+  sourceLabel: "",
+  brandLabel: "",
   episodeBadge: "",
   audioFile: "",
   cover: {

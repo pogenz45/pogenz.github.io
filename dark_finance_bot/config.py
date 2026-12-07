@@ -13,10 +13,10 @@ TRAINING_DATA_DIR = WORKSPACE_ROOT / "training_data" / "dark_finance_bot"
 PILOT_SCRIPTS_DIR = TRAINING_DATA_DIR / "pilot_scripts"
 OUTPUT_ROOT = WORKSPACE_ROOT / "output" / "dark_finance_videos"
 
-# Locked brand defaults (Minh Dòng Tiền)
-DEFAULT_BRAND_NAME = "MINH DÒNG TIỀN"
-DEFAULT_HANDLE = "@minhdongtien"
-DEFAULT_SOURCE_LABEL = "Nguồn: Tổng hợp"
+# Clean unbranded defaults (optional custom brand/source can still be passed via JSON)
+DEFAULT_BRAND_NAME = ""
+DEFAULT_HANDLE = ""
+DEFAULT_SOURCE_LABEL = ""
 DEFAULT_VOICE = "vi-VN-NamMinhNeural"
 DEFAULT_VOICE_RATE = "+8%"
 VIDEO_FPS = 30

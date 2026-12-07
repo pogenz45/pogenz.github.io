@@ -918,7 +918,7 @@ export const Ep01CustomScenes: React.FC<CustomSceneProps> = ({
                 BÌNH LUẬN SỐ 1 HOẶC 2
               </text>
               <text x={226} y={96} textAnchor="middle" fill={TEXT_PRIMARY} fontSize={20} fontWeight={700} fontFamily={FONT_FAMILY}>
-                Follow Minh Dòng Tiền để xem tiếp
+                Bấm Follow kênh để xem tiếp
               </text>
               <text x={226} y={128} textAnchor="middle" fill="#94A3B8" fontSize={18} fontWeight={400} fontFamily={FONT_FAMILY}>
                 Phần 2: Cơ chế này ở Việt Nam ra sao?

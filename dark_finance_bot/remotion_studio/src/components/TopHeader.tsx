@@ -21,6 +21,13 @@ export const TopHeader: React.FC<TopHeaderProps> = ({
   const topOffset = isLandscape ? 42 : 178; // Safe below TikTok top status bar (~150px)
   const padX = isLandscape ? 72 : 68;
 
+  const hasSource = Boolean(sourceLabel && sourceLabel.trim());
+  const hasBrand = Boolean(brandLabel && brandLabel.trim());
+  const hasBadge = Boolean(episodeBadge && episodeBadge.trim());
+  if (!hasSource && !hasBrand && !hasBadge) {
+    return null;
+  }
+
   return (
     <div
       style={{
@@ -35,7 +42,7 @@ export const TopHeader: React.FC<TopHeaderProps> = ({
         zIndex: 20,
       }}
     >
-      {/* Top-Left neutral disclaimer / source */}
+      {/* Top-Left optional disclaimer / source */}
       <div
         style={{
           fontSize: isLandscape ? 20 : 23,
@@ -45,10 +52,10 @@ export const TopHeader: React.FC<TopHeaderProps> = ({
           paddingTop: 6,
         }}
       >
-        {sourceLabel}
+        {hasSource ? sourceLabel : ""}
       </div>
 
-      {/* Top-Right minimalist brand mark + episode badge (safe from bottom-left TikTok views!) */}
+      {/* Top-Right optional brand mark + episode badge (safe from bottom-left TikTok views!) */}
       <div
         style={{
           display: "flex",
@@ -57,48 +64,50 @@ export const TopHeader: React.FC<TopHeaderProps> = ({
           gap: 10,
         }}
       >
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: 10,
-          }}
-        >
-          <svg width={26} height={26} viewBox="0 0 28 28">
-            <rect
-              x={2}
-              y={2}
-              width={24}
-              height={24}
-              rx={7}
-              fill="rgba(15, 23, 42, 0.9)"
-              stroke={palette.main}
-              strokeWidth={2}
-            />
-            <path
-              d="M7 19 L12 13 L16 16 L21 9"
-              fill="none"
-              stroke={palette.main}
-              strokeWidth={2.4}
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-            <circle cx={21} cy={9} r={2.2} fill={palette.soft} />
-          </svg>
-          <span
+        {hasBrand ? (
+          <div
             style={{
-              fontSize: isLandscape ? 22 : 25,
-              fontWeight: 700,
-              color: TEXT_PRIMARY,
-              letterSpacing: "0.06em",
-              opacity: 0.92,
+              display: "flex",
+              alignItems: "center",
+              gap: 10,
             }}
           >
-            {brandLabel}
-          </span>
-        </div>
+            <svg width={26} height={26} viewBox="0 0 28 28">
+              <rect
+                x={2}
+                y={2}
+                width={24}
+                height={24}
+                rx={7}
+                fill="rgba(15, 23, 42, 0.9)"
+                stroke={palette.main}
+                strokeWidth={2}
+              />
+              <path
+                d="M7 19 L12 13 L16 16 L21 9"
+                fill="none"
+                stroke={palette.main}
+                strokeWidth={2.4}
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+              <circle cx={21} cy={9} r={2.2} fill={palette.soft} />
+            </svg>
+            <span
+              style={{
+                fontSize: isLandscape ? 22 : 25,
+                fontWeight: 700,
+                color: TEXT_PRIMARY,
+                letterSpacing: "0.06em",
+                opacity: 0.92,
+              }}
+            >
+              {brandLabel}
+            </span>
+          </div>
+        ) : null}
 
-        {episodeBadge ? (
+        {hasBadge ? (
           <div
             style={{
               fontSize: isLandscape ? 18 : 20,
