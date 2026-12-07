@@ -227,6 +227,32 @@ def _generate_modern_thriller_ambience(duration_sec: float) -> np.ndarray:
     return sig.astype(np.float32)
 
 
+def _generate_bunker_survival_ambience(duration_sec: float) -> np.ndarray:
+    """Deep industrial steel-bunker hum + tense 78 BPM pulse + subtle sonar ping (0% Content ID risk)."""
+    n = int(math.ceil(duration_sec * SAMPLE_RATE))
+    t = np.linspace(0.0, duration_sec, n, endpoint=False, dtype=np.float32)
+    lfo = 0.60 + 0.40 * np.sin(2.0 * np.pi * 0.11 * t)
+    # Dark F-minor industrial drone (F1=43.65Hz, C2=65.41Hz, Ab2=103.83Hz subtle)
+    drone = (
+        0.048 * np.sin(2.0 * np.pi * 43.65 * t)
+        + 0.036 * np.sin(2.0 * np.pi * 65.41 * t) * lfo
+        + 0.011 * np.sin(2.0 * np.pi * 103.83 * t + 0.5) * lfo
+    )
+    # Subtle tense rhythmic heartbeat-bass (~78 BPM = 1.30 Hz)
+    pulse = np.maximum(0.0, np.sin(np.pi * 1.30 * t)) ** 14
+    bass = 0.028 * np.sin(2.0 * np.pi * 55.0 * t) * pulse
+    # Very faint high ventilation metallic air shimmer
+    shimmer = 0.004 * np.sin(2.0 * np.pi * 311.13 * t) * (0.5 + 0.5 * np.sin(2.0 * np.pi * 0.23 * t))
+    sig = drone + bass + shimmer
+    fade = min(int(0.6 * SAMPLE_RATE), n // 4)
+    if fade > 0:
+        env = np.ones(n, dtype=np.float32)
+        env[:fade] = np.linspace(0.0, 1.0, fade, dtype=np.float32)
+        env[-fade:] = np.linspace(1.0, 0.0, fade, dtype=np.float32)
+        sig *= env
+    return sig.astype(np.float32)
+
+
 def _synth_historical_sfx(sfx_name: str) -> np.ndarray:
     rng = np.random.default_rng(abs(hash(sfx_name)) % (2**32))
 
@@ -329,6 +355,47 @@ def _synth_historical_sfx(sfx_name: str) -> np.ndarray:
             + 0.18 * rng.normal(0, 1, len(t)).astype(np.float32) * np.exp(-18.0 * t)
         )
         return (sub + zap).astype(np.float32)
+
+    if sfx_name == "metal_tray_crash":
+        # Loud stainless-steel cafeteria tray clattering violently on concrete floor (88 dB spike!)
+        dur = 0.90
+        t = np.linspace(0.0, dur, int(dur * SAMPLE_RATE), endpoint=False, dtype=np.float32)
+        sig = np.zeros_like(t)
+        for off, amp, fbase in ((0.00, 0.55, 760.0), (0.11, 0.34, 920.0), (0.24, 0.22, 1140.0), (0.37, 0.13, 840.0)):
+            dt = np.maximum(0.0, t - off)
+            m = (t >= off).astype(np.float32)
+            clang = (
+                0.50 * np.sin(2.0 * np.pi * fbase * dt)
+                + 0.35 * np.sin(2.0 * np.pi * (fbase * 1.47) * dt)
+                + 0.25 * np.sin(2.0 * np.pi * (fbase * 2.13) * dt)
+                + 0.30 * rng.normal(0, 1, len(t)).astype(np.float32) * np.exp(-18.0 * dt)
+            ) * np.exp(-9.5 * dt) * m
+            sig += amp * clang
+        sub = 0.42 * np.sin(2.0 * np.pi * 62.0 * t) * np.exp(-12.0 * t)
+        return np.clip(sig + sub, -0.95, 0.95).astype(np.float32)
+
+    if sfx_name == "alarm_siren_burst":
+        # High-stakes bunker red-alert siren chirp + massive sub payoff drop!
+        dur = 0.95
+        t = np.linspace(0.0, dur, int(dur * SAMPLE_RATE), endpoint=False, dtype=np.float32)
+        sub_f = 138.0 * np.exp(-6.8 * t) + 34.0
+        sub = 0.62 * np.sin(2.0 * np.pi * np.cumsum(sub_f) / SAMPLE_RATE) * np.exp(-3.8 * t)
+        siren_f = 740.0 + 260.0 * np.sin(2.0 * np.pi * 5.5 * t)
+        siren = 0.24 * np.sin(2.0 * np.pi * np.cumsum(siren_f) / SAMPLE_RATE) * np.exp(-3.2 * t)
+        beep_env = ((t % 0.22) < 0.11).astype(np.float32)
+        beep = 0.14 * np.sin(2.0 * np.pi * 1480.0 * t) * beep_env * np.exp(-2.8 * t)
+        return np.clip(sub + siren + beep, -0.95, 0.95).astype(np.float32)
+
+    if sfx_name == "rule_chime_reveal":
+        # Cold PA-system 3-tone bunker rule announcement chime
+        dur = 0.85
+        t = np.linspace(0.0, dur, int(dur * SAMPLE_RATE), endpoint=False, dtype=np.float32)
+        sig = np.zeros_like(t)
+        for off, freq, amp in ((0.00, 523.25, 0.26), (0.18, 659.25, 0.24), (0.36, 440.00, 0.30)):
+            dt = np.maximum(0.0, t - off)
+            m = (t >= off).astype(np.float32)
+            sig += amp * (np.sin(2.0 * np.pi * freq * dt) + 0.35 * np.sin(2.0 * np.pi * freq * 2.0 * dt)) * np.exp(-6.2 * dt) * m
+        return sig.astype(np.float32)
 
     if sfx_name == "door_sunlight":
         dur = 0.95
@@ -467,8 +534,11 @@ def build_motion_audio(
     subprocess.run(cmd_v, capture_output=True, text=True, check=True)
 
     # Layer 1 ambience + silence dips + Layer 2/3 themed SFX
-    if getattr(project, "canvas_theme", "bach_dang_938") == "white_room_72h":
+    c_theme = getattr(project, "canvas_theme", "bach_dang_938")
+    if c_theme == "white_room_72h":
         bed = _generate_modern_thriller_ambience(total_duration)
+    elif c_theme == "bunker_series":
+        bed = _generate_bunker_survival_ambience(total_duration)
     else:
         bed = _generate_historical_ambience(total_duration)
     for win in silence_windows:
@@ -477,7 +547,11 @@ def build_motion_audio(
     for item in timings:
         sfx_name = item["sfx"]
         if item.get("is_payoff"):
-            hit_sfx = sfx_name if sfx_name in ("wood_crash", "war_drum_boom", "neural_shock") else "wood_crash"
+            hit_sfx = (
+                sfx_name
+                if sfx_name in ("wood_crash", "war_drum_boom", "neural_shock", "alarm_siren_burst", "metal_tray_crash")
+                else "wood_crash"
+            )
             wave_s = _synth_historical_sfx(hit_sfx) * DEFAULT_TWIST_SFX_GAIN
             at_sec = max(item["start"], item["voice_start"] - 0.05)
             s0 = int(round(at_sec * SAMPLE_RATE))

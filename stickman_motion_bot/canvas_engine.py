@@ -49,6 +49,7 @@ def _pick_free_port() -> int:
 CANVAS_THEME_FILES: dict[str, str] = {
     "bach_dang_938": "canvas_scenes.js",
     "white_room_72h": "canvas_story_white_room.js",
+    "bunker_series": "canvas_story_bunker.js",
 }
 
 
@@ -75,6 +76,8 @@ def build_standalone_scene_html(
         "eraBadge": project.era_badge,
         "thumbnailHeadline": project.thumbnail_headline,
         "thumbnailSubline": project.thumbnail_subline,
+        "seriesTag": getattr(project, "series_tag", ""),
+        "episodeLabel": getattr(project, "episode_label", ""),
         "canvasTheme": getattr(project, "canvas_theme", "bach_dang_938"),
         "scenes": [
             {
@@ -89,6 +92,9 @@ def build_standalone_scene_html(
                 "tide_end_level": sc.tide_end_level,
                 "focus_keywords": sc.focus_keywords,
                 "camera": sc.camera.__dict__,
+                "actors": [a.__dict__ for a in sc.actors],
+                "props": [p.__dict__ for p in sc.props],
+                "visual_cue": dict(getattr(sc, "visual_cue", {}) or {}),
             }
             for sc in project.scenes
         ],
@@ -121,21 +127,34 @@ class _CDPTab:
         self.ws = ws
         self._cid = 0
 
-    async def call(self, method: str, params: dict[str, Any] | None = None) -> dict[str, Any]:
+    async def call(self, method: str, params: dict[str, Any] | None = None, *, timeout: float = 45.0) -> dict[str, Any]:
         self._cid += 1
         req_id = self._cid
         await self.ws.send_json({"id": req_id, "method": method, "params": params or {}})
         while True:
-            msg = await self.ws.receive_json()
+            raw_msg = await self.ws.receive(timeout=timeout)
+            if raw_msg.type != aiohttp.WSMsgType.TEXT:
+                raise RuntimeError(f"CDP {method} WebSocket closed/unexpected frame: {raw_msg.type} ({raw_msg.data})")
+            msg = json.loads(raw_msg.data)
             if msg.get("id") == req_id:
                 if "error" in msg:
                     raise RuntimeError(f"CDP {method} failed: {msg['error']}")
                 return msg.get("result", {})
 
     async def render_and_capture(self, t_sec: float, *, jpeg_quality: int = 94, fmt: str = "jpeg") -> bytes:
-        ev = await self.call("Runtime.evaluate", {"expression": f"window.renderAt({t_sec:.6f})", "returnByValue": True})
+        mime = "image/png" if fmt == "png" else "image/jpeg"
+        q_arg = f", {jpeg_quality / 100.0:.3f}" if fmt != "png" else ""
+        expr = (
+            f"(() => {{ window.renderAt({t_sec:.6f}); "
+            f"const c = document.getElementById('stage'); "
+            f"return c ? c.toDataURL('{mime}'{q_arg}).split(',')[1] : ''; }})()"
+        )
+        ev = await self.call("Runtime.evaluate", {"expression": expr, "returnByValue": True})
         if "exceptionDetails" in ev:
             raise RuntimeError(f"JS renderAt({t_sec:.3f}) exception: {ev['exceptionDetails']}")
+        b64_data = ev.get("result", {}).get("value", "")
+        if b64_data:
+            return base64.b64decode(b64_data)
         cap_params: dict[str, Any] = {"format": fmt}
         if fmt == "jpeg":
             cap_params["quality"] = jpeg_quality
@@ -164,6 +183,7 @@ async def _capture_frames_parallel_to_ffmpeg(
         [
             str(browser_exe),
             "--headless=new",
+            "--disable-gpu",
             "--no-sandbox",
             "--disable-dev-shm-usage",
             "--hide-scrollbars",
@@ -289,16 +309,18 @@ def _save_qa_strip(samples: list[tuple[str, Image.Image]], out_path: Path) -> Pa
     fw, fh = samples[0][1].size
     cw = 320
     ch = int(cw * (fh / fw))
+    lbl_h = 28
     pad = 14
-    sheet = Image.new("RGB", (cols * cw + (cols + 1) * pad, rows * ch + (rows + 1) * pad), (14, 16, 22))
+    cell_h = ch + lbl_h
+    sheet = Image.new("RGB", (cols * cw + (cols + 1) * pad, rows * cell_h + (rows + 1) * pad), (14, 16, 22))
     draw = ImageDraw.Draw(sheet)
     lbl_f = ImageFont.truetype(str(resolve_font_path("bold")), 18)
     for idx, (label, img) in enumerate(samples):
         r, c = idx // cols, idx % cols
-        x, y = pad + c * (cw + pad), pad + r * (ch + pad)
-        sheet.paste(img.resize((cw, ch), Image.Resampling.LANCZOS), (x, y))
-        draw.rectangle([x, y, x + cw, y + 28], fill=(8, 10, 16))
+        x, y = pad + c * (cw + pad), pad + r * (cell_h + pad)
+        draw.rectangle([x, y, x + cw, y + lbl_h], fill=(8, 10, 16))
         draw.text((x + 8, y + 4), label, font=lbl_f, fill=(255, 218, 64))
+        sheet.paste(img.resize((cw, ch), Image.Resampling.LANCZOS), (x, y + lbl_h))
     out_path.parent.mkdir(parents=True, exist_ok=True)
     sheet.save(out_path, format="PNG")
     return out_path

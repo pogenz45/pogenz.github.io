@@ -3,6 +3,7 @@ from __future__ import annotations
 """Curated Historical & Storytelling Motion Demo Scripts for stickman_motion_bot."""
 
 from .schemas import ActorTrack, CameraTrack, MotionProject, MotionScene, VOICE_PROFILES, WorldProp
+from .series_bunker_s1 import build_bunker_s1_ep01
 
 
 def build_bach_dang_938_demo(*, ratio: str = "9:16", language: str = "vi") -> MotionProject:
@@ -468,4 +469,5 @@ def build_white_room_72h_demo(*, ratio: str = "9:16", language: str = "vi") -> M
 DEMO_BUILDERS = {
     "bach_dang_938": build_bach_dang_938_demo,
     "white_room_72h": build_white_room_72h_demo,
+    "bunker_s1_ep01": build_bunker_s1_ep01,
 }

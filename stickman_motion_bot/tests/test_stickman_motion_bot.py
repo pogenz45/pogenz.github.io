@@ -13,6 +13,7 @@ if str(WORKSPACE_ROOT) not in sys.path:
 from stickman_motion_bot.canvas_engine import find_headless_browser, render_canvas_motion_video
 from stickman_motion_bot.cli import main as cli_main
 from stickman_motion_bot.demo_scripts import build_bach_dang_938_demo, build_white_room_72h_demo
+from stickman_motion_bot.series_bunker_s1 import SERIES_BIBLE_S1, build_bunker_s1_ep01, export_series_bible_markdown
 from stickman_motion_bot.ik_rig import compute_actor_world_pos, solve_2bone_ik
 from stickman_motion_bot.renderer import render_motion_frame, render_motion_video, resolve_speech_state
 from stickman_motion_bot.schemas import MOTION_OUTPUT_ROOT, MotionProject, RATIO_DIMENSIONS
@@ -136,3 +137,43 @@ def test_white_room_72h_non_history_canvas_render(tmp_path: Path) -> None:
     assert Path(res["cover_path"]).exists()
     assert Path(res["qa_motion_strip_path"]).exists()
     assert res["audio_craft"]["payoff_hits"][0]["sfx"] == "neural_shock"
+
+
+def test_bunker_s1_ep01_dual_ratio_json_driven_canvas_render(tmp_path: Path) -> None:
+    bible_md = export_series_bible_markdown(tmp_path / "SERIES_BIBLE_7_EPISODES.md")
+    assert bible_md.exists()
+    assert len(SERIES_BIBLE_S1["episodes"]) == 7
+
+    for ratio, expected_res in (("9:16", "1080x1920"), ("16:9", "1280x720")):
+        proj = build_bunker_s1_ep01(ratio=ratio, language="vi")
+        assert proj.canvas_theme == "bunker_series"
+        assert proj.voice == "vi-VN-NamMinhNeural"
+        assert len(proj.scenes) == 9
+        for sc in proj.scenes:
+            sc.duration_hint = 0.7
+
+        # Verify JSON round-trip preserves visual_cue, series_tag, episode_label
+        json_path = tmp_path / f"ep01_{ratio.replace(':', 'x')}.json"
+        proj.save_json(json_path)
+        reloaded = MotionProject.load_json(json_path)
+        assert reloaded.series_tag == "HẦM TRÚ ẨN SỐ 7"
+        assert reloaded.episode_label == "TẬP 1/7"
+        assert reloaded.scenes[7].visual_cue.get("hud_widget") == "fine_print_twist"
+
+        out_dir = tmp_path / f"bunker_{ratio.replace(':', 'x')}"
+        res = render_canvas_motion_video(
+            reloaded,
+            out_dir,
+            fps=10,
+            workers=2,
+            use_synthetic_voice=True,
+        )
+        assert res["engine"] == "skia_html5_canvas_60fps"
+        assert res["resolution"] == expected_res
+        assert res["scenes_rendered"] == 9
+        assert Path(res["video_path"]).exists()
+        assert Path(res["video_path"]).stat().st_size > 25_000
+        assert Path(res["cover_path"]).exists()
+        assert Path(res["qa_motion_strip_path"]).exists()
+        assert res["audio_craft"]["payoff_hits"][0]["sfx"] == "alarm_siren_burst"
+        assert res["audio_craft"]["silence_windows"][0]["duration_sec"] == 0.42

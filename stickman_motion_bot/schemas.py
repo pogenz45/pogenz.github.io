@@ -143,6 +143,7 @@ class MotionScene:
     silence_lead_sec: float = 0.0
     duration_hint: float = 5.5
     focus_keywords: list[str] = field(default_factory=list)
+    visual_cue: dict[str, Any] = field(default_factory=dict)
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> MotionScene:
@@ -165,6 +166,7 @@ class MotionScene:
             silence_lead_sec=float(data.get("silence_lead_sec", 0.0)),
             duration_hint=float(data.get("duration_hint", 5.5)),
             focus_keywords=[str(k) for k in data.get("focus_keywords", [])],
+            visual_cue=dict(data.get("visual_cue", {}) or {}),
         )
 
 
@@ -186,6 +188,8 @@ class MotionProject:
     supersample: int = 2
     silence_before_twist: bool = True
     canvas_theme: str = "bach_dang_938"
+    series_tag: str = ""
+    episode_label: str = ""
     scenes: list[MotionScene] = field(default_factory=list)
     hashtags: list[str] = field(default_factory=list)
 
@@ -215,6 +219,8 @@ class MotionProject:
             supersample=int(raw.get("supersample", 2)),
             silence_before_twist=bool(raw.get("silence_before_twist", True)),
             canvas_theme=str(raw.get("canvas_theme", "bach_dang_938")),
+            series_tag=str(raw.get("series_tag", "")),
+            episode_label=str(raw.get("episode_label", "")),
             scenes=[MotionScene.from_dict(s) for s in raw.get("scenes", [])],
             hashtags=[str(h) for h in raw.get("hashtags", [])],
         )
