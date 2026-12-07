@@ -41,6 +41,30 @@
       "mascot_side": "left",
       "callout_value": "$1 / NĂM",
       "callout_sub": "Thuế thu nhập: 0%",
+      "layout_mode": "macro_zoom",
+      "camera_motion": "slow_zoom_in",
+      "transition_in": "zoom_through",
+      "custom_scene_key": "ep01_s1_check_1_dollar",
+      "sub_beats": [
+        {
+          "trigger_phrase": "Steve Jobs",
+          "action": "show_founders",
+          "label": "Phiếu lương CEO $1",
+          "fallback_pct": 0.02
+        },
+        {
+          "trigger_phrase": "một đô la",
+          "action": "sign_check",
+          "label": "Ký nhận đúng $1.00 / năm",
+          "fallback_pct": 0.28
+        },
+        {
+          "trigger_phrase": "hàng tỷ đô",
+          "action": "wealth_tower",
+          "label": "Giữ lại hàng tỷ đô tiền thuế",
+          "fallback_pct": 0.68
+        }
+      ],
       "narration": "Steve Jobs, Mark Zuckerberg hay Larry Page từng có lúc chỉ nhận đúng một đô la tiền lương mỗi năm. Nghe thì tưởng họ khiêm tốn, nhưng thật ra đó lại là nước cờ tài chính giúp họ giữ lại hàng tỷ đô tiền thuế."
     },
     {
@@ -53,6 +77,30 @@
       "mascot_side": "left",
       "callout_value": "-37% THUẾ",
       "callout_sub": "Nếu nhận lương cao hoặc bán thẳng",
+      "layout_mode": "split_reveal",
+      "camera_motion": "dramatic_punch",
+      "transition_in": "wipe_glow",
+      "custom_scene_key": "ep01_s2_tax_scissors",
+      "sub_beats": [
+        {
+          "trigger_phrase": "một trăm triệu",
+          "action": "build_salary",
+          "label": "Nếu tự trả lương $100M",
+          "fallback_pct": 0.1
+        },
+        {
+          "trigger_phrase": "bốn mươi phần trăm",
+          "action": "slice_tax",
+          "label": "Thuế cắt ngay gần 40%",
+          "fallback_pct": 0.34
+        },
+        {
+          "trigger_phrase": "hoảng loạn",
+          "action": "market_panic",
+          "label": "Bán cổ phiếu → thị trường bán tháo",
+          "fallback_pct": 0.7
+        }
+      ],
       "narration": "Nếu một tỷ phú tự trả cho mình mức lương một trăm triệu đô, thuế thu nhập cá nhân ở Mỹ sẽ lập tức cắt đi gần bốn mươi phần trăm. Còn nếu họ bán cổ phiếu công ty ra tiền mặt, vừa mất thuế lãi vốn, vừa khiến thị trường hoảng loạn vì tưởng ông chủ đang tháo chạy."
     },
     {
@@ -65,6 +113,30 @@
       "mascot_side": "left",
       "callout_value": "BUY · BORROW · DIE",
       "callout_sub": "Vòng lặp dòng tiền giới siêu giàu",
+      "layout_mode": "mascot_in_world",
+      "camera_motion": "pan_left",
+      "transition_in": "pan_left",
+      "custom_scene_key": "ep01_s3_buy_borrow_die",
+      "sub_beats": [
+        {
+          "trigger_phrase": "biệt thự",
+          "action": "intro_board",
+          "label": "Lấy đâu ra tiền tiêu xa hoa?",
+          "fallback_pct": 0.08
+        },
+        {
+          "trigger_phrase": "ba từ",
+          "action": "draw_3_steps",
+          "label": "01 Mua · 02 Vay · 03 Giữ trọn đời",
+          "fallback_pct": 0.3
+        },
+        {
+          "trigger_phrase": "thế chấp",
+          "action": "collateral_flow",
+          "label": "Thế chấp cổ phiếu → lấy tiền mặt",
+          "fallback_pct": 0.65
+        }
+      ],
       "narration": "Vậy họ lấy đâu ra tiền mua biệt thự và chuyên cơ? Giới tài chính gọi cách này bằng ba từ: Mua, Vay, và Giữ trọn đời. Họ giữ nguyên cổ phiếu đang tăng giá, rồi mang chính cổ phiếu đó đi thế chấp tại ngân hàng tư nhân để vay ra tiền mặt."
     },
     {
@@ -77,6 +149,30 @@
       "mascot_side": "left",
       "callout_value": "LƯƠNG: BỊ ĐÁNH THUẾ | VAY: 0% THUẾ",
       "callout_sub": "Khoản nợ không tính là thu nhập chịu thuế",
+      "layout_mode": "split_reveal",
+      "camera_motion": "slow_zoom_out",
+      "transition_in": "wipe_glow",
+      "custom_scene_key": "ep01_s4_loan_vs_income",
+      "sub_beats": [
+        {
+          "trigger_phrase": "đánh trên thu nhập",
+          "action": "tip_tax",
+          "label": "Luật thuế chỉ đánh trên thu nhập",
+          "fallback_pct": 0.1
+        },
+        {
+          "trigger_phrase": "tiền đi vay",
+          "action": "shield_zero_tax",
+          "label": "Khoản vay chịu 0% thuế thu nhập",
+          "fallback_pct": 0.34
+        },
+        {
+          "trigger_phrase": "lãi suất siêu thấp",
+          "action": "rate_compare",
+          "label": "Lãi vay ~4% rẻ gấp 9 lần thuế",
+          "fallback_pct": 0.64
+        }
+      ],
       "narration": "Điểm thiên tài nằm ở chỗ luật thuế chỉ đánh trên thu nhập, chứ không đánh thuế trên tiền đi vay. Ngân hàng thì cực kỳ thích cho tỷ phú vay với lãi suất siêu thấp, chỉ quanh vài phần trăm, thấp hơn rất nhiều so với mức thuế thu nhập phải nộp."
     },
     {
@@ -89,6 +185,30 @@
       "mascot_side": "left",
       "callout_value": "CỔ PHIẾU +12% > LÃI VAY 4%",
       "callout_sub": "Càng vay, tài sản ròng càng nở ra",
+      "layout_mode": "data_cinema",
+      "camera_motion": "pan_right",
+      "transition_in": "pan_up",
+      "custom_scene_key": "ep01_s5_compound_engine",
+      "sub_beats": [
+        {
+          "trigger_phrase": "tiêu tiền vay",
+          "action": "draw_grid",
+          "label": "Tài sản vẫn tiếp tục sinh lời",
+          "fallback_pct": 0.08
+        },
+        {
+          "trigger_phrase": "tăng giá mỗi năm",
+          "action": "spread_grow",
+          "label": "Cổ phiếu +12% > Lãi vay 4%",
+          "fallback_pct": 0.32
+        },
+        {
+          "trigger_phrase": "đáo hạn",
+          "action": "rollover_arc",
+          "label": "Vay khoản mới trả khoản cũ",
+          "fallback_pct": 0.68
+        }
+      ],
       "narration": "Trong khi họ tiêu tiền vay để sống xa hoa, khối cổ phiếu mang đi thế chấp vẫn tiếp tục tăng giá mỗi năm, thường cao hơn cả tiền lãi ngân hàng. Tới kỳ đáo hạn, họ lại dùng khối tài sản lớn hơn đó để vay khoản mới trả khoản cũ."
     },
     {
@@ -101,18 +221,66 @@
       "mascot_side": "left",
       "callout_value": "MARGIN CALL",
       "callout_sub": "Chỉ an toàn khi tài sản cực lớn & vay tỷ lệ nhỏ",
+      "layout_mode": "mascot_in_world",
+      "camera_motion": "dramatic_punch",
+      "transition_in": "zoom_through",
+      "custom_scene_key": "ep01_s6_margin_call_trap",
+      "sub_beats": [
+        {
+          "trigger_phrase": "cái bẫy",
+          "action": "desk_calm",
+          "label": "Cái bẫy nếu người thường bắt chước",
+          "fallback_pct": 0.1
+        },
+        {
+          "trigger_phrase": "lao dốc mạnh",
+          "action": "crash_chart",
+          "label": "Cổ phiếu lao dốc thủng ngưỡng!",
+          "fallback_pct": 0.36
+        },
+        {
+          "trigger_phrase": "bán giải chấp",
+          "action": "margin_stamp",
+          "label": "MARGIN CALL · Bán giải chấp tài sản",
+          "fallback_pct": 0.62
+        }
+      ],
       "narration": "Nghe thì như phép màu, nhưng cách này có một cái bẫy chết người nếu người thường bắt chước: nếu giá cổ phiếu lao dốc mạnh, ngân hàng sẽ lập tức đòi nộp thêm tài sản hoặc bán giải chấp toàn bộ. Chỉ những người vay tỷ lệ rất nhỏ trên khối tài sản khổng lồ mới đủ sức chơi trò chơi này."
     },
     {
       "id": "s7_poll_cta",
-      "headline_line1": "THEO BẠN CÁCH NÀY",
-      "headline_line2": "THÔNG MINH HAY LỖ HỔNG?",
+      "headline_line1": "QUÁ THÔNG MINH",
+      "headline_line2": "HAY LÀ LỖ HỔNG?",
       "accent_color": "amber",
       "visual_type": "poll_cta",
       "mascot_pose": "cta_invite",
       "mascot_side": "left",
       "callout_value": "(1) QUÁ THÔNG MINH | (2) LỖ HỔNG CẦN SIẾT",
       "callout_sub": "Bình luận số 1 hoặc 2 · Follow Minh Dòng Tiền",
+      "layout_mode": "mascot_in_world",
+      "camera_motion": "slow_zoom_in",
+      "transition_in": "pan_up",
+      "custom_scene_key": "ep01_s7_final_poll",
+      "sub_beats": [
+        {
+          "trigger_phrase": "đỉnh cao",
+          "action": "show_side_1",
+          "label": "(1) Quản trị dòng tiền hợp pháp",
+          "fallback_pct": 0.08
+        },
+        {
+          "trigger_phrase": "lỗ hổng thuế",
+          "action": "show_side_2",
+          "label": "(2) Lỗ hổng thuế của giới siêu giàu",
+          "fallback_pct": 0.34
+        },
+        {
+          "trigger_phrase": "số một hay số hai",
+          "action": "invite_vote",
+          "label": "Bình luận 1 hoặc 2 ngay bên dưới!",
+          "fallback_pct": 0.62
+        }
+      ],
       "narration": "Một bên coi đây là đỉnh cao quản trị dòng tiền hợp pháp, bên kia gọi nó là lỗ hổng thuế lớn nhất của giới siêu giàu. Theo bạn, bạn chọn số một hay số hai? Bình luận bên dưới và bấm theo dõi để xem tiếp cách cơ chế này diễn ra ở Việt Nam nhé."
     }
   ]

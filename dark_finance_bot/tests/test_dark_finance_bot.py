@@ -3,10 +3,16 @@ from __future__ import annotations
 import wave
 from pathlib import Path
 
-from dark_finance_bot.audio_engine import generate_ambient_bgm_wav
+from dark_finance_bot.audio_engine import (
+    WordTiming,
+    extract_voice_envelope,
+    generate_ambient_bgm_wav,
+    resolve_sub_beat_frames,
+)
 from dark_finance_bot.auditor import audit_episode
 from dark_finance_bot.config import PILOT_SCRIPTS_DIR
 from dark_finance_bot.renderer import load_episode_json
+from dark_finance_bot.schemas import SubBeatSpec
 
 
 def test_all_pilot_scripts_pass_rubric_gate() -> None:
@@ -37,3 +43,30 @@ def test_pure_python_ambient_bgm_generates_valid_stereo_wav(tmp_path: Path) -> N
         assert wf.getnchannels() == 2
         assert wf.getframerate() == 44100
         assert wf.getnframes() >= 88200
+
+
+def test_word_boundary_sub_beat_resolution_and_voice_envelope(tmp_path: Path) -> None:
+    words = [
+        WordTiming("Steve", 0.10, 0.45),
+        WordTiming("Jobs", 0.50, 0.80),
+        WordTiming("nhận", 0.90, 1.15),
+        WordTiming("một", 1.20, 1.40),
+        WordTiming("đô", 1.42, 1.60),
+        WordTiming("la", 1.62, 1.80),
+    ]
+    beats = [
+        SubBeatSpec(trigger_phrase="Steve Jobs", action="show_founders", label="Founders", fallback_pct=0.05),
+        SubBeatSpec(trigger_phrase="một đô la", action="sign_check", label="$1", fallback_pct=0.5),
+        SubBeatSpec(trigger_phrase="cụm không tồn tại", action="fallback_cue", label="Fallback", fallback_pct=0.8),
+    ]
+    resolved = resolve_sub_beat_frames(beats, words, speech_sec=3.0, duration_frames=100, fps=30)
+    assert len(resolved) == 3
+    assert resolved[0].matched_word and resolved[0].trigger_frame == 3
+    assert resolved[1].matched_word and resolved[1].trigger_frame == 36
+    assert (not resolved[2].matched_word) and resolved[2].trigger_frame >= 60
+
+    wav = tmp_path / "env.wav"
+    generate_ambient_bgm_wav(wav, duration_sec=1.0, mood="luxury_piano")
+    env = extract_voice_envelope(wav, num_frames=30, fps=30)
+    assert len(env) == 30
+    assert max(env) > 0.5 and min(env) >= 0.0

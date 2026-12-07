@@ -8,32 +8,43 @@ interface MinhMascotProps {
   accentColor: AccentColor;
   scale?: number;
   flipX?: boolean;
+  voiceLevel?: number; // 0..1 smoothed audio RMS amplitude for live gestures
+  cropDesk?: boolean;  // waist-up mode when seated/leaning behind an in-world desk
 }
 
 /**
- * Original minimalist 2D flat-vector male mascot ("Minh Dòng Tiền").
- * Distinct identity: neat dark hair, charcoal turtleneck, slate blazer with gold trend pin,
- * clean trousers & sneakers. 10 modular poses without needing lip-sync.
+ * Upgraded v2 Audio-Reactive Jointed Mascot Rig ("Minh Dòng Tiền").
+ * Smooth head tilt, voice-driven gesturing arm pivots, subtle mouth activity,
+ * natural blinks, and optional behind-desk waist-up framing.
  */
 export const MinhMascot: React.FC<MinhMascotProps> = ({
   pose,
   accentColor,
   scale = 1,
   flipX = false,
+  voiceLevel = 0,
+  cropDesk = false,
 }) => {
   const frame = useCurrentFrame();
   const palette = ACCENT_PALETTES[accentColor];
 
-  // Subtle breathing + natural blink every ~4 seconds
-  const breathY = Math.sin(frame * 0.08) * 2.2;
-  const blinkPhase = frame % 120;
-  const isBlinking = blinkPhase >= 114 && blinkPhase <= 117;
+  // Organic breathing + voice-driven expressiveness
+  const v = Math.min(1, Math.max(0, voiceLevel));
+  const breathY = Math.sin(frame * 0.08) * 2.2 - v * 1.4;
+  const headTilt = Math.sin(frame * 0.055) * 1.6 + Math.sin(frame * 0.22) * v * 2.8;
+  const rightArmRot = Math.sin(frame * 0.26) * v * 8.5 + Math.sin(frame * 0.07) * 1.4;
+  const leftArmRot = -Math.sin(frame * 0.21 + 0.8) * v * 5.0;
+
+  // Natural blink every ~3.8 seconds
+  const blinkPhase = frame % 114;
+  const isBlinking = blinkPhase >= 109 && blinkPhase <= 112;
+  const isSpeakingOpen = v > 0.38 && Math.sin(frame * 0.62) > 0.1;
 
   // Arm path coordinates based on 10 distinct poses
   let leftArm = "M76 122 L54 168 L62 198";
   let rightArm = "M124 122 L148 168 L142 198";
   let propElement: React.ReactNode = null;
-  let mouthPath = "M93 84 Q100 89 107 84"; // calm slight smile
+  let mouthPath = "M93 84 Q100 89 107 84";
   let browOffset = 0;
 
   switch (pose) {
@@ -91,8 +102,8 @@ export const MinhMascot: React.FC<MinhMascotProps> = ({
       );
       break;
     case "lean_desk":
-      leftArm = "M76 122 L54 158 L74 176";
-      rightArm = "M124 122 L148 158 L130 176";
+      leftArm = "M76 122 L52 156 L72 178";
+      rightArm = "M124 122 L150 156 L132 178";
       break;
     case "hold_phone":
       leftArm = "M76 122 L56 168 L64 196";
@@ -125,37 +136,50 @@ export const MinhMascot: React.FC<MinhMascotProps> = ({
       break;
   }
 
+  const vbHeight = cropDesk ? 205 : 320;
+
   return (
     <svg
       width={Math.round(210 * scale)}
-      height={Math.round(320 * scale)}
-      viewBox="0 0 210 320"
+      height={Math.round(vbHeight * scale)}
+      viewBox={`0 0 210 ${vbHeight}`}
       style={{
         overflow: "visible",
         transform: flipX ? "scaleX(-1)" : undefined,
       }}
     >
-      {/* Soft contact shadow on horizon floor */}
-      <ellipse cx={100} cy={312} rx={44} ry={6} fill="rgba(0,0,0,0.55)" />
+      {/* Floor contact shadow (full-body mode only) */}
+      {!cropDesk ? <ellipse cx={100} cy={312} rx={44} ry={6} fill="rgba(0,0,0,0.55)" /> : null}
 
       <g transform={`translate(0, ${breathY.toFixed(2)})`}>
-        {/* Legs & minimalist sneakers */}
-        <path d="M84 212 L80 296" stroke="#1E293B" strokeWidth={18} strokeLinecap="round" />
-        <path d="M116 212 L120 296" stroke="#1E293B" strokeWidth={18} strokeLinecap="round" />
-        <path d="M84 212 L80 296" stroke="#334155" strokeWidth={1.6} strokeLinecap="round" />
-        <path d="M116 212 L120 296" stroke="#334155" strokeWidth={1.6} strokeLinecap="round" />
+        {!cropDesk ? (
+          <>
+            {/* Legs & minimalist sneakers */}
+            <path d="M84 212 L80 296" stroke="#1E293B" strokeWidth={18} strokeLinecap="round" />
+            <path d="M116 212 L120 296" stroke="#1E293B" strokeWidth={18} strokeLinecap="round" />
+            <path d="M84 212 L80 296" stroke="#334155" strokeWidth={1.6} strokeLinecap="round" />
+            <path d="M116 212 L120 296" stroke="#334155" strokeWidth={1.6} strokeLinecap="round" />
 
-        {/* Sneakers */}
-        <path d="M68 298 L91 298 L93 309 L64 309 Q64 298 68 298 Z" fill="#E2E8F0" />
-        <path d="M109 298 L134 298 Q138 298 138 309 L109 309 Z" fill="#E2E8F0" />
-        <line x1={64} y1={309} x2={93} y2={309} stroke={palette.main} strokeWidth={2.5} />
-        <line x1={109} y1={309} x2={138} y2={309} stroke={palette.main} strokeWidth={2.5} />
+            {/* Sneakers */}
+            <path d="M68 298 L91 298 L93 309 L64 309 Q64 298 68 298 Z" fill="#E2E8F0" />
+            <path d="M109 298 L134 298 Q138 298 138 309 L109 309 Z" fill="#E2E8F0" />
+            <line x1={64} y1={309} x2={93} y2={309} stroke={palette.main} strokeWidth={2.5} />
+            <line x1={109} y1={309} x2={138} y2={309} stroke={palette.main} strokeWidth={2.5} />
+          </>
+        ) : null}
 
-        {/* Back arms */}
-        <path d={leftArm} fill="none" stroke="#1E293B" strokeWidth={15} strokeLinecap="round" strokeLinejoin="round" />
-        <path d={leftArm} fill="none" stroke="#475569" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" />
-        <path d={rightArm} fill="none" stroke="#1E293B" strokeWidth={15} strokeLinecap="round" strokeLinejoin="round" />
-        <path d={rightArm} fill="none" stroke="#475569" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" />
+        {/* Jointed Left Arm pivoting at shoulder (76, 122) */}
+        <g transform={`rotate(${leftArmRot.toFixed(2)} 76 122)`}>
+          <path d={leftArm} fill="none" stroke="#1E293B" strokeWidth={15} strokeLinecap="round" strokeLinejoin="round" />
+          <path d={leftArm} fill="none" stroke="#475569" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" />
+        </g>
+
+        {/* Jointed Right Arm pivoting at shoulder (124, 122) */}
+        <g transform={`rotate(${rightArmRot.toFixed(2)} 124 122)`}>
+          <path d={rightArm} fill="none" stroke="#1E293B" strokeWidth={15} strokeLinecap="round" strokeLinejoin="round" />
+          <path d={rightArm} fill="none" stroke="#475569" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" />
+          {propElement}
+        </g>
 
         {/* Torso — Dark slate blazer over charcoal turtleneck */}
         <path
@@ -164,9 +188,7 @@ export const MinhMascot: React.FC<MinhMascotProps> = ({
           stroke="#475569"
           strokeWidth={1.8}
         />
-        {/* Turtleneck V-insert */}
         <polygon points="88,112 112,112 100,176" fill="#0B1120" />
-        {/* Blazer lapels */}
         <path d="M88 112 L78 138 L100 176" fill="none" stroke="#64748B" strokeWidth={1.8} />
         <path d="M112 112 L122 138 L100 176" fill="none" stroke="#64748B" strokeWidth={1.8} />
         {/* Signature minimalist gold growth-curve lapel pin */}
@@ -182,60 +204,62 @@ export const MinhMascot: React.FC<MinhMascotProps> = ({
         <rect x={90} y={96} width={20} height={18} rx={6} fill="#0F172A" stroke="#334155" strokeWidth={1.4} />
         <rect x={92} y={89} width={16} height={12} rx={5} fill="#F1C7A8" />
 
-        {/* Head */}
-        <ellipse cx={100} cy={66} rx={27} ry={30} fill="#F3CBAF" stroke="#1E293B" strokeWidth={1.5} />
+        {/* Jointed Head pivoting gently at neck (100, 96) */}
+        <g transform={`rotate(${headTilt.toFixed(2)} 100 96)`}>
+          <ellipse cx={100} cy={66} rx={27} ry={30} fill="#F3CBAF" stroke="#1E293B" strokeWidth={1.5} />
 
-        {/* Neat modern dark male hair */}
-        <path
-          d="M72 62 C70 34, 88 26, 104 28 C122 30, 130 42, 128 62 C125 50, 118 44, 108 43 C96 42, 84 46, 72 62 Z"
-          fill="#111827"
-          stroke="#334155"
-          strokeWidth={1.4}
-        />
-        {/* Subtle hair highlight wave */}
-        <path d="M84 37 Q100 32 116 39" fill="none" stroke="#475569" strokeWidth={1.6} strokeLinecap="round" />
+          {/* Neat modern dark male hair */}
+          <path
+            d="M72 62 C70 34, 88 26, 104 28 C122 30, 130 42, 128 62 C125 50, 118 44, 108 43 C96 42, 84 46, 72 62 Z"
+            fill="#111827"
+            stroke="#334155"
+            strokeWidth={1.4}
+          />
+          <path d="M84 37 Q100 32 116 39" fill="none" stroke="#475569" strokeWidth={1.6} strokeLinecap="round" />
 
-        {/* Eyebrows */}
-        <line
-          x1={86}
-          y1={58 + browOffset}
-          x2={95}
-          y2={57 + browOffset}
-          stroke="#1E293B"
-          strokeWidth={2.4}
-          strokeLinecap="round"
-        />
-        <line
-          x1={105}
-          y1={57 + browOffset}
-          x2={114}
-          y2={58 + browOffset}
-          stroke="#1E293B"
-          strokeWidth={2.4}
-          strokeLinecap="round"
-        />
+          {/* Eyebrows */}
+          <line
+            x1={86}
+            y1={58 + browOffset - v * 1.2}
+            x2={95}
+            y2={57 + browOffset - v * 1.2}
+            stroke="#1E293B"
+            strokeWidth={2.4}
+            strokeLinecap="round"
+          />
+          <line
+            x1={105}
+            y1={57 + browOffset - v * 1.2}
+            x2={114}
+            y2={58 + browOffset - v * 1.2}
+            stroke="#1E293B"
+            strokeWidth={2.4}
+            strokeLinecap="round"
+          />
 
-        {/* Eyes (with natural blink) */}
-        {isBlinking ? (
-          <>
-            <line x1={87} y1={67} x2={94} y2={67} stroke="#0F172A" strokeWidth={2.4} strokeLinecap="round" />
-            <line x1={106} y1={67} x2={113} y2={67} stroke="#0F172A" strokeWidth={2.4} strokeLinecap="round" />
-          </>
-        ) : (
-          <>
-            <circle cx={90.5} cy={67} r={3} fill="#0F172A" />
-            <circle cx={109.5} cy={67} r={3} fill="#0F172A" />
-            <circle cx={91.5} cy={65.8} r={1} fill="#FFFFFF" />
-            <circle cx={110.5} cy={65.8} r={1} fill="#FFFFFF" />
-          </>
-        )}
+          {/* Eyes (with natural blink) */}
+          {isBlinking ? (
+            <>
+              <line x1={87} y1={67} x2={94} y2={67} stroke="#0F172A" strokeWidth={2.4} strokeLinecap="round" />
+              <line x1={106} y1={67} x2={113} y2={67} stroke="#0F172A" strokeWidth={2.4} strokeLinecap="round" />
+            </>
+          ) : (
+            <>
+              <circle cx={90.5} cy={67} r={3} fill="#0F172A" />
+              <circle cx={109.5} cy={67} r={3} fill="#0F172A" />
+              <circle cx={91.5} cy={65.8} r={1} fill="#FFFFFF" />
+              <circle cx={110.5} cy={65.8} r={1} fill="#FFFFFF" />
+            </>
+          )}
 
-        {/* Nose & expressive mouth */}
-        <path d="M100 71 L98 76 L101 77" fill="none" stroke="#C59373" strokeWidth={1.7} strokeLinecap="round" />
-        <path d={mouthPath} fill="none" stroke="#7C2D12" strokeWidth={2.2} strokeLinecap="round" />
-
-        {/* Optional held prop */}
-        {propElement}
+          {/* Nose & audio-reactive mouth */}
+          <path d="M100 71 L98 76 L101 77" fill="none" stroke="#C59373" strokeWidth={1.7} strokeLinecap="round" />
+          {isSpeakingOpen ? (
+            <ellipse cx={100} cy={85} rx={6.5} ry={3.4} fill="#7C2D12" />
+          ) : (
+            <path d={mouthPath} fill="none" stroke="#7C2D12" strokeWidth={2.2} strokeLinecap="round" />
+          )}
+        </g>
       </g>
     </svg>
   );

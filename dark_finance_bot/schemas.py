@@ -17,6 +17,30 @@ from .config import (
 AccentColor = Literal["amber", "red", "emerald", "cyan", "purple"]
 AspectRatio = Literal["9:16", "16:9"]
 BgmMood = Literal["luxury_piano", "thriller_pulse", "cosmic_piano"]
+LayoutMode = Literal[
+    "classic",
+    "full_scene",
+    "mascot_in_world",
+    "split_reveal",
+    "macro_zoom",
+    "data_cinema",
+]
+CameraMotion = Literal[
+    "slow_zoom_in",
+    "slow_zoom_out",
+    "pan_left",
+    "pan_right",
+    "dramatic_punch",
+    "none",
+]
+TransitionIn = Literal["pan_left", "pan_up", "zoom_through", "wipe_glow", "fade"]
+
+
+class SubBeatSpec(BaseModel):
+    trigger_phrase: str = Field(..., min_length=1, max_length=64)
+    action: str = Field(..., min_length=2, max_length=48)
+    label: str = Field(default="", max_length=64)
+    fallback_pct: float = Field(default=0.35, ge=0.0, le=0.95)
 
 
 class CoverSpec(BaseModel):
@@ -45,6 +69,12 @@ class SceneBeat(BaseModel):
     callout_value: str = Field(default="", max_length=64)
     callout_sub: str = Field(default="", max_length=84)
     narration: str = Field(..., min_length=10, max_length=500)
+    # v2 Method-A motion choreography fields (optional, 100% backward-compatible)
+    layout_mode: LayoutMode = "classic"
+    camera_motion: CameraMotion = "slow_zoom_in"
+    transition_in: TransitionIn = "pan_left"
+    custom_scene_key: str | None = Field(default=None, max_length=64)
+    sub_beats: list[SubBeatSpec] = Field(default_factory=list)
 
     @field_validator("visual_type")
     @classmethod

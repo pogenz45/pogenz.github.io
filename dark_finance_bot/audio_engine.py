@@ -2,10 +2,11 @@ from __future__ import annotations
 
 import asyncio
 import math
+import re
 import struct
 import subprocess
 import wave
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 import edge_tts
@@ -22,9 +23,24 @@ from .config import (
     find_ffmpeg,
     find_ffprobe,
 )
-from .schemas import DarkFinanceEpisode
+from .schemas import DarkFinanceEpisode, SubBeatSpec
 
 SAMPLE_RATE = 44100
+
+
+@dataclass
+class WordTiming:
+    text: str
+    start_sec: float
+    end_sec: float
+
+
+@dataclass
+class ResolvedSubBeat:
+    trigger_frame: int
+    action: str
+    label: str
+    matched_word: bool = True
 
 
 @dataclass
@@ -34,6 +50,9 @@ class SceneTiming:
     start_frame: int
     duration_frames: int
     speech_sec: float
+    word_timings: list[WordTiming] = field(default_factory=list)
+    resolved_sub_beats: list[ResolvedSubBeat] = field(default_factory=list)
+    voice_envelope: list[float] = field(default_factory=list)
 
 
 @dataclass
@@ -73,9 +92,139 @@ def probe_duration_sec(media_path: Path) -> float:
     return max(0.4, float(res.stdout.strip()))
 
 
-async def _synth_edge_tts_file(text: str, out_mp3: Path, voice: str, rate: str) -> None:
-    communicate = edge_tts.Communicate(_sanitize_tts(text), voice=voice, rate=rate)
-    await communicate.save(str(out_mp3))
+async def _synth_edge_tts_file(
+    text: str,
+    out_mp3: Path,
+    voice: str,
+    rate: str,
+) -> list[WordTiming]:
+    """Stream Edge TTS with WordBoundary timestamps for millisecond-accurate choreography."""
+    clean_text = _sanitize_tts(text)
+    communicate = edge_tts.Communicate(
+        clean_text,
+        voice=voice,
+        rate=rate,
+        boundary="WordBoundary",
+    )
+    audio_chunks = bytearray()
+    words: list[WordTiming] = []
+    async for chunk in communicate.stream():
+        ctype = chunk.get("type")
+        if ctype == "audio":
+            audio_chunks.extend(chunk["data"])
+        elif ctype == "WordBoundary":
+            start_s = float(chunk.get("offset", 0)) / 1e7
+            dur_s = float(chunk.get("duration", 0)) / 1e7
+            wtxt = str(chunk.get("text", "")).strip()
+            if wtxt:
+                words.append(WordTiming(text=wtxt, start_sec=start_s, end_sec=start_s + dur_s))
+    out_mp3.write_bytes(bytes(audio_chunks))
+    return words
+
+
+def _norm_tokens(text: str) -> list[str]:
+    return [t for t in re.findall(r"[^\W_]+", (text or "").lower(), flags=re.UNICODE) if t]
+
+
+def resolve_sub_beat_frames(
+    sub_beats: list[SubBeatSpec],
+    word_timings: list[WordTiming],
+    speech_sec: float,
+    duration_frames: int,
+    fps: int = VIDEO_FPS,
+) -> list[ResolvedSubBeat]:
+    """Map each sub_beat trigger_phrase to its exact spoken frame inside 0..duration_frames."""
+    if not sub_beats:
+        return []
+    wt_tokens = [(_norm_tokens(w.text)[0] if _norm_tokens(w.text) else "", w.start_sec) for w in word_timings]
+    resolved: list[ResolvedSubBeat] = []
+    last_frame = 0
+
+    for sb in sub_beats:
+        phrase_toks = _norm_tokens(sb.trigger_phrase)
+        matched_sec: float | None = None
+        if phrase_toks and wt_tokens:
+            plen = len(phrase_toks)
+            for idx in range(0, max(0, len(wt_tokens) - plen + 1)):
+                window = [wt_tokens[idx + k][0] for k in range(plen)]
+                if window == phrase_toks:
+                    cand_frame = int(round(wt_tokens[idx][1] * fps))
+                    if cand_frame >= max(0, last_frame - 6):
+                        matched_sec = wt_tokens[idx][1]
+                        break
+            # Relaxed single-keyword fallback inside phrase if exact multi-word missed
+            if matched_sec is None and plen > 1:
+                key_tok = max(phrase_toks, key=len)
+                for tok, sec in wt_tokens:
+                    if tok == key_tok and int(round(sec * fps)) >= last_frame:
+                        matched_sec = sec
+                        break
+
+        if matched_sec is not None:
+            t_frame = max(0, min(duration_frames - 12, int(round(matched_sec * fps))))
+            resolved.append(ResolvedSubBeat(trigger_frame=t_frame, action=sb.action, label=sb.label, matched_word=True))
+            last_frame = t_frame
+        else:
+            fallback_f = max(0, min(duration_frames - 12, int(round(sb.fallback_pct * speech_sec * fps))))
+            t_frame = max(last_frame + 10, fallback_f) if resolved else fallback_f
+            t_frame = min(duration_frames - 12, t_frame)
+            resolved.append(ResolvedSubBeat(trigger_frame=t_frame, action=sb.action, label=sb.label, matched_word=False))
+            last_frame = t_frame
+
+    return resolved
+
+
+def extract_voice_envelope(wav_path: Path, num_frames: int, fps: int = VIDEO_FPS) -> list[float]:
+    """Compute smooth per-frame normalized voice RMS amplitude (0.0..1.0) in pure Python."""
+    if num_frames <= 0 or not wav_path.exists():
+        return []
+    with wave.open(str(wav_path), "rb") as wf:
+        sr = wf.getframerate()
+        nch = wf.getnchannels()
+        sw = wf.getsampwidth()
+        total_samples = wf.getnframes()
+        raw = wf.readframes(total_samples)
+
+    if sw != 2 or total_samples == 0:
+        return [0.0] * num_frames
+
+    samples_per_frame = max(1, int(round(sr / fps)))
+    stride = max(1, samples_per_frame // 24)  # subsample ~24 points/frame -> ultra-fast (<20ms/video)
+    raw_rms: list[float] = []
+    bytes_per_sample_frame = 2 * nch
+
+    for f in range(num_frames):
+        s_start = f * samples_per_frame
+        s_end = min(total_samples, s_start + samples_per_frame)
+        if s_start >= total_samples:
+            raw_rms.append(0.0)
+            continue
+        acc = 0.0
+        cnt = 0
+        for s in range(s_start, s_end, stride):
+            pos = s * bytes_per_sample_frame
+            if pos + 2 <= len(raw):
+                val = struct.unpack_from("<h", raw, pos)[0] / 32768.0
+                acc += val * val
+                cnt += 1
+        raw_rms.append(math.sqrt(acc / cnt) if cnt > 0 else 0.0)
+
+    peak = max(raw_rms) if raw_rms else 0.0
+    if peak < 1e-4:
+        return [0.0] * num_frames
+
+    # Normalize against 92nd percentile so loud spikes don't flatten normal speech gestures
+    sorted_vals = sorted(raw_rms)
+    ref_peak = max(1e-4, sorted_vals[int(len(sorted_vals) * 0.92)])
+    norm = [min(1.0, v / ref_peak) for v in raw_rms]
+
+    # 3-frame moving average for silky gesture animation
+    smooth: list[float] = []
+    for i in range(len(norm)):
+        lo = max(0, i - 1)
+        hi = min(len(norm), i + 2)
+        smooth.append(round(sum(norm[lo:hi]) / (hi - lo), 2))
+    return smooth
 
 
 def generate_ambient_bgm_wav(
@@ -254,16 +403,19 @@ def build_episode_audio(
             capture_output=True,
         )
     else:
-        # Synthesize each scene cleanly with Edge TTS (vi-VN-NamMinhNeural)
+        # Synthesize each scene cleanly with Edge TTS (vi-VN-NamMinhNeural) + WordBoundary timestamps
+        scene_words_map: dict[str, list[WordTiming]] = {}
+
         async def _run_all() -> None:
             for idx, scene in enumerate(episode.scenes):
                 mp3_path = work_dir / f"scene_{idx:02d}_{scene.id}.mp3"
-                await _synth_edge_tts_file(
+                words = await _synth_edge_tts_file(
                     text=scene.narration,
                     out_mp3=mp3_path,
                     voice=episode.voice,
                     rate=episode.voice_rate,
                 )
+                scene_words_map[scene.id] = words
 
         asyncio.run(_run_all())
 
@@ -316,6 +468,16 @@ def build_episode_audio(
                 capture_output=True,
             )
 
+            w_timings = scene_words_map.get(scene.id, [])
+            resolved_sbs = resolve_sub_beat_frames(
+                sub_beats=scene.sub_beats,
+                word_timings=w_timings,
+                speech_sec=speech_sec,
+                duration_frames=dur_frames,
+                fps=VIDEO_FPS,
+            )
+            envelope = extract_voice_envelope(wav_path, num_frames=dur_frames, fps=VIDEO_FPS)
+
             scene_timings.append(
                 SceneTiming(
                     scene_id=scene.id,
@@ -323,6 +485,9 @@ def build_episode_audio(
                     start_frame=cur_frame,
                     duration_frames=dur_frames,
                     speech_sec=speech_sec,
+                    word_timings=w_timings,
+                    resolved_sub_beats=resolved_sbs,
+                    voice_envelope=envelope,
                 )
             )
             concat_parts.append(wav_path)

@@ -96,6 +96,19 @@ def _build_remotion_props(
                 "calloutSub": scene.callout_sub,
                 "startFrame": timing.start_frame,
                 "durationFrames": timing.duration_frames,
+                "layoutMode": scene.layout_mode,
+                "cameraMotion": scene.camera_motion,
+                "transitionIn": scene.transition_in,
+                "customSceneKey": scene.custom_scene_key or "",
+                "subBeats": [
+                    {
+                        "triggerFrame": sb.trigger_frame,
+                        "action": sb.action,
+                        "label": sb.label,
+                    }
+                    for sb in timing.resolved_sub_beats
+                ],
+                "voiceEnvelope": timing.voice_envelope,
             }
         )
 
@@ -140,7 +153,7 @@ def generate_qa_contact_sheet(
     if cover_png.exists():
         panels.append(("COVER POSTER", Image.open(cover_png).convert("RGB")))
 
-    for idx, ts in enumerate(sample_times[:5]):
+    for idx, ts in enumerate(sample_times[:8]):
         frame_file = frames_dir / f"frame_{idx:02d}.png"
         subprocess.run(
             [
@@ -366,18 +379,23 @@ def render_episode(
         # Clean up staged audio inside remotion_studio/public/jobs
         shutil.rmtree(job_dir, ignore_errors=True)
 
-    # 4. Probe MP4 & build 6-panel QA contact sheet
+    # 4. Probe MP4 & build 9-panel (3x3) QA contact sheet spanning all scenes + climaxes
     probe = probe_video(mp4_path)
     dur = probe["duration_sec"]
-    sample_times = [
-        min(dur - 0.5, st.start_frame / VIDEO_FPS + 1.5)
-        for st in audio_pkg.scene_timings
-        if (st.start_frame / VIDEO_FPS + 1.0) < dur
-    ]
-    # Pick 5 evenly spaced moments including scene 1 and final CTA scene
-    if len(sample_times) > 5:
-        idxs = [0, 1, len(sample_times) // 2, len(sample_times) - 2, len(sample_times) - 1]
-        sample_times = [sample_times[i] for i in idxs]
+    sample_times: list[float] = []
+    for st in audio_pkg.scene_timings:
+        mid_t = (st.start_frame + st.duration_frames * 0.58) / VIDEO_FPS
+        if 0.3 < mid_t < dur - 0.3:
+            sample_times.append(mid_t)
+    # Add final CTA climax moment so 7-scene episodes show Cover + all 7 scenes + final poll
+    if len(sample_times) < 8 and audio_pkg.scene_timings:
+        last_st = audio_pkg.scene_timings[-1]
+        end_t = min(dur - 0.4, (last_st.start_frame + last_st.duration_frames * 0.85) / VIDEO_FPS)
+        if end_t > 0.5:
+            sample_times.append(end_t)
+    if len(sample_times) > 8:
+        step = (len(sample_times) - 1) / 7.0
+        sample_times = [sample_times[int(round(i * step))] for i in range(8)]
     elif not sample_times:
         sample_times = [0.5, dur * 0.25, dur * 0.5, dur * 0.75, max(0.5, dur - 1.0)]
 

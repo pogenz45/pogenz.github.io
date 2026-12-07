@@ -1,5 +1,23 @@
 export type AccentColor = "amber" | "red" | "emerald" | "cyan" | "purple";
 
+export type LayoutMode =
+  | "classic"
+  | "full_scene"
+  | "mascot_in_world"
+  | "split_reveal"
+  | "macro_zoom"
+  | "data_cinema";
+
+export type CameraMotion =
+  | "slow_zoom_in"
+  | "slow_zoom_out"
+  | "pan_left"
+  | "pan_right"
+  | "dramatic_punch"
+  | "none";
+
+export type TransitionIn = "pan_left" | "pan_up" | "zoom_through" | "wipe_glow" | "fade";
+
 export type MascotPose =
   | "explain"
   | "point_up"
@@ -26,6 +44,12 @@ export type VisualType =
   | "robot_economy"
   | "poll_cta";
 
+export interface SubBeatCue {
+  triggerFrame: number;
+  action: string;
+  label: string;
+}
+
 export interface CoverProps {
   line1: string;
   line2: string;
@@ -46,6 +70,12 @@ export interface SceneItem {
   calloutSub: string;
   startFrame: number;
   durationFrames: number;
+  layoutMode?: LayoutMode;
+  cameraMotion?: CameraMotion;
+  transitionIn?: TransitionIn;
+  customSceneKey?: string;
+  subBeats?: SubBeatCue[];
+  voiceEnvelope?: number[];
 }
 
 export interface DarkFinanceProps {
