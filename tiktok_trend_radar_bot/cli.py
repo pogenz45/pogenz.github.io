@@ -161,8 +161,13 @@ def _cmd_scan(args: argparse.Namespace) -> int:
         if item.url not in deduped:
             deduped[item.url] = item
 
+    lang_mode = args.lang_filter or wl.language_filter
     scored_all: list[ScoredTrend] = [
-        score_trend_item(it, exclude_keywords=wl.exclude_noise_keywords)
+        score_trend_item(
+            it,
+            exclude_keywords=wl.exclude_noise_keywords,
+            language_filter=lang_mode,
+        )
         for it in deduped.values()
     ]
     noise_count = sum(1 for s in scored_all if s.is_noise)
@@ -274,6 +279,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_scan.add_argument("--max-age-days", type=int, default=21)
     p_scan.add_argument("--top", type=int, default=20)
     p_scan.add_argument("--max-per-channel", type=int, default=2, help="Trần tối đa số video/kênh trong Top để giữ đa dạng")
+    p_scan.add_argument("--lang-filter", choices=["vi_en_only", "all"], default="", help="Lọc ngôn ngữ (mặc định theo watchlist: vi_en_only)")
     p_scan.add_argument("--tiktok-json", default="", help="File JSON quan sát Lớp 2 từ TikTok")
     p_scan.add_argument("--skip-youtube-api", action="store_true")
     p_scan.add_argument("--skip-macro", action="store_true")

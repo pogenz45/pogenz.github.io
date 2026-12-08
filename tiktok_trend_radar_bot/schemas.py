@@ -48,6 +48,7 @@ class WatchlistConfig(BaseModel):
     tiktok_seed_channels: list[TikTokSeedTarget] = Field(default_factory=list)
     tiktok_search_keywords_vn: list[str] = Field(default_factory=list)
     tiktok_search_keywords_global: list[str] = Field(default_factory=list)
+    language_filter: Literal["vi_en_only", "all"] = "vi_en_only"
     exclude_noise_keywords: list[str] = Field(default_factory=list)
 
     @classmethod

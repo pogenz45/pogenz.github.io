@@ -205,8 +205,53 @@ def classify_archetype(item: TrendItem) -> str:
     return "general_ai_viral"
 
 
-def detect_noise(item: TrendItem, exclude_keywords: Iterable[str]) -> tuple[bool, str]:
-    """Filter out obvious non-viral or irrelevant noise items (e.g., crypto spam, live streams)."""
+NON_LATIN_SCRIPT_RE = re.compile(
+    r"[\u0400-\u052F\u0600-\u06FF\u0900-\u0DFF\u0E00-\u0E7F\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF]"
+)
+
+EXCLUDED_LANGUAGE_TAGS: tuple[str, ...] = (
+    "hindi",
+    "tamil",
+    "telugu",
+    "malayalam",
+    "urdu",
+    "bhojpuri",
+    "marathi",
+    "punjabi",
+    "bangla",
+    "bengali",
+    "gujarati",
+    "kannada",
+    "odia",
+    "indonesian",
+    "bahasa",
+    "arabic",
+    "russian",
+)
+
+
+def detect_unsupported_language(item: TrendItem) -> tuple[bool, str]:
+    """Filter non-VN/EN scripts (Hindi, Tamil, Malayalam, Arabic, CJK, Cyrillic, Thai...) cleanly."""
+    probe = f"{item.title} {' '.join(item.hashtags)}"
+    if NON_LATIN_SCRIPT_RE.search(probe):
+        return True, "Ngôn ngữ ngoài hệ Việt/Anh (chữ phi Latinh)"
+    lower_probe = probe.lower()
+    for tag in EXCLUDED_LANGUAGE_TAGS:
+        if re.search(rf"(?<![a-z0-9]){re.escape(tag)}(?![a-z0-9])", lower_probe):
+            return True, f"Nhãn ngôn ngữ ngoài VN/EN ('{tag}')"
+    return False, ""
+
+
+def detect_noise(
+    item: TrendItem,
+    exclude_keywords: Iterable[str],
+    language_filter: str = "vi_en_only",
+) -> tuple[bool, str]:
+    """Filter out obvious non-viral, unsupported-language, or irrelevant noise items."""
+    if language_filter == "vi_en_only":
+        bad_lang, lang_reason = detect_unsupported_language(item)
+        if bad_lang:
+            return True, lang_reason
     text = f"{item.title} {item.description[:250]}".lower()
     for kw in exclude_keywords:
         clean = kw.strip().lower()
@@ -220,9 +265,10 @@ def detect_noise(item: TrendItem, exclude_keywords: Iterable[str]) -> tuple[bool
 def score_trend_item(
     item: TrendItem,
     exclude_keywords: Iterable[str] = (),
+    language_filter: str = "vi_en_only",
 ) -> ScoredTrend:
     """Compute a transparent 0-100 Viral Potential Score tailored for AI short-form replication."""
-    is_noise, noise_reason = detect_noise(item, exclude_keywords)
+    is_noise, noise_reason = detect_noise(item, exclude_keywords, language_filter=language_filter)
     archetype = classify_archetype(item)
     studio_meta = FORMAT_STUDIO_MAP.get(archetype, DEFAULT_FALLBACK_STUDIO)
 

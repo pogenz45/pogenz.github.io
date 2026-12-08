@@ -94,16 +94,16 @@
     }
   ],
   "youtube_api_keywords": [
-    "AI ASMR crystal cutting #shorts",
-    "miniature construction ASMR AI #shorts",
-    "AI cat story #shorts",
+    "what if stickman animation #shorts",
+    "abandoned house renovation timelapse AI #shorts",
+    "miniature construction ASMR diorama #shorts",
+    "AI kitten story emotional #shorts",
+    "Veo 3 ASMR crystal glass cutting #shorts",
     "POV ancient history AI #shorts",
-    "Veo 3 viral video #shorts",
-    "house timelapse AI renovation #shorts",
-    "what if stickman #shorts",
-    "hoạt hình AI gia đình #shorts",
-    "video AI xây dựng mini #shorts",
-    "kể chuyện AI #shorts"
+    "dark psychology money explained animation #shorts",
+    "hoạt hình hài đời thường gia đình #shorts",
+    "video AI đời thường gia đình Veo 3 #shorts",
+    "hướng dẫn làm video AI triệu view #shorts"
   ],
   "google_news_queries": [
     {
@@ -176,12 +176,15 @@
     "pov history ai",
     "ai timelapse house"
   ],
+  "language_filter": "vi_en_only",
   "exclude_noise_keywords": [
     "livestream",
     "live stream",
     "crypto giveaway",
     "free robux",
     "music playlist 1 hour",
-    "full podcast"
+    "full podcast",
+    "ramayana",
+    "mahabharata"
   ]
 }

@@ -202,6 +202,12 @@ def collect_youtube_api_breakouts(
 
     with httpx.Client(headers=headers, timeout=timeout) as client:
         for kw in keywords[:10]:  # Hard cap to stay <= 1,000 units/run (10% of daily free 10k quota)
+            is_vi_kw = bool(
+                re.search(
+                    r"[àáạảãâầấậẩẫăằắặẳẵđèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹ]",
+                    kw.lower(),
+                )
+            )
             params = {
                 "part": "snippet",
                 "q": kw,
@@ -209,6 +215,7 @@ def collect_youtube_api_breakouts(
                 "videoDuration": "short",
                 "order": "viewCount",
                 "publishedAfter": published_after,
+                "relevanceLanguage": "vi" if is_vi_kw else "en",
                 "maxResults": min(50, max_results_per_keyword),
                 "key": api_key,
             }

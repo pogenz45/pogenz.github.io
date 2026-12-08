@@ -193,3 +193,41 @@ def test_gemini_title_not_misclassified_as_miniature() -> None:
     )
     assert classify_archetype(item) == "ai_tool_workflow_carousel"
 
+
+def test_language_filter_keeps_vn_en_and_blocks_hindi_tamil_malayalam() -> None:
+    vi_item = TrendItem(
+        item_id="yt_api:vi1",
+        source="youtube_api",
+        title="Cấm nói chuyện Con ong không biết luật 🐝 #Shorts",
+        url="https://www.youtube.com/shorts/vi1",
+        views=50000,
+    )
+    en_item = TrendItem(
+        item_id="yt_api:en1",
+        source="youtube_api",
+        title="Abandoned Farmhouse to Dream Home! 🏡✨ Timelapse",
+        url="https://www.youtube.com/shorts/en1",
+        views=88000,
+    )
+    hindi_item = TrendItem(
+        item_id="yt_api:hi1",
+        source="youtube_api",
+        title="🎁 सच्ची दोस्ती का अनमोल तोहफ़ा ❤️ #aivideo",
+        url="https://www.youtube.com/watch?v=hi1",
+        views=384000,
+    )
+    tamil_item = TrendItem(
+        item_id="yt_api:ta1",
+        source="youtube_api",
+        title="Part 1 SHERU NITHYA - Tamil AI Animation",
+        url="https://www.youtube.com/watch?v=ta1",
+        views=862000,
+    )
+
+    assert not score_trend_item(vi_item, language_filter="vi_en_only").is_noise
+    assert not score_trend_item(en_item, language_filter="vi_en_only").is_noise
+    assert score_trend_item(hindi_item, language_filter="vi_en_only").is_noise
+    assert score_trend_item(tamil_item, language_filter="vi_en_only").is_noise
+    assert not score_trend_item(tamil_item, language_filter="all").is_noise
+
+
