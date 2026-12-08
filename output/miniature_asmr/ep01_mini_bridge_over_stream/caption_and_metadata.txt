@@ -1,0 +1,15 @@
+# Tập 01 — Cầu Gỗ Mục Nát → Cầu Gạch Đỏ Bê Tông Mini Bắc Qua Suối (ASMR)
+
+- File thành phẩm: final_mini_bridge_9x16.mp4 (1080x1920, 30fps, H.264, AAC 48kHz Stereo -14 LUFS, 51.50s)
+- Ảnh QA 12 khung hình: qa_contact_sheet.png
+- 6 clip gốc 720p: clips/s1.mp4 .. clips/s6.mp4
+- Model đã dùng: Nano Banana 2.1 (0 credit) + Omni 1.2 Flash 720p 10s x1 (6 cảnh x 30 = 180 credit; số dư còn 21.215 credit)
+- Hậu kỳ mượt: Cắt trùng lặp 0.08s đầu (Cảnh 2-6) & dừng ngay trước frame lưu ở cuối (Cảnh 1-5), speed-ramp 1.20x cho Cảnh 2-5, giữ 1.0x cho Cảnh 1 & Cảnh 6, chuẩn âm lượng ASMR -14 LUFS.
+
+=== CAPTION & 5 HASHTAG SẠCH — BẢN GLOBAL FYP (ƯU TIÊN — 0 RÀO CẢN NGÔN NGỮ) ===
+Broken wooden bridge -> Mini brick bridge 🧱🦆
+#miniatureconstruction #minibricks #dioramaasmr #tinybridge #oddlysatisfying
+
+=== CAPTION & 5 HASHTAG SẠCH — BẢN VIỆT NAM ===
+Sửa cầu gỗ mục thành cầu gạch mini, chờ đoạn cuối thả vịt & xe chạy test cầu 🧱🦆
+#mohinhmini #xaydungmini #asmrxaydung #dioramavietnam #thugianasmr
