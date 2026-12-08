@@ -1,0 +1,33 @@
+{
+  "episode_id": "ep03_robot_economy_who_buys_p1",
+  "slug": "ep03_robot_economy_who_buys_p1",
+  "brand": "",
+  "pillar": "macro_ai",
+  "playlist": "Tương Lai AI & Kinh Tế",
+  "title": "Tập 1/2: Nếu Robot và AI làm hết mọi việc — thì AI sẽ là người mua hàng?",
+  "caption": "Tập 1/2: Câu hỏi hàng nghìn người đang tranh luận sau dự báo của Elon Musk: nếu doanh nghiệp thay hết người bằng Robot và AI để cắt lương, vậy sản phẩm làm ra sẽ bán cho ai? #dongtien #kinhtevimo #tuonglaiai #robot #kienthuctaichinh",
+  "hashtags": [
+    "#dongtien",
+    "#kinhtevimo",
+    "#tuonglaiai",
+    "#robot",
+    "#kienthuctaichinh"
+  ],
+  "pinned_comment": "Bạn nghiêng về kịch bản nào trong 10 năm tới? (1) Thuế Robot nuôi thu nhập cơ bản UBI, hay (2) Khoảng cách giàu nghèo bị kéo giãn cực mạnh? Bình luận góc nhìn của bạn nhé!",
+  "followup_part2_hook": "Tập 2/2: Khi trí tuệ nhân tạo rẻ như điện và nước, 3 loại tài sản khan hiếm nào sẽ tăng giá mạnh nhất và 2 kỹ năng người bình thường cần chuẩn bị ngay?",
+  "video_path": "d:\\Project\\AI_video_tiktok\\output\\dark_finance_videos\\ep03_v2_method_a\\ep03_robot_economy_who_buys_p1.mp4",
+  "cover_poster_path": "d:\\Project\\AI_video_tiktok\\output\\dark_finance_videos\\ep03_v2_method_a\\cover_poster.png",
+  "qa_contact_sheet_path": "d:\\Project\\AI_video_tiktok\\output\\dark_finance_videos\\ep03_v2_method_a\\qa_contact_sheet.png",
+  "video_cover_timestamp_ms": 60,
+  "ffprobe": {
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "duration_sec": 104.94,
+    "size_mb": 13.08
+  },
+  "rubric_score": 100,
+  "rubric_passed": true,
+  "rendered_at_utc": "2026-12-08T07:08:18.185881+00:00"
+}

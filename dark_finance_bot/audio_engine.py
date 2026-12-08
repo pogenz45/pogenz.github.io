@@ -97,29 +97,45 @@ async def _synth_edge_tts_file(
     out_mp3: Path,
     voice: str,
     rate: str,
+    max_attempts: int = 5,
 ) -> list[WordTiming]:
-    """Stream Edge TTS with WordBoundary timestamps for millisecond-accurate choreography."""
+    """Stream Edge TTS with WordBoundary timestamps and resilient retry on transient drops."""
     clean_text = _sanitize_tts(text)
-    communicate = edge_tts.Communicate(
-        clean_text,
-        voice=voice,
-        rate=rate,
-        boundary="WordBoundary",
-    )
-    audio_chunks = bytearray()
-    words: list[WordTiming] = []
-    async for chunk in communicate.stream():
-        ctype = chunk.get("type")
-        if ctype == "audio":
-            audio_chunks.extend(chunk["data"])
-        elif ctype == "WordBoundary":
-            start_s = float(chunk.get("offset", 0)) / 1e7
-            dur_s = float(chunk.get("duration", 0)) / 1e7
-            wtxt = str(chunk.get("text", "")).strip()
-            if wtxt:
-                words.append(WordTiming(text=wtxt, start_sec=start_s, end_sec=start_s + dur_s))
-    out_mp3.write_bytes(bytes(audio_chunks))
-    return words
+    last_err: Exception | None = None
+    for attempt in range(1, max_attempts + 1):
+        try:
+            communicate = edge_tts.Communicate(
+                clean_text,
+                voice=voice,
+                rate=rate,
+                boundary="WordBoundary",
+            )
+            audio_chunks = bytearray()
+            words: list[WordTiming] = []
+            async for chunk in communicate.stream():
+                ctype = chunk.get("type")
+                if ctype == "audio":
+                    audio_chunks.extend(chunk["data"])
+                elif ctype == "WordBoundary":
+                    start_s = float(chunk.get("offset", 0)) / 1e7
+                    dur_s = float(chunk.get("duration", 0)) / 1e7
+                    wtxt = str(chunk.get("text", "")).strip()
+                    if wtxt:
+                        words.append(WordTiming(text=wtxt, start_sec=start_s, end_sec=start_s + dur_s))
+            if not audio_chunks:
+                raise RuntimeError("Edge TTS returned empty audio stream")
+            out_mp3.write_bytes(bytes(audio_chunks))
+            return words
+        except Exception as exc:
+            last_err = exc
+            if attempt < max_attempts:
+                wait_sec = min(12.0, 1.5 * (2 ** (attempt - 1)))
+                print(
+                    f"[dark_finance_bot] Edge TTS retry {attempt}/{max_attempts - 1} in {wait_sec:.1f}s ({type(exc).__name__})",
+                    flush=True,
+                )
+                await asyncio.sleep(wait_sec)
+    raise RuntimeError(f"Edge TTS failed after {max_attempts} attempts: {last_err}") from last_err
 
 
 def _norm_tokens(text: str) -> list[str]:
@@ -423,6 +439,8 @@ def build_episode_audio(
                     rate=episode.voice_rate,
                 )
                 scene_words_map[scene.id] = words
+                if idx < len(episode.scenes) - 1:
+                    await asyncio.sleep(0.45)
 
         asyncio.run(_run_all())
 

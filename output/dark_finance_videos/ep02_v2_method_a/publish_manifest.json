@@ -1,0 +1,33 @@
+{
+  "episode_id": "ep02_50_billion_bank_error_p1",
+  "slug": "ep02_50_billion_bank_error_p1",
+  "brand": "",
+  "pillar": "what_if",
+  "playlist": "Giả Định Tiền Bạc",
+  "title": "Tập 1/2: Sáng mai tài khoản tự dưng cộng nhầm 50 tỷ — Rút tiền, mua vàng hay khóa app?",
+  "caption": "Tập 1/2: Giả sử 7 giờ sáng mở app ngân hàng thấy tài khoản bất ngờ cộng nhầm 50 tỷ đồng. Bạn sẽ chọn phương án 1, 2 hay 3? #taichinhcanhan #giadinhtaichinh #nganhang #kienthucphapluat #dongtien",
+  "hashtags": [
+    "#taichinhcanhan",
+    "#giadinhtaichinh",
+    "#nganhang",
+    "#kienthucphapluat",
+    "#dongtien"
+  ],
+  "pinned_comment": "Thật lòng nhé: Giây đầu tiên thấy +50 tỷ trong tài khoản, bạn sẽ chọn (1) Báo ngân hàng ngay, (2) Để im xem vài ngày, hay (3) Thử chuyển sang tài khoản khác? Tập 2 ra ngay trong hôm nay!",
+  "followup_part2_hook": "Tập 2/2: Điều gì xảy ra từng phút một nếu Nam quyết định chuyển thử 5 tỷ sang tài khoản khác lúc 09:14 sáng?",
+  "video_path": "d:\\Project\\AI_video_tiktok\\output\\dark_finance_videos\\ep02_v2_method_a\\ep02_50_billion_bank_error_p1.mp4",
+  "cover_poster_path": "d:\\Project\\AI_video_tiktok\\output\\dark_finance_videos\\ep02_v2_method_a\\cover_poster.png",
+  "qa_contact_sheet_path": "d:\\Project\\AI_video_tiktok\\output\\dark_finance_videos\\ep02_v2_method_a\\qa_contact_sheet.png",
+  "video_cover_timestamp_ms": 60,
+  "ffprobe": {
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "duration_sec": 84.76,
+    "size_mb": 11.3
+  },
+  "rubric_score": 100,
+  "rubric_passed": true,
+  "rendered_at_utc": "2026-12-08T07:05:25.412093+00:00"
+}

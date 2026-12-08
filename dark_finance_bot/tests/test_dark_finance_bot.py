@@ -24,6 +24,11 @@ def test_all_pilot_scripts_pass_rubric_gate() -> None:
         assert report.passed, f"{ep.episode_id} failed QA: {report.fatal_flaws}"
         assert report.total_score >= 90, f"{ep.episode_id} score too low: {report.total_score}"
         assert report.fatal_flaws == []
+        assert ep.source_label == ""
+        assert ep.brand_label == ""
+        for scene in ep.scenes:
+            assert scene.custom_scene_key, f"{ep.episode_id}/{scene.id} missing v2 custom_scene_key"
+            assert len(scene.sub_beats) >= 3, f"{ep.episode_id}/{scene.id} must have >= 3 v2 sub_beats"
 
 
 def test_auditor_blocks_banned_hashtag_and_female_voice() -> None:

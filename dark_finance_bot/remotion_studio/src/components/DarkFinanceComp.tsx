@@ -9,6 +9,8 @@ import {
   useCurrentFrame,
 } from "remotion";
 import { Ep01CustomScenes } from "../episodes/ep01/Ep01CustomScenes";
+import { Ep02CustomScenes } from "../episodes/ep02/Ep02CustomScenes";
+import { Ep03CustomScenes } from "../episodes/ep03/Ep03CustomScenes";
 import { ACCENT_PALETTES, FONT_FAMILY } from "../theme";
 import { DarkFinanceProps, SceneItem } from "../types";
 import { CameraStage } from "./CameraStage";
@@ -44,7 +46,7 @@ const SceneSlide: React.FC<{
       : 0;
 
   const impactBeat = subBeats.find((s) =>
-    ["crash_chart", "slice_tax", "margin_stamp"].includes(s.action)
+    ["crash_chart", "slice_tax", "margin_stamp", "crack_wage"].includes(s.action)
   );
   const shakeFrame = impactBeat ? impactBeat.triggerFrame : null;
 
@@ -57,7 +59,11 @@ const SceneSlide: React.FC<{
   const mascotXOffset = interpolate(slideIn, [0, 1], [-40, 0]);
   const visualScale = interpolate(slideIn, [0, 1], [0.96, 1]);
 
-  const hasCustomScene = Boolean(scene.customSceneKey && scene.customSceneKey.startsWith("ep01_"));
+  const customKey = scene.customSceneKey ?? "";
+  const isEp01Custom = customKey.startsWith("ep01_");
+  const isEp02Custom = customKey.startsWith("ep02_");
+  const isEp03Custom = customKey.startsWith("ep03_");
+  const hasCustomScene = isEp01Custom || isEp02Custom || isEp03Custom;
 
   return (
     <AbsoluteFill style={{ fontFamily: FONT_FAMILY }}>
@@ -102,14 +108,34 @@ const SceneSlide: React.FC<{
               zIndex: 15,
             }}
           >
-            <Ep01CustomScenes
-              sceneKey={scene.customSceneKey!}
-              accentColor={scene.accentColor}
-              subBeats={subBeats}
-              voiceLevel={voiceLevel}
-              width={isLandscape ? 1760 : 838}
-              height={isLandscape ? 590 : 842}
-            />
+            {isEp01Custom ? (
+              <Ep01CustomScenes
+                sceneKey={customKey}
+                accentColor={scene.accentColor}
+                subBeats={subBeats}
+                voiceLevel={voiceLevel}
+                width={isLandscape ? 1760 : 838}
+                height={isLandscape ? 590 : 842}
+              />
+            ) : isEp02Custom ? (
+              <Ep02CustomScenes
+                sceneKey={customKey}
+                accentColor={scene.accentColor}
+                subBeats={subBeats}
+                voiceLevel={voiceLevel}
+                width={isLandscape ? 1760 : 838}
+                height={isLandscape ? 590 : 842}
+              />
+            ) : (
+              <Ep03CustomScenes
+                sceneKey={customKey}
+                accentColor={scene.accentColor}
+                subBeats={subBeats}
+                voiceLevel={voiceLevel}
+                width={isLandscape ? 1760 : 838}
+                height={isLandscape ? 590 : 842}
+              />
+            )}
           </div>
         ) : (
           <>

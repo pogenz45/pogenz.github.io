@@ -34,13 +34,37 @@
     {
       "id": "s1_hook",
       "headline_line1": "ROBOT KHÔNG ĂN",
-      "headline_line2": "NHƯNG CŨNG KHÔNG MUA HÀNG",
+      "headline_line2": "NHƯNG KHÔNG MUA HÀNG",
       "accent_color": "cyan",
       "visual_type": "robot_economy",
       "mascot_pose": "point_up",
       "mascot_side": "left",
       "callout_value": "NĂNG SUẤT 100% · SỨC MUA 0%",
       "callout_sub": "Nghịch lý lớn nhất của kỷ nguyên tự động hóa",
+      "layout_mode": "macro_zoom",
+      "camera_motion": "slow_zoom_in",
+      "transition_in": "zoom_through",
+      "custom_scene_key": "ep03_s1_robot_paradox",
+      "sub_beats": [
+        {
+          "trigger_phrase": "câu hỏi",
+          "action": "robot_enter",
+          "label": "Nghịch lý lớn nhất của kỷ nguyên AI",
+          "fallback_pct": 0.04
+        },
+        {
+          "trigger_phrase": "mười năm nữa",
+          "action": "zero_wage",
+          "label": "Năng suất 100% · Quỹ lương về 0%",
+          "fallback_pct": 0.28
+        },
+        {
+          "trigger_phrase": "khỏi trả lương",
+          "action": "unsold_mountain",
+          "label": "Núi hàng hóa khổng lồ bán cho ai?",
+          "fallback_pct": 0.62
+        }
+      ],
       "narration": "Một câu hỏi cực kỳ sắc bén khiến hàng trăm nghìn người tranh luận: nếu mười năm nữa mọi doanh nghiệp đều thay nhân viên bằng trí tuệ nhân tạo và robot để khỏi trả lương, vậy núi hàng hóa khổng lồ đó sẽ bán cho ai?"
     },
     {
@@ -53,6 +77,30 @@
       "mascot_side": "left",
       "callout_value": "DOANH NGHIỆP -> LƯƠNG -> TIÊU DÙNG",
       "callout_sub": "Cắt mắt xích lương = đứt luôn doanh thu",
+      "layout_mode": "data_cinema",
+      "camera_motion": "slow_zoom_out",
+      "transition_in": "pan_left",
+      "custom_scene_key": "ep03_s2_broken_circle",
+      "sub_beats": [
+        {
+          "trigger_phrase": "vòng tròn khép kín",
+          "action": "circle_intro",
+          "label": "Doanh nghiệp → Lương → Tiêu dùng",
+          "fallback_pct": 0.12
+        },
+        {
+          "trigger_phrase": "hai mươi bốn giờ",
+          "action": "crack_wage",
+          "label": "Robot làm 24/7 → Đứt mắt xích lương",
+          "fallback_pct": 0.58
+        },
+        {
+          "trigger_phrase": "không mua cà phê",
+          "action": "no_spend",
+          "label": "Không cà phê · Không thuê nhà · Không du lịch",
+          "fallback_pct": 0.78
+        }
+      ],
       "narration": "Nền kinh tế hiện đại vận hành theo một vòng tròn khép kín: doanh nghiệp trả lương cho người lao động, và chính người lao động lại cầm số lương đó đi mua nhà, mua xe và tiêu dùng. Một con robot làm việc hai mươi bốn giờ không nghỉ phép, nhưng nó cũng không mua cà phê, không thuê nhà và không đi du lịch."
     },
     {
@@ -65,6 +113,30 @@
       "mascot_side": "left",
       "callout_value": "DÙNG AI: CHI PHÍ -60% | KHÔNG DÙNG: PHÁ SẢN",
       "callout_sub": "Thế tiến thoái lưỡng nan của từng công ty",
+      "layout_mode": "split_reveal",
+      "camera_motion": "dramatic_punch",
+      "transition_in": "wipe_glow",
+      "custom_scene_key": "ep03_s3_prisoner_dilemma",
+      "sub_beats": [
+        {
+          "trigger_phrase": "cắt giảm nhân sự",
+          "action": "enter_duel",
+          "label": "Không doanh nghiệp nào dám dừng AI",
+          "fallback_pct": 0.18
+        },
+        {
+          "trigger_phrase": "giảm một nửa",
+          "action": "half_cost",
+          "label": "Dùng AI: giá -50% · Giữ người: phá sản",
+          "fallback_pct": 0.42
+        },
+        {
+          "trigger_phrase": "bóp nghẹt sức mua",
+          "action": "squeeze_demand",
+          "label": "Tối ưu riêng → Bóp nghẹt sức mua chung",
+          "fallback_pct": 0.82
+        }
+      ],
       "narration": "Điều trớ trêu là từng công ty riêng lẻ lại không thể dừng việc cắt giảm nhân sự. Nếu đối thủ dùng tự động hóa giúp giá thành giảm một nửa mà bạn vẫn giữ nguyên bộ máy cũ, bạn sẽ phá sản trước cả khi nền kinh tế kịp suy thoái. Mọi người cùng tối ưu cho riêng mình, và vô tình bóp nghẹt sức mua chung."
     },
     {
@@ -77,6 +149,30 @@
       "mascot_side": "left",
       "callout_value": "THUẾ TỰ ĐỘNG HÓA -> THU NHẬP CƠ BẢN",
       "callout_sub": "Cách nhiều tỷ phú công nghệ đang đề xuất",
+      "layout_mode": "mascot_in_world",
+      "camera_motion": "pan_left",
+      "transition_in": "pan_up",
+      "custom_scene_key": "ep03_s4_robot_tax_ubi",
+      "sub_beats": [
+        {
+          "trigger_phrase": "hai lối đi",
+          "action": "board_intro",
+          "label": "Hai lối đi giữ vòng tròn tiền tệ",
+          "fallback_pct": 0.18
+        },
+        {
+          "trigger_phrase": "đánh thuế",
+          "action": "tax_valve",
+          "label": "Đánh thuế cao vào năng suất Robot & AI",
+          "fallback_pct": 0.38
+        },
+        {
+          "trigger_phrase": "thu nhập cơ bản",
+          "action": "ubi_stream",
+          "label": "Phân phối UBI nuôi sức mua toàn dân",
+          "fallback_pct": 0.7
+        }
+      ],
       "narration": "Để vòng tròn tiền tệ không bị sụp đổ, giới kinh tế chỉ ra hai lối đi lớn. Kịch bản thứ nhất: nhà nước đánh thuế thật cao vào năng suất của robot và các tập đoàn trí tuệ nhân tạo, rồi phân phối lại thành thu nhập cơ bản toàn dân để mọi người vẫn có tiền tiêu dùng."
     },
     {
@@ -89,11 +185,35 @@
       "mascot_side": "left",
       "callout_value": "CHỦ TÀI SẢN & HẠ TẦNG AI ĐỨNG ĐỈNH",
       "callout_sub": "Tiền chảy về nhóm sở hữu vốn, năng lượng & dữ liệu",
+      "layout_mode": "data_cinema",
+      "camera_motion": "pan_right",
+      "transition_in": "wipe_glow",
+      "custom_scene_key": "ep03_s5_wealth_pyramid",
+      "sub_beats": [
+        {
+          "trigger_phrase": "nhóm nhỏ sở hữu",
+          "action": "pyramid_apex",
+          "label": "Tiền dồn về nhóm sở hữu cổ phần & hạ tầng AI",
+          "fallback_pct": 0.26
+        },
+        {
+          "trigger_phrase": "trở nên siêu rẻ",
+          "action": "cheap_goods",
+          "label": "Hàng phổ thông siêu rẻ nhờ tự động hóa",
+          "fallback_pct": 0.58
+        },
+        {
+          "trigger_phrase": "tăng giá chóng mặt",
+          "action": "scarce_assets",
+          "label": "Đất đẹp · Điện · Cổ phần tăng giá mạnh",
+          "fallback_pct": 0.85
+        }
+      ],
       "narration": "Kịch bản thứ hai khắc nghiệt hơn nhiều: sức mua không biến mất hoàn toàn mà bị dồn hết về nhóm nhỏ sở hữu cổ phần công nghệ, trung tâm dữ liệu và nguồn điện. Hàng hóa phổ thông trở nên siêu rẻ, còn tài sản khan hiếm như đất vị trí đẹp, năng lượng và cổ phần đầu ngành lại tăng giá chóng mặt."
     },
     {
       "id": "s6_takeaway",
-      "headline_line1": "ĐỪNG CHỈ BÁN THỜI GIAN",
+      "headline_line1": "ĐỪNG BÁN THỜI GIAN",
       "headline_line2": "HÃY SỞ HỮU CỖ MÁY",
       "accent_color": "amber",
       "visual_type": "vault_lock",
@@ -101,6 +221,30 @@
       "mascot_side": "left",
       "callout_value": "LAO ĐỘNG ĐƠN THUẦN -> SỞ HỮU TÀI SẢN",
       "callout_sub": "Bài học sinh tồn trước làn sóng 10 năm tới",
+      "layout_mode": "mascot_in_world",
+      "camera_motion": "slow_zoom_in",
+      "transition_in": "zoom_through",
+      "custom_scene_key": "ep03_s6_own_the_machine",
+      "sub_beats": [
+        {
+          "trigger_phrase": "lao động lặp đi lặp lại",
+          "action": "labor_floor",
+          "label": "Lao động lặp lại → tiến về giá tiền điện",
+          "fallback_pct": 0.2
+        },
+        {
+          "trigger_phrase": "sở hữu tài sản",
+          "action": "own_assets",
+          "label": "Chuyển sang sở hữu tài sản sinh dòng tiền",
+          "fallback_pct": 0.64
+        },
+        {
+          "trigger_phrase": "điều khiển công cụ",
+          "action": "control_ai",
+          "label": "Trực tiếp điều khiển công cụ tự động hóa",
+          "fallback_pct": 0.82
+        }
+      ],
       "narration": "Dù kịch bản nào thắng thế, một sự thật gần như chắc chắn: giá trị của lao động lặp đi lặp lại sẽ giảm mạnh về gần bằng chi phí tiền điện. Người sống khỏe trong thập kỷ tới là người chuyển dần từ chỉ bán sức lao động sang sở hữu tài sản sinh dòng tiền hoặc trực tiếp điều khiển công cụ tự động hóa."
     },
     {
@@ -113,6 +257,30 @@
       "mascot_side": "left",
       "callout_value": "(1) THUẾ ROBOT & UBI | (2) PHÂN HÓA GIÀU NGHÈO",
       "callout_sub": "Lưu lại suy ngẫm · Bình luận số 1 hoặc 2",
+      "layout_mode": "mascot_in_world",
+      "camera_motion": "slow_zoom_in",
+      "transition_in": "pan_up",
+      "custom_scene_key": "ep03_s7_future_poll",
+      "sub_beats": [
+        {
+          "trigger_phrase": "kịch bản một",
+          "action": "show_side_1",
+          "label": "(1) Thuế Robot nuôi thu nhập cơ bản UBI",
+          "fallback_pct": 0.06
+        },
+        {
+          "trigger_phrase": "kịch bản hai",
+          "action": "show_side_2",
+          "label": "(2) Phân hóa tài sản giãn rộng cực mạnh",
+          "fallback_pct": 0.32
+        },
+        {
+          "trigger_phrase": "ba loại tài sản",
+          "action": "invite_save",
+          "label": "Lưu lại · Bình luận 1 hoặc 2 · Chờ Tập 2/2",
+          "fallback_pct": 0.82
+        }
+      ],
       "narration": "Bạn tin kịch bản một — đánh thuế robot nuôi thu nhập cơ bản, hay kịch bản hai — khoảng cách tài sản sẽ giãn rộng hơn bao giờ hết? Lưu video lại, bình luận góc nhìn của bạn và bấm theo dõi kênh để xem tập hai về ba loại tài sản sống sót nhé."
     }
   ]

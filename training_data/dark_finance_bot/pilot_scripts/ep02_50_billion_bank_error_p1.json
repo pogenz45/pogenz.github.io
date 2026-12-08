@@ -41,6 +41,30 @@
       "mascot_side": "left",
       "callout_value": "+50.000.000.000 đ",
       "callout_sub": "Không rõ người gửi · Số dư khả dụng thật",
+      "layout_mode": "macro_zoom",
+      "camera_motion": "slow_zoom_in",
+      "transition_in": "zoom_through",
+      "custom_scene_key": "ep02_s1_bank_alert",
+      "sub_beats": [
+        {
+          "trigger_phrase": "Bảy giờ sáng",
+          "action": "phone_open",
+          "label": "07:00 sáng mở app ngân hàng",
+          "fallback_pct": 0.02
+        },
+        {
+          "trigger_phrase": "biến động số dư",
+          "action": "balance_surge",
+          "label": "Biến động +50.000.000.000 đ",
+          "fallback_pct": 0.34
+        },
+        {
+          "trigger_phrase": "không hề có nội dung",
+          "action": "anon_warning",
+          "label": "Không rõ người gửi · Nội dung trống",
+          "fallback_pct": 0.78
+        }
+      ],
       "narration": "Bảy giờ sáng, Nam mở điện thoại như mọi ngày. Màn hình hiện một tin nhắn biến động số dư khiến tay cậu khựng lại: tài khoản vừa được cộng thêm đúng năm mươi tỷ đồng, không hề có nội dung chuyển khoản."
     },
     {
@@ -53,30 +77,102 @@
       "mascot_side": "left",
       "callout_value": "50 TỶ ≈ 100.000 TỜ 500K",
       "callout_sub": "Đủ nghỉ hưu ngay lập tức nếu là tiền của bạn",
+      "layout_mode": "data_cinema",
+      "camera_motion": "pan_right",
+      "transition_in": "pan_left",
+      "custom_scene_key": "ep02_s2_270_years",
+      "sub_beats": [
+        {
+          "trigger_phrase": "ba lần",
+          "action": "refresh_verify",
+          "label": "Thoát ra vào lại 3 lần vẫn nguyên số dư",
+          "fallback_pct": 0.1
+        },
+        {
+          "trigger_phrase": "mười lăm triệu",
+          "action": "salary_compare",
+          "label": "Lương 15 triệu/tháng vs cột tiền 50 tỷ",
+          "fallback_pct": 0.48
+        },
+        {
+          "trigger_phrase": "hai trăm bảy mươi năm",
+          "action": "years_ruler",
+          "label": "270 năm không ăn tiêu mới chạm tới",
+          "fallback_pct": 0.78
+        }
+      ],
       "narration": "Nam thoát ra vào lại ba lần. Con số năm mươi tỷ vẫn nằm im ở mục số dư khả dụng. Với một nhân viên văn phòng lương mười lăm triệu, đó là số tiền cậu làm việc không ăn không tiêu suốt hai trăm bảy mươi năm mới chạm tới."
     },
     {
       "id": "s3_choice_1",
       "headline_line1": "LỰA CHỌN SỐ 1",
-      "headline_line2": "RÚT TIỀN HOẶC MUA VÀNG",
+      "headline_line2": "RÚT TIỀN MUA VÀNG",
       "accent_color": "red",
       "visual_type": "checklist_audit",
       "mascot_pose": "alert",
       "mascot_side": "left",
       "callout_value": "MỌI DÒNG TIỀN ĐỀU CÓ DẤU VẾT",
       "callout_sub": "Hạn mức chuyển · KYC · Camera quầy",
+      "layout_mode": "full_scene",
+      "camera_motion": "dramatic_punch",
+      "transition_in": "wipe_glow",
+      "custom_scene_key": "ep02_s3_trace_matrix",
+      "sub_beats": [
+        {
+          "trigger_phrase": "mua vàng",
+          "action": "escape_ideas",
+          "label": "Chuyển khoản · Mua vàng · Rút tiền mặt",
+          "fallback_pct": 0.25
+        },
+        {
+          "trigger_phrase": "hệ thống ngân hàng",
+          "action": "forensic_trace",
+          "label": "Hệ thống lưu mã giao dịch theo mili giây",
+          "fallback_pct": 0.45
+        },
+        {
+          "trigger_phrase": "trung gian",
+          "action": "lock_trail",
+          "label": "Khóa dấu vết CCCD & tài khoản trung gian",
+          "fallback_pct": 0.84
+        }
+      ],
       "narration": "Ý nghĩ đầu tiên vụt qua trong đầu: chuyển thật nhanh sang tài khoản khác, mua vàng hoặc rút hết tiền mặt rồi biến mất. Nhưng hệ thống ngân hàng ghi lại từng mã giao dịch theo mili giây, kèm định danh căn cước và toàn bộ tài khoản trung gian."
     },
     {
       "id": "s4_choice_2",
       "headline_line1": "LỰA CHỌN SỐ 2",
-      "headline_line2": "ĐỂ IM VÀ KHÔNG ĐỘNG VÀO",
+      "headline_line2": "ĐỂ IM, KHÔNG ĐỘNG",
       "accent_color": "cyan",
       "visual_type": "vault_lock",
       "mascot_pose": "compare",
       "mascot_side": "left",
       "callout_value": "KHÔNG TIÊU = AN TOÀN NHẤT",
       "callout_sub": "Giữ nguyên trạng chờ tra soát chính thức",
+      "layout_mode": "mascot_in_world",
+      "camera_motion": "slow_zoom_out",
+      "transition_in": "pan_left",
+      "custom_scene_key": "ep02_s4_scam_trap",
+      "sub_beats": [
+        {
+          "trigger_phrase": "đứng yên",
+          "action": "hold_still",
+          "label": "Đứng yên hoàn toàn · Không tiêu 1 đồng",
+          "fallback_pct": 0.08
+        },
+        {
+          "trigger_phrase": "chiêu lừa đảo",
+          "action": "scammer_appear",
+          "label": "Cẩn thận chiêu lừa đảo chuyển nhầm",
+          "fallback_pct": 0.48
+        },
+        {
+          "trigger_phrase": "gài bẫy",
+          "action": "block_trap",
+          "label": "Chuyển trả sang tài khoản lạ = dính bẫy!",
+          "fallback_pct": 0.85
+        }
+      ],
       "narration": "Phương án thứ hai là đứng yên hoàn toàn, không tiêu một đồng nào và chờ ngân hàng tự liên hệ. Trên thực tế, rất nhiều chiêu lừa đảo cố tình chuyển nhầm một khoản tiền rồi giả danh người gửi yêu cầu bạn chuyển trả sang một tài khoản lạ để gài bẫy."
     },
     {
@@ -89,18 +185,66 @@
       "mascot_side": "left",
       "callout_value": "TỰ CHUYỂN TRẢ: RỦI RO | TRA SOÁT QUẦY: CHUẨN",
       "callout_sub": "Chỉ hoàn trả qua biên bản chính thức của ngân hàng",
+      "layout_mode": "split_reveal",
+      "camera_motion": "pan_left",
+      "transition_in": "wipe_glow",
+      "custom_scene_key": "ep02_s5_bank_counter",
+      "sub_beats": [
+        {
+          "trigger_phrase": "không tự bấm",
+          "action": "self_transfer_risk",
+          "label": "Không tự chuyển trả cho số lạ gọi tới",
+          "fallback_pct": 0.2
+        },
+        {
+          "trigger_phrase": "mang căn cước",
+          "action": "bank_branch",
+          "label": "Mang CCCD ra trực tiếp chi nhánh",
+          "fallback_pct": 0.48
+        },
+        {
+          "trigger_phrase": "hệ thống chính thức",
+          "action": "official_stamp",
+          "label": "Chỉ hoàn tiền qua biên bản chính thức",
+          "fallback_pct": 0.82
+        }
+      ],
       "narration": "Đó là lý do phương án thứ ba an toàn nhất về mặt pháp lý là không tự bấm chuyển trả cho bất kỳ số tài khoản lạ nào gọi tới, mà mang căn cước ra trực tiếp chi nhánh ngân hàng lập biên bản tra soát và chỉ hoàn tiền qua hệ thống chính thức."
     },
     {
       "id": "s6_cliffhanger",
       "headline_line1": "09:14 SÁNG",
-      "headline_line2": "ĐIỆN THOẠI BẤT NGỜ RUNG",
+      "headline_line2": "ĐIỆN THOẠI CHỢT RUNG",
       "accent_color": "red",
       "visual_type": "clock_alert",
       "mascot_pose": "hold_phone",
       "mascot_side": "left",
       "callout_value": "09:14 · CUỘC GỌI ĐẦU TIÊN",
       "callout_sub": "Giả sử Nam lỡ bấm chuyển thử 5 tỷ... điều gì xảy ra?",
+      "layout_mode": "mascot_in_world",
+      "camera_motion": "dramatic_punch",
+      "transition_in": "zoom_through",
+      "custom_scene_key": "ep02_s6_0914_cliffhanger",
+      "sub_beats": [
+        {
+          "trigger_phrase": "chín giờ mười bốn",
+          "action": "clock_0914",
+          "label": "Đúng 09:14 sáng...",
+          "fallback_pct": 0.18
+        },
+        {
+          "trigger_phrase": "bất ngờ rung",
+          "action": "crash_chart",
+          "label": "Cuộc gọi đầu tiên từ một số lạ!",
+          "fallback_pct": 0.45
+        },
+        {
+          "trigger_phrase": "chuyển năm tỷ",
+          "action": "five_billion_sent",
+          "label": "09:11 · Đã lỡ chuyển thử 5 tỷ!",
+          "fallback_pct": 0.78
+        }
+      ],
       "narration": "Nhưng trong kịch bản giả định của chúng ta, đúng chín giờ mười bốn phút sáng, điện thoại của Nam bất ngờ rung lên từ một số lạ — và cậu đã lỡ bấm thử một lệnh chuyển năm tỷ trước đó đúng ba phút."
     },
     {
@@ -113,6 +257,30 @@
       "mascot_side": "left",
       "callout_value": "(1) BÁO QUẦY NGAY | (2) ĐỂ IM CHỜ | (3) CHUYỂN THỬ",
       "callout_sub": "Bình luận số bạn chọn · Follow xem Tập 2/2 ngay hôm nay",
+      "layout_mode": "mascot_in_world",
+      "camera_motion": "slow_zoom_in",
+      "transition_in": "pan_up",
+      "custom_scene_key": "ep02_s7_3way_poll",
+      "sub_beats": [
+        {
+          "trigger_phrase": "phương án một",
+          "action": "show_opt_1",
+          "label": "(1) Báo ngân hàng ngay lập tức",
+          "fallback_pct": 0.32
+        },
+        {
+          "trigger_phrase": "hai hay ba",
+          "action": "show_opts_23",
+          "label": "(2) Để im chờ · (3) Thử chuyển trước",
+          "fallback_pct": 0.45
+        },
+        {
+          "trigger_phrase": "tập hai",
+          "action": "invite_part2",
+          "label": "Bình luận 1, 2, 3 · Theo dõi Tập 2/2",
+          "fallback_pct": 0.82
+        }
+      ],
       "narration": "Nếu là Nam ở giây đầu tiên nhìn thấy năm mươi tỷ, thật lòng bạn sẽ chọn phương án một, hai hay ba? Bình luận con số bên dưới và bấm theo dõi kênh để xem diễn biến từng phút ở tập hai nhé."
     }
   ]
