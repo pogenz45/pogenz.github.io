@@ -1,0 +1,42 @@
+{
+  "video_path": "d:/Project/AI_video_tiktok/output/villa_lshape_pool_garden/final_villa_v2_seamless_24s_tiktok_cinematic.mp4",
+  "title": "Empty Corner Lot to Dream L-Shaped Villa with Pool & Garden",
+  "description": "From an empty corner lot to a dream L-shaped villa with pool, garden & SUV — wait for the twilight lights ✨🏡",
+  "caption": "From an empty corner lot to a dream L-shaped villa with pool, garden & SUV — wait for the twilight lights ✨🏡",
+  "hashtags": [
+    "architecturetimelapse",
+    "luxuryvilla",
+    "housedesign",
+    "aiconstruction",
+    "dreamhome"
+  ],
+  "tags": [
+    "architecturetimelapse",
+    "luxuryvilla",
+    "housedesign",
+    "aiconstruction",
+    "dreamhome"
+  ],
+  "scheduled_at": null,
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": false,
+  "normalize_video": false,
+  "video_cover_timestamp_ms": 23000,
+  "target_channels": [
+    "tiktok_3"
+  ],
+  "channel_overrides": {
+    "tiktok_3": {
+      "caption": "From an empty corner lot to a dream L-shaped villa with pool, garden & SUV — wait for the twilight lights ✨🏡",
+      "hashtags": [
+        "architecturetimelapse",
+        "luxuryvilla",
+        "housedesign",
+        "aiconstruction",
+        "dreamhome"
+      ],
+      "video_cover_timestamp_ms": 23000,
+      "post_mode": "DIRECT_POST"
+    }
+  }
+}
