@@ -1,0 +1,47 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_ram_saver_8gb_android_guide\\muaz_editorial_ram_saver_8gb_android_guide.mp4",
+  "title": "Máy Android 8 GB RAM chơi giả lập hay văng? 3 cài đặt giảm RAM hiệu quả nhất #shorts",
+  "description": "Máy Android 8 GB RAM chơi giả lập hay văng? 3 cài đặt giải phóng RAM ngay lập tức\n\n#ram8gb #gialapandroid #androidgaming #fixcrash #meohay",
+  "caption": "Đang chơi game Switch hay PC trên máy 8 GB RAM mà tự văng ra màn hình chính? Lưu ngay 3 nút gạt này nhé!",
+  "hashtags": [
+    "ram8gb",
+    "gialapandroid",
+    "androidgaming",
+    "fixcrash",
+    "meohay"
+  ],
+  "tags": [
+    "ram8gb",
+    "gialapandroid",
+    "androidgaming",
+    "fixcrash",
+    "meohay",
+    "shorts",
+    "gialap",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_ram_saver_8gb_android_guide\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-08T14:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": false,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Đang chơi game Switch hay PC trên máy 8 GB RAM mà tự văng ra màn hình chính? Lưu ngay 3 nút gạt này nhé!",
+      "hashtags": [
+        "ram8gb",
+        "gialapandroid",
+        "androidgaming",
+        "fixcrash",
+        "meohay"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-08T14:00:00"
+    }
+  }
+}

@@ -415,11 +415,13 @@ def render_remotion_video(
             "appIcon": script.topic_icon or "🎮",
             "headlineLine1": line1,
             "headlineLine2": line2,
+            "headlineLine3": "",
             "headlineAccentLine": 2,
             "ribbonText": _trim_words(effective_channel, 22),
             "accentColor": script.accent_color or "#EF4444",
             "proofTitle": f"{script.source_name} · {script.version}".strip(" ·"),
             "proofLines": [_trim_words(b, 46) for b in first_bullets] or [_trim_words(script.title, 46)],
+            "proofTags": [],
         }
     if release_shot_rel and "releaseScreenshotFile" not in effective_cover_poster:
         effective_cover_poster["releaseScreenshotFile"] = release_shot_rel

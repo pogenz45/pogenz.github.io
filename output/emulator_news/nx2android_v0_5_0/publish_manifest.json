@@ -1,0 +1,47 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\nx2android_v0_5_0\\nx2android_v0_5_0.mp4",
+  "title": "nx2android v0.5.0: Tối ưu FPS & giảm giật lag trên Android #shorts",
+  "description": "Tổng hợp nhanh bản cập nhật nx2android v0.5.0 (Android (Switch AOT / Port)).\nNguồn chính thức đã xác minh: https://github.com/shirai91/nx2android/releases/tag/v0.5.0\n\n#nx2android #switchandroid #gialapswitch #androidport #gamemobile",
+  "caption": "nx2android v0.5.0 sửa lỗi setup & giữ dữ liệu game — lưu lại lên bản ngay!",
+  "hashtags": [
+    "nx2android",
+    "switchandroid",
+    "gialapswitch",
+    "androidport",
+    "gamemobile"
+  ],
+  "tags": [
+    "nx2android",
+    "switchandroid",
+    "gialapswitch",
+    "androidport",
+    "gamemobile",
+    "shorts",
+    "gialap",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\nx2android_v0_5_0\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-08T16:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": false,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "nx2android v0.5.0 sửa lỗi setup & giữ dữ liệu game — lưu lại lên bản ngay!",
+      "hashtags": [
+        "nx2android",
+        "switchandroid",
+        "gialapswitch",
+        "androidport",
+        "gamemobile"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-08T16:00:00"
+    }
+  }
+}
