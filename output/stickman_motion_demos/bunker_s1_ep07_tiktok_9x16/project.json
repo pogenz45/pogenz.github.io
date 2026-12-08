@@ -1,0 +1,1137 @@
+{
+  "slug": "bunker_s1_ep07_tiktok_9x16",
+  "title": "Hầm Trú Ẩn Số 7 · Tập 7 (Tập Cuối): Ôm Trọn 10 Tỷ Hay Chia Đều 7 Người?",
+  "era_badge": "TẬP CUỐI MÙA 1 · NGÀY 07",
+  "thumbnail_headline": "ÔM 10 TỶ HAY CHIA ĐỀU?",
+  "thumbnail_subline": "7 NGƯỜI CUỐI · 2 NGƯỜI THAM = 0 ĐỒNG!",
+  "ratio": "9:16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "fps": 60,
+  "boil_on_2s": false,
+  "supersample": 1,
+  "silence_before_twist": true,
+  "canvas_theme": "bunker_series",
+  "series_tag": "HẦM TRÚ ẨN SỐ 7",
+  "episode_label": "TẬP 7/7",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "role": "hook",
+      "year_tag": "NGÀY 07 · TẬP CUỐI · TẦNG LÕI 10 TỶ",
+      "headline": "ÔM TRỌN 10 TỶ HAY CHIA ĐỀU?",
+      "narration": "Ngày thứ bảy, ngày cuối cùng trong hầm trú ẩn! Từ một trăm người ban đầu, giờ chỉ còn đúng bảy người đứng trước bảy bục nút vàng và đỏ. Luật cuối cùng tàn nhẫn hơn mọi vòng trước: lòng tham có thể biến mười tỷ về con số không!",
+      "caption": "100 người giờ chỉ còn đúng 7 người vào Chung Kết!\nLuật cuối: Lòng tham sẽ biến 10 tỷ về 0 đồng!",
+      "background": "bunker_core_vault",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.05,
+          "start_x": 420,
+          "end_x": 450,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "focused",
+          "speaking": true,
+          "hand_prop": "gold_keycard",
+          "look_target_x": 500,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "medic_19",
+          "role_label": "19",
+          "costume": "medic_19",
+          "facing": 1,
+          "scale": 0.98,
+          "start_x": 220,
+          "end_x": 260,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "worried",
+          "speaking": false,
+          "hand_prop": "gold_keycard",
+          "look_target_x": 450,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "elder_88",
+          "role_label": "88",
+          "costume": "elder_88",
+          "facing": -1,
+          "scale": 0.98,
+          "start_x": 760,
+          "end_x": 720,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "focused",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 450,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "choice_pedestals",
+          "x": 500.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "CHIA 1.4 TỶ|ÔM 10 TỶ",
+          "state": "normal"
+        }
+      ],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.0,
+        "end_zoom": 1.06,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "rule_chime_reveal",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.5,
+      "focus_keywords": [
+        "7",
+        "10",
+        "tỷ",
+        "0",
+        "đồng"
+      ],
+      "visual_cue": {
+        "room": "bunker_core_vault",
+        "clock_text": "CHUNG KẾT · QUỸ 10 TỶ",
+        "survivors_start": 7,
+        "survivors_end": 7,
+        "hud_widget": "dilemma_matrix",
+        "matrix_rows": [
+          {
+            "left": "CẢ 7 BẤM CHIA ĐỀU",
+            "right": "1.4 TỶ / NGƯỜI",
+            "color": "#10b981"
+          },
+          {
+            "left": "CHỈ 1 NGƯỜI ĐỘC CHIẾM",
+            "right": "ÔM TRỌN 10 TỶ!",
+            "color": "#facc15"
+          },
+          {
+            "left": "TỪ 2 NGƯỜI ĐỘC CHIẾM",
+            "right": "TOÀN BỘ VỀ 0 ĐỒNG!",
+            "color": "#ef4444"
+          }
+        ],
+        "alert_level": 0.4,
+        "wristbands": {
+          "hero_07": "green",
+          "medic_19": "green",
+          "elder_88": "green"
+        },
+        "cover_spec": {
+          "room": "bunker_core_vault",
+          "room_cue": {
+            "alert_level": 0.5
+          },
+          "banner_type": "custom",
+          "accent": "#facc15",
+          "banner_big": "[CHIA 1.4 TỶ]  VS  [ÔM 10 TỶ]",
+          "banner_sub": "TẬP CUỐI MÙA 1 · 2 NGƯỜI THAM = 0 ĐỒNG!",
+          "actors": [
+            {
+              "xFracP": 0.27,
+              "xFracL": 0.25,
+              "facing": 1,
+              "costume": "medic_19",
+              "roleLabel": "19",
+              "action": "idle_talk",
+              "emotion": "worried",
+              "handProp": "gold_keycard",
+              "wristband": "green",
+              "lookDx": 220
+            },
+            {
+              "xFracP": 0.5,
+              "xFracL": 0.5,
+              "facing": 1,
+              "costume": "hero_07",
+              "roleLabel": "07",
+              "action": "push_alarm_button",
+              "emotion": "focused",
+              "handProp": "gold_keycard",
+              "wristband": "amber",
+              "lookDx": 180,
+              "emote": "spark"
+            },
+            {
+              "xFracP": 0.73,
+              "xFracL": 0.75,
+              "facing": -1,
+              "costume": "elder_88",
+              "roleLabel": "88",
+              "action": "idle_talk",
+              "emotion": "proud",
+              "handProp": "vent_map",
+              "wristband": "green",
+              "lookDx": -220
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene_id": 2,
+      "role": "setup",
+      "year_tag": "MÀN HÌNH NGƯỜI TỔ CHỨC CÔNG BỐ",
+      "headline": "2 NGƯỜI THAM = CẢ 7 TRẮNG TAY!",
+      "narration": "Người tổ chức đọc luật qua loa vàng: nếu cả bảy người bấm nút xanh chia đều, mỗi người nhận một tỷ bốn! Nếu chỉ một người bấm đỏ độc chiếm, người đó ôm trọn mười tỷ! Nhưng từ hai người bấm đỏ trở lên, cả bảy ra về tay trắng!",
+      "caption": "1 người bấm đỏ -> ôm trọn 10 tỷ một mình!\n2+ người cùng bấm đỏ -> cả 7 về 0 đồng!",
+      "background": "bunker_core_vault",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 300,
+          "end_x": 320,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "focused",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 500,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "npc_c",
+          "role_label": "51",
+          "costume": "npc_crimson",
+          "facing": -1,
+          "scale": 1.0,
+          "start_x": 720,
+          "end_x": 690,
+          "ground_offset_y": 0,
+          "action": "smirk_provoke",
+          "emotion": "smug",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 500,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "organizer_screen",
+          "x": 500.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "",
+          "state": "reveal"
+        }
+      ],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.0,
+        "end_zoom": 1.08,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "war_drum_boom",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.5,
+      "focus_keywords": [
+        "1.4",
+        "10",
+        "2",
+        "0"
+      ],
+      "visual_cue": {
+        "room": "bunker_core_vault",
+        "clock_text": "05:00 PHÚT QUYẾT ĐỊNH",
+        "survivors_start": 7,
+        "survivors_end": 7,
+        "hud_widget": "dilemma_matrix",
+        "matrix_rows": [
+          {
+            "left": "CẢ 7 BẤM CHIA ĐỀU",
+            "right": "1.4 TỶ / NGƯỜI",
+            "color": "#10b981"
+          },
+          {
+            "left": "CHỈ 1 NGƯỜI ĐỘC CHIẾM",
+            "right": "ÔM TRỌN 10 TỶ!",
+            "color": "#facc15"
+          },
+          {
+            "left": "TỪ 2 NGƯỜI ĐỘC CHIẾM",
+            "right": "TOÀN BỘ VỀ 0 ĐỒNG!",
+            "color": "#ef4444"
+          }
+        ],
+        "alert_level": 0.48,
+        "wristbands": {
+          "hero_07": "green",
+          "npc_c": "amber"
+        }
+      }
+    },
+    {
+      "scene_id": 3,
+      "role": "setup",
+      "year_tag": "03:30 CÒN LẠI · SỰ NGHI NGỜ BÙNG NỔ",
+      "headline": "AI DÁM CHẮC 6 NGƯỜI KIA KHÔNG THAM?",
+      "narration": "Cả phòng lập tức im phăng phắc. Số năm mốt — kẻ vừa phản Hùng hôm qua để ăn năm trăm triệu — cười lạnh: tôi thề sẽ bấm nút đỏ! Nếu các người muốn giữ tiền thì tốt nhất đừng ai bấm đỏ cùng tôi!",
+      "caption": "Số 51 đe dọa công khai: 'Tôi sẽ bấm ĐỘC CHIẾM!'\nCả phòng rơi vào nỗi sợ mất sạch 10 tỷ!",
+      "background": "bunker_core_vault",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "npc_c",
+          "role_label": "51",
+          "costume": "npc_crimson",
+          "facing": -1,
+          "scale": 1.08,
+          "start_x": 720,
+          "end_x": 660,
+          "ground_offset_y": 0,
+          "action": "smirk_provoke",
+          "emotion": "fierce",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 340,
+          "look_target_y": null,
+          "emote": "exclaim",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "medic_19",
+          "role_label": "19",
+          "costume": "medic_19",
+          "facing": 1,
+          "scale": 0.98,
+          "start_x": 200,
+          "end_x": 230,
+          "ground_offset_y": 0,
+          "action": "step_back_guard",
+          "emotion": "shocked",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 660,
+          "look_target_y": null,
+          "emote": "sweat",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 340,
+          "end_x": 360,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "focused",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 660,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "choice_pedestals",
+          "x": 500.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "CHIA 1.4 TỶ|ÔM 10 TỶ",
+          "state": "normal"
+        }
+      ],
+      "camera": {
+        "start_x": 500,
+        "end_x": 520,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.0,
+        "end_zoom": 1.08,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "heartbeat_pulse",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.2,
+      "focus_keywords": [
+        "51",
+        "đỏ",
+        "thề",
+        "mất"
+      ],
+      "visual_cue": {
+        "room": "bunker_core_vault",
+        "clock_text": "03:20 · ÁP LỰC TỘT ĐỘ",
+        "survivors_start": 7,
+        "survivors_end": 7,
+        "hud_widget": "bunker_intro_board",
+        "prize_label": "SỐ 51 ĐE DỌA BẤM ĐỘC CHIẾM!",
+        "sub_metric": "ÉP 6 NGƯỜI KIA BẤM XANH ĐỂ MỘT MÌNH ÔM 10 TỶ!",
+        "alert_level": 0.65,
+        "wristbands": {
+          "npc_c": "amber",
+          "medic_19": "amber",
+          "hero_07": "green"
+        }
+      }
+    },
+    {
+      "scene_id": 4,
+      "role": "escalation",
+      "year_tag": "02:00 CÒN LẠI · MINH ĐÁP TRẢ LẠNH LÙNG",
+      "headline": "NẾU ANH THAM, TÔI BẤM ĐỎ CHẾT CHUNG!",
+      "narration": "Minh bước sát bục bấm, nhìn thẳng mắt số năm mốt: anh đang ép chúng tôi chọn không đồng để anh ôm mười tỷ à? Vậy tôi cũng thề bấm đỏ! Trừ khi tất cả chúng ta cùng công khai bấm nút xanh, nếu không anh sẽ không có một xu!",
+      "caption": "Minh đáp trả cứng rắn: 'Anh bấm đỏ, tôi kéo về 0!'\nKhông khí phòng lõi căng như sắp nổ tung!",
+      "background": "bunker_core_vault",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.06,
+          "start_x": 330,
+          "end_x": 375,
+          "ground_offset_y": 0,
+          "action": "push_alarm_button",
+          "emotion": "fierce",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 660,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "npc_c",
+          "role_label": "51",
+          "costume": "npc_crimson",
+          "facing": -1,
+          "scale": 1.06,
+          "start_x": 670,
+          "end_x": 685,
+          "ground_offset_y": 0,
+          "action": "step_back_guard",
+          "emotion": "worried",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 375,
+          "look_target_y": null,
+          "emote": "sweat",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "elder_88",
+          "role_label": "88",
+          "costume": "elder_88",
+          "facing": 1,
+          "scale": 0.96,
+          "start_x": 170,
+          "end_x": 200,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "focused",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 375,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "choice_pedestals",
+          "x": 500.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "CHIA 1.4 TỶ|ÔM 10 TỶ",
+          "state": "normal"
+        }
+      ],
+      "camera": {
+        "start_x": 500,
+        "end_x": 490,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.02,
+        "end_zoom": 1.1,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "clock_tick_echo",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.4,
+      "focus_keywords": [
+        "0",
+        "xanh",
+        "1",
+        "xu"
+      ],
+      "visual_cue": {
+        "room": "bunker_core_vault",
+        "clock_text": "01:55 · THẾ CÂN NÃO!",
+        "survivors_start": 7,
+        "survivors_end": 7,
+        "hud_widget": "prize_math_split",
+        "left_card": {
+          "title": "NẾU CẢ 7 CHIA ĐỀU",
+          "big": "1.4 TỶ",
+          "sub": "Ai cũng có tiền về nhà",
+          "color": "#10b981"
+        },
+        "right_card": {
+          "title": "NẾU 51 & 07 BẤM ĐỎ",
+          "big": "0 ĐỒNG!",
+          "sub": "Mất sạch sau 7 ngày!",
+          "color": "#ef4444"
+        },
+        "alert_level": 0.72,
+        "wristbands": {
+          "hero_07": "amber",
+          "npc_c": "amber",
+          "elder_88": "green"
+        }
+      }
+    },
+    {
+      "scene_id": 5,
+      "role": "escalation",
+      "year_tag": "00:45 CÒN LẠI · 7 BỤC KÍN TỰ ĐÓNG!",
+      "headline": "KHÔNG AI THẤY TAY NHAU KHI BẤM!",
+      "narration": "Cú ngoặt giữa trận chung kết! Bảy vách ngăn đen đồng loạt trồi lên che kín bảy người — nghĩa là lời thề lúc nãy chẳng còn gì đảm bảo! Đèn đếm ngược nhảy về mười giây cuối cùng trong tiếng tim đập thình thịch!",
+      "caption": "7 vách ngăn đóng kín — không ai thấy ai bấm nút gì!\nLời thề vô nghĩa — chỉ còn 10 giây quyết định!",
+      "background": "bunker_interrogation",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.05,
+          "start_x": 290,
+          "end_x": 305,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "focused",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 500,
+          "look_target_y": null,
+          "emote": "sweat",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "npc_c",
+          "role_label": "51",
+          "costume": "npc_crimson",
+          "facing": -1,
+          "scale": 1.05,
+          "start_x": 710,
+          "end_x": 695,
+          "ground_offset_y": 0,
+          "action": "smirk_provoke",
+          "emotion": "smug",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 500,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "choice_pedestals",
+          "x": 500.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "CHIA 1.4 TỶ|ÔM 10 TỶ",
+          "state": "normal"
+        }
+      ],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.04,
+        "end_zoom": 1.12,
+        "shake_intensity": 11.0,
+        "shake_start_sec": 1.5,
+        "shake_duration_sec": 0.7
+      },
+      "sfx": "hydraulic_door",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.2,
+      "focus_keywords": [
+        "7",
+        "vách",
+        "10",
+        "giây"
+      ],
+      "visual_cue": {
+        "room": "bunker_interrogation",
+        "clock_text": "00:10 · KHÓA VÁCH NGĂN!",
+        "survivors_start": 7,
+        "survivors_end": 7,
+        "hud_widget": "bunker_intro_board",
+        "prize_label": "00:10 GIÂY ĐỊNH MỆNH!",
+        "sub_metric": "MINH (#07) SẼ CHỌN XANH (1.4 TỶ) HAY ĐỎ (10 TỶ)?",
+        "alert_level": 0.8,
+        "wristbands": {
+          "hero_07": "amber",
+          "npc_c": "amber"
+        }
+      }
+    },
+    {
+      "scene_id": 6,
+      "role": "escalation",
+      "year_tag": "00:03 · TIẾNG BÍP CHỐT LỰA CHỌN",
+      "headline": "6 NÚT XANH... VÀ 1 NÚT ĐỎ?!",
+      "narration": "Ba... hai... một! Bảy vách ngăn hạ xuống! Trên màn hình vàng lần lượt bật sáng từng ô kết quả: sáu ô đầu tiên đều hiện màu xanh chia đều — chỉ còn ô cuối cùng của số năm mốt đang chớp nháy đầy căng thẳng!",
+      "caption": "6 ô đầu tiên đều hiện XANH (Chia đều)!\nCả phòng nín thở chờ ô cuối cùng của Số 51!",
+      "background": "bunker_core_vault",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 300,
+          "end_x": 330,
+          "ground_offset_y": 0,
+          "action": "step_back_guard",
+          "emotion": "worried",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 500,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "medic_19",
+          "role_label": "19",
+          "costume": "medic_19",
+          "facing": 1,
+          "scale": 0.98,
+          "start_x": 175,
+          "end_x": 200,
+          "ground_offset_y": 0,
+          "action": "shush_finger",
+          "emotion": "worried",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 500,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "npc_c",
+          "role_label": "51",
+          "costume": "npc_crimson",
+          "facing": -1,
+          "scale": 1.06,
+          "start_x": 730,
+          "end_x": 700,
+          "ground_offset_y": 0,
+          "action": "smirk_provoke",
+          "emotion": "smug",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 500,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "organizer_screen",
+          "x": 500.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "",
+          "state": "reveal"
+        }
+      ],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.02,
+        "end_zoom": 1.11,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "heartbeat_pulse",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.0,
+      "focus_keywords": [
+        "6",
+        "xanh",
+        "51"
+      ],
+      "visual_cue": {
+        "room": "bunker_core_vault",
+        "clock_text": "KẾT QUẢ: 6 XANH · 1 CHỜ...",
+        "survivors_start": 7,
+        "survivors_end": 7,
+        "hud_widget": "vote_scoreboard",
+        "votes_a_start": 0,
+        "votes_a_end": 1,
+        "votes_b_start": 0,
+        "votes_b_end": 6,
+        "faction_a_label": "ĐỘC CHIẾM (ĐỎ)",
+        "faction_b_label": "CHIA ĐỀU (XANH)",
+        "alert_level": 0.72,
+        "wristbands": {
+          "hero_07": "green",
+          "medic_19": "green",
+          "npc_c": "amber"
+        }
+      }
+    },
+    {
+      "scene_id": 7,
+      "role": "climax",
+      "year_tag": "SỐ 51 HÉT LÊN CHIẾN THẮNG — NHƯNG...",
+      "headline": "Ô SỐ 51 BẬT ĐỎ! HẮN CƯỚP 10 TỶ?!",
+      "narration": "Ô thứ bảy bật đỏ rực! Số năm mốt nhảy cẫng lên cười điên dại vì tưởng mình là kẻ duy nhất dám bấm đỏ để ôm trọn mười tỷ đồng! Nhưng đúng lúc hắn giơ tay chờ nhận tiền, còi đỏ toàn tầng lõi bỗng hú vang!",
+      "caption": "Ô Số 51 bật ĐỎ — hắn cười điên dại tưởng ôm 10 tỷ!\nNhưng còi báo động tầng lõi đột ngột hú vang!",
+      "background": "bunker_core_vault",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "npc_c",
+          "role_label": "51",
+          "costume": "npc_crimson",
+          "facing": -1,
+          "scale": 1.1,
+          "start_x": 680,
+          "end_x": 640,
+          "ground_offset_y": 0,
+          "action": "panic_scream",
+          "emotion": "smug",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 500,
+          "look_target_y": null,
+          "emote": "exclaim",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 330,
+          "end_x": 360,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "focused",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 640,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "elder_88",
+          "role_label": "88",
+          "costume": "elder_88",
+          "facing": 1,
+          "scale": 0.98,
+          "start_x": 195,
+          "end_x": 225,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "proud",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 640,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "organizer_screen",
+          "x": 500.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "",
+          "state": "reveal"
+        }
+      ],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.04,
+        "end_zoom": 1.13,
+        "shake_intensity": 12.0,
+        "shake_start_sec": 2.5,
+        "shake_duration_sec": 0.8
+      },
+      "sfx": "alarm_siren_burst",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.2,
+      "focus_keywords": [
+        "đỏ",
+        "10",
+        "tỷ",
+        "còi"
+      ],
+      "visual_cue": {
+        "room": "bunker_core_vault",
+        "clock_text": "CẢNH BÁO · KIỂM TRA LỖI!",
+        "survivors_start": 7,
+        "survivors_end": 7,
+        "hud_widget": "bunker_intro_board",
+        "prize_label": "SỐ 51 BẤM ĐỘC CHIẾM!",
+        "sub_metric": "NHƯNG TẠI SAO CÒI BÁO ĐỘNG ĐỎ LẠI HÚ VANG?!",
+        "alert_level": 0.88,
+        "wristbands": {
+          "npc_c": "red",
+          "hero_07": "green",
+          "elder_88": "green"
+        }
+      }
+    },
+    {
+      "scene_id": 8,
+      "role": "twist",
+      "year_tag": "CÚ LẬT LỚN NHẤT TOÀN MÙA 1!",
+      "headline": "LUẬT THẬT: KẺ ĐỘC CHIẾM BỊ LOẠI!",
+      "narration": "Màn hình vàng bỗng đổi sang ánh xanh ngọc rực rỡ! Người tổ chức tháo mũ trùm cười vang: chúc mừng sáu người bấm chia đều! Đây không phải trò chơi của lòng tham — mà là bài kiểm tra cuối để loại kẻ ích kỷ cuối cùng! Số năm mốt bị loại trắng tay, còn sáu người chia nhau toàn bộ mười tỷ, mỗi người hơn một tỷ sáu!",
+      "caption": "Cú lật cuối: Luật thật loại kẻ bấm ĐỘC CHIẾM!\n6 người bấm XANH chia trọn 10 tỷ (1.66 tỷ/người)!",
+      "background": "bunker_twist_blueprint",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.06,
+          "start_x": 300,
+          "end_x": 355,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "proud",
+          "speaking": true,
+          "hand_prop": "gold_keycard",
+          "look_target_x": 500,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "medic_19",
+          "role_label": "19",
+          "costume": "medic_19",
+          "facing": 1,
+          "scale": 1.0,
+          "start_x": 165,
+          "end_x": 215,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "proud",
+          "speaking": false,
+          "hand_prop": "gold_keycard",
+          "look_target_x": 500,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "elder_88",
+          "role_label": "88",
+          "costume": "elder_88",
+          "facing": -1,
+          "scale": 1.0,
+          "start_x": 560,
+          "end_x": 520,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "proud",
+          "speaking": false,
+          "hand_prop": "gold_keycard",
+          "look_target_x": 355,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "npc_c",
+          "role_label": "51",
+          "costume": "npc_crimson",
+          "facing": -1,
+          "scale": 1.04,
+          "start_x": 720,
+          "end_x": 815,
+          "ground_offset_y": 0,
+          "action": "escort_out",
+          "emotion": "shocked",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 355,
+          "look_target_y": null,
+          "emote": "exclaim",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.0,
+        "end_zoom": 1.14,
+        "shake_intensity": 15.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.85
+      },
+      "sfx": "neural_shock",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.42,
+      "duration_hint": 12.4,
+      "focus_keywords": [
+        "loại",
+        "ích",
+        "kỷ",
+        "6",
+        "10",
+        "tỷ"
+      ],
+      "visual_cue": {
+        "room": "bunker_twist_blueprint",
+        "clock_text": "CHÚC MỪNG 6 NGƯỜI CHIẾN THẮNG!",
+        "survivors_start": 7,
+        "survivors_end": 6,
+        "drop_at_u": 0.55,
+        "hud_widget": "fine_print_twist",
+        "twist_badge_title": "🏆 CÚ LẬT CUỐI CÙNG MÙA 1",
+        "fine_print_line": "BÀI TEST LÒNG THAM: KẺ BẤM ĐỘC CHIẾM BỊ LOẠI — 6 NGƯỜI XANH CHIA TRỌN 10 TỶ!",
+        "twist_sub_widget": "pill",
+        "twist_sub_banner": "MINH (#07), LINH (#19) & LÃO K (#88) THẮNG 1.66 TỶ / NGƯỜI!",
+        "twist_sub_color": "#059669",
+        "alert_level": 0.3,
+        "wristbands": {
+          "hero_07": "green",
+          "medic_19": "green",
+          "elder_88": "green",
+          "npc_c": "red"
+        }
+      }
+    },
+    {
+      "scene_id": 9,
+      "role": "cliffhanger",
+      "year_tag": "KẾT MÙA 1 · LỜI MỜI MÙA 2: ĐẢO THÉP!",
+      "headline": "MÙA 2: ĐẢO THÉP 200 NGƯỜI?",
+      "narration": "Cánh cửa thép cuối cùng mở ra đón ánh nắng mặt trời! Nhưng ngay khi Minh cầm tấm thẻ một tỷ sáu bước ra ngoài, điện thoại cậu rung lên một tin nhắn mới: chúc mừng số không bảy, tấm vé VIP Mùa Hai — Đảo Thép hai trăm người, quỹ thưởng năm mươi tỷ đã sẵn sàng! Bạn muốn xem tiếp số một: Mùa Hai Đảo Thép, hay số hai: ngoại truyện quá khứ Lão Ca số tám tám?",
+      "caption": "Hết Mùa 1 · Tin nhắn mời Mùa 2: Đảo Thép 50 TỶ!\nChọn 1: Làm Mùa 2 Đảo Thép | 2: Ngoại truyện Lão K?",
+      "background": "bunker_core_vault",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.06,
+          "start_x": 440,
+          "end_x": 485,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "proud",
+          "speaking": true,
+          "hand_prop": "gold_keycard",
+          "look_target_x": 700,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "medic_19",
+          "role_label": "19",
+          "costume": "medic_19",
+          "facing": 1,
+          "scale": 0.98,
+          "start_x": 250,
+          "end_x": 290,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "proud",
+          "speaking": false,
+          "hand_prop": "gold_keycard",
+          "look_target_x": 485,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "elder_88",
+          "role_label": "88",
+          "costume": "elder_88",
+          "facing": -1,
+          "scale": 0.98,
+          "start_x": 740,
+          "end_x": 690,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "proud",
+          "speaking": false,
+          "hand_prop": "vent_map",
+          "look_target_x": 485,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.06,
+        "end_zoom": 0.98,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "door_sunlight",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 12.6,
+      "focus_keywords": [
+        "Mùa",
+        "2",
+        "Đảo",
+        "Thép",
+        "50",
+        "tỷ"
+      ],
+      "visual_cue": {
+        "room": "bunker_core_vault",
+        "clock_text": "HẾT MÙA 1 · VÉ VIP MÙA 2: 50 TỶ!",
+        "survivors_start": 6,
+        "survivors_end": 6,
+        "hud_widget": "cliffhanger_poll",
+        "next_rule_banner": "TEASER MÙA 2: ĐẢO THÉP 200 NGƯỜI — QUỸ THƯỞNG 50 TỶ!",
+        "poll_options": [
+          {
+            "num": "1",
+            "title": "MÙA 2: ĐẢO THÉP",
+            "sub": "200 người · 50 tỷ",
+            "color": "#facc15"
+          },
+          {
+            "num": "2",
+            "title": "NGOẠI TRUYỆN #88",
+            "sub": "Quá khứ Lão K",
+            "color": "#38bdf8"
+          }
+        ],
+        "alert_level": 0.15,
+        "wristbands": {
+          "hero_07": "green",
+          "medic_19": "green",
+          "elder_88": "green"
+        }
+      }
+    }
+  ],
+  "hashtags": [
+    "#hamtruanso7",
+    "#7ngayluatngam",
+    "#tapcuoi",
+    "#hoathinhnguoique",
+    "#truyendaitap"
+  ]
+}

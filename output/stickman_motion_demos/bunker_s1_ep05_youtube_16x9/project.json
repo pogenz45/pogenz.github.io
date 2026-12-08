@@ -1,0 +1,997 @@
+{
+  "slug": "bunker_s1_ep05_youtube_16x9",
+  "title": "Hầm Trú Ẩn Số 7 · Tập 5: Mất Điện 12 Giờ — Đừng Rời Khỏi Ô Vuông 1m²!",
+  "era_badge": "HẦM TRÚ ẨN SỐ 7 · NGÀY 05",
+  "thumbnail_headline": "CẤM RỜI Ô VUÔNG 1m²!",
+  "thumbnail_subline": "22 NGƯỜI · MẤT ĐIỆN 12 GIỜ · BẢN ĐỒ BÍ MẬT",
+  "ratio": "16:9-hd",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "fps": 60,
+  "boil_on_2s": false,
+  "supersample": 1,
+  "silence_before_twist": true,
+  "canvas_theme": "bunker_series",
+  "series_tag": "HẦM TRÚ ẨN SỐ 7",
+  "episode_label": "TẬP 5/7",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "role": "hook",
+      "year_tag": "NGÀY 05 · 19:00 · TOÀN HẦM CẮT ĐIỆN!",
+      "headline": "MẤT ĐIỆN 12 GIỜ · CẤM RỜI Ô!",
+      "narration": "Ngày thứ năm trong hầm trú ẩn mười tỷ: toàn bộ đèn sảnh đột ngột tắt ngúm suốt mười hai tiếng! Dưới sàn chỉ sáng lên hai mươi hai ô vuông đúng một mét vuông — ai bước ra khỏi ô quá ba mươi giây sẽ bị loại ngay lập tức!",
+      "caption": "Toàn hầm tắt điện 12 giờ, chỉ sáng 22 ô 1m²!\nBước ra khỏi ô quá 30 giây là bị loại!",
+      "background": "bunker_blackout",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 240,
+          "end_x": 240,
+          "ground_offset_y": 0,
+          "action": "step_back_guard",
+          "emotion": "shocked",
+          "speaking": true,
+          "hand_prop": "flashlight",
+          "look_target_x": 500,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "medic_19",
+          "role_label": "19",
+          "costume": "medic_19",
+          "facing": -1,
+          "scale": 1.0,
+          "start_x": 500,
+          "end_x": 500,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "worried",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 240,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "elder_88",
+          "role_label": "88",
+          "costume": "elder_88",
+          "facing": -1,
+          "scale": 0.98,
+          "start_x": 760,
+          "end_x": 760,
+          "ground_offset_y": 0,
+          "action": "sit_tense",
+          "emotion": "focused",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 500,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.0,
+        "end_zoom": 1.06,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "alarm_siren_burst",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.4,
+      "focus_keywords": [
+        "12",
+        "22",
+        "1m²",
+        "30",
+        "loại"
+      ],
+      "visual_cue": {
+        "room": "bunker_blackout",
+        "floor_tiles": [
+          240,
+          500,
+          760
+        ],
+        "clock_text": "12:00:00 MẤT ĐIỆN",
+        "survivors_start": 22,
+        "survivors_end": 22,
+        "hud_widget": "blackout_radar",
+        "alert_level": 0.48,
+        "wristbands": {
+          "hero_07": "green",
+          "medic_19": "green",
+          "elder_88": "green"
+        },
+        "cover_spec": {
+          "room": "bunker_blackout",
+          "room_cue": {
+            "alert_level": 0.55,
+            "floor_tiles": [
+              280,
+              720
+            ],
+            "danger_tile_idx": 1
+          },
+          "banner_type": "custom",
+          "accent": "#22d3ee",
+          "banner_big": "MẤT ĐIỆN 12 GIỜ · Ô 1m²",
+          "banner_sub": "BƯỚC RA KHỎI Ô QUÁ 30 GIÂY = LOẠI NGAY!",
+          "actors": [
+            {
+              "xFracP": 0.3,
+              "xFracL": 0.28,
+              "facing": 1,
+              "costume": "hero_07",
+              "roleLabel": "07",
+              "action": "tiptoe_sneak",
+              "emotion": "worried",
+              "handProp": "flashlight",
+              "wristband": "green",
+              "lookDx": 260
+            },
+            {
+              "xFracP": 0.7,
+              "xFracL": 0.72,
+              "facing": -1,
+              "costume": "elder_88",
+              "roleLabel": "88",
+              "action": "pass_secret_note",
+              "emotion": "focused",
+              "handProp": "vent_map",
+              "wristband": "green",
+              "lookDx": -260,
+              "emote": "spark"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene_id": 2,
+      "role": "setup",
+      "year_tag": "21:10 · BÓNG ĐEN CỦA KẺ THỨ 23",
+      "headline": "CÓ KẺ KHÔNG ĐỨNG TRONG Ô NÀO!",
+      "narration": "Minh bật chiếc đèn pin nhỏ quét ngang bóng tối. Cậu rùng mình phát hiện ngoài hai mươi hai ô sáng, vẫn có tiếng bước chân lướt qua lại giữa các hàng ô — đúng là kẻ thứ hai mươi ba bí ẩn không đeo vòng tay!",
+      "caption": "Ngoài 22 ô sáng vẫn có tiếng bước chân lướt qua!\nKẻ thứ 23 không hề đeo vòng tay cảm biến!",
+      "background": "bunker_blackout",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 240,
+          "end_x": 240,
+          "ground_offset_y": 0,
+          "action": "tiptoe_sneak",
+          "emotion": "worried",
+          "speaking": true,
+          "hand_prop": "flashlight",
+          "look_target_x": 660,
+          "look_target_y": null,
+          "emote": "sweat",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "ghost_23",
+          "role_label": "??",
+          "costume": "npc_slate",
+          "facing": -1,
+          "scale": 1.0,
+          "start_x": 780,
+          "end_x": 560,
+          "ground_offset_y": 0,
+          "action": "tiptoe_sneak",
+          "emotion": "smug",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 240,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [],
+      "camera": {
+        "start_x": 490,
+        "end_x": 520,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.0,
+        "end_zoom": 1.07,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "heartbeat_pulse",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.0,
+      "focus_keywords": [
+        "đèn",
+        "pin",
+        "23",
+        "vòng",
+        "tay"
+      ],
+      "visual_cue": {
+        "room": "bunker_blackout",
+        "floor_tiles": [
+          240,
+          760
+        ],
+        "clock_text": "09:50:00 MẤT ĐIỆN",
+        "survivors_start": 22,
+        "survivors_end": 22,
+        "hud_widget": "blackout_radar",
+        "rule_title": "PHÁT HIỆN CHUYỂN ĐỘNG NGOÀI Ô!",
+        "rule_sub": "KẺ THỨ 23 DI CHUYỂN TỰ DO TRONG BÓNG TỐI!",
+        "alert_level": 0.55,
+        "wristbands": {
+          "hero_07": "green",
+          "ghost_23": "red"
+        }
+      }
+    },
+    {
+      "scene_id": 3,
+      "role": "setup",
+      "year_tag": "23:40 · CẠM BẪY GIỌNG NÓI GIẢ AI!",
+      "headline": "TIẾNG CẦU CỨU TỪ LOA TRẦN!",
+      "narration": "Nửa đêm, từ góc tối bỗng vang lên giọng Linh hét cầu cứu: Minh ơi cứu em với, đèn ô em bị hỏng rồi! Quá lo lắng, Minh định nhấc chân bước ra ngoài thì chợt sững lại: ô của Linh ở ngay phía bên phải vẫn đang sáng rực!",
+      "caption": "Giọng Linh giả vang lên cầu cứu trong bóng tối!\nMinh giật mình: ô thật của Linh vẫn sáng rực!",
+      "background": "bunker_blackout",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 240,
+          "end_x": 275,
+          "ground_offset_y": 0,
+          "action": "step_back_guard",
+          "emotion": "shocked",
+          "speaking": true,
+          "hand_prop": "flashlight",
+          "look_target_x": 760,
+          "look_target_y": null,
+          "emote": "exclaim",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "medic_19",
+          "role_label": "19",
+          "costume": "medic_19",
+          "facing": -1,
+          "scale": 1.0,
+          "start_x": 760,
+          "end_x": 760,
+          "ground_offset_y": 0,
+          "action": "shush_finger",
+          "emotion": "worried",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 240,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.02,
+        "end_zoom": 1.09,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "clock_tick_echo",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.5,
+      "focus_keywords": [
+        "giọng",
+        "giả",
+        "cầu",
+        "cứu",
+        "ô"
+      ],
+      "visual_cue": {
+        "room": "bunker_blackout",
+        "floor_tiles": [
+          240,
+          760
+        ],
+        "danger_tile_idx": 0,
+        "clock_text": "07:20:00 MẤT ĐIỆN",
+        "survivors_start": 22,
+        "survivors_end": 18,
+        "drop_at_u": 0.65,
+        "hud_widget": "blackout_radar",
+        "rule_title": "BẪY GIỌNG NÓI GIẢ TỪ LOA!",
+        "rule_sub": "4 NGƯỜI VỪA MẮC LỪA RỜI Ô BỊ LOẠI NGAY!",
+        "alert_level": 0.7,
+        "wristbands": {
+          "hero_07": "amber",
+          "medic_19": "green"
+        }
+      }
+    },
+    {
+      "scene_id": 4,
+      "role": "escalation",
+      "year_tag": "01:30 · 7 NGƯỜI SẬP BẪY TRONG ĐÊM",
+      "headline": "CHỈ CÒN 15 NGƯỜI TRỤ LẠI!",
+      "narration": "Suốt ba giờ sau đó, hệ thống liên tục phát giả giọng đồng minh dụ người chơi chạy ra cứu nhau. Bảy người nhẹ dạ bước quá ba mươi giây lần lượt chớp đỏ bị đưa đi — cả căn hầm rộng lớn giờ chỉ còn vỏn vẹn mười lăm người!",
+      "caption": "Loa liên tục phát giọng giả dụ người chơi rời ô!\nThêm 7 người bị loại — chỉ còn 15 người!",
+      "background": "bunker_blackout",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "npc_lost",
+          "role_label": "16",
+          "costume": "npc_blue",
+          "facing": 1,
+          "scale": 0.98,
+          "start_x": 410,
+          "end_x": 560,
+          "ground_offset_y": 0,
+          "action": "escort_out",
+          "emotion": "shocked",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 750,
+          "look_target_y": null,
+          "emote": "exclaim",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.0,
+          "start_x": 220,
+          "end_x": 220,
+          "ground_offset_y": 0,
+          "action": "sit_tense",
+          "emotion": "worried",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 560,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "bully_42",
+          "role_label": "42",
+          "costume": "bully_42",
+          "facing": -1,
+          "scale": 1.04,
+          "start_x": 780,
+          "end_x": 780,
+          "ground_offset_y": 0,
+          "action": "smirk_provoke",
+          "emotion": "smug",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 560,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [],
+      "camera": {
+        "start_x": 500,
+        "end_x": 520,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.0,
+        "end_zoom": 1.07,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "alarm_siren_burst",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.2,
+      "focus_keywords": [
+        "7",
+        "30",
+        "15",
+        "người"
+      ],
+      "visual_cue": {
+        "room": "bunker_blackout",
+        "floor_tiles": [
+          220,
+          500,
+          780
+        ],
+        "danger_tile_idx": 1,
+        "clock_text": "05:30:00 MẤT ĐIỆN",
+        "survivors_start": 18,
+        "survivors_end": 15,
+        "drop_at_u": 0.55,
+        "hud_widget": "blackout_radar",
+        "rule_title": "CÒN 15 / 100 NGƯỜI TRỤ LẠI",
+        "rule_sub": "CHIA HIỆN TẠI: 666 TRIỆU / NGƯỜI!",
+        "alert_level": 0.62,
+        "wristbands": {
+          "npc_lost": "red",
+          "hero_07": "green",
+          "bully_42": "green"
+        }
+      }
+    },
+    {
+      "scene_id": 5,
+      "role": "escalation",
+      "year_tag": "03:15 · ÁNH ĐÈN TỪ SÀN Ô SỐ 88!",
+      "headline": "NẮP HẦM BÍ MẬT DƯỚI CHÂN LÃO K!",
+      "narration": "Bất ngờ xảy ra ở ô góc tường! Lão Ca số tám tám gõ nhẹ ba nhịp lên viên gạch vuông dưới chân mình rồi nhấc bổng một nắp sắt ẩn! Một luồng gió mát thổi ngược từ dưới lên — ngay trong căn hầm bịt kín này lại có đường thông gió cũ!",
+      "caption": "Lão K (#88) nhấc nắp sắt bí mật ngay dưới sàn!\nCó đường ống thông gió cũ ngay dưới ô số 88!",
+      "background": "bunker_blackout",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "elder_88",
+          "role_label": "88",
+          "costume": "elder_88",
+          "facing": -1,
+          "scale": 1.04,
+          "start_x": 740,
+          "end_x": 740,
+          "ground_offset_y": 0,
+          "action": "pass_secret_note",
+          "emotion": "focused",
+          "speaking": true,
+          "hand_prop": "vent_map",
+          "look_target_x": 320,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 280,
+          "end_x": 320,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "shocked",
+          "speaking": false,
+          "hand_prop": "flashlight",
+          "look_target_x": 740,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "medic_19",
+          "role_label": "19",
+          "costume": "medic_19",
+          "facing": 1,
+          "scale": 0.98,
+          "start_x": 490,
+          "end_x": 510,
+          "ground_offset_y": 0,
+          "action": "whisper_huddle",
+          "emotion": "shocked",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 740,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "vent_hatch",
+          "x": 740.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "",
+          "state": "open"
+        }
+      ],
+      "camera": {
+        "start_x": 500,
+        "end_x": 540,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.0,
+        "end_zoom": 1.11,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "hydraulic_door",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.5,
+      "focus_keywords": [
+        "88",
+        "nắp",
+        "sắt",
+        "thông",
+        "gió"
+      ],
+      "visual_cue": {
+        "room": "bunker_blackout",
+        "floor_tiles": [
+          280,
+          500,
+          740
+        ],
+        "clock_text": "03:45:00 MẤT ĐIỆN",
+        "survivors_start": 15,
+        "survivors_end": 15,
+        "hud_widget": "bunker_intro_board",
+        "prize_label": "PHÁT HIỆN ĐƯỜNG ỐNG GIÓ CŨ!",
+        "sub_metric": "LÃO K (#88) ĐANG GIỮ BẢN ĐỒ KIẾN TRÚC GỐC CỦA HẦM!",
+        "alert_level": 0.42,
+        "wristbands": {
+          "elder_88": "green",
+          "hero_07": "green",
+          "medic_19": "green"
+        }
+      }
+    },
+    {
+      "scene_id": 6,
+      "role": "escalation",
+      "year_tag": "04:20 · CUỘC TRAO ĐỔI TRONG 25 GIÂY!",
+      "headline": "MINH CHẠY SANG Ô 88 XEM BẢN ĐỒ!",
+      "narration": "Lợi dụng đúng giới hạn an toàn dưới ba mươi giây, Minh tính từng nhịp rồi chạy vọt sang ô lão Ca, cầm nhanh bản vẽ xanh rồi lao về ô cũ ở giây thứ hai mươi tư! Vòng tay chớp vàng sát nút rồi trở lại xanh!",
+      "caption": "Minh liều chạy sang ô Lão K rồi quay về ở giây 24!\nLấy kịp bản đồ kiến trúc gốc trước khi bị loại!",
+      "background": "bunker_blackout",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 300,
+          "end_x": 620,
+          "ground_offset_y": 0,
+          "action": "walk",
+          "emotion": "focused",
+          "speaking": true,
+          "hand_prop": "vent_map",
+          "look_target_x": 740,
+          "look_target_y": null,
+          "emote": "sweat",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "elder_88",
+          "role_label": "88",
+          "costume": "elder_88",
+          "facing": -1,
+          "scale": 1.02,
+          "start_x": 740,
+          "end_x": 740,
+          "ground_offset_y": 0,
+          "action": "pass_secret_note",
+          "emotion": "focused",
+          "speaking": false,
+          "hand_prop": "vent_map",
+          "look_target_x": 620,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "vent_hatch",
+          "x": 740.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "",
+          "state": "open"
+        }
+      ],
+      "camera": {
+        "start_x": 490,
+        "end_x": 540,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.02,
+        "end_zoom": 1.1,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "clock_tick_echo",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 9.8,
+      "focus_keywords": [
+        "24",
+        "bản",
+        "đồ",
+        "vàng"
+      ],
+      "visual_cue": {
+        "room": "bunker_blackout",
+        "floor_tiles": [
+          280,
+          740
+        ],
+        "danger_tile_idx": 0,
+        "clock_text": "NGOÀI Ô: 24.0 / 30.0 GIÂY!",
+        "survivors_start": 15,
+        "survivors_end": 15,
+        "hud_widget": "blackout_radar",
+        "rule_title": "NGUY HIỂM: 24 / 30 GIÂY NGOÀI Ô!",
+        "rule_sub": "CHỈ CẦN CHẬM 6 GIÂY LÀ BỊ LOẠI!",
+        "alert_level": 0.78,
+        "wristbands": {
+          "hero_07": "amber",
+          "elder_88": "green"
+        }
+      }
+    },
+    {
+      "scene_id": 7,
+      "role": "climax",
+      "year_tag": "05:50 · BÍ MẬT TRÊN BẢN VẼ XANH",
+      "headline": "HÙNG ĐÃ RÌNH NGHE LÉN TỪ ĐẦU!",
+      "narration": "Minh mở bản vẽ xanh dưới ánh đèn pin, đôi mắt mở to kinh ngạc. Nhưng cậu không hề hay biết ô ngay sau lưng mình chính là Hùng số bốn hai — hắn đã thấy toàn bộ ánh sáng xanh hắt lên từ tấm bản đồ!",
+      "caption": "Minh soi đèn mở bản vẽ xanh đầy chấn động!\nNhưng Hùng (#42) ở ô ngay sau đã nhìn thấy tất cả!",
+      "background": "bunker_blackout",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 340,
+          "end_x": 340,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "shocked",
+          "speaking": true,
+          "hand_prop": "vent_map",
+          "look_target_x": 450,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "bully_42",
+          "role_label": "42",
+          "costume": "bully_42",
+          "facing": -1,
+          "scale": 1.08,
+          "start_x": 690,
+          "end_x": 620,
+          "ground_offset_y": 0,
+          "action": "tiptoe_sneak",
+          "emotion": "fierce",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 340,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [],
+      "camera": {
+        "start_x": 500,
+        "end_x": 495,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.04,
+        "end_zoom": 1.12,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "heartbeat_pulse",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 9.8,
+      "focus_keywords": [
+        "Hùng",
+        "nhìn",
+        "thấy",
+        "bản",
+        "đồ"
+      ],
+      "visual_cue": {
+        "room": "bunker_blackout",
+        "floor_tiles": [
+          340,
+          690
+        ],
+        "clock_text": "00:10:00 SẮP BẬT ĐIỆN",
+        "survivors_start": 15,
+        "survivors_end": 15,
+        "hud_widget": "bunker_intro_board",
+        "prize_label": "SỰ THẬT CHẤN ĐỘNG TRÊN BẢN ĐỒ!",
+        "sub_metric": "HÙNG (#42) CHUẨN BỊ LAO TỚI KHI ĐÈN BẬT SÁNG!",
+        "alert_level": 0.72,
+        "wristbands": {
+          "hero_07": "green",
+          "bully_42": "amber"
+        }
+      }
+    },
+    {
+      "scene_id": 8,
+      "role": "twist",
+      "year_tag": "SỰ THẬT VỀ CĂN HẦM SỐ 7!",
+      "headline": "CĂN HẦM KHÔNG HỀ Ở DƯỚI ĐẤT!",
+      "narration": "Sự thật làm rung chuyển cả cốt truyện! Trên bản vẽ kiến trúc, Hầm Trú Ẩn Số 7 không hề nằm sâu dưới lòng đất — mà nằm ngay trong tầng hầm kín của một trường quay truyền hình khổng lồ! Toàn bộ trò chơi này đang bị phát trực tiếp cho một nhóm khán giả bí mật theo dõi!",
+      "caption": "Bản đồ hé lộ: Hầm không nằm dưới đất!\nĐây là một trường quay đang phát trực tiếp bí mật!",
+      "background": "bunker_twist_blueprint",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 340,
+          "end_x": 380,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "shocked",
+          "speaking": true,
+          "hand_prop": "vent_map",
+          "look_target_x": 620,
+          "look_target_y": null,
+          "emote": "exclaim",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "elder_88",
+          "role_label": "88",
+          "costume": "elder_88",
+          "facing": -1,
+          "scale": 1.02,
+          "start_x": 680,
+          "end_x": 620,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "focused",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 380,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.0,
+        "end_zoom": 1.14,
+        "shake_intensity": 16.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.9
+      },
+      "sfx": "neural_shock",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.42,
+      "duration_hint": 12.0,
+      "focus_keywords": [
+        "không",
+        "dưới",
+        "đất",
+        "trường",
+        "quay"
+      ],
+      "visual_cue": {
+        "room": "bunker_twist_blueprint",
+        "clock_text": "SỰ THẬT BỊ CHE GIẤU!",
+        "survivors_start": 15,
+        "survivors_end": 15,
+        "hud_widget": "fine_print_twist",
+        "twist_badge_title": "🗺 BẢN VẼ GỐC CỦA LÃO K (#88)",
+        "fine_print_line": "HẦM SỐ 7 = TRƯỜNG QUAY KÍN PHÁT TRỰC TIẾP BÍ MẬT!",
+        "twist_sub_widget": "pill",
+        "twist_sub_banner": "CÓ KHÁN GIẢ BÍ MẬT ĐANG XEM TOÀN BỘ 7 NGÀY!",
+        "twist_sub_color": "#7c3aed",
+        "alert_level": 0.9,
+        "wristbands": {
+          "hero_07": "green",
+          "elder_88": "green"
+        }
+      }
+    },
+    {
+      "scene_id": 9,
+      "role": "cliffhanger",
+      "year_tag": "07:00 · ĐÈN BẬT SÁNG · HÙNG CƯỚP BẢN ĐỒ!",
+      "headline": "TẬP 6: GIÀNH LẠI HAY GÀI BẪY?",
+      "narration": "Đèn sảnh vừa bật sáng kết thúc mười hai giờ mất điện, Hùng lập tức lao tới giật phăng tấm bản đồ trên tay Minh rồi chạy về phía nhóm tám người của hắn! Màn hình công bố luật ngày sáu: bỏ phiếu loại tám người, chỉ bảy người được vào Chung Kết! Tập sáu bạn chọn số một: xông lên giành lại bản đồ, hay số hai: tương kế tựu kế lật đổ phe Hùng trên bàn bỏ phiếu?",
+      "caption": "Hùng cướp mất bản đồ · Ngày 6: 15 người còn 7 ghế!\nTập 6 chọn 1: Giành bản đồ | 2: Lật đổ khi bỏ phiếu?",
+      "background": "bunker_hall",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "bully_42",
+          "role_label": "42",
+          "costume": "bully_42",
+          "facing": 1,
+          "scale": 1.08,
+          "start_x": 560,
+          "end_x": 740,
+          "ground_offset_y": 0,
+          "action": "walk",
+          "emotion": "smug",
+          "speaking": false,
+          "hand_prop": "vent_map",
+          "look_target_x": 850,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 320,
+          "end_x": 410,
+          "ground_offset_y": 0,
+          "action": "step_back_guard",
+          "emotion": "fierce",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 740,
+          "look_target_y": null,
+          "emote": "exclaim",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "medic_19",
+          "role_label": "19",
+          "costume": "medic_19",
+          "facing": 1,
+          "scale": 0.98,
+          "start_x": 195,
+          "end_x": 255,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "worried",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 740,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [],
+      "camera": {
+        "start_x": 500,
+        "end_x": 520,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.05,
+        "end_zoom": 0.98,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "rule_chime_reveal",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 12.4,
+      "focus_keywords": [
+        "cướp",
+        "15",
+        "7",
+        "1",
+        "2"
+      ],
+      "visual_cue": {
+        "room": "bunker_hall",
+        "door_mode": "locked_amber",
+        "clock_text": "NGÀY 6: 15 NGƯỜI -> 7 GHẾ!",
+        "survivors_start": 15,
+        "survivors_end": 15,
+        "hud_widget": "cliffhanger_poll",
+        "next_rule_banner": "NGÀY 6: BỎ PHIẾU BÍ MẬT — CHỈ 7 NGƯỜI VÀO CHUNG KẾT!",
+        "poll_options": [
+          {
+            "num": "1",
+            "title": "GIÀNH LẠI BẢN ĐỒ",
+            "sub": "Đối đầu trực diện Hùng",
+            "color": "#facc15"
+          },
+          {
+            "num": "2",
+            "title": "PHÁ TAN PHE HÙNG",
+            "sub": "Đấu trí trên lá phiếu",
+            "color": "#38bdf8"
+          }
+        ],
+        "alert_level": 0.55,
+        "wristbands": {
+          "bully_42": "amber",
+          "hero_07": "green",
+          "medic_19": "green"
+        }
+      }
+    }
+  ],
+  "hashtags": [
+    "#hamtruanso7",
+    "#7ngayluatngam",
+    "#matdien12gio",
+    "#hoathinhnguoique",
+    "#truyendaitap"
+  ]
+}
