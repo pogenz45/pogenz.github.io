@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-08",
+  "youtube_seed_channels": [
+    {
+      "handle": "@IfverseTales",
+      "channel_id": "UCAapVhc6YLbQXKBoeIpaf9A",
+      "name": "Ifverse",
+      "archetype_hint": "stickman_what_if_story",
+      "market": "GLOBAL",
+      "subscriber_estimate": 60400,
+      "notes": "Kênh mẫu What-If Stickman View Ngoại đã phân tích trong hệ sinh thái"
+    },
+    {
+      "handle": "@stickknowsmedia",
+      "channel_id": "UCSckWPbSl5H0Us24gY5G0jA",
+      "name": "Stick Knows",
+      "archetype_hint": "stickman_what_if_story",
+      "market": "GLOBAL",
+      "subscriber_estimate": 5000,
+      "notes": "Kênh nhỏ bùng nổ siêu mạnh theo công thức What-If Stickman"
+    },
+    {
+      "handle": "@SanoCreator",
+      "channel_id": "UC4vJ3KYtMExUtRx_rdOmBZw",
+      "name": "Sano Creator",
+      "archetype_hint": "miniature_asmr_timelapse",
+      "market": "GLOBAL",
+      "notes": "Kênh chuẩn vàng Miniature Construction ASMR (106M–163M views trên Reels/Shorts)"
+    },
+    {
+      "handle": "@ZackDFilms",
+      "channel_id": "UCvz84_Q0BbvZThy75mbd-Dg",
+      "name": "Zack D. Films",
+      "archetype_hint": "faceless_explainer_3d_2d",
+      "market": "GLOBAL",
+      "notes": "Kênh chuẩn vàng 3D Curiosity Explainer Shorts triệu view/ngày"
+    },
+    {
+      "handle": "@HistoryBypass",
+      "channel_id": "UCNAek4srjvZvjptytiH99bA",
+      "name": "History Bypass",
+      "archetype_hint": "pov_history_cinema_ai",
+      "market": "GLOBAL",
+      "notes": "Faceless Visual History Shorts"
+    },
+    {
+      "handle": "@Kling_AI",
+      "channel_id": "UC1i21joJVJVVRUGUOGFEdVQ",
+      "name": "Kling AI Official",
+      "archetype_hint": "ai_tool_workflow_carousel",
+      "market": "GLOBAL",
+      "notes": "Showcase công nghệ & định dạng video AI mới nhất từ Kling"
+    },
+    {
+      "handle": "@theoreticallymedia",
+      "channel_id": "UC9Ryt3XOGYBoAJVsBHNGDzA",
+      "name": "Theoretically Media",
+      "archetype_hint": "pov_history_cinema_ai",
+      "market": "GLOBAL",
+      "notes": "Cập nhật nhanh các AI short film, trailer & trend video AI toàn cầu"
+    },
+    {
+      "handle": "@MattVidPro",
+      "channel_id": "UC5Wz4fFacYuON6IKbhSa7Zw",
+      "name": "MattVidPro AI",
+      "archetype_hint": "ai_tool_workflow_carousel",
+      "market": "GLOBAL",
+      "notes": "Theo dõi model tạo video AI mới & so sánh chi phí/chất lượng"
+    },
+    {
+      "handle": "@TaoPrompts",
+      "channel_id": "UCc1qMq2UBJD9cSKbeBwGoZQ",
+      "name": "Tao Prompts",
+      "archetype_hint": "ai_tool_workflow_carousel",
+      "market": "GLOBAL",
+      "notes": "Cập nhật model tạo video AI mới, workflow & prompt thực chiến"
+    },
+    {
+      "handle": "@CuriousRefuge",
+      "channel_id": "UClnFtyUEaxQOCd1s5NKYGFA",
+      "name": "Curious Refuge",
+      "archetype_hint": "pov_history_cinema_ai",
+      "market": "GLOBAL",
+      "notes": "Cộng đồng làm phim ngắn AI & thế giới ảo"
+    },
+    {
+      "handle": "@RunwayML",
+      "channel_id": "UCUBqu_z5uP0AZhYtuyFZB3g",
+      "name": "Runway",
+      "archetype_hint": "ai_tool_workflow_carousel",
+      "market": "GLOBAL",
+      "notes": "Kỹ thuật & hiệu ứng chuyển cảnh AI cinema mới"
+    }
+  ],
+  "youtube_api_keywords": [
+    "AI ASMR crystal cutting #shorts",
+    "miniature construction ASMR AI #shorts",
+    "AI cat story #shorts",
+    "POV ancient history AI #shorts",
+    "Veo 3 viral video #shorts",
+    "house timelapse AI renovation #shorts",
+    "what if stickman #shorts",
+    "hoạt hình AI gia đình #shorts",
+    "video AI xây dựng mini #shorts",
+    "kể chuyện AI #shorts"
+  ],
+  "google_news_queries": [
+    {
+      "query": "viral AI video trend TikTok OR Shorts Veo OR Kling OR Sora",
+      "hl": "en-US",
+      "gl": "US",
+      "ceid": "US:en"
+    },
+    {
+      "query": "video AI xu hướng TikTok OR Veo OR Kling",
+      "hl": "vi",
+      "gl": "VN",
+      "ceid": "VN:vi"
+    }
+  ],
+  "google_trends_geos": [
+    "VN",
+    "US"
+  ],
+  "hackernews_queries": [
+    "veo video AI",
+    "kling AI video",
+    "open source video generation",
+    "wan video model"
+  ],
+  "tiktok_seed_channels": [
+    {
+      "handle": "@linhmitdaily",
+      "archetype_hint": "ai_daily_life_family",
+      "market": "VN",
+      "notes": "Chuẩn vàng AI Đời thường & Gia đình VN (15.66M views)"
+    },
+    {
+      "handle": "@hieuanca",
+      "archetype_hint": "miniature_asmr_timelapse",
+      "market": "VN",
+      "notes": "Chia sẻ workflow Google Flow AI Miniature ASMR (73.9% Save/Like)"
+    },
+    {
+      "handle": "@house.x5",
+      "archetype_hint": "miniature_asmr_timelapse",
+      "market": "GLOBAL",
+      "notes": "Chuẩn vàng AI Construction & Interior Timelapse"
+    },
+    {
+      "handle": "@loglee846",
+      "archetype_hint": "stickman_what_if_story",
+      "market": "VN",
+      "notes": "Săn ngách YouTube View Ngoại & Stickman"
+    },
+    {
+      "handle": "@marketingthucchien",
+      "archetype_hint": "ai_tool_workflow_carousel",
+      "market": "VN",
+      "notes": "Dark Carousel công cụ AI & Repo mã nguồn mở (73% Save/Like)"
+    }
+  ],
+  "tiktok_search_keywords_vn": [
+    "video ai triệu view",
+    "ai asmr",
+    "mô hình mini ai",
+    "hoạt hình ai gia đình",
+    "veo 3",
+    "timelapse xây nhà ai"
+  ],
+  "tiktok_search_keywords_global": [
+    "veo 3 asmr",
+    "ai miniature construction",
+    "ai cat story",
+    "pov history ai",
+    "ai timelapse house"
+  ],
+  "exclude_noise_keywords": [
+    "livestream",
+    "live stream",
+    "crypto giveaway",
+    "free robux",
+    "music playlist 1 hour",
+    "full podcast"
+  ]
+}

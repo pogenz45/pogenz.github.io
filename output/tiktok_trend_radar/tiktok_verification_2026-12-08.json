@@ -1,0 +1,92 @@
+{
+  "verifications": [
+    {
+      "format_slug": "ai_daily_life_family",
+      "format_title": "AI Đời thường Gia đình / Couple Viral với Google Flow (VN)",
+      "tiktok_query_or_url": "https://www.tiktok.com/@linhmitdaily & https://www.tiktok.com/@hieuanca",
+      "market": "VN",
+      "verified_at": "2026-12-08",
+      "vn_saturation_level": "medium_growing",
+      "observed_videos": [
+        {
+          "item_id": "tk_obs:linhmitdaily_latest_3",
+          "source": "tiktok_browser",
+          "market": "VN",
+          "title": "Video AI đời thường gia đình nổi bật trên lưới @linhmitdaily (Latest #3)",
+          "url": "https://www.tiktok.com/@linhmitdaily",
+          "author_name": "Linh Mít Daily",
+          "author_handle": "@linhmitdaily",
+          "views": 156400,
+          "author_followers": 53500,
+          "channel_median_views": 2795,
+          "is_ai_labeled": true,
+          "archetype_hint": "ai_daily_life_family",
+          "description": "Quan sát trực tiếp trên lưới Latest của @linhmitdaily (53.5K followers, 505.6K likes): 3 video mới nhất đạt 1,052 / 2,795 / 156,400 views."
+        },
+        {
+          "item_id": "tk_obs:hieuanca_couple_flow",
+          "source": "tiktok_browser",
+          "market": "VN",
+          "title": "Hướng dẫn làm dạng video couple đang viral với flow",
+          "url": "https://www.tiktok.com/@hieuanca#couple_flow",
+          "author_name": "Hiếu AI",
+          "author_handle": "@hieuanca",
+          "views": 930,
+          "author_followers": 218500,
+          "is_ai_labeled": true,
+          "archetype_hint": "ai_daily_life_family",
+          "hashtags": ["#hieuai", "#veo3", "#ai", "#aivideo", "#flow"],
+          "description": "Tín hiệu sớm từ @hieuanca: định dạng video Couple AI dựng bằng Google Flow đang bắt đầu nổi sóng tại VN."
+        }
+      ],
+      "trending_hashtags": ["#veo3", "#flow", "#aivideo", "#saletochotnam"],
+      "trending_sounds": [],
+      "audience_pain_points": [
+        "Kênh @linhmitdaily chỉ 53.5K follow nhưng video hay vẫn nổ 156.4K views (gấp 2.9x lượng follow), trong khi 2 video khác chỉ 1K–2.8K views → biến số quyết định nằm ở tình huống Hook 0–2s.",
+        "Định dạng video Couple AI bằng Google Flow vừa được cộng đồng hướng dẫn làm theo → cửa sổ đón đầu tại VN còn rất sớm."
+      ],
+      "original_weaknesses": [
+        "Biên độ view dao động mạnh giữa tập thắng (156.4K) và tập thường (1K–2.8K) khi tình huống mở đầu thiếu xung đột/twist đời thường rõ ngay 2 giây đầu.",
+        "Nhiều bản mới chạy theo trend Couple Flow chưa khóa nhất quán nhân vật đa cảnh nên dễ lệch mặt giữa các tập."
+      ],
+      "notes": "Xác minh thực tế qua browser subagent không gặp CAPTCHA trên tiktok.com. TikTok Creative Center VN (guest mode) hiển thị Top 3 hashtag 7 ngày: #liveiseasy (48.9M), #saletochotnam (635.1M), #boruto (20.9M); yêu cầu đăng nhập từ hạng 4 trở đi."
+    },
+    {
+      "format_slug": "ai_tool_workflow_carousel",
+      "format_title": "Ngách YouTube Triệu View bằng Claude Skill & Thời trang AI Affiliate Cuối năm",
+      "tiktok_query_or_url": "https://www.tiktok.com/@hieuanca & TikTok Creative Center VN",
+      "market": "VN",
+      "verified_at": "2026-12-08",
+      "vn_saturation_level": "low_blue_ocean",
+      "observed_videos": [
+        {
+          "item_id": "tk_obs:hieuanca_claude_yt_skill",
+          "source": "tiktok_browser",
+          "market": "VN",
+          "title": "Hướng dẫn tạo ngách YT triệu view trên Claude - kèm skill miễn phí",
+          "url": "https://www.tiktok.com/@hieuanca#claude_yt_skill",
+          "author_name": "Hiếu AI",
+          "author_handle": "@hieuanca",
+          "views": 59500,
+          "author_followers": 218500,
+          "channel_median_views": 930,
+          "is_ai_labeled": true,
+          "archetype_hint": "ai_tool_workflow_carousel",
+          "hashtags": ["#hieuai", "#ai", "#aivideo", "#claude", "#claudeedit"],
+          "description": "Quan sát trực tiếp trên @hieuanca: video chia sẻ tạo ngách YouTube triệu view bằng Claude kèm skill miễn phí đạt 59.5K views vượt trội các clip mới gần đó."
+        }
+      ],
+      "trending_hashtags": ["#saletochotnam", "#claude", "#veo3", "#aivideo"],
+      "trending_sounds": [],
+      "audience_pain_points": [
+        "Nhu cầu tìm ngách YouTube triệu view bằng AI + xin skill/workflow miễn phí tại VN đang rất nóng (59.5K views).",
+        "Làn sóng mua sắm cuối năm (#saletochotnam đạt 635.1M views trên Creative Center VN) tạo lực đẩy lớn cho mảng Thời trang / Gia dụng AI Affiliate."
+      ],
+      "original_weaknesses": [
+        "Đa số bài hướng dẫn tool AI chỉ nói lý thuyết hoặc thiếu bộ slide/so sánh định lượng dễ Lưu (Save-Trap).",
+        "Video AI Affiliate mùa sale cuối năm dễ bị bóp reach nếu bán thô ngay giây 1 thay vì dẫn bằng câu chuyện AI Traffic-First."
+      ],
+      "notes": "Kết hợp tín hiệu Creative Center VN (#saletochotnam 635.1M) và watchlist VN (@hieuanca)."
+    }
+  ]
+}
