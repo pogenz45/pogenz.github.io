@@ -1,0 +1,58 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_shader_cache_and_frame_skip_explained\\muaz_editorial_shader_cache_and_frame_skip_explained.mp4",
+  "title": "Shader Cache và Frame Skip là gì? Cách trị giật khựng trên giả lập Android #shorts",
+  "description": "Shader Cache & Frame Skip là gì? Cách trị dứt điểm giật khựng khi mới vào game\n\n#shadercache #frameskip #gialapandroid #androidgaming #meotoiuu",
+  "caption": "Chơi game giả lập FPS cao mà cứ chém chiêu là đứng hình nửa giây? Đây là cách Shader Cache & Frame Skip xử lý nó!",
+  "hashtags": [
+    "shadercache",
+    "frameskip",
+    "gialapandroid",
+    "androidgaming",
+    "meotoiuu"
+  ],
+  "tags": [
+    "shadercache",
+    "frameskip",
+    "gialapandroid",
+    "androidgaming",
+    "meotoiuu",
+    "shorts",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_shader_cache_and_frame_skip_explained\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-06T14:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Chơi game giả lập FPS cao mà cứ chém chiêu là đứng hình nửa giây? Đây là cách Shader Cache & Frame Skip xử lý nó!",
+      "hashtags": [
+        "shadercache",
+        "frameskip",
+        "gialapandroid",
+        "androidgaming",
+        "meotoiuu"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-06T14:00:00"
+    },
+    "tiktok_2": {
+      "caption": "Shader Cache & Frame Skip: Hiểu đúng Shader Cache & Frame Skip trong 40 giây!",
+      "hashtags": [
+        "shadercache",
+        "frameskip",
+        "gialapandroid",
+        "androidgaming",
+        "meotoiuu"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-06T15:30:00"
+    }
+  }
+}

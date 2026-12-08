@@ -1,0 +1,62 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_read_minds_10m\\final_video.mp4",
+  "title": "Điều gì xảy ra nếu bạn nghe được suy nghĩ mọi người trong 10 mét? #shorts",
+  "description": "Điều gì xảy ra nếu bạn nghe được suy nghĩ mọi người trong 10 mét?\n\nBạn chọn (1) Dám nhận ngay hay (2) Thà không biết còn hơn? Gõ 1 hoặc 2 — phe đông hơn có Phần 2!\n#stickmanwhatif #hoathinhnguoique #docsuynghi #dieugixayraneu #tamly #shorts",
+  "caption": "Điều gì xảy ra nếu bạn nghe được suy nghĩ mọi người trong 10 mét? Bạn chọn (1) Dám nhận ngay hay (2) Thà không biết còn hơn? Gõ 1 hoặc 2 — phe đông hơn có Phần 2!",
+  "hashtags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "docsuynghi",
+    "dieugixayraneu",
+    "tamly"
+  ],
+  "tags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "docsuynghi",
+    "dieugixayraneu",
+    "tamly",
+    "stickman",
+    "whatif",
+    "shorts"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_read_minds_10m\\cover_9x16.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-07T09:02:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "channel_overrides": {
+    "tiktok_2": {
+      "caption": "Điều gì xảy ra nếu bạn nghe được suy nghĩ mọi người trong 10 mét? Bạn chọn (1) Dám nhận ngay hay (2) Thà không biết còn hơn? Gõ 1 hoặc 2 — phe đông hơn có Phần 2!",
+      "hashtags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "docsuynghi",
+        "dieugixayraneu",
+        "tamly"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-07T09:02:00"
+    },
+    "yt_stickman": {
+      "title": "Điều gì xảy ra nếu bạn nghe được suy nghĩ mọi người trong 10 mét? #shorts",
+      "description": "Điều gì xảy ra nếu bạn nghe được suy nghĩ mọi người trong 10 mét?\n\nBạn chọn (1) Dám nhận ngay hay (2) Thà không biết còn hơn? Gõ 1 hoặc 2 — phe đông hơn có Phần 2!\n#stickmanwhatif #hoathinhnguoique #docsuynghi #dieugixayraneu #tamly #shorts",
+      "tags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "docsuynghi",
+        "dieugixayraneu",
+        "tamly",
+        "stickman",
+        "whatif",
+        "shorts"
+      ],
+      "scheduled_at": "2026-12-07T09:02:00"
+    }
+  }
+}

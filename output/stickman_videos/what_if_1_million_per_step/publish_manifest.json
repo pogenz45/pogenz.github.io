@@ -1,0 +1,62 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_1_million_per_step\\final_video.mp4",
+  "title": "Điều gì xảy ra nếu mỗi bước chân được 1 triệu nhưng cấm dừng lại? #shorts",
+  "description": "Điều gì xảy ra nếu mỗi bước chân được 1 triệu nhưng cấm dừng lại?\n\nTìm ra lỗ hổng luật chơi? Bình luận ngay bên dưới!\n#stickmanwhatif #hoathinhnguoique #thuthach #dieugixayraneu #sinhton #shorts",
+  "caption": "Điều gì xảy ra nếu mỗi bước chân được 1 triệu nhưng cấm dừng lại? Tìm ra lỗ hổng luật chơi? Bình luận ngay bên dưới!",
+  "hashtags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "thuthach",
+    "dieugixayraneu",
+    "sinhton"
+  ],
+  "tags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "thuthach",
+    "dieugixayraneu",
+    "sinhton",
+    "stickman",
+    "whatif",
+    "shorts"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_1_million_per_step\\cover_9x16.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-08T09:03:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "channel_overrides": {
+    "tiktok_2": {
+      "caption": "Điều gì xảy ra nếu mỗi bước chân được 1 triệu nhưng cấm dừng lại? Tìm ra lỗ hổng luật chơi? Bình luận ngay bên dưới!",
+      "hashtags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "thuthach",
+        "dieugixayraneu",
+        "sinhton"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-08T09:03:00"
+    },
+    "yt_stickman": {
+      "title": "Điều gì xảy ra nếu mỗi bước chân được 1 triệu nhưng cấm dừng lại? #shorts",
+      "description": "Điều gì xảy ra nếu mỗi bước chân được 1 triệu nhưng cấm dừng lại?\n\nTìm ra lỗ hổng luật chơi? Bình luận ngay bên dưới!\n#stickmanwhatif #hoathinhnguoique #thuthach #dieugixayraneu #sinhton #shorts",
+      "tags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "thuthach",
+        "dieugixayraneu",
+        "sinhton",
+        "stickman",
+        "whatif",
+        "shorts"
+      ],
+      "scheduled_at": "2026-12-08T09:03:00"
+    }
+  }
+}

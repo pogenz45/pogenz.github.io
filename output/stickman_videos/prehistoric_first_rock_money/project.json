@@ -1,0 +1,188 @@
+{
+  "slug": "prehistoric_first_rock_money",
+  "title": "Cách viên đá đầu tiên biến thành tiền và cú lạm phát thời hang động!",
+  "premise": "câu chuyện hài hước về đồng tiền đầu tiên và cú lạm phát thời tiền sử",
+  "story_archetype": "prehistoric_satire",
+  "style_id": "S5_PREHISTORIC_CAVE",
+  "ratio": "9:16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "fps": 30,
+  "series_tag": "TIỀN SỬ HÀI",
+  "character": {
+    "name": "Grug",
+    "hoodie_color": null,
+    "glow_eyes": false,
+    "white_gloves": false,
+    "accessory": "caveman_club",
+    "expression_default": "shocked"
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "role": "hook",
+      "headline": "TIỀN ĐẦU TIÊN.",
+      "narration": "Bạn có biết đồng tiền đầu tiên trên thế giới ra đời chỉ vì một gã tiền sử quá lười vác nguyên con heo rừng đi đổi lấy trái cây không?",
+      "caption": "Đồng tiền ra đời vì 1 gã\nlười vác heo đi đổi trái cây!",
+      "pose": "thinking",
+      "prop": "lightbulb",
+      "prop_label": "PHÁT MINH",
+      "sub_badge": "KINH TẾ CỔ ĐẠI",
+      "camera_motion": "push_in",
+      "sfx": "pop",
+      "emotion": "focused",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Rough charcoal-ink prehistoric caveman stickman (Grug) holding a wooden club, exaggerated wide-eyed comic expressions, boiling gently on 2s.\n[2. STYLE LOCK] Warm ochre cave-wall parchment texture (#DBBF94), rough brush ink lines, dry-brush shading, deadpan prehistoric dark comedy animation.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightbulb' (PHÁT MINH) matching mood 'focused', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'thinking' with camera movement 'push_in'. Narrative beat: Bạn có biết đồng tiền đầu tiên trên thế giới ra đời chỉ vì một gã tiền sử quá lười vác nguyên con heo rừng đi đổi lấy trái cây không?",
+      "beat_type": "start",
+      "transition_out": "cut",
+      "focus_keywords": [
+        "1"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 2,
+      "role": "setup",
+      "headline": "VIÊN ĐÁ TRẮNG HIẾM",
+      "narration": "Cả bộ lạc thống nhất dùng những viên đá trắng thật tròn bên bờ suối làm phiếu đổi đồ. Ai cầm hai viên đá trắng là đổi được ngay một đùi thịt nướng.",
+      "caption": "2 viên đá trắng tròn\n= 1 đùi thịt nướng!",
+      "pose": "pointing",
+      "prop": "aura_rings",
+      "prop_label": "2 VIÊN ĐÁ",
+      "sub_badge": "QUY ƯỚC",
+      "camera_motion": "push_in",
+      "sfx": "ding",
+      "emotion": "smug",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Rough charcoal-ink prehistoric caveman stickman (Grug) holding a wooden club, exaggerated wide-eyed comic expressions, boiling gently on 2s.\n[2. STYLE LOCK] Warm ochre cave-wall parchment texture (#DBBF94), rough brush ink lines, dry-brush shading, deadpan prehistoric dark comedy animation.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'aura_rings' (2 VIÊN ĐÁ) matching mood 'smug', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'pointing' with camera movement 'push_in'. Narrative beat: Cả bộ lạc thống nhất dùng những viên đá trắng thật tròn bên bờ suối làm phiếu đổi đồ. Ai cầm hai viên đá trắng là đổi được ngay một đùi thịt nướng.",
+      "beat_type": "build",
+      "transition_out": "cut",
+      "focus_keywords": [
+        "trắng",
+        "2",
+        "1",
+        "nướng"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 3,
+      "role": "escalation",
+      "headline": "PHÁT HIỆN MỎ ĐÁ",
+      "narration": "Một hôm có gã đi lạc sang bên kia đồi và phát hiện cả một bãi toàn đá trắng y hệt. Gã hí hửng gom hẳn ba bao tải vác về hang tiêu xài thả ga.",
+      "caption": "Gom 3 bao tải đá trắng\nvề hang tiêu xài thả ga!",
+      "pose": "running",
+      "prop": "bar_chart",
+      "prop_label": "IN TIỀN X100",
+      "sub_badge": "BIẾN CỐ",
+      "camera_motion": "pan_right",
+      "sfx": "whoosh",
+      "emotion": "smug",
+      "duration_hint": 6.0,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Rough charcoal-ink prehistoric caveman stickman (Grug) holding a wooden club, exaggerated wide-eyed comic expressions, boiling gently on 2s.\n[2. STYLE LOCK] Warm ochre cave-wall parchment texture (#DBBF94), rough brush ink lines, dry-brush shading, deadpan prehistoric dark comedy animation.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'bar_chart' (IN TIỀN X100) matching mood 'smug', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.0s. Protagonist performs pose 'running' with camera movement 'pan_right'. Narrative beat: Một hôm có gã đi lạc sang bên kia đồi và phát hiện cả một bãi toàn đá trắng y hệt. Gã hí hửng gom hẳn ba bao tải vác về hang tiêu xài thả ga.",
+      "beat_type": "journey",
+      "transition_out": "cut",
+      "focus_keywords": [
+        "3",
+        "trắng"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 4,
+      "role": "twist",
+      "headline": "LẠM PHÁT ĐẦU TIÊN",
+      "narration": "Chỉ sau ba ngày, giá một đùi thịt nướng tăng từ hai viên lên hẳn năm trăm viên đá! Cú lạm phát đầu tiên trong lịch sử loài người chính thức nổ ra.",
+      "caption": "Giá thịt tăng từ 2 viên\nlên 500 viên đá sau 3 ngày!",
+      "pose": "shocked",
+      "prop": "lightning",
+      "prop_label": "LẠM PHÁT!",
+      "sub_badge": "CÚ NGOẶT",
+      "camera_motion": "shake",
+      "sfx": "impact_boom",
+      "emotion": "shocked",
+      "duration_hint": 6.0,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Rough charcoal-ink prehistoric caveman stickman (Grug) holding a wooden club, exaggerated wide-eyed comic expressions, boiling gently on 2s.\n[2. STYLE LOCK] Warm ochre cave-wall parchment texture (#DBBF94), rough brush ink lines, dry-brush shading, deadpan prehistoric dark comedy animation.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightning' (LẠM PHÁT!) matching mood 'shocked', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.0s. Protagonist performs pose 'shocked' with camera movement 'shake'. Narrative beat: Chỉ sau ba ngày, giá một đùi thịt nướng tăng từ hai viên lên hẳn năm trăm viên đá! Cú lạm phát đầu tiên trong lịch sử loài người chính thức nổ ra.",
+      "beat_type": "turn",
+      "transition_out": "cut",
+      "focus_keywords": [
+        "2",
+        "500",
+        "3"
+      ],
+      "silence_lead_sec": 0.42
+    },
+    {
+      "shot_id": 5,
+      "role": "cliffhanger",
+      "headline": "BÀI HỌC KINH TẾ",
+      "narration": "Đó là lý do thứ gì dễ nhân bản thì nhanh mất giá, còn thứ càng khan hiếm càng giữ giá trị. Bạn thấy câu chuyện này dễ hiểu hơn sách giáo khoa không? Bình luận số 1 nha!",
+      "caption": "Dễ hiểu hơn sách kinh tế?\nBình luận 1 ủng hộ Phần 2!",
+      "pose": "celebrating",
+      "prop": "cliffhanger_card",
+      "prop_label": "COMMENT 1 NHÉ",
+      "sub_badge": "LƯU LẠI",
+      "camera_motion": "pull_out",
+      "sfx": "ding",
+      "emotion": "smug",
+      "duration_hint": 6.0,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Rough charcoal-ink prehistoric caveman stickman (Grug) holding a wooden club, exaggerated wide-eyed comic expressions, boiling gently on 2s.\n[2. STYLE LOCK] Warm ochre cave-wall parchment texture (#DBBF94), rough brush ink lines, dry-brush shading, deadpan prehistoric dark comedy animation.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'cliffhanger_card' (COMMENT 1 NHÉ) matching mood 'smug', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.0s. Protagonist performs pose 'celebrating' with camera movement 'pull_out'. Narrative beat: Đó là lý do thứ gì dễ nhân bản thì nhanh mất giá, còn thứ càng khan hiếm càng giữ giá trị. Bạn thấy câu chuyện này dễ hiểu hơn sách giáo khoa không? Bình luận số 1 nha!",
+      "beat_type": "title_loop",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "1",
+        "2"
+      ],
+      "silence_lead_sec": 0.0
+    }
+  ],
+  "thumbnail_headline": "TIỀN ĐẦU TIÊN.",
+  "thumbnail_subline": "LẠM PHÁT HANG ĐỘNG",
+  "title_variants": [
+    "Sự thật ít ai nói về câu chuyện hài hước về đồng tiền đầu tiên và cú lạm phát thời tiền sử",
+    "Điều gì xảy ra khi bạn hiểu đúng câu chuyện hài hước về đồng tiền đầu tiên và cú lạm phát thời tiền sử?",
+    "Đừng bỏ qua quy luật này của câu chuyện hài hước về đồng tiền đầu tiên và cú lạm phát thời tiền sử",
+    "Giải thích câu chuyện hài hước về đồng tiền đầu tiên và cú lạm phát thời tiền sử siêu dễ hiểu bằng hoạt hình người que",
+    "3 cấp độ của câu chuyện hài hước về đồng tiền đầu tiên và cú lạm phát thời tiền sử khiến 90% người mới bất ngờ"
+  ],
+  "hashtags": [
+    "#stickmanwhatif",
+    "#hoathinhnguoique",
+    "#taichinh",
+    "#tiensu",
+    "#lichsu"
+  ],
+  "description": "Cách viên đá đầu tiên biến thành tiền và cú lạm phát thời hang động!\n\nDễ hiểu hơn sách kinh tế? Bình luận 1 ủng hộ Phần 2!\n#stickmanwhatif #hoathinhnguoique #taichinh #tiensu #lichsu",
+  "pinned_comment": "Dễ hiểu hơn sách kinh tế? Bình luận 1 ủng hộ Phần 2!",
+  "created_at": "2026-12-06 11:45",
+  "story_format": "F8_CLAIM_PROOF_TRAILER",
+  "validation_brief": {
+    "pre_script_locked": true,
+    "title_thumb_promise": "TIỀN ĐẦU TIÊN. (LẠM PHÁT HANG ĐỘNG) -> Cách viên đá đầu tiên biến thành tiền và cú lạm phát thời hang động!",
+    "curiosity_gap_hook": "Đồng tiền ra đời vì 1 gã lười vác heo đi đổi trái cây!",
+    "demand_pillar": "prehistoric_satire",
+    "story_format": "F8_CLAIM_PROOF_TRAILER",
+    "fact_check_required": false,
+    "open_loops": [
+      "Mở vòng lặp 0–3s: TIỀN ĐẦU TIÊN. sẽ dẫn tới cái giá nào?",
+      "Giữ chân tới cú ngoặt: LẠM PHÁT ĐẦU TIÊN"
+    ],
+    "retention_blueprint": {
+      "hook_0_3s": "Chốt xung đột + số cụ thể ngay 3 giây đầu",
+      "silence_before_twist_sec": 0.42,
+      "word_boundary_sync": true,
+      "callback_loop": "Khung kết phản chiếu khung mở đầu đã biến đổi (The End Is The Start Changed)",
+      "longform_45s_reset": "Nếu mở rộng bản YouTube 16:9 dài > 90s, bắt buộc đổi cấp độ/bối cảnh mỗi 45s + bản duyệt 720p từng đoạn"
+    }
+  },
+  "color_semantic_meaning": "Cam đất #C2410C = nghịch lý châm biếm & trò đùa lịch sử",
+  "the_one_constant": "Nhân vật Grug giữ mỏ neo vị trí & nhận diện xuyên suốt mọi cú chuyển cảnh",
+  "silence_before_twist": true,
+  "end_mirrors_start": true
+}

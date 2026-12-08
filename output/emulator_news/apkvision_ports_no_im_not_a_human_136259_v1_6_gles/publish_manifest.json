@@ -1,0 +1,58 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\apkvision_ports_no_im_not_a_human_136259_v1_6_gles\\apkvision_ports_no_im_not_a_human_136259_v1_6_gles.mp4",
+  "title": "APKVision v1.6-gles: Cập nhật mới cực hot cho mobile #shorts",
+  "description": "Tổng hợp nhanh bản cập nhật No, I’m not a Human Full v1.6-gles (Android Port) (Android (Port)).\nNguồn chính thức đã xác minh: https://apkvision.org/games/adventure/no-im-not-a-human-136259/\n\n#apkvision #gameportandroid #gamemobile #androidgaming #gamepcandroid",
+  "caption": "APKVision v1.6-gles vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+  "hashtags": [
+    "apkvision",
+    "gameportandroid",
+    "gamemobile",
+    "androidgaming",
+    "gamepcandroid"
+  ],
+  "tags": [
+    "apkvision",
+    "gameportandroid",
+    "gamemobile",
+    "androidgaming",
+    "gamepcandroid",
+    "shorts",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\apkvision_ports_no_im_not_a_human_136259_v1_6_gles\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-05T11:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "APKVision v1.6-gles vừa ra mắt — máy bạn dùng chip gì, test chung nhé!",
+      "hashtags": [
+        "apkvision",
+        "gameportandroid",
+        "gamemobile",
+        "androidgaming",
+        "gamepcandroid"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-05T11:00:00"
+    },
+    "tiktok_2": {
+      "caption": "APKVision — Android Ports & New Releases: Port Android mới trên APKVision!",
+      "hashtags": [
+        "apkvision",
+        "gameportandroid",
+        "gamemobile",
+        "androidgaming",
+        "gamepcandroid"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-05T12:30:00"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "criteria": [
+    {
+      "name": "1. Sức mạnh Hook 0–3s (3 lớp & 0 ma sát)",
+      "max_score": 25,
+      "score": 25,
+      "notes": "Banner 2 tầng=True, câu mở đầu 16 từ, card khoanh đỏ rõ."
+    },
+    {
+      "name": "2. Giá trị Chủ đề & Độ khớp Phễu",
+      "max_score": 20,
+      "score": 20,
+      "notes": "Phễu TOFU (Template F — Faceless 4-Zone Tech/Emulation Micro-Diagram Explainer (@muaz_emulation · 35–50s)), 5 nhịp nội dung."
+    },
+    {
+      "name": "3. Cấu trúc Kịch bản & Nhịp Pattern Interrupt",
+      "max_score": 20,
+      "score": 20,
+      "notes": "Ước lượng ~43s (151 từ), Pattern Interrupt=True, số chương banner=1."
+    },
+    {
+      "name": "4. Safe Zone, Phụ đề & Âm thanh Voice-led",
+      "max_score": 15,
+      "score": 15,
+      "notes": "Render chuẩn 1080x1920 Safe Zone (phụ đề vàng y=55-62%, chừa phải >=18.5%, dưới >=25%), voice-led 100%."
+    },
+    {
+      "name": "5. Động cơ Comment/Save/Share & Caption",
+      "max_score": 20,
+      "score": 18,
+      "notes": "5 hashtag sạch, keyword='Shader Cache', caption 26 từ."
+    }
+  ],
+  "total_score": 98,
+  "fatal_errors": [],
+  "anti_flop_checks": {
+    "q1_core_niche": true,
+    "q2_zero_friction_3s_muted": true,
+    "q3_no_ad_slide_or_dark_jargon": true,
+    "q4_funnel_duration_match": true,
+    "q5_visual_proof_and_cta": true
+  },
+  "passed": true
+}

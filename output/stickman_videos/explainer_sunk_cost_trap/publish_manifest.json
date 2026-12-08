@@ -1,0 +1,62 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_sunk_cost_trap\\final_video.mp4",
+  "title": "Hiệu ứng chi phí chìm: lý do 90% người biết sai vẫn cố đâm đầu! #shorts",
+  "description": "Hiệu ứng chi phí chìm: lý do 90% người biết sai vẫn cố đâm đầu!\n\nTừng ráng xem hết phim chán? Bình luận 1 điểm danh nha!\n#stickmanwhatif #hoathinhnguoique #tamlyhoc #tuduy #kinhdoanh #shorts",
+  "caption": "Hiệu ứng chi phí chìm: lý do 90% người biết sai vẫn cố đâm đầu! Từng ráng xem hết phim chán? Bình luận 1 điểm danh nha!",
+  "hashtags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "tamlyhoc",
+    "tuduy",
+    "kinhdoanh"
+  ],
+  "tags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "tamlyhoc",
+    "tuduy",
+    "kinhdoanh",
+    "stickman",
+    "whatif",
+    "shorts"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_sunk_cost_trap\\cover_9x16.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-05T20:31:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "channel_overrides": {
+    "tiktok_2": {
+      "caption": "Hiệu ứng chi phí chìm: lý do 90% người biết sai vẫn cố đâm đầu! Từng ráng xem hết phim chán? Bình luận 1 điểm danh nha!",
+      "hashtags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "tamlyhoc",
+        "tuduy",
+        "kinhdoanh"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-05T20:31:00"
+    },
+    "yt_stickman": {
+      "title": "Hiệu ứng chi phí chìm: lý do 90% người biết sai vẫn cố đâm đầu! #shorts",
+      "description": "Hiệu ứng chi phí chìm: lý do 90% người biết sai vẫn cố đâm đầu!\n\nTừng ráng xem hết phim chán? Bình luận 1 điểm danh nha!\n#stickmanwhatif #hoathinhnguoique #tamlyhoc #tuduy #kinhdoanh #shorts",
+      "tags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "tamlyhoc",
+        "tuduy",
+        "kinhdoanh",
+        "stickman",
+        "whatif",
+        "shorts"
+      ],
+      "scheduled_at": "2026-12-05T20:31:00"
+    }
+  }
+}

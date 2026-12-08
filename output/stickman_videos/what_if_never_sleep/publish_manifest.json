@@ -1,0 +1,62 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_never_sleep\\final_video.mp4",
+  "title": "Điều gì xảy ra nếu bạn không bao giờ cần ngủ nữa? #shorts",
+  "description": "Điều gì xảy ra nếu bạn không bao giờ cần ngủ nữa?\n\nBạn chọn phương án nào? Bình luận bên dưới để mình dựng ngay Phần 2 nhé!\n#stickmanwhatif #hoathinhnguoique #giacngu #khoahoc #dieugixayraneu #shorts",
+  "caption": "Điều gì xảy ra nếu bạn không bao giờ cần ngủ nữa? — Bạn chọn số 1 hay số 2? Bình luận nhiều like nhất mình làm ngay Phần 2!",
+  "hashtags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "giacngu",
+    "khoahoc",
+    "dieugixayraneu"
+  ],
+  "tags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "giacngu",
+    "khoahoc",
+    "dieugixayraneu",
+    "stickman",
+    "whatif",
+    "shorts"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_never_sleep\\cover_9x16.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-05T09:07:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "channel_overrides": {
+    "tiktok_2": {
+      "caption": "Điều gì xảy ra nếu bạn không bao giờ cần ngủ nữa? — Bạn chọn số 1 hay số 2? Bình luận nhiều like nhất mình làm ngay Phần 2!",
+      "hashtags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "giacngu",
+        "khoahoc",
+        "dieugixayraneu"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-05T09:07:00"
+    },
+    "yt_stickman": {
+      "title": "Điều gì xảy ra nếu bạn không bao giờ cần ngủ nữa? #shorts",
+      "description": "Điều gì xảy ra nếu bạn không bao giờ cần ngủ nữa?\n\nBạn chọn phương án nào? Bình luận bên dưới để mình dựng ngay Phần 2 nhé!\n#stickmanwhatif #hoathinhnguoique #giacngu #khoahoc #dieugixayraneu #shorts",
+      "tags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "giacngu",
+        "khoahoc",
+        "dieugixayraneu",
+        "stickman",
+        "whatif",
+        "shorts"
+      ],
+      "scheduled_at": "2026-12-05T09:07:00"
+    }
+  }
+}

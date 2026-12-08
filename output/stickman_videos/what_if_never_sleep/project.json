@@ -1,0 +1,216 @@
+{
+  "slug": "what_if_never_sleep",
+  "title": "Điều gì xảy ra nếu bạn không bao giờ cần ngủ nữa?",
+  "premise": "bạn hoàn toàn không cần ngủ nhưng vẫn khỏe mạnh 100 phần trăm",
+  "story_archetype": "what_if",
+  "style_id": "S3_RETRO_TV",
+  "ratio": "9:16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "fps": 30,
+  "series_tag": "PART 1",
+  "character": {
+    "name": "Nova",
+    "hoodie_color": [
+      30,
+      64,
+      175
+    ],
+    "glow_eyes": true,
+    "white_gloves": false,
+    "accessory": "hoodie",
+    "expression_default": "focused"
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "role": "hook",
+      "headline": "KHÔNG CẦN NGỦ.",
+      "narration": "Điều gì xảy ra nếu từ tối nay cơ thể bạn không còn cần ngủ nữa, mà mỗi sáng tỉnh dậy vẫn tràn đầy năng lượng một trăm phần trăm?",
+      "caption": "Không cần ngủ nữa\nvẫn khỏe 100%!",
+      "pose": "aura_powerup",
+      "prop": "lightbulb",
+      "prop_label": "24/24",
+      "sub_badge": "PART 1",
+      "camera_motion": "push_in",
+      "sfx": "pop",
+      "emotion": "focused",
+      "duration_hint": 5.5,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Glowing light-cyan minimalist stick figure (Nova) with subtle halo outline and crisp dark circle head.\n[2. STYLE LOCK] Retro CRT television dark screen (#08101A), subtle scanlines, glowing cyan and amber vector diagrams, analog broadcast glow, deliberate minimalist camera moves.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightbulb' (24/24) matching mood 'focused', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.5s. Protagonist performs pose 'aura_powerup' with camera movement 'push_in'. Narrative beat: Điều gì xảy ra nếu từ tối nay cơ thể bạn không còn cần ngủ nữa, mà mỗi sáng tỉnh dậy vẫn tràn đầy năng lượng một trăm phần trăm?",
+      "beat_type": "start",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "không",
+        "100%"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 2,
+      "role": "setup",
+      "headline": "+25 NĂM CUỘC ĐỜI",
+      "narration": "Người bình thường ngủ hết một phần ba cuộc đời. Không cần ngủ nghĩa là bạn đột nhiên được tặng thêm gần hai mươi lăm năm tỉnh táo so với người khác.",
+      "caption": "Được tặng thêm ngay\n25 năm tỉnh táo!",
+      "pose": "pointing",
+      "prop": "bar_chart",
+      "prop_label": "+33% THỜI GIAN",
+      "sub_badge": "TOÁN HỌC",
+      "camera_motion": "push_in",
+      "sfx": "ding",
+      "emotion": "smug",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Glowing light-cyan minimalist stick figure (Nova) with subtle halo outline and crisp dark circle head.\n[2. STYLE LOCK] Retro CRT television dark screen (#08101A), subtle scanlines, glowing cyan and amber vector diagrams, analog broadcast glow, deliberate minimalist camera moves.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'bar_chart' (+33% THỜI GIAN) matching mood 'smug', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'pointing' with camera movement 'push_in'. Narrative beat: Người bình thường ngủ hết một phần ba cuộc đời. Không cần ngủ nghĩa là bạn đột nhiên được tặng thêm gần hai mươi lăm năm tỉnh táo so với người khác.",
+      "beat_type": "build",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "25"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 3,
+      "role": "escalation",
+      "headline": "BỨT TỐC BAN ĐÊM",
+      "narration": "Trong khi cả thế giới tắt đèn đi ngủ, bạn có thêm tám tiếng yên tĩnh mỗi đêm để học kỹ năng mới, làm thêm dự án và vượt xa mọi đối thủ.",
+      "caption": "Thêm 8 tiếng mỗi đêm\nđể bứt tốc vượt xa!",
+      "pose": "working_laptop",
+      "prop": "speed_meter",
+      "prop_label": "X2 HIỆU SUẤT",
+      "sub_badge": "THÁNG ĐẦU TIÊN",
+      "camera_motion": "pan_right",
+      "sfx": "whoosh",
+      "emotion": "focused",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Glowing light-cyan minimalist stick figure (Nova) with subtle halo outline and crisp dark circle head.\n[2. STYLE LOCK] Retro CRT television dark screen (#08101A), subtle scanlines, glowing cyan and amber vector diagrams, analog broadcast glow, deliberate minimalist camera moves.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'speed_meter' (X2 HIỆU SUẤT) matching mood 'focused', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'working_laptop' with camera movement 'pan_right'. Narrative beat: Trong khi cả thế giới tắt đèn đi ngủ, bạn có thêm tám tiếng yên tĩnh mỗi đêm để học kỹ năng mới, làm thêm dự án và vượt xa mọi đối thủ.",
+      "beat_type": "journey",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "8",
+        "tiếng"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 4,
+      "role": "climax",
+      "headline": "CÁI BẪY 2 GIỜ SÁNG",
+      "narration": "Nhưng một năm sau, ranh giới giữa hôm qua và hôm nay biến mất. Không còn giấc ngủ để xóa bớt ký ức buồn, mọi áp lực cứ nối đuôi nhau không có điểm dừng.",
+      "caption": "Không có giấc ngủ\nđể xóa mệt mỏi cũ!",
+      "pose": "shocked",
+      "prop": "brain_iq",
+      "prop_label": "QUÁ TẢI KÝ ỨC",
+      "sub_badge": "NĂM THỨ 1",
+      "camera_motion": "shake",
+      "sfx": "riser",
+      "emotion": "worried",
+      "duration_hint": 6.2,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Glowing light-cyan minimalist stick figure (Nova) with subtle halo outline and crisp dark circle head.\n[2. STYLE LOCK] Retro CRT television dark screen (#08101A), subtle scanlines, glowing cyan and amber vector diagrams, analog broadcast glow, deliberate minimalist camera moves.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'brain_iq' (QUÁ TẢI KÝ ỨC) matching mood 'worried', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.2s. Protagonist performs pose 'shocked' with camera movement 'shake'. Narrative beat: Nhưng một năm sau, ranh giới giữa hôm qua và hôm nay biến mất. Không còn giấc ngủ để xóa bớt ký ức buồn, mọi áp lực cứ nối đuôi nhau không có điểm dừng.",
+      "beat_type": "change",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "2",
+        "không"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 5,
+      "role": "twist",
+      "headline": "LUẬT LAO ĐỘNG MỚI",
+      "narration": "Tệ hơn nữa, nếu cả nhân loại đều không cần ngủ, các công ty sẽ không cho bạn rảnh tám tiếng đâu — họ sẽ nâng ca làm việc lên mười sáu tiếng một ngày!",
+      "caption": "Cả thế giới không ngủ\nca làm tăng lên 16 tiếng!",
+      "pose": "running",
+      "prop": "lightning",
+      "prop_label": "CA 16 TIẾNG",
+      "sub_badge": "CÚ NGOẶT",
+      "camera_motion": "shake",
+      "sfx": "impact_boom",
+      "emotion": "shocked",
+      "duration_hint": 6.2,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Glowing light-cyan minimalist stick figure (Nova) with subtle halo outline and crisp dark circle head.\n[2. STYLE LOCK] Retro CRT television dark screen (#08101A), subtle scanlines, glowing cyan and amber vector diagrams, analog broadcast glow, deliberate minimalist camera moves.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightning' (CA 16 TIẾNG) matching mood 'shocked', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.2s. Protagonist performs pose 'running' with camera movement 'shake'. Narrative beat: Tệ hơn nữa, nếu cả nhân loại đều không cần ngủ, các công ty sẽ không cho bạn rảnh tám tiếng đâu — họ sẽ nâng ca làm việc lên mười sáu tiếng một ngày!",
+      "beat_type": "turn",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "không",
+        "16",
+        "tiếng"
+      ],
+      "silence_lead_sec": 0.42
+    },
+    {
+      "shot_id": 6,
+      "role": "cliffhanger",
+      "headline": "BẠN CHỌN GÌ?",
+      "narration": "Nếu chỉ một mình bạn có siêu năng lực không cần ngủ, bạn muốn nhận hay vẫn thích đắp chăn ngủ nướng? Bình luận số 1 hoặc 2 nha!",
+      "caption": "1: Không ngủ cày 24/24\n2: Vẫn thích ngủ nướng",
+      "pose": "idle_confident",
+      "prop": "cliffhanger_card",
+      "prop_label": "COMMENT 1 HAY 2",
+      "sub_badge": "POLL NHANH",
+      "camera_motion": "pull_out",
+      "sfx": "pop",
+      "emotion": "smug",
+      "duration_hint": 5.6,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Glowing light-cyan minimalist stick figure (Nova) with subtle halo outline and crisp dark circle head.\n[2. STYLE LOCK] Retro CRT television dark screen (#08101A), subtle scanlines, glowing cyan and amber vector diagrams, analog broadcast glow, deliberate minimalist camera moves.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'cliffhanger_card' (COMMENT 1 HAY 2) matching mood 'smug', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.6s. Protagonist performs pose 'idle_confident' with camera movement 'pull_out'. Narrative beat: Nếu chỉ một mình bạn có siêu năng lực không cần ngủ, bạn muốn nhận hay vẫn thích đắp chăn ngủ nướng? Bình luận số 1 hoặc 2 nha!",
+      "beat_type": "title_loop",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "1",
+        "không",
+        "24",
+        "2"
+      ],
+      "silence_lead_sec": 0.0
+    }
+  ],
+  "thumbnail_headline": "0 GIỜ NGỦ.",
+  "thumbnail_subline": "THÊM 25 NĂM SỐNG?",
+  "title_variants": [
+    "Điều gì xảy ra nếu bạn hoàn toàn không cần ngủ nhưng vẫn khỏe mạnh 100 phần trăm?",
+    "Sự thật rợn người nếu bạn hoàn toàn không cần ngủ nhưng vẫn khỏe mạnh 100 phần trăm",
+    "Nếu bạn hoàn toàn không cần ngủ nhưng vẫn khỏe mạnh 100 phần trăm — 3 cấp độ bạn chưa từng nghĩ tới (PART 1)",
+    "Tại sao bạn sẽ hối hận nếu bạn hoàn toàn không cần ngủ nhưng vẫn khỏe mạnh 100 phần trăm?",
+    "Giả định cực hạn: bạn hoàn toàn không cần ngủ nhưng vẫn khỏe mạnh 100 phần trăm sẽ thay đổi cuộc đời bạn ra sao?"
+  ],
+  "hashtags": [
+    "#stickmanwhatif",
+    "#hoathinhnguoique",
+    "#giacngu",
+    "#khoahoc",
+    "#dieugixayraneu"
+  ],
+  "description": "Điều gì xảy ra nếu bạn không bao giờ cần ngủ nữa?\n\nBạn chọn phương án nào? Bình luận bên dưới để mình dựng ngay Phần 2 nhé!\n#stickmanwhatif #hoathinhnguoique #giacngu #khoahoc #dieugixayraneu",
+  "pinned_comment": "Bạn chọn số 1 hay số 2? Bình luận nhiều like nhất mình làm ngay Phần 2!",
+  "created_at": "2026-12-05 08:35",
+  "story_format": "F5_FIXED_HERO_JOURNEY",
+  "validation_brief": {
+    "pre_script_locked": true,
+    "title_thumb_promise": "0 GIỜ NGỦ. (THÊM 25 NĂM SỐNG?) -> Điều gì xảy ra nếu bạn không bao giờ cần ngủ nữa?",
+    "curiosity_gap_hook": "Không cần ngủ nữa vẫn khỏe 100%!",
+    "demand_pillar": "what_if",
+    "story_format": "F5_FIXED_HERO_JOURNEY",
+    "fact_check_required": false,
+    "open_loops": [
+      "Mở vòng lặp 0–3s: 0 GIỜ NGỦ. sẽ dẫn tới cái giá nào?",
+      "Giữ chân tới cú ngoặt: LUẬT LAO ĐỘNG MỚI"
+    ],
+    "retention_blueprint": {
+      "hook_0_3s": "Chốt xung đột + số cụ thể ngay 3 giây đầu",
+      "silence_before_twist_sec": 0.42,
+      "word_boundary_sync": true,
+      "callback_loop": "Khung kết phản chiếu khung mở đầu đã biến đổi (The End Is The Start Changed)",
+      "longform_45s_reset": "Nếu mở rộng bản YouTube 16:9 dài > 90s, bắt buộc đổi cấp độ/bối cảnh mỗi 45s + bản duyệt 720p từng đoạn"
+    }
+  },
+  "color_semantic_meaning": "Xanh lam #38BDF8 = dữ liệu bí ẩn & tín hiệu phát hiện",
+  "the_one_constant": "Nhân vật Nova giữ mỏ neo vị trí & nhận diện xuyên suốt mọi cú chuyển cảnh",
+  "silence_before_twist": true,
+  "end_mirrors_start": true
+}

@@ -1,0 +1,196 @@
+{
+  "slug": "explainer_dopamine_trap",
+  "title": "Vì sao lướt điện thoại 2 tiếng không chán nhưng học 10 phút đã buồn ngủ?",
+  "premise": "cơ chế bẫy dopamine khiến não nghiện kích thích nhanh và ghét tập trung sâu",
+  "story_archetype": "explainer",
+  "style_id": "S3_RETRO_TV",
+  "ratio": "9:16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "fps": 30,
+  "series_tag": "KHOA HỌC NÃO",
+  "character": {
+    "name": "Nova",
+    "hoodie_color": [
+      30,
+      64,
+      175
+    ],
+    "glow_eyes": true,
+    "white_gloves": false,
+    "accessory": "hoodie",
+    "expression_default": "focused"
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "role": "hook",
+      "headline": "BẪY DOPAMINE.",
+      "narration": "Vì sao bạn có thể lướt điện thoại hai tiếng liền mắt sáng rực, nhưng vừa mở sách học mười phút đã thấy buồn ngủ rũ rượi?",
+      "caption": "Lướt điện thoại 2 tiếng khỏe.\nHọc 10 phút đã buồn ngủ?",
+      "pose": "shocked",
+      "prop": "brain_iq",
+      "prop_label": "DOPAMINE",
+      "sub_badge": "KHOA HỌC NÃO",
+      "camera_motion": "push_in",
+      "sfx": "pop",
+      "emotion": "shocked",
+      "duration_hint": 5.6,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Glowing light-cyan minimalist stick figure (Nova) with subtle halo outline and crisp dark circle head.\n[2. STYLE LOCK] Retro CRT television dark screen (#08101A), subtle scanlines, glowing cyan and amber vector diagrams, analog broadcast glow, deliberate minimalist camera moves.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'brain_iq' (DOPAMINE) matching mood 'shocked', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.6s. Protagonist performs pose 'shocked' with camera movement 'push_in'. Narrative beat: Vì sao bạn có thể lướt điện thoại hai tiếng liền mắt sáng rực, nhưng vừa mở sách học mười phút đã thấy buồn ngủ rũ rượi?",
+      "beat_type": "start",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "dopamine",
+        "thoại",
+        "2",
+        "tiếng"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 2,
+      "role": "setup",
+      "headline": "PHẦN THƯỞNG 3 GIÂY",
+      "narration": "Mỗi lần bạn vuốt màn hình là một cú quay thưởng miễn phí. Não nhận ngay một liều dopamine cực mạnh chỉ sau ba giây mà chẳng cần bỏ chút sức nào.",
+      "caption": "Vuốt 3 giây có thưởng ngay\nkhông cần tốn chút sức nào!",
+      "pose": "working_laptop",
+      "prop": "speed_meter",
+      "prop_label": "KÍCH THÍCH MAX",
+      "sub_badge": "CƠ CHẾ",
+      "camera_motion": "pan_right",
+      "sfx": "whoosh",
+      "emotion": "worried",
+      "duration_hint": 6.0,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Glowing light-cyan minimalist stick figure (Nova) with subtle halo outline and crisp dark circle head.\n[2. STYLE LOCK] Retro CRT television dark screen (#08101A), subtle scanlines, glowing cyan and amber vector diagrams, analog broadcast glow, deliberate minimalist camera moves.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'speed_meter' (KÍCH THÍCH MAX) matching mood 'worried', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.0s. Protagonist performs pose 'working_laptop' with camera movement 'pan_right'. Narrative beat: Mỗi lần bạn vuốt màn hình là một cú quay thưởng miễn phí. Não nhận ngay một liều dopamine cực mạnh chỉ sau ba giây mà chẳng cần bỏ chút sức nào.",
+      "beat_type": "build",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "thưởng",
+        "3",
+        "không"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 3,
+      "role": "escalation",
+      "headline": "TỤT NGƯỠNG HỨNG THÚ",
+      "narration": "Khi não quen mức kích thích quá cao, nó tự hạ độ nhạy xuống. Lúc này đọc sách hay làm việc chậm rãi trở nên nhạt nhẽo như uống nước lọc sau khi ăn kẹo.",
+      "caption": "Quen ăn kẹo quá ngọt\nthấy việc học nhạt như nước!",
+      "pose": "thinking",
+      "prop": "bar_chart",
+      "prop_label": "TỤT ĐỘ NHẠY",
+      "sub_badge": "HỆ QUẢ",
+      "camera_motion": "push_in",
+      "sfx": "countdown_tick",
+      "emotion": "worried",
+      "duration_hint": 6.2,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Glowing light-cyan minimalist stick figure (Nova) with subtle halo outline and crisp dark circle head.\n[2. STYLE LOCK] Retro CRT television dark screen (#08101A), subtle scanlines, glowing cyan and amber vector diagrams, analog broadcast glow, deliberate minimalist camera moves.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'bar_chart' (TỤT ĐỘ NHẠY) matching mood 'worried', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.2s. Protagonist performs pose 'thinking' with camera movement 'push_in'. Narrative beat: Khi não quen mức kích thích quá cao, nó tự hạ độ nhạy xuống. Lúc này đọc sách hay làm việc chậm rãi trở nên nhạt nhẽo như uống nước lọc sau khi ăn kẹo.",
+      "beat_type": "journey",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "ngưỡng"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 4,
+      "role": "climax",
+      "headline": "CÁCH RESET 15 PHÚT",
+      "narration": "Mẹo sửa cực nhanh: sáng ngủ dậy đừng đụng điện thoại trong ba mươi phút đầu. Để não hơi chán một chút, nó sẽ tự tìm hứng thú ở việc học và làm việc!",
+      "caption": "Sáng dậy 30 phút đầu\nKHÔNG đụng điện thoại!",
+      "pose": "aura_powerup",
+      "prop": "lightbulb",
+      "prop_label": "RESET NÃO",
+      "sub_badge": "GIẢI PHÁP",
+      "camera_motion": "push_in",
+      "sfx": "ding",
+      "emotion": "intense",
+      "duration_hint": 6.0,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Glowing light-cyan minimalist stick figure (Nova) with subtle halo outline and crisp dark circle head.\n[2. STYLE LOCK] Retro CRT television dark screen (#08101A), subtle scanlines, glowing cyan and amber vector diagrams, analog broadcast glow, deliberate minimalist camera moves.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightbulb' (RESET NÃO) matching mood 'intense', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.0s. Protagonist performs pose 'aura_powerup' with camera movement 'push_in'. Narrative beat: Mẹo sửa cực nhanh: sáng ngủ dậy đừng đụng điện thoại trong ba mươi phút đầu. Để não hơi chán một chút, nó sẽ tự tìm hứng thú ở việc học và làm việc!",
+      "beat_type": "change",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "reset",
+        "15",
+        "30",
+        "không"
+      ],
+      "silence_lead_sec": 0.42
+    },
+    {
+      "shot_id": 5,
+      "role": "cliffhanger",
+      "headline": "BẠN MẮC KHÔNG?",
+      "narration": "Sáng mở mắt bạn có thói quen cầm điện thoại ngay lập tức không? Bình luận số 1 nếu có hoặc số 2 nếu không nhé!",
+      "caption": "Sáng mở mắt cầm máy ngay?\n1: Đúng y chang | 2: Không hề",
+      "pose": "pointing",
+      "prop": "cliffhanger_card",
+      "prop_label": "COMMENT 1 HAY 2",
+      "sub_badge": "POLL NHANH",
+      "camera_motion": "pull_out",
+      "sfx": "pop",
+      "emotion": "focused",
+      "duration_hint": 5.6,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Glowing light-cyan minimalist stick figure (Nova) with subtle halo outline and crisp dark circle head.\n[2. STYLE LOCK] Retro CRT television dark screen (#08101A), subtle scanlines, glowing cyan and amber vector diagrams, analog broadcast glow, deliberate minimalist camera moves.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'cliffhanger_card' (COMMENT 1 HAY 2) matching mood 'focused', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.6s. Protagonist performs pose 'pointing' with camera movement 'pull_out'. Narrative beat: Sáng mở mắt bạn có thói quen cầm điện thoại ngay lập tức không? Bình luận số 1 nếu có hoặc số 2 nếu không nhé!",
+      "beat_type": "title_loop",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "không",
+        "1",
+        "chang",
+        "2"
+      ],
+      "silence_lead_sec": 0.0
+    }
+  ],
+  "thumbnail_headline": "BẪY DOPAMINE.",
+  "thumbnail_subline": "VÌ SAO MAU CHÁN HỌC?",
+  "title_variants": [
+    "Sự thật ít ai nói về cơ chế bẫy dopamine khiến não nghiện kích thích nhanh và ghét tập trung sâu",
+    "Điều gì xảy ra khi bạn hiểu đúng cơ chế bẫy dopamine khiến não nghiện kích thích nhanh và ghét tập trung sâu?",
+    "Đừng bỏ qua quy luật này của cơ chế bẫy dopamine khiến não nghiện kích thích nhanh và ghét tập trung sâu",
+    "Giải thích cơ chế bẫy dopamine khiến não nghiện kích thích nhanh và ghét tập trung sâu siêu dễ hiểu bằng hoạt hình người que",
+    "3 cấp độ của cơ chế bẫy dopamine khiến não nghiện kích thích nhanh và ghét tập trung sâu khiến 90% người mới bất ngờ"
+  ],
+  "hashtags": [
+    "#stickmanwhatif",
+    "#hoathinhnguoique",
+    "#dopamine",
+    "#khoahoc",
+    "#taptrung"
+  ],
+  "description": "Vì sao lướt điện thoại 2 tiếng không chán nhưng học 10 phút đã buồn ngủ?\n\nSáng mở mắt cầm máy ngay? (1) Đúng y chang hay (2) Không hề? Bình luận số của bạn nhé!\n#stickmanwhatif #hoathinhnguoique #dopamine #khoahoc #taptrung",
+  "pinned_comment": "Sáng mở mắt cầm máy ngay? (1) Đúng y chang hay (2) Không hề? Bình luận số của bạn nhé!",
+  "created_at": "2026-12-07 12:00",
+  "story_format": "F6_PROCESS_LOOP",
+  "validation_brief": {
+    "pre_script_locked": true,
+    "title_thumb_promise": "BẪY DOPAMINE. (VÌ SAO MAU CHÁN HỌC?) -> Vì sao lướt điện thoại 2 tiếng không chán nhưng học 10 phút đã buồn ngủ?",
+    "curiosity_gap_hook": "Lướt điện thoại 2 tiếng khỏe. Học 10 phút đã buồn ngủ?",
+    "demand_pillar": "explainer",
+    "story_format": "F6_PROCESS_LOOP",
+    "fact_check_required": true,
+    "open_loops": [
+      "Mở vòng lặp 0–3s: BẪY DOPAMINE. sẽ dẫn tới cái giá nào?",
+      "Giữ chân tới cú ngoặt: Cú ngoặt bất ngờ"
+    ],
+    "retention_blueprint": {
+      "hook_0_3s": "Chốt xung đột + số cụ thể ngay 3 giây đầu",
+      "silence_before_twist_sec": 0.42,
+      "word_boundary_sync": true,
+      "callback_loop": "Khung kết phản chiếu khung mở đầu đã biến đổi (The End Is The Start Changed)",
+      "longform_45s_reset": "Nếu mở rộng bản YouTube 16:9 dài > 90s, bắt buộc đổi cấp độ/bối cảnh mỗi 45s + bản duyệt 720p từng đoạn"
+    }
+  },
+  "color_semantic_meaning": "Xanh lam #38BDF8 = dữ liệu bí ẩn & tín hiệu phát hiện",
+  "the_one_constant": "Nhân vật Nova giữ mỏ neo vị trí & nhận diện xuyên suốt mọi cú chuyển cảnh",
+  "silence_before_twist": true,
+  "end_mirrors_start": true
+}

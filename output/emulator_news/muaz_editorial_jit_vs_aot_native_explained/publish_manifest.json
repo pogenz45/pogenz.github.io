@@ -1,0 +1,47 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_jit_vs_aot_native_explained\\muaz_editorial_jit_vs_aot_native_explained.mp4",
+  "title": "JIT vs AOT Native khác nhau gì? Cách Peanuts Native biến game Switch thành app Android #shorts",
+  "description": "JIT vs AOT Native: Vì sao Peanuts Native & Banana Native không cần giả lập?\n\n#peanutsnative #banananative #aot #switchandroid #gialapandroid",
+  "caption": "Nghe mãi cụm AOT Native trên Peanuts Native & Banana Native — 45 giây hiểu luôn vì sao nó nhẹ hơn giả lập JIT!",
+  "hashtags": [
+    "peanutsnative",
+    "banananative",
+    "aot",
+    "switchandroid",
+    "gialapandroid"
+  ],
+  "tags": [
+    "peanutsnative",
+    "banananative",
+    "aot",
+    "switchandroid",
+    "gialapandroid",
+    "shorts",
+    "gialap",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_jit_vs_aot_native_explained\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-07T14:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": false,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Nghe mãi cụm AOT Native trên Peanuts Native & Banana Native — 45 giây hiểu luôn vì sao nó nhẹ hơn giả lập JIT!",
+      "hashtags": [
+        "peanutsnative",
+        "banananative",
+        "aot",
+        "switchandroid",
+        "gialapandroid"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-07T14:00:00"
+    }
+  }
+}

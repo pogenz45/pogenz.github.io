@@ -1,0 +1,216 @@
+{
+  "slug": "what_if_read_minds_10m",
+  "title": "Điều gì xảy ra nếu bạn nghe được suy nghĩ mọi người trong 10 mét?",
+  "premise": "bạn nghe được suy nghĩ thật của mọi người trong bán kính 10 mét",
+  "story_archetype": "what_if",
+  "style_id": "S1_IFVERSE_NOIR",
+  "ratio": "9:16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "fps": 30,
+  "series_tag": "PART 1",
+  "character": {
+    "name": "Kai",
+    "hoodie_color": [
+      245,
+      124,
+      0
+    ],
+    "glow_eyes": true,
+    "white_gloves": false,
+    "accessory": "hoodie",
+    "expression_default": "focused"
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "role": "hook",
+      "headline": "ĐỌC SUY NGHĨ.",
+      "narration": "Điều gì xảy ra nếu bạn nghe rõ mồn một mọi suy nghĩ thật của tất cả người đứng trong bán kính mười mét quanh mình?",
+      "caption": "Nghe rõ mọi suy nghĩ\ntrong bán kính 10 mét!",
+      "pose": "shocked",
+      "prop": "brain_iq",
+      "prop_label": "10 MÉT",
+      "sub_badge": "PART 1",
+      "camera_motion": "push_in",
+      "sfx": "impact_boom",
+      "emotion": "intense",
+      "duration_hint": 5.4,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'brain_iq' (10 MÉT) matching mood 'intense', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.4s. Protagonist performs pose 'shocked' with camera movement 'push_in'. Narrative beat: Điều gì xảy ra nếu bạn nghe rõ mồn một mọi suy nghĩ thật của tất cả người đứng trong bán kính mười mét quanh mình?",
+      "beat_type": "start",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "trong",
+        "10"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 2,
+      "role": "setup",
+      "headline": "GIỜ ĐẦU TIÊN",
+      "narration": "Giờ đầu tiên bạn thấy mình như vị thần: biết ai đang nói dối, biết chính xác mức giá đối tác sẵn sàng chốt, thậm chí thắng trắng mọi ván cờ.",
+      "caption": "Biết ai nói dối.\nChốt kèo trăm trận trăm thắng!",
+      "pose": "idle_confident",
+      "prop": "speed_meter",
+      "prop_label": "100% SỰ THẬT",
+      "sub_badge": "SIÊU NĂNG LỰC",
+      "camera_motion": "push_in",
+      "sfx": "ding",
+      "emotion": "smug",
+      "duration_hint": 6.0,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'speed_meter' (100% SỰ THẬT) matching mood 'smug', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.0s. Protagonist performs pose 'idle_confident' with camera movement 'push_in'. Narrative beat: Giờ đầu tiên bạn thấy mình như vị thần: biết ai đang nói dối, biết chính xác mức giá đối tác sẵn sàng chốt, thậm chí thắng trắng mọi ván cờ.",
+      "beat_type": "build",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "thắng"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 3,
+      "role": "escalation",
+      "headline": "TIẾNG ỒN 100 NGƯỜI",
+      "narration": "Nhưng ngay khi bạn bước vào thang máy hay quán cà phê đông người, hàng chục dòng suy nghĩ hỗn loạn cùng lúc dội thẳng vào đầu không có nút tắt.",
+      "caption": "Hàng chục giọng nói\ndội vào đầu không nút tắt!",
+      "pose": "running",
+      "prop": "lightning",
+      "prop_label": "NHIỄU SÓNG",
+      "sub_badge": "QUÁ TẢI",
+      "camera_motion": "shake",
+      "sfx": "whoosh",
+      "emotion": "worried",
+      "duration_hint": 6.0,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightning' (NHIỄU SÓNG) matching mood 'worried', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.0s. Protagonist performs pose 'running' with camera movement 'shake'. Narrative beat: Nhưng ngay khi bạn bước vào thang máy hay quán cà phê đông người, hàng chục dòng suy nghĩ hỗn loạn cùng lúc dội thẳng vào đầu không có nút tắt.",
+      "beat_type": "journey",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "tiếng",
+        "100",
+        "người",
+        "giọng"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 4,
+      "role": "climax",
+      "headline": "SỰ THẬT PHŨ PHÀNG",
+      "narration": "Đau nhất không phải là tiếng ồn, mà là bạn nhận ra ngay cả những người cười tươi nhất trước mặt đôi khi vẫn thoáng qua suy nghĩ làm bạn chạnh lòng.",
+      "caption": "Có những suy nghĩ\nbạn ước mình chưa từng nghe!",
+      "pose": "thinking",
+      "prop": "bar_chart",
+      "prop_label": "NIỀM TIN",
+      "sub_badge": "CÁI GIÁ THẬT",
+      "camera_motion": "pull_out",
+      "sfx": "riser",
+      "emotion": "worried",
+      "duration_hint": 6.2,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'bar_chart' (NIỀM TIN) matching mood 'worried', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.2s. Protagonist performs pose 'thinking' with camera movement 'pull_out'. Narrative beat: Đau nhất không phải là tiếng ồn, mà là bạn nhận ra ngay cả những người cười tươi nhất trước mặt đôi khi vẫn thoáng qua suy nghĩ làm bạn chạnh lòng.",
+      "beat_type": "change",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "phàng",
+        "những"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 5,
+      "role": "twist",
+      "headline": "GIỌNG NÓI LẠ",
+      "narration": "Tối đó bạn ngồi một mình giữa phòng khóa kín cửa để yên tĩnh, bỗng nhiên một dòng suy nghĩ lạ vang lên ngay sau lưng bạn: tôi biết bạn đang nghe thấy tôi!",
+      "caption": "Giữa phòng kín một mình:\n'Tôi biết bạn đang nghe!'",
+      "pose": "shocked",
+      "prop": "aura_rings",
+      "prop_label": "AI Ở ĐÓ?!",
+      "sub_badge": "CÚ NGOẶT",
+      "camera_motion": "shake",
+      "sfx": "impact_boom",
+      "emotion": "shocked",
+      "duration_hint": 6.2,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'aura_rings' (AI Ở ĐÓ?!) matching mood 'shocked', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.2s. Protagonist performs pose 'shocked' with camera movement 'shake'. Narrative beat: Tối đó bạn ngồi một mình giữa phòng khóa kín cửa để yên tĩnh, bỗng nhiên một dòng suy nghĩ lạ vang lên ngay sau lưng bạn: tôi biết bạn đang nghe thấy tôi!",
+      "beat_type": "turn",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "giọng",
+        "phòng"
+      ],
+      "silence_lead_sec": 0.42
+    },
+    {
+      "shot_id": 6,
+      "role": "cliffhanger",
+      "headline": "PHẦN 2?",
+      "narration": "Nếu phải đánh đổi sự bình yên để biết mọi suy nghĩ thật của người khác, bạn có dám nhận không? Bình luận số 1 hoặc 2 để đón Phần 2 nha!",
+      "caption": "1: Dám nhận ngay\n2: Thà không biết còn hơn",
+      "pose": "standing_cliff",
+      "prop": "cliffhanger_card",
+      "prop_label": "COMMENT 1 HAY 2",
+      "sub_badge": "BẠN CHỌN GÌ?",
+      "camera_motion": "push_in",
+      "sfx": "pop",
+      "emotion": "focused",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'cliffhanger_card' (COMMENT 1 HAY 2) matching mood 'focused', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'standing_cliff' with camera movement 'push_in'. Narrative beat: Nếu phải đánh đổi sự bình yên để biết mọi suy nghĩ thật của người khác, bạn có dám nhận không? Bình luận số 1 hoặc 2 để đón Phần 2 nha!",
+      "beat_type": "title_loop",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "2",
+        "1",
+        "không"
+      ],
+      "silence_lead_sec": 0.0
+    }
+  ],
+  "thumbnail_headline": "ĐỌC SUY NGHĨ.",
+  "thumbnail_subline": "BÁN KÍNH 10 MÉT",
+  "title_variants": [
+    "Điều gì xảy ra nếu bạn nghe được suy nghĩ thật của mọi người trong bán kính 10 mét?",
+    "Sự thật rợn người nếu bạn nghe được suy nghĩ thật của mọi người trong bán kính 10 mét",
+    "Nếu bạn nghe được suy nghĩ thật của mọi người trong bán kính 10 mét — 3 cấp độ bạn chưa từng nghĩ tới (PART 1)",
+    "Tại sao bạn sẽ hối hận nếu bạn nghe được suy nghĩ thật của mọi người trong bán kính 10 mét?",
+    "Giả định cực hạn: bạn nghe được suy nghĩ thật của mọi người trong bán kính 10 mét sẽ thay đổi cuộc đời bạn ra sao?"
+  ],
+  "hashtags": [
+    "#stickmanwhatif",
+    "#hoathinhnguoique",
+    "#docsuynghi",
+    "#dieugixayraneu",
+    "#tamly"
+  ],
+  "description": "Điều gì xảy ra nếu bạn nghe được suy nghĩ mọi người trong 10 mét?\n\nBạn chọn (1) Dám nhận ngay hay (2) Thà không biết còn hơn? Gõ 1 hoặc 2 — phe đông hơn có Phần 2!\n#stickmanwhatif #hoathinhnguoique #docsuynghi #dieugixayraneu #tamly",
+  "pinned_comment": "Bạn chọn (1) Dám nhận ngay hay (2) Thà không biết còn hơn? Gõ 1 hoặc 2 — phe đông hơn có Phần 2!",
+  "created_at": "2026-12-07 08:29",
+  "story_format": "F5_FIXED_HERO_JOURNEY",
+  "validation_brief": {
+    "pre_script_locked": true,
+    "title_thumb_promise": "ĐỌC SUY NGHĨ. (BÁN KÍNH 10 MÉT) -> Điều gì xảy ra nếu bạn nghe được suy nghĩ mọi người trong 10 mét?",
+    "curiosity_gap_hook": "Nghe rõ mọi suy nghĩ trong bán kính 10 mét!",
+    "demand_pillar": "what_if",
+    "story_format": "F5_FIXED_HERO_JOURNEY",
+    "fact_check_required": false,
+    "open_loops": [
+      "Mở vòng lặp 0–3s: ĐỌC SUY NGHĨ. sẽ dẫn tới cái giá nào?",
+      "Giữ chân tới cú ngoặt: GIỌNG NÓI LẠ"
+    ],
+    "retention_blueprint": {
+      "hook_0_3s": "Chốt xung đột + số cụ thể ngay 3 giây đầu",
+      "silence_before_twist_sec": 0.42,
+      "word_boundary_sync": true,
+      "callback_loop": "Khung kết phản chiếu khung mở đầu đã biến đổi (The End Is The Start Changed)",
+      "longform_45s_reset": "Nếu mở rộng bản YouTube 16:9 dài > 90s, bắt buộc đổi cấp độ/bối cảnh mỗi 45s + bản duyệt 720p từng đoạn"
+    }
+  },
+  "color_semantic_meaning": "Vàng #FFD600 = năng lực đột biến & điểm bùng nổ cao trào",
+  "the_one_constant": "Nhân vật Kai giữ mỏ neo vị trí & nhận diện xuyên suốt mọi cú chuyển cảnh",
+  "silence_before_twist": true,
+  "end_mirrors_start": true
+}

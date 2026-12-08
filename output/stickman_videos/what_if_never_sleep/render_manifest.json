@@ -1,0 +1,43 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_never_sleep\\final_video.mp4",
+  "qa_sheet_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_never_sleep\\qa_contact_sheet.png",
+  "audio_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_never_sleep\\_work\\master_audio.m4a",
+  "duration_sec": 47.482,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "shots_rendered": 6,
+  "cover_intro_frames": 6,
+  "video_cover_timestamp_ms": 60,
+  "preview_only": false,
+  "audio_craft": {
+    "silence_before_twist": true,
+    "silence_windows": [
+      {
+        "shot_id": 5,
+        "role": "twist",
+        "start": 31.224,
+        "end": 31.644,
+        "duration_sec": 0.42
+      }
+    ],
+    "payoff_hits": [
+      {
+        "shot_id": 5,
+        "sfx": "impact_boom",
+        "at_sec": 31.594,
+        "gain": 1.45
+      }
+    ],
+    "total_words_timed": 193,
+    "avg_words_per_sec": 4.27
+  },
+  "thumbnail_16x9_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_never_sleep\\thumbnail_16x9.png",
+  "cover_9x16_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_never_sleep\\cover_9x16.png",
+  "rubric_score": 100,
+  "manifest_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_never_sleep\\publish_manifest.json",
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "source": "bank"
+}

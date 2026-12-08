@@ -1,0 +1,43 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_sunk_cost_trap\\final_video.mp4",
+  "qa_sheet_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_sunk_cost_trap\\qa_contact_sheet.png",
+  "audio_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_sunk_cost_trap\\_work\\master_audio.m4a",
+  "duration_sec": 42.39,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "shots_rendered": 5,
+  "cover_intro_frames": 6,
+  "video_cover_timestamp_ms": 60,
+  "preview_only": false,
+  "audio_craft": {
+    "silence_before_twist": true,
+    "silence_windows": [
+      {
+        "shot_id": 4,
+        "role": "climax",
+        "start": 25.364,
+        "end": 25.784,
+        "duration_sec": 0.42
+      }
+    ],
+    "payoff_hits": [
+      {
+        "shot_id": 4,
+        "sfx": "payoff_stab",
+        "at_sec": 25.734,
+        "gain": 1.45
+      }
+    ],
+    "total_words_timed": 171,
+    "avg_words_per_sec": 4.24
+  },
+  "thumbnail_16x9_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_sunk_cost_trap\\thumbnail_16x9.png",
+  "cover_9x16_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_sunk_cost_trap\\cover_9x16.png",
+  "rubric_score": 95,
+  "manifest_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_sunk_cost_trap\\publish_manifest.json",
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "source": "auto_generated"
+}

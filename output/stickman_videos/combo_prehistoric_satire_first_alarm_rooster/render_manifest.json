@@ -1,0 +1,45 @@
+{
+  "render_engine": "skia_html5_canvas",
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_alarm_rooster\\final_video.mp4",
+  "qa_sheet_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_alarm_rooster\\qa_contact_sheet.png",
+  "stage_html_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_alarm_rooster\\_work\\stage.html",
+  "audio_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_alarm_rooster\\_work\\master_audio.m4a",
+  "duration_sec": 34.426,
+  "resolution": "1080x1920",
+  "fps": 60,
+  "shots_rendered": 6,
+  "cover_intro_frames": 12,
+  "video_cover_timestamp_ms": 60,
+  "preview_only": false,
+  "audio_craft": {
+    "silence_before_twist": true,
+    "silence_windows": [
+      {
+        "shot_id": 5,
+        "role": "twist",
+        "start": 20.016,
+        "end": 20.436,
+        "duration_sec": 0.42
+      }
+    ],
+    "payoff_hits": [
+      {
+        "shot_id": 5,
+        "sfx": "impact_boom",
+        "at_sec": 20.386,
+        "gain": 1.45
+      }
+    ],
+    "total_words_timed": 135,
+    "avg_words_per_sec": 4.2
+  },
+  "thumbnail_16x9_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_alarm_rooster\\thumbnail_16x9.png",
+  "cover_9x16_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_alarm_rooster\\cover_9x16.png",
+  "rubric_score": 100,
+  "manifest_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_alarm_rooster\\publish_manifest.json",
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "source": "auto_generated"
+}

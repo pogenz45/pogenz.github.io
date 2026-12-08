@@ -1,0 +1,47 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_liquid_cooling_gaming_phone_emulation\\muaz_editorial_liquid_cooling_gaming_phone_emulation.mp4",
+  "title": "Quạt tích hợp & tản nhiệt chất lỏng trên Gaming Phone giúp giả lập Android mượt hơn ra sao? #shorts",
+  "description": "Điện thoại chơi game có quạt + tản nhiệt chất lỏng giúp giả lập tăng FPS ra sao?\n\n#gamingphone #redmagic #gialapandroid #tannhiet #androidgaming",
+  "caption": "Chơi giả lập 5 phút đầu 60 FPS, phút 15 tụt còn 25 FPS? Xem lý do tản nhiệt chủ động là chìa khóa sống còn!",
+  "hashtags": [
+    "gamingphone",
+    "redmagic",
+    "gialapandroid",
+    "tannhiet",
+    "androidgaming"
+  ],
+  "tags": [
+    "gamingphone",
+    "redmagic",
+    "gialapandroid",
+    "tannhiet",
+    "androidgaming",
+    "shorts",
+    "gialap",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_liquid_cooling_gaming_phone_emulation\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-07T22:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": false,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Chơi giả lập 5 phút đầu 60 FPS, phút 15 tụt còn 25 FPS? Xem lý do tản nhiệt chủ động là chìa khóa sống còn!",
+      "hashtags": [
+        "gamingphone",
+        "redmagic",
+        "gialapandroid",
+        "tannhiet",
+        "androidgaming"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-07T22:00:00"
+    }
+  }
+}

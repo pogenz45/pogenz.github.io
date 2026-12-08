@@ -1,0 +1,62 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_dopamine_trap\\final_video.mp4",
+  "title": "Vì sao lướt điện thoại 2 tiếng không chán nhưng học 10 phút đã buồn ngủ? #shorts",
+  "description": "Vì sao lướt điện thoại 2 tiếng không chán nhưng học 10 phút đã buồn ngủ?\n\nSáng mở mắt cầm máy ngay? (1) Đúng y chang hay (2) Không hề? Bình luận số của bạn nhé!\n#stickmanwhatif #hoathinhnguoique #dopamine #khoahoc #taptrung #shorts",
+  "caption": "Vì sao lướt điện thoại 2 tiếng không chán nhưng học 10 phút đã buồn ngủ? Sáng mở mắt cầm máy ngay? (1) Đúng y chang hay (2) Không hề? Bình luận số của bạn nhé!",
+  "hashtags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "dopamine",
+    "khoahoc",
+    "taptrung"
+  ],
+  "tags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "dopamine",
+    "khoahoc",
+    "taptrung",
+    "stickman",
+    "whatif",
+    "shorts"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_dopamine_trap\\cover_9x16.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-07T12:32:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "channel_overrides": {
+    "tiktok_2": {
+      "caption": "Vì sao lướt điện thoại 2 tiếng không chán nhưng học 10 phút đã buồn ngủ? Sáng mở mắt cầm máy ngay? (1) Đúng y chang hay (2) Không hề? Bình luận số của bạn nhé!",
+      "hashtags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "dopamine",
+        "khoahoc",
+        "taptrung"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-07T12:32:00"
+    },
+    "yt_stickman": {
+      "title": "Vì sao lướt điện thoại 2 tiếng không chán nhưng học 10 phút đã buồn ngủ? #shorts",
+      "description": "Vì sao lướt điện thoại 2 tiếng không chán nhưng học 10 phút đã buồn ngủ?\n\nSáng mở mắt cầm máy ngay? (1) Đúng y chang hay (2) Không hề? Bình luận số của bạn nhé!\n#stickmanwhatif #hoathinhnguoique #dopamine #khoahoc #taptrung #shorts",
+      "tags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "dopamine",
+        "khoahoc",
+        "taptrung",
+        "stickman",
+        "whatif",
+        "shorts"
+      ],
+      "scheduled_at": "2026-12-07T12:32:00"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_ai_decompilation_drama_and_future\\muaz_editorial_ai_decompilation_drama_and_future.mp4",
+  "title": "AI giúp dịch ngược cả game N64 nhưng sao cộng đồng decomp.dev lại tranh cãi? #shorts",
+  "description": "AI vừa giúp dịch ngược cả 1 game N64 — nhưng sao cộng đồng Decomp lại nổ ra tranh cãi?\n\n#decomp #ai #retrogaming #gamepreservation #emulation",
+  "caption": "AI đang đẩy tốc độ dịch ngược game cổ nhanh chưa từng có, nhưng mặt trái khiến decomp.dev phải tạm gỡ bảng xếp hạng!",
+  "hashtags": [
+    "decomp",
+    "ai",
+    "retrogaming",
+    "gamepreservation",
+    "emulation"
+  ],
+  "tags": [
+    "decomp",
+    "ai",
+    "retrogaming",
+    "gamepreservation",
+    "emulation",
+    "shorts",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_ai_decompilation_drama_and_future\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-05T22:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "AI đang đẩy tốc độ dịch ngược game cổ nhanh chưa từng có, nhưng mặt trái khiến decomp.dev phải tạm gỡ bảng xếp hạng!",
+      "hashtags": [
+        "decomp",
+        "ai",
+        "retrogaming",
+        "gamepreservation",
+        "emulation"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-05T22:00:00"
+    },
+    "tiktok_2": {
+      "caption": "AI & Decompilation: Giúp làm xong nhanh gấp nhiều lần nhưng vì sao bị cấm ở vài dự án?",
+      "hashtags": [
+        "decomp",
+        "ai",
+        "retrogaming",
+        "gamepreservation",
+        "emulation"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-05T23:30:00"
+    }
+  }
+}

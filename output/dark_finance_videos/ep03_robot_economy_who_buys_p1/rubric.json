@@ -1,0 +1,42 @@
+{
+  "episode_id": "ep03_robot_economy_who_buys_p1",
+  "total_score": 100,
+  "max_score": 100,
+  "passed": true,
+  "fatal_flaws": [],
+  "warnings": [],
+  "criteria": [
+    {
+      "name": "Hook 0–3s & Ảnh bìa Quote-Border",
+      "score": 25,
+      "max_score": 25,
+      "notes": "Kinetic headline 0–3s ngắn gọn (<= 5 từ/dòng); Lời mở đầu đánh thẳng con số / nghịch lý / giả định; Ảnh bìa Quote-Border 2 tầng + badge đầy đủ"
+    },
+    {
+      "name": "Chủ đề Ngựa thành Troy & Độ khớp Phễu",
+      "score": 20,
+      "max_score": 20,
+      "notes": "Đúng 1 trong 3 Mỏ vàng thắng 94.4% view (macro_ai); Không rơi vào bẫy bài giảng trading khô hoặc đạo lý sáo rỗng"
+    },
+    {
+      "name": "Cấu trúc Kịch bản, Nhịp dựng & Đồ họa",
+      "score": 20,
+      "max_score": 20,
+      "notes": "7 cảnh đổi nhịp đều (mỗi ~16.3s); 7 đồ họa SVG khác nhau tránh lặp hình; Thời lượng ước tính 113.8s nằm đúng vùng vàng Long-form (>60s)"
+    },
+    {
+      "name": "Safe Zone, Khóa Giọng & Vệ sinh Thương hiệu",
+      "score": 15,
+      "max_score": 15,
+      "notes": "Khóa đúng giọng Nam miền Nam (vi-VN-NamMinhNeural, +8%); Khung hình tối giản sạch chữ thừa ở header trên; Khung hình chuẩn 9:16 + chân trời Safe Zone y=72%"
+    },
+    {
+      "name": "Phễu Bình luận / Follow & Hashtag sạch",
+      "score": 20,
+      "max_score": 20,
+      "notes": "Có cảnh Kết Poll chọn phe kích bình luận & Follow (vá lỗi 0.24% Follow của kênh gốc); Đã soạn sẵn Bình luận ghim 24h đầu; Đúng 5 hashtag ngách sạch không spam"
+    }
+  ],
+  "estimated_duration_sec": 113.8,
+  "total_words": 429
+}

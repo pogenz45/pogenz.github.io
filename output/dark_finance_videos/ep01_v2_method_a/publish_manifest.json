@@ -1,0 +1,33 @@
+{
+  "episode_id": "ep01_billionaire_1_dollar_salary",
+  "slug": "ep01_billionaire_1_dollar_salary",
+  "brand": "",
+  "pillar": "dark_finance",
+  "playlist": "Bí Mật Giới Siêu Giàu",
+  "title": "Tại sao tỷ phú chỉ nhận lương 1 đô la nhưng tiêu hàng trăm triệu đô?",
+  "caption": "Tại sao nhiều tỷ phú chỉ nhận lương 1 đô la mỗi năm nhưng vẫn mua du thuyền, chuyên cơ mà gần như không đóng thuế thu nhập? #dongtien #taichinhcanhan #kinhtehoc #bimatnguoigiau #kienthuctaichinh",
+  "hashtags": [
+    "#dongtien",
+    "#taichinhcanhan",
+    "#kinhtehoc",
+    "#bimatnguoigiau",
+    "#kienthuctaichinh"
+  ],
+  "pinned_comment": "Theo bạn, cơ chế vay thế chấp cổ phiếu kiểu này là quá thông minh hay là lỗ hổng cần siết thuế? Chọn (1) Quá thông minh hoặc (2) Lỗ hổng bất công nhé!",
+  "followup_part2_hook": "Ở Việt Nam người giàu có dùng cách vay thế chấp tài sản thay vì bán để tối ưu dòng tiền giống tỷ phú Mỹ không?",
+  "video_path": "d:\\Project\\AI_video_tiktok\\output\\dark_finance_videos\\ep01_v2_method_a\\ep01_billionaire_1_dollar_salary.mp4",
+  "cover_poster_path": "d:\\Project\\AI_video_tiktok\\output\\dark_finance_videos\\ep01_v2_method_a\\cover_poster.png",
+  "qa_contact_sheet_path": "d:\\Project\\AI_video_tiktok\\output\\dark_finance_videos\\ep01_v2_method_a\\qa_contact_sheet.png",
+  "video_cover_timestamp_ms": 60,
+  "ffprobe": {
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "duration_sec": 97.09,
+    "size_mb": 12.86
+  },
+  "rubric_score": 100,
+  "rubric_passed": true,
+  "rendered_at_utc": "2026-12-07T01:55:04.917085+00:00"
+}

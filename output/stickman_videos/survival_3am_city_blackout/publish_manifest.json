@@ -1,0 +1,62 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\survival_3am_city_blackout\\final_video.mp4",
+  "title": "Quy tắc sinh tồn lúc 3 giờ sáng nếu cả thành phố mất điện toàn cầu! #shorts",
+  "description": "Quy tắc sinh tồn lúc 3 giờ sáng nếu cả thành phố mất điện toàn cầu!\n\nNếu là bạn: (1) Đủ sẵn hay (2) Chưa chuẩn bị? Chọn 1 hoặc 2 bên dưới!\n#stickmanwhatif #hoathinhnguoique #sinhton #3giosang #kechuyen #shorts",
+  "caption": "Quy tắc sinh tồn lúc 3 giờ sáng nếu cả thành phố mất điện toàn cầu! Nếu là bạn: (1) Đủ sẵn hay (2) Chưa chuẩn bị? Chọn 1 hoặc 2 bên dưới!",
+  "hashtags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "sinhton",
+    "3giosang",
+    "kechuyen"
+  ],
+  "tags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "sinhton",
+    "3giosang",
+    "kechuyen",
+    "stickman",
+    "whatif",
+    "shorts"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\survival_3am_city_blackout\\cover_9x16.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-06T20:34:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "channel_overrides": {
+    "tiktok_2": {
+      "caption": "Quy tắc sinh tồn lúc 3 giờ sáng nếu cả thành phố mất điện toàn cầu! Nếu là bạn: (1) Đủ sẵn hay (2) Chưa chuẩn bị? Chọn 1 hoặc 2 bên dưới!",
+      "hashtags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "sinhton",
+        "3giosang",
+        "kechuyen"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-06T20:34:00"
+    },
+    "yt_stickman": {
+      "title": "Quy tắc sinh tồn lúc 3 giờ sáng nếu cả thành phố mất điện toàn cầu! #shorts",
+      "description": "Quy tắc sinh tồn lúc 3 giờ sáng nếu cả thành phố mất điện toàn cầu!\n\nNếu là bạn: (1) Đủ sẵn hay (2) Chưa chuẩn bị? Chọn 1 hoặc 2 bên dưới!\n#stickmanwhatif #hoathinhnguoique #sinhton #3giosang #kechuyen #shorts",
+      "tags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "sinhton",
+        "3giosang",
+        "kechuyen",
+        "stickman",
+        "whatif",
+        "shorts"
+      ],
+      "scheduled_at": "2026-12-06T20:34:00"
+    }
+  }
+}

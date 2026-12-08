@@ -1,0 +1,185 @@
+{
+  "slug": "explainer_sunk_cost_trap",
+  "title": "Hiệu ứng chi phí chìm: lý do 90% người biết sai vẫn cố đâm đầu!",
+  "premise": "hiệu ứng chi phí chìm khiến con người tiếc công sức cũ mà bỏ lỡ tương lai",
+  "story_archetype": "explainer",
+  "style_id": "S2_MINIMAL_WHITEBOARD",
+  "ratio": "9:16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "fps": 30,
+  "series_tag": "TÂM LÝ HỌC",
+  "character": {
+    "name": "Nova",
+    "hoodie_color": null,
+    "glow_eyes": false,
+    "white_gloves": false,
+    "accessory": "none",
+    "expression_default": "focused"
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "role": "hook",
+      "headline": "BIẾT SAI VẪN CỐ?",
+      "narration": "Tại sao mua vé xem một bộ phim cực chán nhưng bạn vẫn ráng ngồi hết hai tiếng thay vì bước ra về? Đó chính là cái bẫy tâm lý đắt giá nhất đời người!",
+      "caption": "Phim cực chán nhưng vẫn\nráng ngồi hết 2 tiếng?",
+      "pose": "thinking",
+      "prop": "lightbulb",
+      "prop_label": "CHI PHÍ CHÌM",
+      "sub_badge": "TÂM LÝ HỌC",
+      "camera_motion": "push_in",
+      "sfx": "pop",
+      "emotion": "focused",
+      "duration_hint": 6.0,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Hand-drawn black-ink minimalist stick figure (Nova) with simple white circle head and expressive minimal dot eyes, consistent medium-weight ink line boiling gently on 2s.\n[2. STYLE LOCK] Clean warm off-white paper canvas (#FAF8F4), hand-drawn ink illustration with red crayon accents (#EC4338), smooth whiteboard motion graphics, zero photorealism.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightbulb' (CHI PHÍ CHÌM) matching mood 'focused', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.0s. Protagonist performs pose 'thinking' with camera movement 'push_in'. Narrative beat: Tại sao mua vé xem một bộ phim cực chán nhưng bạn vẫn ráng ngồi hết hai tiếng thay vì bước ra về? Đó chính là cái bẫy tâm lý đắt giá nhất đời người!",
+      "beat_type": "start",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "nhưng",
+        "2",
+        "tiếng"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 2,
+      "role": "setup",
+      "headline": "TIẾC TIỀN ĐÃ MẤT",
+      "narration": "Số tiền vé đã trả dù bạn ngồi hay về cũng không lấy lại được. Nhưng não bộ ghét cảm giác thừa nhận mình chọn sai, nên bắt bạn đốt thêm hai tiếng quý giá nữa.",
+      "caption": "Tiếc tiền vé đã mất\nđốt thêm 2 tiếng cuộc đời!",
+      "pose": "working_laptop",
+      "prop": "bar_chart",
+      "prop_label": "LỖ KÉP",
+      "sub_badge": "NGUYÊN LÝ",
+      "camera_motion": "static",
+      "sfx": "whoosh",
+      "emotion": "worried",
+      "duration_hint": 6.0,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Hand-drawn black-ink minimalist stick figure (Nova) with simple white circle head and expressive minimal dot eyes, consistent medium-weight ink line boiling gently on 2s.\n[2. STYLE LOCK] Clean warm off-white paper canvas (#FAF8F4), hand-drawn ink illustration with red crayon accents (#EC4338), smooth whiteboard motion graphics, zero photorealism.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'bar_chart' (LỖ KÉP) matching mood 'worried', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.0s. Protagonist performs pose 'working_laptop' with camera movement 'static'. Narrative beat: Số tiền vé đã trả dù bạn ngồi hay về cũng không lấy lại được. Nhưng não bộ ghét cảm giác thừa nhận mình chọn sai, nên bắt bạn đốt thêm hai tiếng quý giá nữa.",
+      "beat_type": "build",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "2",
+        "tiếng"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 3,
+      "role": "escalation",
+      "headline": "CÁI BẪY TRONG ĐỜI",
+      "narration": "Cũng chính tâm lý đó khiến nhiều người bám mãi một công việc bế tắc, một dự án lỗ triền miên hay một kênh làm trăm bài không view chỉ vì đã lỡ đầu tư một năm.",
+      "caption": "Bám mãi dự án lỗ\nchỉ vì đã lỡ bỏ 1 năm!",
+      "pose": "running",
+      "prop": "lightning",
+      "prop_label": "MẮC KẸT",
+      "sub_badge": "THỰC TẾ",
+      "camera_motion": "shake",
+      "sfx": "impact_boom",
+      "emotion": "worried",
+      "duration_hint": 6.2,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Hand-drawn black-ink minimalist stick figure (Nova) with simple white circle head and expressive minimal dot eyes, consistent medium-weight ink line boiling gently on 2s.\n[2. STYLE LOCK] Clean warm off-white paper canvas (#FAF8F4), hand-drawn ink illustration with red crayon accents (#EC4338), smooth whiteboard motion graphics, zero photorealism.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightning' (MẮC KẸT) matching mood 'worried', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.2s. Protagonist performs pose 'running' with camera movement 'shake'. Narrative beat: Cũng chính tâm lý đó khiến nhiều người bám mãi một công việc bế tắc, một dự án lỗ triền miên hay một kênh làm trăm bài không view chỉ vì đã lỡ đầu tư một năm.",
+      "beat_type": "journey",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "trong",
+        "1"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 4,
+      "role": "climax",
+      "headline": "CÂU HỎI CỨU NGUY",
+      "narration": "Chỉ cần tự hỏi một câu: nếu hôm nay bắt đầu từ con số không, mình có chọn lại thứ này không? Nếu câu trả lời là không, hãy dừng lại ngay lập tức!",
+      "caption": "Hôm nay bắt đầu lại\nbạn có chọn nó nữa không?",
+      "pose": "pointing",
+      "prop": "brain_iq",
+      "prop_label": "CẮT LỖ SỚM",
+      "sub_badge": "CÁCH THOÁT BẪY",
+      "camera_motion": "push_in",
+      "sfx": "ding",
+      "emotion": "intense",
+      "duration_hint": 6.0,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Hand-drawn black-ink minimalist stick figure (Nova) with simple white circle head and expressive minimal dot eyes, consistent medium-weight ink line boiling gently on 2s.\n[2. STYLE LOCK] Clean warm off-white paper canvas (#FAF8F4), hand-drawn ink illustration with red crayon accents (#EC4338), smooth whiteboard motion graphics, zero photorealism.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'brain_iq' (CẮT LỖ SỚM) matching mood 'intense', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.0s. Protagonist performs pose 'pointing' with camera movement 'push_in'. Narrative beat: Chỉ cần tự hỏi một câu: nếu hôm nay bắt đầu từ con số không, mình có chọn lại thứ này không? Nếu câu trả lời là không, hãy dừng lại ngay lập tức!",
+      "beat_type": "change",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "không"
+      ],
+      "silence_lead_sec": 0.42
+    },
+    {
+      "shot_id": 5,
+      "role": "cliffhanger",
+      "headline": "LƯU LẠI NHỚ NGAY",
+      "narration": "Lưu ngay câu hỏi này lại để tránh mất thêm vài năm cho quyết định sai! Bình luận số 1 nếu bạn từng ráng xem hết phim chán nhé!",
+      "caption": "Từng ráng xem hết phim chán?\nBình luận 1 điểm danh nha!",
+      "pose": "celebrating",
+      "prop": "cliffhanger_card",
+      "prop_label": "LƯU + COMMENT 1",
+      "sub_badge": "CHIA SẺ",
+      "camera_motion": "pull_out",
+      "sfx": "pop",
+      "emotion": "smug",
+      "duration_hint": 5.6,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Hand-drawn black-ink minimalist stick figure (Nova) with simple white circle head and expressive minimal dot eyes, consistent medium-weight ink line boiling gently on 2s.\n[2. STYLE LOCK] Clean warm off-white paper canvas (#FAF8F4), hand-drawn ink illustration with red crayon accents (#EC4338), smooth whiteboard motion graphics, zero photorealism.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'cliffhanger_card' (LƯU + COMMENT 1) matching mood 'smug', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.6s. Protagonist performs pose 'celebrating' with camera movement 'pull_out'. Narrative beat: Lưu ngay câu hỏi này lại để tránh mất thêm vài năm cho quyết định sai! Bình luận số 1 nếu bạn từng ráng xem hết phim chán nhé!",
+      "beat_type": "title_loop",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "1"
+      ],
+      "silence_lead_sec": 0.0
+    }
+  ],
+  "thumbnail_headline": "BIẾT SAI VẪN CỐ?",
+  "thumbnail_subline": "BẪY CHI PHÍ CHÌM",
+  "title_variants": [
+    "Sự thật ít ai nói về hiệu ứng chi phí chìm khiến con người tiếc công sức cũ mà bỏ lỡ tương lai",
+    "Điều gì xảy ra khi bạn hiểu đúng hiệu ứng chi phí chìm khiến con người tiếc công sức cũ mà bỏ lỡ tương lai?",
+    "Đừng bỏ qua quy luật này của hiệu ứng chi phí chìm khiến con người tiếc công sức cũ mà bỏ lỡ tương lai",
+    "Giải thích hiệu ứng chi phí chìm khiến con người tiếc công sức cũ mà bỏ lỡ tương lai siêu dễ hiểu bằng hoạt hình người que",
+    "3 cấp độ của hiệu ứng chi phí chìm khiến con người tiếc công sức cũ mà bỏ lỡ tương lai khiến 90% người mới bất ngờ"
+  ],
+  "hashtags": [
+    "#stickmanwhatif",
+    "#hoathinhnguoique",
+    "#tamlyhoc",
+    "#tuduy",
+    "#kinhdoanh"
+  ],
+  "description": "Hiệu ứng chi phí chìm: lý do 90% người biết sai vẫn cố đâm đầu!\n\nTừng ráng xem hết phim chán? Bình luận 1 điểm danh nha!\n#stickmanwhatif #hoathinhnguoique #tamlyhoc #tuduy #kinhdoanh",
+  "pinned_comment": "Từng ráng xem hết phim chán? Bình luận 1 điểm danh nha!",
+  "created_at": "2026-12-05 20:00",
+  "story_format": "F6_PROCESS_LOOP",
+  "validation_brief": {
+    "pre_script_locked": true,
+    "title_thumb_promise": "BIẾT SAI VẪN CỐ? (BẪY CHI PHÍ CHÌM) -> Hiệu ứng chi phí chìm: lý do 90% người biết sai vẫn cố đâm đầu!",
+    "curiosity_gap_hook": "Phim cực chán nhưng vẫn ráng ngồi hết 2 tiếng?",
+    "demand_pillar": "explainer",
+    "story_format": "F6_PROCESS_LOOP",
+    "fact_check_required": true,
+    "open_loops": [
+      "Mở vòng lặp 0–3s: BIẾT SAI VẪN CỐ? sẽ dẫn tới cái giá nào?",
+      "Giữ chân tới cú ngoặt: Cú ngoặt bất ngờ"
+    ],
+    "retention_blueprint": {
+      "hook_0_3s": "Chốt xung đột + số cụ thể ngay 3 giây đầu",
+      "silence_before_twist_sec": 0.42,
+      "word_boundary_sync": true,
+      "callback_loop": "Khung kết phản chiếu khung mở đầu đã biến đổi (The End Is The Start Changed)",
+      "longform_45s_reset": "Nếu mở rộng bản YouTube 16:9 dài > 90s, bắt buộc đổi cấp độ/bối cảnh mỗi 45s + bản duyệt 720p từng đoạn"
+    }
+  },
+  "color_semantic_meaning": "Đỏ son #EC4338 = quy luật cốt lõi & ngoại lệ quan trọng",
+  "the_one_constant": "Nhân vật Nova giữ mỏ neo vị trí & nhận diện xuyên suốt mọi cú chuyển cảnh",
+  "silence_before_twist": true,
+  "end_mirrors_start": true
+}
