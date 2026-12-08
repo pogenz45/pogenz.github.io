@@ -1,0 +1,53 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\custom_videos\\top_3_ngach_video_ai_kenh_nho_2026\\top_3_ngach_video_ai_kenh_nho_2026.mp4",
+  "title": "Kênh dưới 1K sub vẫn nổ trăm nghìn view: 3 ngách video AI hot nhất cuối 2026 #shorts",
+  "description": "Tổng hợp 3 ngách video AI không lộ mặt đang có tỷ lệ Breakout cao nhất cuối 2026 (What-If Quốc gia, Timelapse Nhà hoang mini, Mèo & Gia đình AI) cùng công thức làm phiên bản tốt hơn.\n\n#videoai #lamvideoai #xaykenhtiktok #ngachai #ai2026",
+  "caption": "Kênh dưới 1K sub vẫn nổ trăm nghìn view nhờ 3 ngách AI này! Chọn 1, 2 hay 3?",
+  "hashtags": [
+    "videoai",
+    "lamvideoai",
+    "xaykenhtiktok",
+    "ngachai",
+    "ai2026"
+  ],
+  "tags": [
+    "videoai",
+    "lamvideoai",
+    "xaykenhtiktok",
+    "ngachai",
+    "ai2026",
+    "shorts"
+  ],
+  "scheduled_at": "2026-12-08T17:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Kênh dưới 1K sub vẫn nổ trăm nghìn view nhờ 3 ngách AI này! Chọn 1, 2 hay 3?",
+      "hashtags": [
+        "videoai",
+        "lamvideoai",
+        "xaykenhtiktok",
+        "ngachai",
+        "ai2026"
+      ],
+      "scheduled_at": "2026-12-08T17:00:00"
+    },
+    "tiktok_2": {
+      "caption": "KÊNH DƯỚI 1K SUB: 3 ngách video AI đang nổ trăm nghìn view cuối 2026",
+      "hashtags": [
+        "videoai",
+        "lamvideoai",
+        "xaykenhtiktok",
+        "ngachai",
+        "ai2026"
+      ],
+      "scheduled_at": "2026-12-08T18:30:00"
+    }
+  }
+}

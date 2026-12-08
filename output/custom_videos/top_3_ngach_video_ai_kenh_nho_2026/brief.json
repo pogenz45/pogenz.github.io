@@ -1,0 +1,307 @@
+{
+  "slug": "top_3_ngach_video_ai_kenh_nho_2026",
+  "topic": "3 ngách video AI kênh dưới 1K sub vẫn nổ trăm nghìn view cuối 2026",
+  "niche": "Công nghệ & AI Video",
+  "channel_name": "AI TREND STUDIO",
+  "source_label": "ai-trend-radar-2026-12-08",
+  "source_url": "",
+  "funnel": "TOFU",
+  "template": "F",
+  "hook_top_pill": "KÊNH DƯỚI 1K SUB",
+  "hook_bottom_pill": "3 ngách video AI đang nổ trăm nghìn view cuối 2026",
+  "key_points": [],
+  "comparison_pairs": [],
+  "action_steps": [],
+  "beats": [
+    {
+      "label": "00:00-00:07 · Hook 3 Ngách AI Breakout Thật",
+      "card_style": "editorial_categories",
+      "banner_top": "KÊNH DƯỚI 1K SUB",
+      "banner_bottom": "3 ngách video AI đang nổ trăm nghìn view cuối 2026",
+      "show_banner": true,
+      "card_title": "3 Ngách AI Đang Nổ",
+      "card_subtitle": "Dữ liệu Breakout thật · 12/2026",
+      "callout_badge": "BREAKOUT 118X–1034X",
+      "bullets": [
+        "WHAT-IF QUỐC GIA | 923K view · 118x sub",
+        "NHÀ HOANG TIMELAPSE | 89K–54K · 1034x sub",
+        "MÈO & GIA ĐÌNH AI | 182K–31K · 205x sub"
+      ],
+      "highlight_index": 0,
+      "red_flash": false,
+      "narration": "Kênh dưới một nghìn sub vẫn nổ trăm nghìn view nhờ ba ngách video AI này. Xem kỹ số liệu thật nhé!",
+      "sfx_cue": "",
+      "editorial": {
+        "headline": "3 Ngách AI Đang Nổ",
+        "accentColor": "#8B5CF6",
+        "categories": [
+          {
+            "tag": "WHAT-IF",
+            "title": "Sinh ra ở Quốc gia",
+            "subtitle": "923K view · Kênh 7.8K sub (118x)",
+            "color": "#38BDF8",
+            "badge": "01"
+          },
+          {
+            "tag": "TIMELAPSE",
+            "title": "Nhà hoang -> Nhà đẹp",
+            "subtitle": "Kênh <1K sub · Breakout 141x–1034x",
+            "color": "#FACC15",
+            "badge": "02"
+          },
+          {
+            "tag": "AI STORY",
+            "title": "Mèo con & Gia đình",
+            "subtitle": "Kênh <1K sub · Breakout 189x–205x",
+            "color": "#EC4899",
+            "badge": "03"
+          }
+        ]
+      }
+    },
+    {
+      "label": "00:07-00:15 · Split VS Ngách 1 What-If Quốc Gia",
+      "card_style": "editorial_split_vs",
+      "banner_top": "NGÁCH 1 · WHAT-IF",
+      "banner_bottom": "Hoạt hình người que giả định theo quốc gia",
+      "show_banner": false,
+      "card_title": "Ngách 1: What-If",
+      "card_subtitle": "Stick Verse · 923.7K view",
+      "callout_badge": "BREAKOUT 118X",
+      "bullets": [
+        "Quay mặt làm vlog cũ -> Khó kéo view kênh mới",
+        "What-If Stickman quốc gia -> 923K view (118x sub)"
+      ],
+      "highlight_index": 0,
+      "red_flash": false,
+      "narration": "Ngách một là hoạt hình người que giả định theo quốc gia, kênh bảy nghìn sub vừa nổ hơn chín trăm hai mươi nghìn view chỉ trong vài ngày.",
+      "sfx_cue": "",
+      "editorial": {
+        "headline": "Ngách 1: What-If",
+        "accentColor": "#2563EB",
+        "splitVs": {
+          "topTitle": "Làm vlog / review cũ",
+          "topSubtitle": "CẠNH TRANH ĐÔNG · KÊNH MỚI KHÓ LÊN",
+          "topMetric": "~1K VIEW",
+          "topAccent": "#38BDF8",
+          "bottomTitle": "What-If Quốc Gia",
+          "bottomSubtitle": "KÊNH 7.8K SUB · BREAKOUT 118X",
+          "bottomMetric": "923K VIEW",
+          "bottomAccent": "#FACC15",
+          "vsLabel": "VS",
+          "bottomNote": "Dễ bản địa hóa: Việt Nam · Nhật · Mỹ"
+        }
+      }
+    },
+    {
+      "label": "00:15-00:24 · Pattern Interrupt Ngách 2 & 3 Kênh Dưới 1K Sub",
+      "card_style": "editorial_split_vs",
+      "banner_top": "NGÁCH 2 & 3",
+      "banner_bottom": "Kênh dưới 1K sub vượt sub 205x đến 1.034x",
+      "show_banner": false,
+      "card_title": "Dưới 1K sub vẫn nổ",
+      "card_subtitle": "Timelapse Mini & Gia Đình AI",
+      "callout_badge": "1.034X SUB",
+      "bullets": [
+        "Timelapse nhà hoang mini -> 141x–1.034x sub",
+        "Mèo con & hài gia đình VN -> 189x–205x sub"
+      ],
+      "highlight_index": 0,
+      "red_flash": true,
+      "narration": "Ngách hai là timelapse cải tạo nhà hoang mini vượt sub hơn một nghìn lần. Ngách ba là mèo con cảm động và hài gia đình, kênh Việt một trăm năm mươi sub đã nổ hơn ba mươi nghìn view.",
+      "sfx_cue": "",
+      "editorial": {
+        "headline": "Dưới 1K sub vẫn nổ",
+        "accentColor": "#F59E0B",
+        "splitVs": {
+          "topTitle": "Timelapse Nhà Mini",
+          "topSubtitle": "MONO BUILD · MINIATUREASSEMBLY",
+          "topMetric": "1.034X SUB",
+          "topAccent": "#FACC15",
+          "bottomTitle": "Mèo & Gia Đình AI",
+          "bottomSubtitle": "SHADOW PAWS · CHUYỆN NHÀ BIN (VN)",
+          "bottomMetric": "205X SUB",
+          "bottomAccent": "#EC4899",
+          "vsLabel": "+",
+          "bottomNote": "Kênh VN 154 sub nổ 31.6K view"
+        }
+      }
+    },
+    {
+      "label": "00:24-00:33 · Save-Trap Checklist Công Thức Chung",
+      "card_style": "editorial_settings_ui",
+      "banner_top": "CÔNG THỨC CHUNG",
+      "banner_bottom": "3 đòn bẩy giữ chân cả 3 ngách đều áp dụng",
+      "show_banner": false,
+      "card_title": "Công thức ăn tiền",
+      "card_subtitle": "Lưu lại checklist này trước khi làm",
+      "callout_badge": "LƯU CHECKLIST",
+      "bullets": [
+        "Hook đối lập mạnh ngay 0–2 giây đầu",
+        "Khóa nhất quán nhân vật & góc máy 45°",
+        "Âm thanh sạch -14 LUFS, không nhạc nền át tiếng"
+      ],
+      "highlight_index": 1,
+      "red_flash": false,
+      "narration": "Cả ba ngách đều chung một công thức: hình ảnh đối lập ngay hai giây đầu, khóa chặt nhân vật hoặc góc máy cố định, và âm thanh sạch không tạp âm.",
+      "sfx_cue": "",
+      "editorial": {
+        "headline": "Công thức ăn tiền",
+        "accentColor": "#10B981",
+        "bottomCaption": "Chọn 1 ngách -> Khóa ảnh nhân vật/góc máy -> Gen video 9:16 sạch",
+        "settingsUi": {
+          "panelTitle": "Checklist 3 Ngách AI Viral 2026",
+          "rows": [
+            {
+              "label": "Hook đối lập mạnh ngay 0–2 giây",
+              "description": "Nhà nát -> Biệt thự · Câu hỏi What-If sốc",
+              "enabled": true,
+              "animateToggle": true
+            },
+            {
+              "label": "Khóa nhân vật & góc máy cố định",
+              "description": "Chống méo mặt, chuyển cảnh siêu mượt",
+              "enabled": true,
+              "animateToggle": true
+            },
+            {
+              "label": "Âm thanh sạch chuẩn -14 LUFS",
+              "description": "Giọng dẫn rõ hoặc ASMR thuần không nhạc át",
+              "enabled": true,
+              "animateToggle": false
+            }
+          ],
+          "menuPath": "Chọn 1 ngách -> Khóa DNA ảnh -> Gen video -> Hậu kiểm Safe Zone",
+          "stripHud": [
+            "0 LỘ MẶT",
+            "HOOK 0-2S",
+            "KHÓA DNA",
+            "9:16 SẠCH",
+            "-14 LUFS"
+          ]
+        }
+      }
+    },
+    {
+      "label": "00:33-00:40 · Beat The Catch Trung Thực",
+      "card_style": "editorial_catch_stamp",
+      "banner_top": "THE CATCH",
+      "banner_bottom": "Lỗi khiến 80% người làm theo vẫn flop",
+      "show_banner": false,
+      "card_title": "Điểm cần lưu ý",
+      "card_subtitle": "Tránh bị bóp reach vì trùng lặp",
+      "callout_badge": "CẤM COPY Y HỆT",
+      "bullets": [
+        "Không reup nguyên bản — đổi sang bối cảnh Việt Nam",
+        "Thêm cú ngoặt Twist ở 20% cuối video",
+        "Chừa sạch vùng an toàn mép phải và đáy TikTok"
+      ],
+      "highlight_index": 0,
+      "red_flash": false,
+      "narration": "Nhưng điểm cần lưu ý là tuyệt đối không chép y hệt bản gốc. Hãy đổi bối cảnh sang Việt Nam, thêm cú ngoặt bất ngờ ở đoạn cuối để không bị bóp tương tác.",
+      "sfx_cue": "",
+      "editorial": {
+        "headline": "Điểm cần lưu ý",
+        "accentColor": "#EF4444",
+        "bottomCaption": "Học công thức giữ chân, luôn sáng tạo bối cảnh & twist riêng",
+        "catchStamp": {
+          "cardTitle": "Bẫy khiến 80% kênh làm theo bị flop",
+          "cardSubtitle": "Chống trùng lặp thuật toán 2026",
+          "stampText": "CẤM COPY Y HỆT",
+          "caveats": [
+            "Không reup nguyên bản — bản địa hóa bối cảnh Việt Nam",
+            "Đổi kịch bản và thêm cú ngoặt Twist ở 20% cuối",
+            "Giữ sạch Safe Zone mép phải 18% & đáy 25% TikTok"
+          ]
+        }
+      }
+    },
+    {
+      "label": "00:40-00:47 · Outro Poll 1 Chữ Số Bản Địa TikTok",
+      "card_style": "editorial_outro",
+      "banner_top": "",
+      "banner_bottom": "",
+      "show_banner": false,
+      "card_title": "1 What-If · 2 Timelapse",
+      "card_subtitle": "3 Gia Đình & Mèo AI",
+      "callout_badge": "COMMENT 1 · 2 · 3",
+      "bullets": [
+        "Comment 1, 2 hoặc 3 để nhận bộ prompt chi tiết!"
+      ],
+      "highlight_index": 0,
+      "red_flash": false,
+      "narration": "Bạn muốn mình tung bộ prompt chi tiết cho ngách nào trước: số một What-If, số hai Timelapse hay số ba Gia đình và Mèo AI? Lưu lại và bình luận con số bên dưới nhé!",
+      "sfx_cue": "",
+      "editorial": {
+        "accentColor": "#8B5CF6",
+        "bottomCaption": "Comment số 1, 2 hoặc 3 — số nhiều nhất lên ngay Phần 2!",
+        "outro": {
+          "line1": "1 What-If · 2 Timelapse",
+          "line2": "3 Gia Đình & Mèo AI",
+          "ctaPill1": "LƯU LẠI 🔖",
+          "ctaPill2": "COMMENT 1 · 2 · 3 💬",
+          "closingPill": "Số nhiều nhất lên prompt ngay 👋",
+          "deviceFooter": "AI Trend Radar 2026 · 1080×1920 Safe Zone"
+        }
+      }
+    }
+  ],
+  "youtube_title": "Kênh dưới 1K sub vẫn nổ trăm nghìn view: 3 ngách video AI hot nhất cuối 2026 #shorts",
+  "youtube_description": "Tổng hợp 3 ngách video AI không lộ mặt đang có tỷ lệ Breakout cao nhất cuối 2026 (What-If Quốc gia, Timelapse Nhà hoang mini, Mèo & Gia đình AI) cùng công thức làm phiên bản tốt hơn.\n\n#videoai #lamvideoai #xaykenhtiktok #ngachai #ai2026",
+  "tiktok_caption": "Kênh dưới 1K sub vẫn nổ trăm nghìn view nhờ 3 ngách AI này! Chọn 1, 2 hay 3?",
+  "hashtags": [
+    "videoai",
+    "lamvideoai",
+    "xaykenhtiktok",
+    "ngachai",
+    "ai2026"
+  ],
+  "keyword_comment_prompt": "Comment 1 (What-If), 2 (Timelapse) hoặc 3 (Gia đình/Mèo AI)",
+  "seeding_24h_plan": [
+    "Ghim bình luận đầu tiên: '1 = Bộ prompt Stickman What-If | 2 = Bộ prompt Timelapse Nhà hoang | 3 = Bộ prompt Mèo & Gia đình AI — bạn chọn số mấy?'",
+    "Thả tim và trả lời trực tiếp các bình luận chọn 1/2/3 trong 2 giờ đầu để đẩy tương tác.",
+    "Tổng hợp lựa chọn nhiều nhất sau 24h để ra ngay video Phần 2 chia sẻ bộ prompt thực chiến."
+  ],
+  "avatar_image": null,
+  "proof_image": null,
+  "tts_provider": "edge",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "renderer": "remotion",
+  "visual_theme": "editorial",
+  "accent_color": "#8B5CF6",
+  "topic_pill": "3 Ngách Video AI 2026",
+  "topic_icon": "🚀",
+  "cover_poster": {
+    "appBadge": "AI Trend Radar · 12/2026",
+    "appIcon": "🚀",
+    "headlineLine1": "KÊNH DƯỚI 1K SUB",
+    "headlineLine2": "3 NGÁCH VIDEO AI",
+    "headlineLine3": "NỔ TRĂM NGÀN VIEW",
+    "headlineAccentLine": 2,
+    "ribbonText": "WHAT-IF · TIMELAPSE · AI STORY",
+    "accentColor": "#8B5CF6",
+    "proofTags": [
+      {
+        "tag": "WHAT-IF",
+        "title": "923K view · 118x",
+        "color": "#38BDF8"
+      },
+      {
+        "tag": "TIMELAPSE",
+        "title": "Breakout 1.034x",
+        "color": "#FACC15"
+      },
+      {
+        "tag": "AI STORY",
+        "title": "VN 154 sub -> 31K",
+        "color": "#EC4899"
+      }
+    ]
+  },
+  "is_ai_generated": true,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ]
+}
