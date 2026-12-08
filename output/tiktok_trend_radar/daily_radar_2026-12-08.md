@@ -1,13 +1,13 @@
 # Daily AI Viral Trend Radar — 2026-12-08 (`$0` Free Combo)
 
-> **Thời điểm quét:** `2026-12-08 13:47:47` · **Tổng mục thô:** `86` · **Đã lọc nhiễu:** `1` · **Top cơ hội:** `15`
+> **Thời điểm quét:** `2026-12-08 13:58:36` · **Tổng mục thô:** `231` · **Đã lọc nhiễu:** `13` · **Top cơ hội:** `20`
 
 ## 1. Trạng thái Nguồn Dữ liệu Miễn phí (Lớp 1 & Lớp 2)
 
 | Nguồn | Trạng thái |
 |---|---|
 | `youtube_rss` | OK (11/11 kênh, 83 video <= 21 ngày, lỗi: 0) |
-| `youtube_api` | SKIPPED (chưa cấu hình YOUTUBE_RADAR_API_KEY trong tiktok_trend_radar_bot/.env) |
+| `youtube_api` | OK (145 Shorts/short videos từ 10 từ khóa, ~1006 units) |
 | `google_trends_rss` | OK (2/2 quốc gia: VN, US) |
 | `google_news_rss` | OK (12 tín hiệu tin tức AI video từ 2 truy vấn) |
 | `hackernews_api` | OK (2 tín hiệu công nghệ/model AI mới trong 14 ngày) |
@@ -17,31 +17,33 @@
 
 | Nhóm định dạng (Archetype) | Số cơ hội lọt Top |
 |---|---:|
-| `ai_tool_workflow_carousel` | **6** |
-| `stickman_what_if_story` | **3** |
-| `faceless_explainer_3d_2d` | **3** |
-| `pov_history_cinema_ai` | **2** |
-| `ai_daily_life_family` | **1** |
+| `ai_daily_life_family` | **7** |
+| `stickman_what_if_story` | **6** |
+| `miniature_asmr_timelapse` | **2** |
+| `general_ai_viral` | **2** |
+| `faceless_explainer_3d_2d` | **1** |
+| `ai_tool_workflow_carousel` | **1** |
+| `impossible_asmr_visual` | **1** |
 
 ## 3. Top Cơ hội AI Viral Đáng Làm Phiên bản Tốt Hơn
 
 | # | Điểm | Nguồn | Tiêu đề & Kênh | Chỉ số nổi bật | Xưởng dựng khớp sẵn |
 |---:|---:|---|---|---|---|
-| 1 | **74.8** | `youtube_rss` | [Kling AI Integrates Dolby Vision for AI Video Creation](https://www.youtube.com/watch?v=Yr-UojtUttc) (`@Kling_AI`) | 313,457 views · Outlier `7.93x` · `1,962` v/h | AI Tool / New Model / Open-Source Workflow Breakdown |
-| 2 | **73.7** | `youtube_rss` | [What If You Became a Supervillain?](https://www.youtube.com/watch?v=p9iGTO9H8tY) (`@stickknowsmedia`) | 141,781 views · Breakout `28.4x` · Outlier `11.76x` · `1,500` v/h | Stickman What-If / Survival / History Storytelling |
-| 3 | **70.4** | `youtube_rss` | [Rescued Dog Gets New Front Legs 😥](https://www.youtube.com/shorts/1iKJElCong0) (`@ZackDFilms`) | 8,653,477 views · Outlier `2.88x` · `148,456` v/h | Faceless Visual Explainer / Curiosity / Finance |
-| 4 | **67.9** | `youtube_rss` | [What If the Speed of Light Was 30 MPH?](https://www.youtube.com/watch?v=COmlJ63sGY8) (`@IfverseTales`) | 137,604 views · Breakout `2.3x` · Outlier `6.96x` · `342` v/h | Stickman What-If / Survival / History Storytelling |
-| 5 | **67.0** | `tiktok_browser` | [Video AI đời thường gia đình nổi bật trên lưới @linhmitdaily (Latest #3)](https://www.tiktok.com/@linhmitdaily) (`@linhmitdaily`) | 156,400 views · Breakout `2.9x` · Outlier `55.96x` | AI Daily Life / Family / Animal Micro-Comedy |
-| 6 | **66.0** | `tiktok_browser` | [Hướng dẫn tạo ngách YT triệu view trên Claude - kèm skill miễn phí](https://www.tiktok.com/@hieuanca#claude_yt_skill) (`@hieuanca`) | 59,500 views · Breakout `0.3x` · Outlier `63.98x` | AI Tool / New Model / Open-Source Workflow Breakdown |
-| 7 | **65.4** | `youtube_rss` | [Could An Obese Goalie Block Every Shot? 🤨](https://www.youtube.com/shorts/2rt1Xr8uvUI) (`@ZackDFilms`) | 4,887,266 views · Outlier `1.62x` · `81,063` v/h | Faceless Visual Explainer / Curiosity / Finance |
-| 8 | **63.8** | `youtube_rss` | [How to Make Realistic AI Videos (Seedance 2.5)](https://www.youtube.com/watch?v=BOk4ltxJGHc) (`@RunwayML`) | 12,693 views · Outlier `4.73x` · `70` v/h | AI Tool / New Model / Open-Source Workflow Breakdown |
-| 9 | **60.8** | `youtube_rss` | [They Rejected Him as Too Weak For WW1 #shorts](https://www.youtube.com/shorts/1l8M4cPhx9Y) (`@HistoryBypass`) | 140,585 views · Outlier `3.50x` · `902` v/h | POV History / Cinematic AI Micro-Story |
-| 10 | **59.9** | `youtube_rss` | [What If You Were a Detective With Infinite IQ?](https://www.youtube.com/watch?v=xuHviC2kjLU) (`@stickknowsmedia`) | 26,228 views · Breakout `5.2x` · Outlier `2.18x` · `147` v/h | Stickman What-If / Survival / History Storytelling |
-| 11 | **58.1** | `youtube_rss` | [Here’s How to Cut Your Seedance 2.5 Costs in Half](https://www.youtube.com/watch?v=jrXoCIkLgrc) (`@CuriousRefuge`) | 25,331 views · Outlier `2.77x` · `79` v/h | Faceless Visual Explainer / Curiosity / Finance |
-| 12 | **58.0** | `youtube_rss` | [Meet Kling Image 4.0](https://www.youtube.com/watch?v=N2vkFjJO0Ek) (`@Kling_AI`) | 99,226 views · Outlier `2.51x` · `205` v/h | AI Tool / New Model / Open-Source Workflow Breakdown |
-| 13 | **57.9** | `youtube_rss` | [How to Make Pro-Level AI Animation (Complete Guide)](https://www.youtube.com/watch?v=dRDU8HXVzi8) (`@CuriousRefuge`) | 21,541 views · Outlier `2.36x` · `86` v/h | AI Tool / New Model / Open-Source Workflow Breakdown |
-| 14 | **57.2** | `youtube_rss` | [Mussolini Said Win or Die #shorts](https://www.youtube.com/shorts/MdP4Mr53jNo) (`@HistoryBypass`) | 87,440 views · Outlier `2.17x` · `1,374` v/h | POV History / Cinematic AI Micro-Story |
-| 15 | **56.2** | `youtube_rss` | [Seedance Goes VR & ByteDance Drops a Vision Pro Killer!](https://www.youtube.com/watch?v=sFlaQb9MKao) (`@theoreticallymedia`) | 77,836 views · Outlier `1.64x` · `598` v/h | AI Tool / New Model / Open-Source Workflow Breakdown |
+| 1 | **86.3** | `youtube_api` | [What If You Were Born in Pakistan? 🇵🇰 #shorts #animation #pakistan #viral](https://www.youtube.com/watch?v=9S_j206AbxM) (`Stick Verse`) | 255,377 views · Breakout `32.7x` · `1,256` v/h | Stickman What-If / Survival / History Storytelling |
+| 2 | **85.8** | `youtube_api` | [What If You Were Born in Bangladesh? 🇧🇩 -#shorts #bangladesh #viral #animation](https://www.youtube.com/watch?v=LllUasB7Qyw) (`Stick Verse`) | 923,665 views · Breakout `118.4x` · `4,135` v/h | Stickman What-If / Survival / History Storytelling |
+| 3 | **80.8** | `youtube_api` | [Abandoned Farmhouse to Dream Home! 🏡✨ Renovation farmhouse - Timelapse](https://www.youtube.com/shorts/3hQEkWxjRpk) (`Mono Build`) | 88,568 views · Breakout `141.0x` · `4,129` v/h | AI Miniature Construction ASMR / Timelapse |
+| 4 | **79.3** | `youtube_api` | [Cấm nói chuyện  Con ong không biết luật 🐝 #Shorts](https://www.youtube.com/shorts/DYGwu8B9Z94) (`Anh thợ Bee`) | 749,645 views · Breakout `334.7x` · `3,998` v/h | Stickman What-If / Survival / History Storytelling |
+| 5 | **78.0** | `youtube_api` | [Chụp ảnh gia đình, kiểu gì cũng có người nhắm mắt 📸 #Shorts](https://www.youtube.com/shorts/vDMkByXTbgY) (`Anh thợ Bee`) | 289,654 views · Breakout `129.3x` · `2,455` v/h | Stickman What-If / Survival / History Storytelling |
+| 6 | **76.7** | `youtube_api` | [The Tiny Gift That Made Mom Cry ❤️🐱 #shorts](https://www.youtube.com/shorts/p12NrIU_-80) (`Shadow Paws`) | 182,837 views · Breakout `189.5x` · `4,516` v/h | AI Daily Life / Family / Animal Micro-Comedy |
+| 7 | **76.5** | `youtube_api` | [This Tiny Kitten Made a Star for Mom… 🌟🥺 #shorts](https://www.youtube.com/shorts/zt3cbDHA_ts) (`Shadow Paws`) | 39,160 views · Breakout `40.6x` · `449` v/h | AI Daily Life / Family / Animal Micro-Comedy |
+| 8 | **75.4** | `youtube_api` | [🎁 सच्ची दोस्ती का अनमोल तोहफ़ा ❤️ #story #mhacommunity #montage #aivideo #aishorts #ai #storytelling](https://www.youtube.com/watch?v=hvPigyyGR_s) (`@aicreator-n1i`) | 384,107 views · Breakout `72.1x` · `1,312` v/h | General AI / Short-Form Viral Format |
+| 9 | **75.3** | `youtube_api` | [पल पर खड़ा दूसरा फौजी फौजी #indian#army #story#ai#shorts#montegem#storytelling#Ramayana#viral](https://www.youtube.com/watch?v=g4flPhB-CrA) (`Ai Bhaox`) | 800,786 views · Breakout `13.2x` · `6,373` v/h | Faceless Visual Explainer / Curiosity / Finance |
+| 10 | **75.0** | `youtube_api` | [Builder vs Consumer🔧One job, one pipe… what if it gets cut? #shorts #discipline #mindset #motivation](https://www.youtube.com/shorts/t_a0TgXJocw) (`Slow Mind `) | 175,361 views · Breakout `46.6x` · `1,573` v/h | Stickman What-If / Survival / History Storytelling |
+| 11 | **74.8** | `youtube_rss` | [Kling AI Integrates Dolby Vision for AI Video Creation](https://www.youtube.com/watch?v=Yr-UojtUttc) (`@Kling_AI`) | 313,457 views · Outlier `7.93x` · `1,960` v/h | AI Tool / New Model / Open-Source Workflow Breakdown |
+| 12 | **74.7** | `youtube_api` | [From Trash to Paradise Between Two Houses in 15 Seconds! 😱 #backyardtransformation #gardenmakeover](https://www.youtube.com/shorts/mK3a8nKAQpw) (`Rinas Reborn`) | 26,388 views · Breakout `1014.9x` · `1,105` v/h | AI Miniature Construction ASMR / Timelapse |
+| 13 | **74.5** | `youtube_api` | [Part 1🦁 SHERU ❤️ NITHYA – A Beautiful Love Story Begins! 😍💖 - Tamil AI Animation](https://www.youtube.com/watch?v=af25kGmfoJk) (`VasanthVerse`) | 862,725 views · Breakout `33.8x` · `6,185` v/h | General AI / Short-Form Viral Format |
+| 14 | **74.4** | `youtube_api` | [അച്ഛന്റെ ചെരിപ്പ് മോഷ്ടിച്ച പൂച്ചക്കുട്ടി 😂🐱 #Shorts #KidsStories #aicat](https://www.youtube.com/shorts/JMMef-YdIdo) (`Mallu Cat Stories`) | 74,157 views · Breakout `27.0x` · `530` v/h | AI Daily Life / Family / Animal Micro-Comedy |
+| 15 | **73.7** | `youtube_rss` | [What If You Became a Supervillain?](https://www.youtube.com/watch?v=p9iGTO9H8tY) (`@stickknowsmedia`) | 141,816 views · Breakout `28.4x` · Outlier `11.76x` · `1,498` v/h | Stickman What-If / Survival / History Storytelling |
 
 ## 4. Kết quả Kiểm chứng Lớp 2 trên TikTok (Quan sát Trực tiếp)
 
@@ -71,9 +73,9 @@
 - [`google_news_rss` · `VN`] [Exolyt – Nền tảng phân tích TikTok, lắng nghe mạng xã hội và theo dõi xu hướng - quasa.io](https://news.google.com/rss/articles/CBMiowFBVV95cUxQTDVlQXBsMDNrblNlQi1jeVNGWE81aHA2RnBiYW5TYkZ5bXp3ZlpraXNGbk95eWdpRGIwWEs2Y0hpTGdteVE3eTVpZW84S0lBWjNBd1F5SVFvYzA1dnJ5Vk41djU4MnFzX2tPdG9zTHhCSzFGMXNjY3lrVm9pM2VKNGRqUEhVem1sR2FQcTVIaGJUUDdkSjhEZ21pMmEyV3JXRWRJ?oc=5)
 - [`google_news_rss` · `VN`] [Top 5 xu hướng ẩm thực trên TikTok: Hàng triệu clip gắn thẻ "review" - Tin tức 24h](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUDljaUVCSXRUQTJwN3JXTzNHVlNycHdRWHhCcXdGdWFxVUV5UHQtZGRnYy0xUWVKX3BiX2hROFJSSGJzOVpvbDhqUU81UnRlUmptcUo1c0d1RjdFZTNxdGJKcHJRNENreWw3Szd4dTRicTdETXRxdDhuSWJlZXltSVdtTmI4V0tab1VYamUwV0k2V0xqbGtMWVdlTFZhWkFvYXQwdVl4bjBfa2w2WjkwVlJHbnMwX2s3QWF6SVdkZjBGUE0?oc=5)
 - [`google_news_rss` · `VN`] [Báo cáo Video Commerce và AI Video 2026: 50+ số liệu về tương lai thương mại điện tử - Brands Vietnam](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcHhIakw4Q0s4andDLUN4SlRtdjdHZjlmQnBuanRDb3Q5ZWI1enpWUTJ0Mjhsc3h0VC1Da1dVNHF3TWdsMjUtRElLbUVpdUkxNTk4VXRiMkU1YU94Q0l1TGJ5d1pxQllnZGNIYXdQaFgxWWNEM2RqalZoeWpqZi1xaHNtU2F1M1F2cksxaXpYMlp2NkNtempUVjVRUWJfSDdQMUNFU3RlYS05QjRXMmJaSGRTUmY5bEV4bWR3Q0VuNFhrQQ?oc=5)
-- [`google_news_rss` · `VN`] [Xem video nội dung chất lượng cao trên TikTok trở thành xu hướng - Vietnam+ (VietnamPlus)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3ltd1NoRjA2Rk9NYXVLbnN2U19pU0doVF9RcWd3UXQxcGZFWnBPNm9kQXJaeHJpbmtaMk0wdC1nMnNFb19NUnZ6aDNOQWdYMW9YOFBiNG9QeUJuZVNMQlpqZUU1SEdvUmlNS3BIU21EbFRoWVFrMk5rRnJVUUE0MHVlQVgwQU5mYWJ4cGU2d3VmWGhGclpBc1g1dGJXcGk0cXI4VEtfdDhyUXc?oc=5)
+- [`google_news_rss` · `VN`] [TikTok ra mắt bộ công cụ AI mới hỗ trợ tạo quảng cáo tự động cho Marketer - Advertising Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHZ1TnRQeUFOanhPOUk3aTlpQnZ3YXFfYzBIQkhMMFBVdmJkV1lQR21pbW90RHRlR1ZTc2VsTldTemk1eDlTdVQ0WXlPZTZ5T2RTcjZhcGFFLURUelBEeGNVMW11Wmc1dnBqWnZ0aGlyVmpDR3kycG1rcC0tV0VLOXdNbGsyYUdXTG1GQXVzbGd2Yk5aanpIR1QzTUtHMUFnSXZ0QzF4bFB4dHhnZFd1NTkyNlY?oc=5)
 
 ## 6. Bối cảnh Tìm kiếm Vĩ mô (Google Trends RSS — Tham khảo Bắt Trend VN/US)
 
 - **VN:** vũ trụ (100+) · sĩ quan (2000+) · tố tụng hình sự (200+) · bệnh viện (1000+) · an ninh (2000+) · tổng thống ukraina (100+) · pelicans vs warriors (100+) · gsw (200+)
-- **US:** lily collins (200+) · ron perlman (100+) · perijove (500+) · sam altman (2000+) · matt damon (2000+) · parenting (200+) · bekir bozdağ (200+) · rockstar games (500+)
+- **US:** gta 6 playstation 5 neural rendering (100+) · lily collins (200+) · ron perlman (100+) · perijove (500+) · bekir bozdağ (200+) · parenting (200+) · rockstar games (1000+) · miami vice (200+)
