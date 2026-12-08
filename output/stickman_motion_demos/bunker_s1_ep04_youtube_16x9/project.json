@@ -1,0 +1,987 @@
+{
+  "slug": "bunker_s1_ep04_youtube_16x9",
+  "title": "Hầm Trú Ẩn Số 7 · Tập 4: Phòng Thẩm Vấn Đôi — Hợp Tác Hay Phản Bội?",
+  "era_badge": "HẦM TRÚ ẨN SỐ 7 · NGÀY 04",
+  "thumbnail_headline": "HỢP TÁC HAY PHẢN BỘI?",
+  "thumbnail_subline": "36 NGƯỜI · VÁN CỜ TÂM LÝ TÀN KHỐC NHẤT",
+  "ratio": "16:9-hd",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "fps": 60,
+  "boil_on_2s": false,
+  "supersample": 1,
+  "silence_before_twist": true,
+  "canvas_theme": "bunker_series",
+  "series_tag": "HẦM TRÚ ẨN SỐ 7",
+  "episode_label": "TẬP 4/7",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "role": "hook",
+      "year_tag": "NGÀY 04 · 09:00 · PHÒNG THẨM VẤN ĐÔI",
+      "headline": "HỢP TÁC HAY PHẢN BỘI?",
+      "narration": "Ngày thứ tư trong hầm trú ẩn mười tỷ: ba mươi sáu người bị chia từng cặp bước vào phòng kính cách âm. Trước mặt mỗi người chỉ có hai nút: hợp tác hoặc phản bội — và chỉ một cái bấm tay có thể xóa sổ cả hai!",
+      "caption": "36 người chia cặp vào phòng kính cách âm!\nChỉ 2 nút: HỢP TÁC hay PHẢN BỘI!",
+      "background": "bunker_interrogation",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 260,
+          "end_x": 290,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "focused",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 720,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "bully_42",
+          "role_label": "42",
+          "costume": "bully_42",
+          "facing": -1,
+          "scale": 1.08,
+          "start_x": 740,
+          "end_x": 710,
+          "ground_offset_y": 0,
+          "action": "smirk_provoke",
+          "emotion": "smug",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 290,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "choice_pedestals",
+          "x": 500.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "HỢP TÁC|PHẢN BỘI",
+          "state": "normal"
+        }
+      ],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.0,
+        "end_zoom": 1.06,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "rule_chime_reveal",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.2,
+      "focus_keywords": [
+        "36",
+        "hợp",
+        "tác",
+        "phản",
+        "bội"
+      ],
+      "visual_cue": {
+        "room": "bunker_interrogation",
+        "clock_text": "03:00 PHÚT ĐẤU TRÍ",
+        "survivors_start": 36,
+        "survivors_end": 36,
+        "hud_widget": "dilemma_matrix",
+        "alert_level": 0.4,
+        "wristbands": {
+          "hero_07": "green",
+          "bully_42": "amber"
+        },
+        "cover_spec": {
+          "room": "bunker_interrogation",
+          "room_cue": {
+            "alert_level": 0.55
+          },
+          "banner_type": "custom",
+          "accent": "#10b981",
+          "banner_big": "[HỢP TÁC]  VS  [PHẢN BỘI]",
+          "banner_sub": "CẢ HAI CÙNG PHẢN BỘI = LOẠI CẢ HAI NGAY!",
+          "actors": [
+            {
+              "xFracP": 0.28,
+              "xFracL": 0.26,
+              "facing": 1,
+              "costume": "hero_07",
+              "roleLabel": "07",
+              "action": "idle_talk",
+              "emotion": "focused",
+              "handProp": "none",
+              "wristband": "green",
+              "lookDx": 260
+            },
+            {
+              "xFracP": 0.72,
+              "xFracL": 0.74,
+              "facing": -1,
+              "costume": "bully_42",
+              "roleLabel": "42",
+              "action": "smirk_provoke",
+              "emotion": "fierce",
+              "handProp": "none",
+              "wristband": "red",
+              "lookDx": -260,
+              "emote": "spark"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene_id": 2,
+      "role": "setup",
+      "year_tag": "LUẬT CHƠI THẾ LƯỠNG NAN TÙ NHÂN",
+      "headline": "CẢ HAI PHẢN BỘI = CÙNG LOẠI!",
+      "narration": "Luật chơi cực kỳ ác hiểm: cả hai chọn hợp tác thì cùng qua ải. Một người phản bội, kẻ phản lấy thẻ miễn tử còn người kia bị loại! Nhưng nếu cả hai cùng bấm phản bội, cả hai bị trục xuất ngay lập tức!",
+      "caption": "1 phản bội: lấy thẻ miễn tử, loại người kia!\nCả 2 cùng phản bội: LOẠI CẢ HAI NGAY!",
+      "background": "bunker_interrogation",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "npc_a",
+          "role_label": "12",
+          "costume": "npc_blue",
+          "facing": 1,
+          "scale": 1.0,
+          "start_x": 275,
+          "end_x": 290,
+          "ground_offset_y": 0,
+          "action": "panic_scream",
+          "emotion": "shocked",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 710,
+          "look_target_y": null,
+          "emote": "exclaim",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "npc_b",
+          "role_label": "27",
+          "costume": "npc_slate",
+          "facing": -1,
+          "scale": 1.0,
+          "start_x": 725,
+          "end_x": 710,
+          "ground_offset_y": 0,
+          "action": "panic_scream",
+          "emotion": "shocked",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 290,
+          "look_target_y": null,
+          "emote": "exclaim",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "choice_pedestals",
+          "x": 500.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "HỢP TÁC|PHẢN BỘI",
+          "state": "normal"
+        }
+      ],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.0,
+        "end_zoom": 1.07,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "clock_tick_echo",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.5,
+      "focus_keywords": [
+        "miễn",
+        "tử",
+        "cả",
+        "hai",
+        "loại"
+      ],
+      "visual_cue": {
+        "room": "bunker_interrogation",
+        "clock_text": "CẶP #01 · ĐANG CHỌN",
+        "survivors_start": 36,
+        "survivors_end": 32,
+        "drop_at_u": 0.68,
+        "hud_widget": "dilemma_matrix",
+        "alert_level": 0.55,
+        "wristbands": {
+          "npc_a": "red",
+          "npc_b": "red"
+        }
+      }
+    },
+    {
+      "scene_id": 3,
+      "role": "setup",
+      "year_tag": "10:40 · MINH CHỌN THẲNG HÙNG (#42)!",
+      "headline": "QUYẾT ĐỊNH ĐIÊN RỒ CỦA MINH!",
+      "narration": "Cả sảnh há hốc mồm khi Minh không chọn Linh, mà bước thẳng vào phòng kính cùng kẻ thù số một là Hùng! Minh hiểu rõ: nếu để Hùng bắt cặp với người yếu, hắn sẽ lừa lấy thẻ miễn tử và bất tử đến tận ngày cuối!",
+      "caption": "Minh bất ngờ chọn thẳng Hùng (#42) vào phòng!\nChặn đứng đường Hùng lừa lấy thẻ miễn tử!",
+      "background": "bunker_hall",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.06,
+          "start_x": 260,
+          "end_x": 420,
+          "ground_offset_y": 0,
+          "action": "walk",
+          "emotion": "fierce",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 710,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "medic_19",
+          "role_label": "19",
+          "costume": "medic_19",
+          "facing": 1,
+          "scale": 0.96,
+          "start_x": 150,
+          "end_x": 200,
+          "ground_offset_y": 0,
+          "action": "step_back_guard",
+          "emotion": "shocked",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 420,
+          "look_target_y": null,
+          "emote": "exclaim",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "bully_42",
+          "role_label": "42",
+          "costume": "bully_42",
+          "facing": -1,
+          "scale": 1.1,
+          "start_x": 760,
+          "end_x": 680,
+          "ground_offset_y": 0,
+          "action": "smirk_provoke",
+          "emotion": "smug",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 420,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [],
+      "camera": {
+        "start_x": 490,
+        "end_x": 515,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.0,
+        "end_zoom": 1.08,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "war_drum_boom",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.4,
+      "focus_keywords": [
+        "Minh",
+        "Hùng",
+        "miễn",
+        "tử"
+      ],
+      "visual_cue": {
+        "room": "bunker_hall",
+        "door_mode": "locked_red",
+        "clock_text": "LƯỢT ĐỐI ĐẦU: #07 VS #42",
+        "survivors_start": 32,
+        "survivors_end": 26,
+        "drop_at_u": 0.4,
+        "hud_widget": "bunker_intro_board",
+        "prize_label": "TRẬN ĐẤU TÂM LÝ: #07 VS #42",
+        "sub_metric": "CHẶN HÙNG CƯỚP THẺ MIỄN TỬ TRƯỚC NGÀY 5!",
+        "alert_level": 0.45,
+        "wristbands": {
+          "hero_07": "green",
+          "medic_19": "green",
+          "bully_42": "amber"
+        }
+      }
+    },
+    {
+      "scene_id": 4,
+      "role": "escalation",
+      "year_tag": "02:30 CÒN LẠI · MÀN KỊCH CỦA HÙNG",
+      "headline": "HÙNG THỀ SẼ BẤM HỢP TÁC!",
+      "narration": "Bên kia lớp kính, Hùng giơ hai tay lên đầu tỏ vẻ chân thành: chúng ta đều biết nếu tôi phản bội thì anh cũng bấm phản bội để kéo tôi chết chung! Tốt nhất cả hai cùng bấm nút xanh hợp tác cho an toàn!",
+      "caption": "Hùng giơ tay thề: 'Cả hai cùng bấm HỢP TÁC!'\nMinh im lặng nhìn kỹ ánh mắt bên kia kính!",
+      "background": "bunker_interrogation",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 285,
+          "end_x": 295,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "focused",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 710,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "bully_42",
+          "role_label": "42",
+          "costume": "bully_42",
+          "facing": -1,
+          "scale": 1.08,
+          "start_x": 715,
+          "end_x": 705,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "smug",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 295,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "choice_pedestals",
+          "x": 500.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "HỢP TÁC|PHẢN BỘI",
+          "state": "normal"
+        }
+      ],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.0,
+        "end_zoom": 1.08,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "heartbeat_pulse",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.2,
+      "focus_keywords": [
+        "Hùng",
+        "nút",
+        "xanh",
+        "hợp",
+        "tác"
+      ],
+      "visual_cue": {
+        "room": "bunker_interrogation",
+        "clock_text": "01:45 CÒN LẠI",
+        "survivors_start": 26,
+        "survivors_end": 26,
+        "hud_widget": "prize_math_split",
+        "left_card": {
+          "title": "LỜI HÙNG NÓI",
+          "big": "HỢP TÁC",
+          "sub": "Tỏ vẻ thật lòng 100%",
+          "color": "#10b981"
+        },
+        "right_card": {
+          "title": "THỰC TÂM HÙNG?",
+          "big": "PHẢN BỘI?",
+          "sub": "Đổi nút ở giây cuối?",
+          "color": "#ef4444"
+        },
+        "alert_level": 0.45,
+        "wristbands": {
+          "hero_07": "green",
+          "bully_42": "amber"
+        }
+      }
+    },
+    {
+      "scene_id": 5,
+      "role": "escalation",
+      "year_tag": "00:45 CÒN LẠI · PHÁT HIỆN ĐÁNG NGỜ!",
+      "headline": "MÀN CHẮN ĐEN SẼ CHE KÍN Ở 10s CUỐI!",
+      "narration": "Cú ngoặt bất ngờ giữa ván cờ! Loa phòng bỗng thông báo: đúng mười giây cuối, tấm kính giữa sẽ tự động mờ đục để hai người không thấy tay đối phương! Hùng lập tức nhếch mép — hắn thừa thời gian lật kèo sang nút đỏ!",
+      "caption": "10 giây cuối vách kính sẽ tự động mờ đục!\nHùng nhếch mép — chuẩn bị lật kèo nút ĐỎ!",
+      "background": "bunker_interrogation",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 295,
+          "end_x": 295,
+          "ground_offset_y": 0,
+          "action": "step_back_guard",
+          "emotion": "shocked",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 705,
+          "look_target_y": null,
+          "emote": "sweat",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "bully_42",
+          "role_label": "42",
+          "costume": "bully_42",
+          "facing": -1,
+          "scale": 1.08,
+          "start_x": 705,
+          "end_x": 690,
+          "ground_offset_y": 0,
+          "action": "smirk_provoke",
+          "emotion": "fierce",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 295,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "choice_pedestals",
+          "x": 500.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "HỢP TÁC|PHẢN BỘI",
+          "state": "normal"
+        }
+      ],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.02,
+        "end_zoom": 1.12,
+        "shake_intensity": 9.0,
+        "shake_start_sec": 2.0,
+        "shake_duration_sec": 0.7
+      },
+      "sfx": "alarm_siren_burst",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.5,
+      "focus_keywords": [
+        "10",
+        "mờ",
+        "đục",
+        "lật",
+        "kèo"
+      ],
+      "visual_cue": {
+        "room": "bunker_interrogation",
+        "clock_text": "00:42 · KÍNH SẮP MỜ!",
+        "survivors_start": 26,
+        "survivors_end": 26,
+        "hud_widget": "dilemma_matrix",
+        "alert_level": 0.72,
+        "wristbands": {
+          "hero_07": "amber",
+          "bully_42": "amber"
+        }
+      }
+    },
+    {
+      "scene_id": 6,
+      "role": "escalation",
+      "year_tag": "00:20 CÒN LẠI · ĐỒNG HỒ ĐẾM NGƯỢC",
+      "headline": "NGÓN TAY HÙNG NHÍCH SANG NÚT ĐỎ!",
+      "narration": "Còn hai mươi giây! Mồ hôi lăn dài trên thái dương Minh. Nếu Minh bấm xanh, hắn lật đỏ sẽ loại ngay Minh! Còn nếu Minh bấm đỏ mà hắn cũng bấm đỏ, cả hai bay màu khỏi mười tỷ!",
+      "caption": "Còn 20 giây — Minh đứng trước thế tử!\nBấm xanh dễ bị đâm lưng, bấm đỏ dễ chết chung!",
+      "background": "bunker_interrogation",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 295,
+          "end_x": 310,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "worried",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 685,
+          "look_target_y": null,
+          "emote": "sweat",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "bully_42",
+          "role_label": "42",
+          "costume": "bully_42",
+          "facing": -1,
+          "scale": 1.08,
+          "start_x": 690,
+          "end_x": 675,
+          "ground_offset_y": 0,
+          "action": "smirk_provoke",
+          "emotion": "fierce",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 310,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "choice_pedestals",
+          "x": 500.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "HỢP TÁC|PHẢN BỘI",
+          "state": "normal"
+        }
+      ],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.04,
+        "end_zoom": 1.1,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "heartbeat_pulse",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 9.5,
+      "focus_keywords": [
+        "20",
+        "xanh",
+        "đỏ",
+        "chết"
+      ],
+      "visual_cue": {
+        "room": "bunker_interrogation",
+        "clock_text": "00:18 · TÍCH TẮC!",
+        "survivors_start": 26,
+        "survivors_end": 26,
+        "hud_widget": "bunker_intro_board",
+        "prize_label": "00:18 GIÂY CUỐI CÙNG",
+        "sub_metric": "KÍNH ĐANG CHUYỂN MỜ — HÙNG SẼ BẤM NÚT NÀO?",
+        "alert_level": 0.75,
+        "wristbands": {
+          "hero_07": "amber",
+          "bully_42": "amber"
+        }
+      }
+    },
+    {
+      "scene_id": 7,
+      "role": "climax",
+      "year_tag": "00:08 CÒN LẠI · MÀN KÍNH ĐÓNG KÍN",
+      "headline": "HÙNG BẤM PHẢN BỘI HAY HỢP TÁC?!",
+      "narration": "Bảy giây cuối! Vách kính chuyển mờ hoàn toàn! Đúng giây thứ năm, Minh cố tình nói vọng thật to qua loa: tôi vừa bấm nút đỏ rồi đấy Hùng, nếu anh không đổi sang xanh thì cả hai cùng bị loại!",
+      "caption": "Giây thứ 5, Minh hét lớn qua kính mờ:\n'Tôi đã bấm PHẢN BỘI — anh có dám chết chung?'",
+      "background": "bunker_interrogation",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.05,
+          "start_x": 310,
+          "end_x": 325,
+          "ground_offset_y": 0,
+          "action": "push_alarm_button",
+          "emotion": "fierce",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 675,
+          "look_target_y": null,
+          "emote": "exclaim",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "bully_42",
+          "role_label": "42",
+          "costume": "bully_42",
+          "facing": -1,
+          "scale": 1.08,
+          "start_x": 675,
+          "end_x": 675,
+          "ground_offset_y": 0,
+          "action": "panic_scream",
+          "emotion": "shocked",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 325,
+          "look_target_y": null,
+          "emote": "sweat",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_type": "choice_pedestals",
+          "x": 500.0,
+          "y_offset": 0.0,
+          "end_x": null,
+          "scale": 1.0,
+          "label": "HỢP TÁC|PHẢN BỘI",
+          "state": "normal"
+        }
+      ],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.06,
+        "end_zoom": 1.13,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "clock_tick_echo",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 10.2,
+      "focus_keywords": [
+        "5",
+        "đỏ",
+        "chết",
+        "chung"
+      ],
+      "visual_cue": {
+        "room": "bunker_interrogation",
+        "clock_text": "00:05 · ĐÒN TÂM LÝ!",
+        "survivors_start": 26,
+        "survivors_end": 26,
+        "hud_widget": "bunker_intro_board",
+        "prize_label": "00:05 · ĐÒN TÂM LÝ!",
+        "sub_metric": "“TÔI ĐÃ BẤM ĐỎ RỒI — ANH DÁM BẤM ĐỎ KHÔNG?”",
+        "alert_level": 0.85,
+        "wristbands": {
+          "hero_07": "amber",
+          "bully_42": "amber"
+        }
+      }
+    },
+    {
+      "scene_id": 8,
+      "role": "twist",
+      "year_tag": "00:00 · LẬT BÀI NGỬA CHẤN ĐỘNG!",
+      "headline": "MINH BẤM XANH — ÉP HÙNG BẤM XANH!",
+      "narration": "Hết giờ! Đèn kết quả bật sáng: CẢ HAI ĐỀU HỢP TÁC! Hóa ra Minh không hề bấm đỏ — cậu biết kẻ tham tiền như Hùng sợ bị loại nhất, nên dọa bấm đỏ để ép Hùng hoảng hồn đổi vội về nút xanh ở giây thứ hai! Cả hai cùng sống, và Hùng trắng tay không có thẻ miễn tử!",
+      "caption": "Minh dọa bấm ĐỎ để ép Hùng sợ chết chung đổi sang XANH!\nMinh sống sót — Hùng trắng tay mất thẻ miễn tử!",
+      "background": "bunker_twist_blueprint",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.05,
+          "start_x": 300,
+          "end_x": 340,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "proud",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 680,
+          "look_target_y": null,
+          "emote": "spark",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "bully_42",
+          "role_label": "42",
+          "costume": "bully_42",
+          "facing": -1,
+          "scale": 1.08,
+          "start_x": 690,
+          "end_x": 730,
+          "ground_offset_y": 0,
+          "action": "panic_scream",
+          "emotion": "shocked",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 340,
+          "look_target_y": null,
+          "emote": "exclaim",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [],
+      "camera": {
+        "start_x": 500,
+        "end_x": 500,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.0,
+        "end_zoom": 1.14,
+        "shake_intensity": 15.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.85
+      },
+      "sfx": "neural_shock",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.42,
+      "duration_hint": 12.0,
+      "focus_keywords": [
+        "dọa",
+        "xanh",
+        "Hùng",
+        "trắng",
+        "tay"
+      ],
+      "visual_cue": {
+        "room": "bunker_twist_blueprint",
+        "clock_text": "KẾT QUẢ: XANH · XANH",
+        "survivors_start": 26,
+        "survivors_end": 22,
+        "drop_at_u": 0.72,
+        "hud_widget": "fine_print_twist",
+        "twist_badge_title": "🧠 ĐÒN TÂM LÝ ĐẢO NGƯỢC CỦA MINH (#07)",
+        "fine_print_line": "DỌA BẤM ĐỎ Ở GIÂY THỨ 5 -> ÉP HÙNG HOẢNG HỒN ĐỔI VỀ NÚT XANH!",
+        "twist_sub_widget": "pill",
+        "twist_sub_banner": "HÙNG MẤT THẺ MIỄN TỬ — MINH THẮNG ĐẤU TRÍ!",
+        "twist_sub_color": "#059669",
+        "alert_level": 0.75,
+        "wristbands": {
+          "hero_07": "green",
+          "bully_42": "amber"
+        }
+      }
+    },
+    {
+      "scene_id": 9,
+      "role": "cliffhanger",
+      "year_tag": "HẾT NGÀY 04 · BẢNG LED GHI 22 NGƯỜI",
+      "headline": "NHƯNG CÓ TỚI 23 NGƯỜI ĐANG ĐỨNG!",
+      "narration": "Bước ra đại sảnh, bảng LED thông báo chỉ còn đúng hai mươi hai người sống sót. Nhưng Minh vừa đếm lại một lượt thì lạnh sống lưng: trong sảnh đang có tới hai mươi ba người đứng — có một kẻ trà trộn không nằm trong danh sách! Tập năm chọn số một: hô hoán tìm kẻ thứ hai ba ngay, hay số hai: im lặng tự theo dõi?",
+      "caption": "Bảng báo 22 người, nhưng đếm thật có tới 23!\nTập 5 chọn 1: Công khai ngay | 2: Lặng lẽ dò tìm?",
+      "background": "bunker_hall",
+      "weather": "none",
+      "tide_level": 0.5,
+      "tide_end_level": null,
+      "actors": [
+        {
+          "actor_id": "hero_07",
+          "role_label": "07",
+          "costume": "hero_07",
+          "facing": 1,
+          "scale": 1.04,
+          "start_x": 340,
+          "end_x": 380,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "shocked",
+          "speaking": true,
+          "hand_prop": "none",
+          "look_target_x": 740,
+          "look_target_y": null,
+          "emote": "exclaim",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "medic_19",
+          "role_label": "19",
+          "costume": "medic_19",
+          "facing": 1,
+          "scale": 0.96,
+          "start_x": 200,
+          "end_x": 230,
+          "ground_offset_y": 0,
+          "action": "shush_finger",
+          "emotion": "worried",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 740,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "elder_88",
+          "role_label": "88",
+          "costume": "elder_88",
+          "facing": -1,
+          "scale": 0.96,
+          "start_x": 610,
+          "end_x": 580,
+          "ground_offset_y": 0,
+          "action": "idle_talk",
+          "emotion": "focused",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 740,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        },
+        {
+          "actor_id": "ghost_23",
+          "role_label": "??",
+          "costume": "npc_slate",
+          "facing": -1,
+          "scale": 1.0,
+          "start_x": 810,
+          "end_x": 770,
+          "ground_offset_y": 0,
+          "action": "tiptoe_sneak",
+          "emotion": "smug",
+          "speaking": false,
+          "hand_prop": "none",
+          "look_target_x": 380,
+          "look_target_y": null,
+          "emote": "none",
+          "phase_offset": 0.0
+        }
+      ],
+      "props": [],
+      "camera": {
+        "start_x": 500,
+        "end_x": 520,
+        "start_y": 500,
+        "end_y": 500,
+        "start_zoom": 1.05,
+        "end_zoom": 0.98,
+        "shake_intensity": 0.0,
+        "shake_start_sec": 0.0,
+        "shake_duration_sec": 0.65
+      },
+      "sfx": "alarm_siren_burst",
+      "ambience": "river_night",
+      "silence_lead_sec": 0.0,
+      "duration_hint": 12.0,
+      "focus_keywords": [
+        "22",
+        "23",
+        "trà",
+        "trộn",
+        "1",
+        "2"
+      ],
+      "visual_cue": {
+        "room": "bunker_hall",
+        "door_mode": "locked_red",
+        "clock_text": "LỖI ĐẾM: 23 / 22 NGƯỜI?!",
+        "survivors_start": 22,
+        "survivors_end": 22,
+        "hud_widget": "cliffhanger_poll",
+        "next_rule_banner": "NGÀY 5: MẤT ĐIỆN 12 GIỜ · CÓ KẺ THỨ 23 TRÀ TRỘN!",
+        "poll_options": [
+          {
+            "num": "1",
+            "title": "CÔNG KHAI NGAY",
+            "sub": "Kiểm tra số từng người",
+            "color": "#facc15"
+          },
+          {
+            "num": "2",
+            "title": "ÂM THẦM THEO DÕI",
+            "sub": "Bắt quả tang trong tối",
+            "color": "#38bdf8"
+          }
+        ],
+        "alert_level": 0.65,
+        "wristbands": {
+          "hero_07": "green",
+          "medic_19": "green",
+          "elder_88": "green",
+          "ghost_23": "red"
+        }
+      }
+    }
+  ],
+  "hashtags": [
+    "#hamtruanso7",
+    "#7ngayluatngam",
+    "#hoptachayphanboi",
+    "#hoathinhnguoique",
+    "#truyendaitap"
+  ]
+}
