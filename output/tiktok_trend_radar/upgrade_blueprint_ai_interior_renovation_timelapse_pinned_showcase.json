@@ -1,0 +1,61 @@
+{
+  "slug": "ai_interior_renovation_timelapse_pinned_showcase",
+  "generated_at": "2026-12-08 14:18",
+  "source_title": "AI Interior Renovation Timelapse Pinned Showcase (@house.x5)",
+  "source_url": "https://www.tiktok.com/@house.x5/video/7586056889906056470",
+  "source_platform": "tiktok_browser",
+  "archetype": "miniature_asmr_timelapse",
+  "archetype_label": "AI Miniature Construction ASMR / Timelapse",
+  "recommended_studio": "Google Flow Ultra — Mini Build ASMR / House X5 Timelapse Studio (Nano Banana 2.1 + Omni 1.2 Flash / Veo 3.1 - Lite)",
+  "recommended_skill": ".agents/skills/ai-miniature-construction-asmr/SKILL.md",
+  "trend_score": 97.0,
+  "vn_saturation_level": "medium_growing",
+  "target_market": "VN + Global",
+  "hook_0_3s_upgrades": [
+    "0.0–1.5s: Mở ngay khung cảnh đổ nát/trống trơn đối lập mạnh với công trình cuối (Before vs After flash 0.4s).",
+    "Khóa góc máy tĩnh 45° + 2–3 mỏ neo vật lý cố định (cây nhỏ, tảng đá, dòng suối) để khung hình siêu mượt không rung.",
+    "Âm thanh ASMR thuần (gõ gạch, đổ nước, cát rơi) ngay frame đầu — tuyệt đối không chèn nhạc nền át tiếng."
+  ],
+  "upgrade_matrix_5_axes": [
+    {
+      "axis": "1. Siết Hook 0–3s (Chặn lướt ngay cả khi tắt tiếng)",
+      "original_gap": "Lệch màu tường giữa các chặng biến đổi khiến khán giả soi ngay trong comment ('Wrong wall color' - 2,960 likes).",
+      "better_version_plan": "0.0–1.5s: Mở ngay khung cảnh đổ nát/trống trơn đối lập mạnh với công trình cuối (Before vs After flash 0.4s)."
+    },
+    {
+      "axis": "2. Nâng cấp Hình ảnh, Khóa DNA & Safe Zone",
+      "original_gap": "Giai đoạn hoàn thiện cuối đôi lúc kém đẹp/kém ấm cúng hơn giai đoạn giữa ('It was more pretty when it was not finished 😅' - 647 likes).",
+      "better_version_plan": "Khóa góc máy tĩnh 45° + 2–3 mỏ neo vật lý cố định (cây nhỏ, tảng đá, dòng suối) để khung hình siêu mượt không rung. Giữ sạch vùng an toàn TikTok (mép phải >= 18%, đáy >= 25%), độ phân giải chuẩn 9:16."
+    },
+    {
+      "axis": "3. Kịch bản, Twist & Bản địa hóa Chống trùng lặp",
+      "original_gap": "Người xem cực kỳ tò mò công cụ tạo timelapse ('Which ai are you using?') và tranh luận sôi nổi về độ thật giả AI ('Y'all don't see this as AI???' - 3,571 likes).",
+      "better_version_plan": "Không copy nguyên bản: đổi bối cảnh/nhân vật sang ngữ cảnh mới, thêm Pattern Interrupt trước mốc 45% và cài 1 cú Twist ở 20% cuối."
+    },
+    {
+      "axis": "4. Âm thanh & Nhịp dựng (-14 LUFS)",
+      "original_gap": "Bản gốc thường âm lượng không đều, nhạc nền át thoại/ASMR hoặc nhịp nghỉ chậm gây tụt retention.",
+      "better_version_plan": "Chuẩn hóa âm lượng -14 LUFS; nếu có thuyết minh dùng giọng Nam miền Nam `vi-VN-NamMinhNeural` (+14%) hoặc giữ ASMR thuần sắc nét."
+    },
+    {
+      "axis": "5. Khai thác Comment gốc thành Phễu Tương tác",
+      "original_gap": "Khán giả gốc đang quan tâm: Người xem cực kỳ tò mò công cụ tạo timelapse ('Which ai are you using?') và tranh luận sôi nổi về độ thật giả AI ('Y'all don't see this as AI???' - 3,571 likes).; Video AI timelapse cải tạo nhà vượt trội 100x–2,000x so với video quay thi công thường trên cùng kênh 3.2K followers (2.3M vs ~1K views).",
+      "better_version_plan": "Cài CTA cụ thể 1 chạm: Tập sau bạn muốn mình xây (1) Nhà gỗ bên suối hay (2) Hầm trú ẩn dưới lòng đất? Comment số 1 hoặc 2! + dùng đúng 4–5 hashtag ngách sạch (cấm #xuhuong/#viral/#fyp)."
+    }
+  ],
+  "comment_poll_ideas": [
+    "Tập sau bạn muốn mình xây (1) Nhà gỗ bên suối hay (2) Hầm trú ẩn dưới lòng đất? Comment số 1 hoặc 2!",
+    "Đoạn nào nghe đã tai nhất: (1) Đổ bê tông hay (2) Xếp gạch ngói? Chấm điểm 1–10 nhé!"
+  ],
+  "next_production_commands": [
+    "Dùng skill `.agents/skills/ai-miniature-construction-asmr/SKILL.md` + Google Flow Ultra (Nano Banana 2.1 `0` credit + Omni 1.2 Flash 720p 10s / Veo 3.1 - Lite 8s, nối Start/End Frame).",
+    "Kiểm duyệt QA Gate đạt Rubric >= 80/100 và kiểm tra ảnh khung hình Safe Zone trước khi đăng."
+  ],
+  "rubric_checklist": [
+    "[ ] Hook 0–3s hiểu ngay dù tắt tiếng, không có đoạn dạo đầu thừa",
+    "[ ] Khác biệt >= 60% bối cảnh/nhân vật/cốt truyện so với bản gốc (tuyệt đối không reup)",
+    "[ ] Có ít nhất 1 Pattern Interrupt trước mốc 45% và 1 Twist/Payoff rõ rệt",
+    "[ ] Sạch Safe Zone TikTok (phải >= 18%, đáy >= 25%), âm thanh -14 LUFS",
+    "[ ] Có Poll/CTA cụ thể (1) vs (2) và đúng 4–5 hashtag ngách sạch"
+  ]
+}

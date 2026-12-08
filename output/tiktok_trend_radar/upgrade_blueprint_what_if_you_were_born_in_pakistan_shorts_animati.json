@@ -1,0 +1,61 @@
+{
+  "slug": "what_if_you_were_born_in_pakistan_shorts_animati",
+  "generated_at": "2026-12-08 14:18",
+  "source_title": "What If You Were Born in Pakistan? 🇵🇰 #shorts #animation #pakistan #viral",
+  "source_url": "https://www.youtube.com/watch?v=9S_j206AbxM",
+  "source_platform": "youtube_api",
+  "archetype": "stickman_what_if_story",
+  "archetype_label": "Stickman What-If / Survival / History Storytelling",
+  "recommended_studio": "stickman_video_bot / stickman_motion_bot (Chrome Skia 2D Canvas 60 FPS + vi-VN-NamMinhNeural)",
+  "recommended_skill": ".agents/skills/stickman-video-studio/SKILL.md",
+  "trend_score": 86.3,
+  "vn_saturation_level": "medium_growing",
+  "target_market": "VN + Global",
+  "hook_0_3s_upgrades": [
+    "0.0–2.5s: Đập thẳng con số/giới hạn sốc ('10x phản xạ', '72 giờ phòng trắng', '1 triệu/bước') + Cover Poster 0.20s.",
+    "Chèn 0.42s khoảng lặng tuyệt đối ngay trước cú Twist ở cảnh 5 (1.45x payoff) để đẩy tỷ lệ xem hết.",
+    "Khóa giọng Nam miền Nam `vi-VN-NamMinhNeural` (+14%) + chuyển động 60 FPS mượt (Skia HTML5 Canvas)."
+  ],
+  "upgrade_matrix_5_axes": [
+    {
+      "axis": "1. Siết Hook 0–3s (Chặn lướt ngay cả khi tắt tiếng)",
+      "original_gap": "Nhiều nhóm MMO VN đang share key làm bản sao Stickman cơ bản ('Share cho nát thị trường') nên bản dựng ảnh tĩnh/ít chuyển động sẽ nhanh bão hòa.",
+      "better_version_plan": "0.0–2.5s: Đập thẳng con số/giới hạn sốc ('10x phản xạ', '72 giờ phòng trắng', '1 triệu/bước') + Cover Poster 0.20s."
+    },
+    {
+      "axis": "2. Nâng cấp Hình ảnh, Khóa DNA & Safe Zone",
+      "original_gap": "Một số kênh còn dùng hashtag rác (#xuhuong, #hottiktok) và thiếu Poll chọn phe cụ thể ở giây cuối để giữ bình luận tự nhiên.",
+      "better_version_plan": "Chèn 0.42s khoảng lặng tuyệt đối ngay trước cú Twist ở cảnh 5 (1.45x payoff) để đẩy tỷ lệ xem hết. Giữ sạch vùng an toàn TikTok (mép phải >= 18%, đáy >= 25%), độ phân giải chuẩn 9:16."
+    },
+    {
+      "axis": "3. Kịch bản, Twist & Bản địa hóa Chống trùng lặp",
+      "original_gap": "Ngách Stickman What-If đang rất nóng trong cộng đồng creator VN: video share key trên @loglee846 nổ 25.8K views trên kênh chỉ 369 followers; trên đề xuất TikTok VN còn xuất hiện kênh Stickman tiếng Việt TITITAKA (@mrpennn83) đạt 108.8K likes trong 3 ngày.",
+      "better_version_plan": "Không copy nguyên bản: đổi bối cảnh/nhân vật sang ngữ cảnh mới, thêm Pattern Interrupt trước mốc 45% và cài 1 cú Twist ở 20% cuối."
+    },
+    {
+      "axis": "4. Âm thanh & Nhịp dựng (-14 LUFS)",
+      "original_gap": "Bản gốc thường âm lượng không đều, nhạc nền át thoại/ASMR hoặc nhịp nghỉ chậm gây tụt retention.",
+      "better_version_plan": "Chuẩn hóa âm lượng -14 LUFS; nếu có thuyết minh dùng giọng Nam miền Nam `vi-VN-NamMinhNeural` (+14%) hoặc giữ ASMR thuần sắc nét."
+    },
+    {
+      "axis": "5. Khai thác Comment gốc thành Phễu Tương tác",
+      "original_gap": "Khán giả gốc đang quan tâm: Ngách Stickman What-If đang rất nóng trong cộng đồng creator VN: video share key trên @loglee846 nổ 25.8K views trên kênh chỉ 369 followers; trên đề xuất TikTok VN còn xuất hiện kênh Stickman tiếng Việt TITITAKA (@mrpennn83) đạt 108.8K likes trong 3 ngày.; Khán giả tò mò các giả định so sánh con số cụ thể ('10x Faster', 'What If You Were Born in...') và muốn tham gia bình luận chọn chủ đề tập tiếp theo.",
+      "better_version_plan": "Cài CTA cụ thể 1 chạm: Nếu là bạn, bạn chọn (1) Nhận năng lực nhưng mất ký ức hay (2) Từ chối? Bình luận nhiều like nhất làm ngay Phần 2! + dùng đúng 4–5 hashtag ngách sạch (cấm #xuhuong/#viral/#fyp)."
+    }
+  ],
+  "comment_poll_ideas": [
+    "Nếu là bạn, bạn chọn (1) Nhận năng lực nhưng mất ký ức hay (2) Từ chối? Bình luận nhiều like nhất làm ngay Phần 2!",
+    "Bạn nghĩ nhân vật chính sống sót nổi qua giờ thứ 72 không? (1) Có hay (2) Không?"
+  ],
+  "next_production_commands": [
+    "Dùng `stickman_video_bot/cli.py` hoặc `stickman_motion_bot/cli.py` (`--engine canvas --fps 60 --ratio 9:16`).",
+    "Kiểm duyệt QA Gate đạt Rubric >= 80/100 và kiểm tra ảnh khung hình Safe Zone trước khi đăng."
+  ],
+  "rubric_checklist": [
+    "[ ] Hook 0–3s hiểu ngay dù tắt tiếng, không có đoạn dạo đầu thừa",
+    "[ ] Khác biệt >= 60% bối cảnh/nhân vật/cốt truyện so với bản gốc (tuyệt đối không reup)",
+    "[ ] Có ít nhất 1 Pattern Interrupt trước mốc 45% và 1 Twist/Payoff rõ rệt",
+    "[ ] Sạch Safe Zone TikTok (phải >= 18%, đáy >= 25%), âm thanh -14 LUFS",
+    "[ ] Có Poll/CTA cụ thể (1) vs (2) và đúng 4–5 hashtag ngách sạch"
+  ]
+}

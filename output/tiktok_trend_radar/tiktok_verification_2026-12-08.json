@@ -1,6 +1,135 @@
 {
   "verifications": [
     {
+      "format_slug": "miniature_asmr_timelapse",
+      "format_title": "AI Construction / Interior Renovation Timelapse (House X5 & Miniature ASMR)",
+      "tiktok_query_or_url": "https://www.tiktok.com/@house.x5",
+      "market": "GLOBAL",
+      "verified_at": "2026-12-08",
+      "vn_saturation_level": "medium_growing",
+      "observed_videos": [
+        {
+          "item_id": "tk_obs:house_x5_7586056889906056470",
+          "source": "tiktok_browser",
+          "market": "GLOBAL",
+          "title": "AI Interior Renovation Timelapse Pinned Showcase (@house.x5)",
+          "url": "https://www.tiktok.com/@house.x5/video/7586056889906056470",
+          "author_name": "ECOOS HOME PARTNERS",
+          "author_handle": "@house.x5",
+          "published_at": "2025-12-21T00:00:00Z",
+          "views": 2300000,
+          "likes": 212700,
+          "comments": 186,
+          "saves": 18000,
+          "shares": 15200,
+          "author_followers": 3212,
+          "channel_median_views": 1189,
+          "is_ai_labeled": true,
+          "archetype_hint": "miniature_asmr_timelapse",
+          "hashtags": [
+            "#realestatetiktok",
+            "#interiordesign",
+            "#aiart",
+            "#ViralAI",
+            "#videoviral"
+          ],
+          "observed_comments": [
+            "Perfection (14.5K likes)",
+            "Y'all don't see this as AI??? (3,571 likes)",
+            "Wrong wall color (2,960 likes)",
+            "It was more pretty when it was not finished 😅 (647 likes)",
+            "Which ai are you using?"
+          ],
+          "description": "Quan sát trực tiếp trên @house.x5 (3,212 followers, 225.7K likes): video AI timelapse pinned đạt 2.3M views (Breakout 716x followers), 212.7K likes, 18K saves, 15.2K shares; trong khi 5 video quay thi công thực tế mới nhất chỉ đạt 836–1,267 views."
+        }
+      ],
+      "trending_hashtags": [
+        "#realestatetiktok",
+        "#interiordesign",
+        "#aiart",
+        "#ViralAI"
+      ],
+      "trending_sounds": [],
+      "audience_pain_points": [
+        "Người xem cực kỳ tò mò công cụ tạo timelapse ('Which ai are you using?') và tranh luận sôi nổi về độ thật giả AI ('Y'all don't see this as AI???' - 3,571 likes).",
+        "Video AI timelapse cải tạo nhà vượt trội 100x–2,000x so với video quay thi công thường trên cùng kênh 3.2K followers (2.3M vs ~1K views)."
+      ],
+      "original_weaknesses": [
+        "Lệch màu tường giữa các chặng biến đổi khiến khán giả soi ngay trong comment ('Wrong wall color' - 2,960 likes).",
+        "Giai đoạn hoàn thiện cuối đôi lúc kém đẹp/kém ấm cúng hơn giai đoạn giữa ('It was more pretty when it was not finished 😅' - 647 likes)."
+      ],
+      "notes": "Xác minh trực tiếp qua browser subagent không gặp CAPTCHA trên @house.x5. Các video AI timelapse cũ hơn trên cùng lưới cũng đạt 400.1K / 227.8K / 196.5K / 62.1K views."
+    },
+    {
+      "format_slug": "stickman_what_if_story",
+      "format_title": "Stickman What-If / Case-Study Ngách YouTube View Ngoại tại VN",
+      "tiktok_query_or_url": "https://www.tiktok.com/@loglee846",
+      "market": "VN",
+      "verified_at": "2026-12-08",
+      "vn_saturation_level": "medium_growing",
+      "observed_videos": [
+        {
+          "item_id": "tk_obs:loglee846_7705299091256773906",
+          "source": "tiktok_browser",
+          "market": "VN",
+          "title": "Dạng Stickman What If đang trend 4,7 triệu view trong 4 tuần (@loglee846)",
+          "url": "https://www.tiktok.com/@loglee846/video/7705299091256773906",
+          "author_name": "Minh Vương Creator",
+          "author_handle": "@loglee846",
+          "views": 25800,
+          "author_followers": 369,
+          "channel_median_views": 886,
+          "is_ai_labeled": false,
+          "archetype_hint": "stickman_what_if_story",
+          "hashtags": [
+            "#capcut",
+            "#tiktokviral",
+            "#hottiktok",
+            "#xuhuong"
+          ],
+          "description": "Quan sát trực tiếp trên @loglee846 (369 followers, 2,522 likes): video phân tích Stickman What If ('TOO SLOW. What If Your Reaction Time Was 10x Faster? - 4,7 triệu view trong 4 tuần') đạt 25.8K views (Breakout 69.9x followers)."
+        },
+        {
+          "item_id": "tk_obs:loglee846_7707535227308084498",
+          "source": "tiktok_browser",
+          "market": "VN",
+          "title": "Phân tích kênh 9 triệu view chỉ 7 video (@loglee846)",
+          "url": "https://www.tiktok.com/@loglee846/video/7707535227308084498",
+          "author_name": "Minh Vương Creator",
+          "author_handle": "@loglee846",
+          "views": 12100,
+          "author_followers": 369,
+          "channel_median_views": 886,
+          "is_ai_labeled": false,
+          "archetype_hint": "stickman_what_if_story",
+          "hashtags": [
+            "#ytb",
+            "#tiktok",
+            "#ai",
+            "#youtube",
+            "#hoclamyoutube"
+          ],
+          "description": "Video phân tích kênh YouTube tăng trưởng nhanh (9 triệu view chỉ 7 video) đạt 12.1K views trên kênh 369 followers."
+        }
+      ],
+      "trending_hashtags": [
+        "#stickman",
+        "#khampha",
+        "#khoahoc",
+        "#youtubeviewngoai"
+      ],
+      "trending_sounds": [],
+      "audience_pain_points": [
+        "Ngách Stickman What-If đang rất nóng trong cộng đồng creator VN: video share key trên @loglee846 nổ 25.8K views trên kênh chỉ 369 followers; trên đề xuất TikTok VN còn xuất hiện kênh Stickman tiếng Việt TITITAKA (@mrpennn83) đạt 108.8K likes trong 3 ngày.",
+        "Khán giả tò mò các giả định so sánh con số cụ thể ('10x Faster', 'What If You Were Born in...') và muốn tham gia bình luận chọn chủ đề tập tiếp theo."
+      ],
+      "original_weaknesses": [
+        "Nhiều nhóm MMO VN đang share key làm bản sao Stickman cơ bản ('Share cho nát thị trường') nên bản dựng ảnh tĩnh/ít chuyển động sẽ nhanh bão hòa.",
+        "Một số kênh còn dùng hashtag rác (#xuhuong, #hottiktok) và thiếu Poll chọn phe cụ thể ở giây cuối để giữ bình luận tự nhiên."
+      ],
+      "notes": "Xác minh trực tiếp qua browser subagent không gặp CAPTCHA trên @loglee846; ghi nhận thêm tín hiệu gợi ý TikTok VN @mrpennn83 (TITITAKA, 108.8K likes)."
+    },
+    {
       "format_slug": "ai_daily_life_family",
       "format_title": "AI Đời thường Gia đình / Couple Viral với Google Flow (VN)",
       "tiktok_query_or_url": "https://www.tiktok.com/@linhmitdaily & https://www.tiktok.com/@hieuanca",
@@ -9,84 +138,135 @@
       "vn_saturation_level": "medium_growing",
       "observed_videos": [
         {
-          "item_id": "tk_obs:linhmitdaily_latest_3",
+          "item_id": "tk_obs:linhmitdaily_7715270650901941505",
           "source": "tiktok_browser",
           "market": "VN",
-          "title": "Video AI đời thường gia đình nổi bật trên lưới @linhmitdaily (Latest #3)",
-          "url": "https://www.tiktok.com/@linhmitdaily",
+          "title": "Mới có 2 lứa thôi á (@linhmitdaily)",
+          "url": "https://www.tiktok.com/@linhmitdaily/video/7715270650901941505",
           "author_name": "Linh Mít Daily",
           "author_handle": "@linhmitdaily",
           "views": 156400,
-          "author_followers": 53500,
-          "channel_median_views": 2795,
+          "author_followers": 53600,
+          "channel_median_views": 2842,
           "is_ai_labeled": true,
           "archetype_hint": "ai_daily_life_family",
-          "description": "Quan sát trực tiếp trên lưới Latest của @linhmitdaily (53.5K followers, 505.6K likes): 3 video mới nhất đạt 1,052 / 2,795 / 156,400 views."
+          "hashtags": [
+            "#baby",
+            "#viral",
+            "#funny"
+          ],
+          "description": "Quan sát trực tiếp trên lưới @linhmitdaily (53.6K followers, 505.7K likes): 4 video mới nhất đạt 1,091 / 2,842 / 156,400 / 9,804 views."
         },
         {
-          "item_id": "tk_obs:hieuanca_couple_flow",
+          "item_id": "tk_obs:hieuanca_7715315138031258901",
           "source": "tiktok_browser",
           "market": "VN",
-          "title": "Hướng dẫn làm dạng video couple đang viral với flow",
-          "url": "https://www.tiktok.com/@hieuanca#couple_flow",
+          "title": "Hướng dẫn làm dạng video couple đang viral với flow (@hieuanca)",
+          "url": "https://www.tiktok.com/@hieuanca/video/7715315138031258901",
           "author_name": "Hiếu AI",
           "author_handle": "@hieuanca",
-          "views": 930,
+          "views": 932,
           "author_followers": 218500,
           "is_ai_labeled": true,
           "archetype_hint": "ai_daily_life_family",
-          "hashtags": ["#hieuai", "#veo3", "#ai", "#aivideo", "#flow"],
-          "description": "Tín hiệu sớm từ @hieuanca: định dạng video Couple AI dựng bằng Google Flow đang bắt đầu nổi sóng tại VN."
+          "hashtags": [
+            "#hieuai",
+            "#veo3",
+            "#ai",
+            "#aivideo",
+            "#flow"
+          ],
+          "description": "Tín hiệu thực tế từ @hieuanca (218.5K followers, 2.2M likes): clip hướng dẫn video Couple AI bằng Google Flow (932 views) và Thời trang AI affiliate cuối năm (516 views) có view thấp hơn hẳn dạng kể chuyện/ngách kiếm tiền."
         }
       ],
-      "trending_hashtags": ["#veo3", "#flow", "#aivideo", "#saletochotnam"],
+      "trending_hashtags": [
+        "#veo3",
+        "#flow",
+        "#aivideo",
+        "#saletochotnam"
+      ],
       "trending_sounds": [],
       "audience_pain_points": [
-        "Kênh @linhmitdaily chỉ 53.5K follow nhưng video hay vẫn nổ 156.4K views (gấp 2.9x lượng follow), trong khi 2 video khác chỉ 1K–2.8K views → biến số quyết định nằm ở tình huống Hook 0–2s.",
-        "Định dạng video Couple AI bằng Google Flow vừa được cộng đồng hướng dẫn làm theo → cửa sổ đón đầu tại VN còn rất sớm."
+        "Kênh @linhmitdaily 53.6K follow vẫn nổ 156.4K views (gấp 2.9x lượng follow) khi đúng tình huống hài gia đình chạm tâm lý, trong khi 2 clip mới nhất chỉ đạt 1,091 và 2,842 views → Hook tình huống 0–2s là biến số sống còn.",
+        "Dạng hướng dẫn affiliate/couple đơn thuần đang có reach thấp (516–932 views trên kênh 218.5K follow) → phải dẫn bằng câu chuyện Traffic-First trước khi lồng sản phẩm."
       ],
       "original_weaknesses": [
-        "Biên độ view dao động mạnh giữa tập thắng (156.4K) và tập thường (1K–2.8K) khi tình huống mở đầu thiếu xung đột/twist đời thường rõ ngay 2 giây đầu.",
+        "Biên độ view dao động cực mạnh giữa tập có punchline rõ (156.4K) và tập trải dài thiếu xung đột (1K–2.8K).",
         "Nhiều bản mới chạy theo trend Couple Flow chưa khóa nhất quán nhân vật đa cảnh nên dễ lệch mặt giữa các tập."
       ],
-      "notes": "Xác minh thực tế qua browser subagent không gặp CAPTCHA trên tiktok.com. TikTok Creative Center VN (guest mode) hiển thị Top 3 hashtag 7 ngày: #liveiseasy (48.9M), #saletochotnam (635.1M), #boruto (20.9M); yêu cầu đăng nhập từ hạng 4 trở đi."
+      "notes": "Xác minh trực tiếp qua browser subagent không gặp CAPTCHA trên @linhmitdaily và @hieuanca."
     },
     {
       "format_slug": "ai_tool_workflow_carousel",
-      "format_title": "Ngách YouTube Triệu View bằng Claude Skill & Thời trang AI Affiliate Cuối năm",
-      "tiktok_query_or_url": "https://www.tiktok.com/@hieuanca & TikTok Creative Center VN",
+      "format_title": "Ngách YouTube Triệu View bằng Claude Skill & Dark Carousel AI Tool tại VN",
+      "tiktok_query_or_url": "https://www.tiktok.com/@hieuanca & https://www.tiktok.com/@marketingthucchien & Creative Center VN",
       "market": "VN",
       "verified_at": "2026-12-08",
       "vn_saturation_level": "low_blue_ocean",
       "observed_videos": [
         {
-          "item_id": "tk_obs:hieuanca_claude_yt_skill",
+          "item_id": "tk_obs:hieuanca_7713943260175158536",
           "source": "tiktok_browser",
           "market": "VN",
-          "title": "Hướng dẫn tạo ngách YT triệu view trên Claude - kèm skill miễn phí",
-          "url": "https://www.tiktok.com/@hieuanca#claude_yt_skill",
+          "title": "Hướng dẫn tạo ngách YT triệu view trên Claude - kèm skill miễn phí (@hieuanca)",
+          "url": "https://www.tiktok.com/@hieuanca/video/7713943260175158536",
           "author_name": "Hiếu AI",
           "author_handle": "@hieuanca",
-          "views": 59500,
+          "views": 59600,
           "author_followers": 218500,
-          "channel_median_views": 930,
+          "channel_median_views": 932,
           "is_ai_labeled": true,
           "archetype_hint": "ai_tool_workflow_carousel",
-          "hashtags": ["#hieuai", "#ai", "#aivideo", "#claude", "#claudeedit"],
-          "description": "Quan sát trực tiếp trên @hieuanca: video chia sẻ tạo ngách YouTube triệu view bằng Claude kèm skill miễn phí đạt 59.5K views vượt trội các clip mới gần đó."
+          "hashtags": [
+            "#hieuai",
+            "#ai",
+            "#aivideo",
+            "#claude",
+            "#claudeedit"
+          ],
+          "description": "Quan sát trực tiếp trên @hieuanca: video chia sẻ tạo ngách YouTube triệu view bằng Claude kèm skill miễn phí đạt 59.6K views — vượt 64x so với các clip AI gần kề (516–933 views)."
+        },
+        {
+          "item_id": "tk_obs:marketingthucchien_7711266019553119509",
+          "source": "tiktok_browser",
+          "market": "VN",
+          "title": "Skill, MCP, Sub-agent trong Claude khác nhau thế nào? (@marketingthucchien)",
+          "url": "https://www.tiktok.com/@marketingthucchien/photo/7711266019553119509",
+          "author_name": "Hoàng Mạnh Cường Marketing",
+          "author_handle": "@marketingthucchien",
+          "views": 2191,
+          "author_followers": 1000000,
+          "channel_median_views": 1252,
+          "is_ai_labeled": false,
+          "archetype_hint": "ai_tool_workflow_carousel",
+          "hashtags": [
+            "#claude",
+            "#hoangmanhcuong",
+            "#10XBusiness",
+            "#ClaudeSkills",
+            "#MCP",
+            "#SubAgent"
+          ],
+          "description": "Quan sát trực tiếp trên @marketingthucchien (1M followers, 8.1M likes): 6 bài Dark Carousel kỹ thuật Claude/Meta gần nhất chỉ đạt 1,014–2,191 views."
         }
       ],
-      "trending_hashtags": ["#saletochotnam", "#claude", "#veo3", "#aivideo"],
+      "trending_hashtags": [
+        "#saletochotnam",
+        "#liveiseasy",
+        "#boruto",
+        "#claude",
+        "#aivideo"
+      ],
       "trending_sounds": [],
       "audience_pain_points": [
-        "Nhu cầu tìm ngách YouTube triệu view bằng AI + xin skill/workflow miễn phí tại VN đang rất nóng (59.5K views).",
-        "Làn sóng mua sắm cuối năm (#saletochotnam đạt 635.1M views trên Creative Center VN) tạo lực đẩy lớn cho mảng Thời trang / Gia dụng AI Affiliate."
+        "Khán giả VN phản hồi cực mạnh với bài AI gắn kết quả kiếm tiền/tạo kênh cụ thể (59.6K views khi kèm skill miễn phí làm ngách YT triệu view) hơn hẳn bài giải thích thuật ngữ thuần kỹ thuật (1K–2.2K views ngay cả trên kênh 1M followers).",
+        "Làn sóng mua sắm cuối năm trên Creative Center VN (Last 7 days): #saletochotnam dẫn đầu áp đảo với 184.4K bài đăng và 635.1M views (tiếp theo #liveiseasy 48.9M, #boruto 20.9M)."
       ],
       "original_weaknesses": [
-        "Đa số bài hướng dẫn tool AI chỉ nói lý thuyết hoặc thiếu bộ slide/so sánh định lượng dễ Lưu (Save-Trap).",
-        "Video AI Affiliate mùa sale cuối năm dễ bị bóp reach nếu bán thô ngay giây 1 thay vì dẫn bằng câu chuyện AI Traffic-First."
+        "Dark Carousel thuần giải thích kỹ thuật Claude (Claude Ship, giới hạn 5 tiếng, MCP/Sub-agent) đang chững view (1K–2.2K) vì thiếu câu móc lợi ích trực tiếp cho số đông creator.",
+        "Video AI Affiliate mùa #saletochotnam dễ tụt view (~516 views) nếu nói thẳng về bán hàng ngay giây đầu thay vì dùng câu chuyện AI kéo traffic."
       ],
-      "notes": "Kết hợp tín hiệu Creative Center VN (#saletochotnam 635.1M) và watchlist VN (@hieuanca)."
+      "notes": "Xác minh trực tiếp qua browser subagent trên @hieuanca, @marketingthucchien và TikTok Creative Center VN (guest mode hiển thị Top 3 Last 7 days: #liveiseasy 48.9M, #saletochotnam 635.1M, #boruto 20.9M; hạng 4+ yêu cầu đăng nhập)."
     }
   ]
 }

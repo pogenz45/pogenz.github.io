@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 14:07:05",
+  "generated_at": "2026-12-08 14:18:00",
   "run_date": "2026-12-08",
   "sources_used": [
     "youtube_rss",
@@ -15,11 +15,76 @@
     "google_trends_rss": "OK (2/2 quốc gia: VN, US)",
     "google_news_rss": "OK (12 tín hiệu tin tức AI video từ 2 truy vấn)",
     "hackernews_api": "OK (2 tín hiệu công nghệ/model AI mới trong 14 ngày)",
-    "tiktok_browser": "OK (2 cụm định dạng đã kiểm chứng trực tiếp)"
+    "tiktok_browser": "OK (4 cụm định dạng đã kiểm chứng trực tiếp)"
   },
-  "total_raw_items": 181,
+  "total_raw_items": 185,
   "total_filtered_noise": 12,
   "top_opportunities": [
+    {
+      "item": {
+        "item_id": "tk_obs:house_x5_7586056889906056470",
+        "source": "tiktok_browser",
+        "market": "GLOBAL",
+        "title": "AI Interior Renovation Timelapse Pinned Showcase (@house.x5)",
+        "url": "https://www.tiktok.com/@house.x5/video/7586056889906056470",
+        "author_name": "ECOOS HOME PARTNERS",
+        "author_handle": "@house.x5",
+        "published_at": "2025-12-21T00:00:00Z",
+        "age_hours": null,
+        "duration_sec": null,
+        "views": 2300000,
+        "likes": 212700,
+        "comments": 186,
+        "saves": 18000,
+        "shares": 15200,
+        "author_followers": 3212,
+        "channel_median_views": 1189.0,
+        "is_ai_labeled": true,
+        "archetype_hint": "miniature_asmr_timelapse",
+        "description": "Quan sát trực tiếp trên @house.x5 (3,212 followers, 225.7K likes): video AI timelapse pinned đạt 2.3M views (Breakout 716x followers), 212.7K likes, 18K saves, 15.2K shares; trong khi 5 video quay thi công thực tế mới nhất chỉ đạt 836–1,267 views.",
+        "hashtags": [
+          "#realestatetiktok",
+          "#interiordesign",
+          "#aiart",
+          "#ViralAI",
+          "#videoviral"
+        ],
+        "observed_comments": [
+          "Perfection (14.5K likes)",
+          "Y'all don't see this as AI??? (3,571 likes)",
+          "Wrong wall color (2,960 likes)",
+          "It was more pretty when it was not finished 😅 (647 likes)",
+          "Which ai are you using?"
+        ],
+        "raw_extra": {}
+      },
+      "archetype": "miniature_asmr_timelapse",
+      "archetype_label": "AI Miniature Construction ASMR / Timelapse",
+      "recommended_studio": "Google Flow Ultra — Mini Build ASMR / House X5 Timelapse Studio (Nano Banana 2.1 + Omni 1.2 Flash / Veo 3.1 - Lite)",
+      "recommended_skill": ".agents/skills/ai-miniature-construction-asmr/SKILL.md",
+      "score": {
+        "breakout_or_outlier_pts": 30.0,
+        "velocity_pts": 22.0,
+        "engagement_pts": 20.0,
+        "ai_confidence_pts": 10.0,
+        "replicability_pts": 15.0,
+        "total_score": 97.0,
+        "outlier_ratio": 1934.4,
+        "breakout_ratio": 716.06,
+        "views_per_hour": null,
+        "engagement_rate_pct": 15.72,
+        "save_to_like_pct": 8.46
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "why_viral_signals": [
+        "Small-Account Breakout mạnh (716.1x views/followers)",
+        "Outlier vượt trội kênh gốc (1934.40x median)",
+        "Tỷ lệ tương tác cao (15.7%)",
+        "Có nhãn AI-generated trực tiếp",
+        "Khớp xưởng sẵn có: AI Miniature Construction ASMR / Timelapse"
+      ]
+    },
     {
       "item": {
         "item_id": "yt_api:9S_j206AbxM",
@@ -30,9 +95,9 @@
         "author_name": "Stick Verse",
         "author_handle": "",
         "published_at": "2026-11-29T19:44:11Z",
-        "age_hours": 203.38,
+        "age_hours": 203.56,
         "duration_sec": 121,
-        "views": 255385,
+        "views": 255390,
         "likes": 9703,
         "comments": 1567,
         "saves": null,
@@ -68,7 +133,7 @@
         "total_score": 86.3,
         "outlier_ratio": null,
         "breakout_ratio": 32.74,
-        "views_per_hour": 1255.7,
+        "views_per_hour": 1254.6,
         "engagement_rate_pct": 6.87,
         "save_to_like_pct": null
       },
@@ -91,11 +156,11 @@
         "author_name": "Stick Verse",
         "author_handle": "",
         "published_at": "2026-11-28T23:35:07Z",
-        "age_hours": 223.53,
+        "age_hours": 223.72,
         "duration_sec": 127,
-        "views": 923761,
-        "likes": 33547,
-        "comments": 4481,
+        "views": 923859,
+        "likes": 33549,
+        "comments": 4482,
         "saves": null,
         "shares": null,
         "author_followers": 7800,
@@ -128,8 +193,8 @@
         "replicability_pts": 15.0,
         "total_score": 85.8,
         "outlier_ratio": null,
-        "breakout_ratio": 118.43,
-        "views_per_hour": 4132.6,
+        "breakout_ratio": 118.44,
+        "views_per_hour": 4129.5,
         "engagement_rate_pct": 6.06,
         "save_to_like_pct": null
       },
@@ -151,14 +216,14 @@
         "author_name": "Mono Build",
         "author_handle": "",
         "published_at": "2026-12-07T09:31:46Z",
-        "age_hours": 21.59,
+        "age_hours": 21.77,
         "duration_sec": 64,
-        "views": 89181,
-        "likes": 1341,
+        "views": 90711,
+        "likes": 1357,
         "comments": 8,
         "saves": null,
         "shares": null,
-        "author_followers": 630,
+        "author_followers": 637,
         "channel_median_views": null,
         "is_ai_labeled": false,
         "archetype_hint": "",
@@ -192,16 +257,16 @@
         "replicability_pts": 15.0,
         "total_score": 80.8,
         "outlier_ratio": null,
-        "breakout_ratio": 141.56,
-        "views_per_hour": 4130.7,
-        "engagement_rate_pct": 1.55,
+        "breakout_ratio": 142.4,
+        "views_per_hour": 4166.8,
+        "engagement_rate_pct": 1.54,
         "save_to_like_pct": null
       },
       "is_noise": false,
       "noise_reason": "",
       "why_viral_signals": [
-        "Small-Account Breakout mạnh (141.6x views/followers)",
-        "Tốc độ tăng tốc nhanh (4,131 views/giờ trong 22h)",
+        "Small-Account Breakout mạnh (142.4x views/followers)",
+        "Tốc độ tăng tốc nhanh (4,167 views/giờ trong 22h)",
         "Định dạng AI / Faceless rõ rệt",
         "Khớp xưởng sẵn có: AI Miniature Construction ASMR / Timelapse"
       ]
@@ -216,7 +281,7 @@
         "author_name": "Klout AI Studios",
         "author_handle": "",
         "published_at": "2026-11-26T00:09:38Z",
-        "age_hours": 294.96,
+        "age_hours": 295.14,
         "duration_sec": 46,
         "views": 53838,
         "likes": 5019,
@@ -253,7 +318,7 @@
         "total_score": 76.2,
         "outlier_ratio": null,
         "breakout_ratio": 3.87,
-        "views_per_hour": 182.5,
+        "views_per_hour": 182.4,
         "engagement_rate_pct": 9.39,
         "save_to_like_pct": null
       },
@@ -275,10 +340,10 @@
         "author_name": "Slow Mind ",
         "author_handle": "",
         "published_at": "2026-12-03T15:31:21Z",
-        "age_hours": 111.6,
+        "age_hours": 111.78,
         "duration_sec": 53,
-        "views": 175730,
-        "likes": 2230,
+        "views": 175984,
+        "likes": 2243,
         "comments": 63,
         "saves": null,
         "shares": null,
@@ -317,15 +382,15 @@
         "replicability_pts": 15.0,
         "total_score": 75.0,
         "outlier_ratio": null,
-        "breakout_ratio": 46.74,
-        "views_per_hour": 1574.6,
+        "breakout_ratio": 46.8,
+        "views_per_hour": 1574.4,
         "engagement_rate_pct": 1.45,
         "save_to_like_pct": null
       },
       "is_noise": false,
       "noise_reason": "",
       "why_viral_signals": [
-        "Small-Account Breakout mạnh (46.7x views/followers)",
+        "Small-Account Breakout mạnh (46.8x views/followers)",
         "Định dạng AI / Faceless rõ rệt",
         "Khớp xưởng sẵn có: Stickman What-If / Survival / History Storytelling"
       ]
@@ -340,7 +405,7 @@
         "author_name": "Kling AI Official",
         "author_handle": "@Kling_AI",
         "published_at": "2026-12-01T15:00:11+00:00",
-        "age_hours": 160.12,
+        "age_hours": 160.3,
         "duration_sec": null,
         "views": 313457,
         "likes": 51,
@@ -369,7 +434,7 @@
         "total_score": 74.8,
         "outlier_ratio": 7.93,
         "breakout_ratio": null,
-        "views_per_hour": 1957.6,
+        "views_per_hour": 1955.4,
         "engagement_rate_pct": 0.02,
         "save_to_like_pct": null
       },
@@ -391,7 +456,7 @@
         "author_name": "Stick Knows",
         "author_handle": "@stickknowsmedia",
         "published_at": "2026-12-04T08:17:46+00:00",
-        "age_hours": 94.82,
+        "age_hours": 95.0,
         "duration_sec": null,
         "views": 141958,
         "likes": 1197,
@@ -431,7 +496,7 @@
         "total_score": 73.7,
         "outlier_ratio": 11.76,
         "breakout_ratio": 28.39,
-        "views_per_hour": 1497.1,
+        "views_per_hour": 1494.3,
         "engagement_rate_pct": 0.84,
         "save_to_like_pct": null
       },
@@ -454,7 +519,7 @@
         "author_name": "aicats",
         "author_handle": "",
         "published_at": "2026-11-26T06:37:39Z",
-        "age_hours": 288.49,
+        "age_hours": 288.67,
         "duration_sec": 11,
         "views": 21335,
         "likes": 655,
@@ -502,7 +567,7 @@
         "total_score": 73.6,
         "outlier_ratio": null,
         "breakout_ratio": 158.04,
-        "views_per_hour": 74.0,
+        "views_per_hour": 73.9,
         "engagement_rate_pct": 3.19,
         "save_to_like_pct": null
       },
@@ -516,66 +581,6 @@
     },
     {
       "item": {
-        "item_id": "yt_api:QEBmQ_n6afk",
-        "source": "youtube_api",
-        "market": "GLOBAL",
-        "title": "Abandoned House Transformed Into a Dream Home in the Middle of Rice Fields!",
-        "url": "https://www.youtube.com/shorts/QEBmQ_n6afk",
-        "author_name": "Masclipper",
-        "author_handle": "",
-        "published_at": "2026-12-06T16:05:10Z",
-        "age_hours": 39.03,
-        "duration_sec": 61,
-        "views": 7569,
-        "likes": 187,
-        "comments": 3,
-        "saves": null,
-        "shares": null,
-        "author_followers": 98,
-        "channel_median_views": null,
-        "is_ai_labeled": false,
-        "archetype_hint": "",
-        "description": "Witness an incredible transformation of an abandoned house surrounded by beautiful green rice fields and towering coconut trees.\n\nFrom damaged walls and a collapsing roof to a stunning modern Scandinavian home, this AI-generated renovation timelapse showcases a beautiful architectural transformation.\n\nFeaturing elegant wooden accents, large glass windows, tropical landscaping, a beautiful paved pathway, and warm architectural lighting, this countryside retreat becomes even more magical at night.\n\nWould you live in this peaceful dream home?\n\nWatch until the end to experience the stunning nighttime transformation.\n\nDon't forget to like, comment, share, and subscribe for more amazing house transformations and renovation inspiration!\n\n#HouseRenovation #HouseTransformation #ScandinavianHouse #T",
-        "hashtags": [
-          "#dreamhome",
-          "#houserenovation",
-          "#housetransformation",
-          "#scandinavianhouse",
-          "#shorts",
-          "#timelapse"
-        ],
-        "observed_comments": [],
-        "raw_extra": {
-          "matched_keyword": "abandoned house renovation timelapse AI #shorts"
-        }
-      },
-      "archetype": "miniature_asmr_timelapse",
-      "archetype_label": "AI Miniature Construction ASMR / Timelapse",
-      "recommended_studio": "Google Flow Ultra — Mini Build ASMR / House X5 Timelapse Studio (Nano Banana 2.1 + Omni 1.2 Flash / Veo 3.1 - Lite)",
-      "recommended_skill": ".agents/skills/ai-miniature-construction-asmr/SKILL.md",
-      "score": {
-        "breakout_or_outlier_pts": 30.0,
-        "velocity_pts": 14.2,
-        "engagement_pts": 5.9,
-        "ai_confidence_pts": 7.0,
-        "replicability_pts": 15.0,
-        "total_score": 72.1,
-        "outlier_ratio": null,
-        "breakout_ratio": 77.23,
-        "views_per_hour": 193.9,
-        "engagement_rate_pct": 2.67,
-        "save_to_like_pct": null
-      },
-      "is_noise": false,
-      "noise_reason": "",
-      "why_viral_signals": [
-        "Small-Account Breakout mạnh (77.2x views/followers)",
-        "Định dạng AI / Faceless rõ rệt",
-        "Khớp xưởng sẵn có: AI Miniature Construction ASMR / Timelapse"
-      ]
-    },
-    {
-      "item": {
         "item_id": "yt_api:phpfCynVGvM",
         "source": "youtube_api",
         "market": "GLOBAL",
@@ -584,7 +589,7 @@
         "author_name": "Abbas Qasim",
         "author_handle": "",
         "published_at": "2026-11-25T11:52:21Z",
-        "age_hours": 307.25,
+        "age_hours": 307.43,
         "duration_sec": 29,
         "views": 18695,
         "likes": 673,
@@ -640,6 +645,66 @@
     },
     {
       "item": {
+        "item_id": "yt_api:QEBmQ_n6afk",
+        "source": "youtube_api",
+        "market": "GLOBAL",
+        "title": "Abandoned House Transformed Into a Dream Home in the Middle of Rice Fields!",
+        "url": "https://www.youtube.com/shorts/QEBmQ_n6afk",
+        "author_name": "Masclipper",
+        "author_handle": "",
+        "published_at": "2026-12-06T16:05:10Z",
+        "age_hours": 39.21,
+        "duration_sec": 61,
+        "views": 7608,
+        "likes": 187,
+        "comments": 3,
+        "saves": null,
+        "shares": null,
+        "author_followers": 98,
+        "channel_median_views": null,
+        "is_ai_labeled": false,
+        "archetype_hint": "",
+        "description": "Witness an incredible transformation of an abandoned house surrounded by beautiful green rice fields and towering coconut trees.\n\nFrom damaged walls and a collapsing roof to a stunning modern Scandinavian home, this AI-generated renovation timelapse showcases a beautiful architectural transformation.\n\nFeaturing elegant wooden accents, large glass windows, tropical landscaping, a beautiful paved pathway, and warm architectural lighting, this countryside retreat becomes even more magical at night.\n\nWould you live in this peaceful dream home?\n\nWatch until the end to experience the stunning nighttime transformation.\n\nDon't forget to like, comment, share, and subscribe for more amazing house transformations and renovation inspiration!\n\n#HouseRenovation #HouseTransformation #ScandinavianHouse #T",
+        "hashtags": [
+          "#dreamhome",
+          "#houserenovation",
+          "#housetransformation",
+          "#scandinavianhouse",
+          "#shorts",
+          "#timelapse"
+        ],
+        "observed_comments": [],
+        "raw_extra": {
+          "matched_keyword": "abandoned house renovation timelapse AI #shorts"
+        }
+      },
+      "archetype": "miniature_asmr_timelapse",
+      "archetype_label": "AI Miniature Construction ASMR / Timelapse",
+      "recommended_studio": "Google Flow Ultra — Mini Build ASMR / House X5 Timelapse Studio (Nano Banana 2.1 + Omni 1.2 Flash / Veo 3.1 - Lite)",
+      "recommended_skill": ".agents/skills/ai-miniature-construction-asmr/SKILL.md",
+      "score": {
+        "breakout_or_outlier_pts": 30.0,
+        "velocity_pts": 14.2,
+        "engagement_pts": 5.9,
+        "ai_confidence_pts": 7.0,
+        "replicability_pts": 15.0,
+        "total_score": 72.0,
+        "outlier_ratio": null,
+        "breakout_ratio": 77.63,
+        "views_per_hour": 194.0,
+        "engagement_rate_pct": 2.66,
+        "save_to_like_pct": null
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "why_viral_signals": [
+        "Small-Account Breakout mạnh (77.6x views/followers)",
+        "Định dạng AI / Faceless rõ rệt",
+        "Khớp xưởng sẵn có: AI Miniature Construction ASMR / Timelapse"
+      ]
+    },
+    {
+      "item": {
         "item_id": "yt_api:O7cPmZ7mQ1A",
         "source": "youtube_api",
         "market": "GLOBAL",
@@ -648,7 +713,7 @@
         "author_name": "PolyBo2D",
         "author_handle": "",
         "published_at": "2026-12-04T19:00:07Z",
-        "age_hours": 84.12,
+        "age_hours": 84.3,
         "duration_sec": 39,
         "views": 26951,
         "likes": 511,
@@ -685,7 +750,7 @@
         "total_score": 71.9,
         "outlier_ratio": null,
         "breakout_ratio": 770.03,
-        "views_per_hour": 320.4,
+        "views_per_hour": 319.7,
         "engagement_rate_pct": 1.97,
         "save_to_like_pct": null
       },
@@ -707,7 +772,7 @@
         "author_name": "Miniatureassembly",
         "author_handle": "",
         "published_at": "2026-11-29T13:29:05Z",
-        "age_hours": 209.63,
+        "age_hours": 209.82,
         "duration_sec": 11,
         "views": 54821,
         "likes": 298,
@@ -754,7 +819,7 @@
         "total_score": 71.0,
         "outlier_ratio": null,
         "breakout_ratio": 1034.36,
-        "views_per_hour": 261.5,
+        "views_per_hour": 261.3,
         "engagement_rate_pct": 0.54,
         "save_to_like_pct": null
       },
@@ -776,7 +841,7 @@
         "author_name": "joshpe",
         "author_handle": "",
         "published_at": "2026-11-27T11:02:19Z",
-        "age_hours": 260.08,
+        "age_hours": 260.26,
         "duration_sec": 43,
         "views": 1133,
         "likes": null,
@@ -831,72 +896,6 @@
     },
     {
       "item": {
-        "item_id": "yt_api:pOqyOOlS8Oo",
-        "source": "youtube_api",
-        "market": "GLOBAL",
-        "title": "You Won't Believe This Secret Underground House! 😍 | Miniature Construction Timelapse #asmr #shorts",
-        "url": "https://www.youtube.com/shorts/pOqyOOlS8Oo",
-        "author_name": "Civil Secrets",
-        "author_handle": "",
-        "published_at": "2026-11-30T12:30:33Z",
-        "age_hours": 186.61,
-        "duration_sec": 11,
-        "views": 27566,
-        "likes": null,
-        "comments": 0,
-        "saves": null,
-        "shares": null,
-        "author_followers": 244,
-        "channel_median_views": null,
-        "is_ai_labeled": false,
-        "archetype_hint": "",
-        "description": "🏡 What if a beautiful luxury home was hidden beneath the ground? Watch an incredible secret underground house transform from an empty excavation site into a stunning hidden home! Experience realistic miniature civil engineering featuring excavation, concrete foundations, reinforced walls, underground rooms, staircases, roof construction and a secret garden entrance. Enjoy satisfying construction timelapse, beautiful interior details, warm lighting and realistic building ASMR. Every tiny detail is carefully installed by hand!\n\nSecret Underground House, Underground House Construction, Miniature House, Underground Home, Hidden House Construction, Miniature Construction, Civil Engineering, Underground Bunker, Luxury Underground House, Construction Timelapse, Building ASMR\n\n#UndergroundHouse #S",
-        "hashtags": [
-          "#asmr",
-          "#civilengineering",
-          "#constructiontimelapse",
-          "#engineeringasmr",
-          "#hiddenhouse",
-          "#miniatureconstruction",
-          "#miniaturehouse",
-          "#satisfyingconstruction",
-          "#secrethouse",
-          "#shorts",
-          "#undergroundconstruction",
-          "#undergroundhouse"
-        ],
-        "observed_comments": [],
-        "raw_extra": {
-          "matched_keyword": "miniature construction ASMR diorama #shorts"
-        }
-      },
-      "archetype": "miniature_asmr_timelapse",
-      "archetype_label": "AI Miniature Construction ASMR / Timelapse",
-      "recommended_studio": "Google Flow Ultra — Mini Build ASMR / House X5 Timelapse Studio (Nano Banana 2.1 + Omni 1.2 Flash / Veo 3.1 - Lite)",
-      "recommended_skill": ".agents/skills/ai-miniature-construction-asmr/SKILL.md",
-      "score": {
-        "breakout_or_outlier_pts": 30.0,
-        "velocity_pts": 13.5,
-        "engagement_pts": 2.0,
-        "ai_confidence_pts": 10.0,
-        "replicability_pts": 15.0,
-        "total_score": 70.5,
-        "outlier_ratio": null,
-        "breakout_ratio": 112.98,
-        "views_per_hour": 147.7,
-        "engagement_rate_pct": 0.0,
-        "save_to_like_pct": null
-      },
-      "is_noise": false,
-      "noise_reason": "",
-      "why_viral_signals": [
-        "Small-Account Breakout mạnh (113.0x views/followers)",
-        "Định dạng AI / Faceless rõ rệt",
-        "Khớp xưởng sẵn có: AI Miniature Construction ASMR / Timelapse"
-      ]
-    },
-    {
-      "item": {
         "item_id": "yt_api:NlUN0R7_nFk",
         "source": "youtube_api",
         "market": "VN",
@@ -905,7 +904,7 @@
         "author_name": "Chuyện nhà Bin",
         "author_handle": "",
         "published_at": "2026-12-02T04:30:00Z",
-        "age_hours": 146.62,
+        "age_hours": 146.8,
         "duration_sec": 55,
         "views": 31593,
         "likes": 270,
@@ -943,7 +942,7 @@
         "total_score": 70.5,
         "outlier_ratio": null,
         "breakout_ratio": 205.15,
-        "views_per_hour": 215.5,
+        "views_per_hour": 215.2,
         "engagement_rate_pct": 0.87,
         "save_to_like_pct": null
       },
@@ -965,15 +964,15 @@
         "author_name": "Zack D. Films",
         "author_handle": "@ZackDFilms",
         "published_at": "2026-12-05T20:30:39+00:00",
-        "age_hours": 58.61,
+        "age_hours": 58.79,
         "duration_sec": null,
-        "views": 8654780,
-        "likes": 292506,
+        "views": 8657396,
+        "likes": 292641,
         "comments": null,
         "saves": null,
         "shares": null,
         "author_followers": null,
-        "channel_median_views": 3010145.0,
+        "channel_median_views": 3011177.0,
         "is_ai_labeled": false,
         "archetype_hint": "faceless_explainer_3d_2d",
         "description": "",
@@ -994,7 +993,7 @@
         "total_score": 70.4,
         "outlier_ratio": 2.88,
         "breakout_ratio": null,
-        "views_per_hour": 147667.3,
+        "views_per_hour": 147259.7,
         "engagement_rate_pct": 3.38,
         "save_to_like_pct": null
       },
@@ -1002,8 +1001,74 @@
       "noise_reason": "",
       "why_viral_signals": [
         "Outlier vượt trội kênh gốc (2.88x median)",
-        "Tốc độ tăng tốc nhanh (147,667 views/giờ trong 59h)",
+        "Tốc độ tăng tốc nhanh (147,260 views/giờ trong 59h)",
         "Khớp xưởng sẵn có: Faceless Visual Explainer / Curiosity / Finance"
+      ]
+    },
+    {
+      "item": {
+        "item_id": "yt_api:pOqyOOlS8Oo",
+        "source": "youtube_api",
+        "market": "GLOBAL",
+        "title": "You Won't Believe This Secret Underground House! 😍 | Miniature Construction Timelapse #asmr #shorts",
+        "url": "https://www.youtube.com/shorts/pOqyOOlS8Oo",
+        "author_name": "Civil Secrets",
+        "author_handle": "",
+        "published_at": "2026-11-30T12:30:33Z",
+        "age_hours": 186.79,
+        "duration_sec": 11,
+        "views": 27566,
+        "likes": null,
+        "comments": 0,
+        "saves": null,
+        "shares": null,
+        "author_followers": 244,
+        "channel_median_views": null,
+        "is_ai_labeled": false,
+        "archetype_hint": "",
+        "description": "🏡 What if a beautiful luxury home was hidden beneath the ground? Watch an incredible secret underground house transform from an empty excavation site into a stunning hidden home! Experience realistic miniature civil engineering featuring excavation, concrete foundations, reinforced walls, underground rooms, staircases, roof construction and a secret garden entrance. Enjoy satisfying construction timelapse, beautiful interior details, warm lighting and realistic building ASMR. Every tiny detail is carefully installed by hand!\n\nSecret Underground House, Underground House Construction, Miniature House, Underground Home, Hidden House Construction, Miniature Construction, Civil Engineering, Underground Bunker, Luxury Underground House, Construction Timelapse, Building ASMR\n\n#UndergroundHouse #S",
+        "hashtags": [
+          "#asmr",
+          "#civilengineering",
+          "#constructiontimelapse",
+          "#engineeringasmr",
+          "#hiddenhouse",
+          "#miniatureconstruction",
+          "#miniaturehouse",
+          "#satisfyingconstruction",
+          "#secrethouse",
+          "#shorts",
+          "#undergroundconstruction",
+          "#undergroundhouse"
+        ],
+        "observed_comments": [],
+        "raw_extra": {
+          "matched_keyword": "miniature construction ASMR diorama #shorts"
+        }
+      },
+      "archetype": "miniature_asmr_timelapse",
+      "archetype_label": "AI Miniature Construction ASMR / Timelapse",
+      "recommended_studio": "Google Flow Ultra — Mini Build ASMR / House X5 Timelapse Studio (Nano Banana 2.1 + Omni 1.2 Flash / Veo 3.1 - Lite)",
+      "recommended_skill": ".agents/skills/ai-miniature-construction-asmr/SKILL.md",
+      "score": {
+        "breakout_or_outlier_pts": 30.0,
+        "velocity_pts": 13.4,
+        "engagement_pts": 2.0,
+        "ai_confidence_pts": 10.0,
+        "replicability_pts": 15.0,
+        "total_score": 70.4,
+        "outlier_ratio": null,
+        "breakout_ratio": 112.98,
+        "views_per_hour": 147.6,
+        "engagement_rate_pct": 0.0,
+        "save_to_like_pct": null
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "why_viral_signals": [
+        "Small-Account Breakout mạnh (113.0x views/followers)",
+        "Định dạng AI / Faceless rõ rệt",
+        "Khớp xưởng sẵn có: AI Miniature Construction ASMR / Timelapse"
       ]
     },
     {
@@ -1016,7 +1081,7 @@
         "author_name": "Bi Miu Family",
         "author_handle": "",
         "published_at": "2026-12-07T12:30:29Z",
-        "age_hours": 18.61,
+        "age_hours": 18.79,
         "duration_sec": 30,
         "views": 3670,
         "likes": 17,
@@ -1051,7 +1116,7 @@
         "total_score": 70.2,
         "outlier_ratio": null,
         "breakout_ratio": 64.39,
-        "views_per_hour": 197.2,
+        "views_per_hour": 195.3,
         "engagement_rate_pct": 0.46,
         "save_to_like_pct": null
       },
@@ -1073,7 +1138,7 @@
         "author_name": "Stick Man",
         "author_handle": "",
         "published_at": "2026-12-04T13:00:18Z",
-        "age_hours": 90.11,
+        "age_hours": 90.3,
         "duration_sec": 12,
         "views": 32324,
         "likes": 121,
@@ -1115,7 +1180,7 @@
         "total_score": 69.8,
         "outlier_ratio": null,
         "breakout_ratio": 897.89,
-        "views_per_hour": 358.7,
+        "views_per_hour": 358.0,
         "engagement_rate_pct": 0.41,
         "save_to_like_pct": null
       },
@@ -1137,7 +1202,7 @@
         "author_name": "Civil Secrets",
         "author_handle": "",
         "published_at": "2026-11-29T05:30:28Z",
-        "age_hours": 217.61,
+        "age_hours": 217.79,
         "duration_sec": 11,
         "views": 36052,
         "likes": null,
@@ -1181,7 +1246,7 @@
         "total_score": 69.8,
         "outlier_ratio": null,
         "breakout_ratio": 147.75,
-        "views_per_hour": 165.7,
+        "views_per_hour": 165.5,
         "engagement_rate_pct": 0.03,
         "save_to_like_pct": null
       },
@@ -1192,82 +1257,22 @@
         "Định dạng AI / Faceless rõ rệt",
         "Khớp xưởng sẵn có: AI Miniature Construction ASMR / Timelapse"
       ]
-    },
-    {
-      "item": {
-        "item_id": "yt_api:s5u3UREgu3Q",
-        "source": "youtube_api",
-        "market": "GLOBAL",
-        "title": "Building a Miniature Brick & Concrete Bridge for Mini Tractor 🌉 | Satisfying Mini Construction",
-        "url": "https://www.youtube.com/watch?v=s5u3UREgu3Q",
-        "author_name": "BRICKNOVA MINIWORKS",
-        "author_handle": "",
-        "published_at": "2026-12-03T01:43:56Z",
-        "age_hours": 125.39,
-        "duration_sec": 124,
-        "views": 42271,
-        "likes": null,
-        "comments": 0,
-        "saves": null,
-        "shares": null,
-        "author_followers": 98,
-        "channel_median_views": null,
-        "is_ai_labeled": false,
-        "archetype_hint": "",
-        "description": "Building a Miniature Brick & Concrete Bridge for Mini Tractor 🌉 | Satisfying Mini Construction  \n\nWatch tiny workers rescue a stuck blue mini tractor by building a strong miniature brick and concrete bridge from scratch! 🌉🚜  \nIn this satisfying miniature construction video, a weak wooden bridge collapses under the weight of a mini tractor hauling heavy stones. Using miniature red bricks, real cement, sand, a green mini wheelbarrow, and metal railings, the tiny peanut construction crew builds a durable village bridge so the mini tractor and cycle rickshaw can cross safely.  \nIf you love mini construction, diorama building, toy tractors, and relaxing ASMR bricklaying, don't forget to like and subscribe to Mini Build World for more tiny builds!  \nWhat happens in this mini build:\n0:00 Wooden b",
-        "hashtags": [
-          "#bricklaying",
-          "#construction",
-          "#diorama",
-          "#miniature",
-          "#miniaturebridge",
-          "#miniaturehouse",
-          "#minibuildworld",
-          "#miniconstruction",
-          "#minitractor",
-          "#satisfying",
-          "#shorts"
-        ],
-        "observed_comments": [],
-        "raw_extra": {
-          "matched_keyword": "miniature construction ASMR diorama #shorts"
-        }
-      },
-      "archetype": "miniature_asmr_timelapse",
-      "archetype_label": "AI Miniature Construction ASMR / Timelapse",
-      "recommended_studio": "Google Flow Ultra — Mini Build ASMR / House X5 Timelapse Studio (Nano Banana 2.1 + Omni 1.2 Flash / Veo 3.1 - Lite)",
-      "recommended_skill": ".agents/skills/ai-miniature-construction-asmr/SKILL.md",
-      "score": {
-        "breakout_or_outlier_pts": 30.0,
-        "velocity_pts": 15.7,
-        "engagement_pts": 2.0,
-        "ai_confidence_pts": 7.0,
-        "replicability_pts": 15.0,
-        "total_score": 69.7,
-        "outlier_ratio": null,
-        "breakout_ratio": 431.34,
-        "views_per_hour": 337.1,
-        "engagement_rate_pct": 0.0,
-        "save_to_like_pct": null
-      },
-      "is_noise": false,
-      "noise_reason": "",
-      "why_viral_signals": [
-        "Small-Account Breakout mạnh (431.3x views/followers)",
-        "Định dạng AI / Faceless rõ rệt",
-        "Khớp xưởng sẵn có: AI Miniature Construction ASMR / Timelapse"
-      ]
     }
   ],
   "archetype_clusters": {
-    "stickman_what_if_story": 6,
     "miniature_asmr_timelapse": 7,
+    "stickman_what_if_story": 6,
     "ai_daily_life_family": 5,
     "ai_tool_workflow_carousel": 1,
     "faceless_explainer_3d_2d": 1
   },
   "macro_google_trends": {
     "VN": [
+      {
+        "topic": "giải bóng đá vô địch quốc gia việt nam",
+        "traffic": "100+",
+        "headline": "Bảng xếp hạng V-League 2026/2027 mới nhất: Căng thẳng và kịch tính"
+      },
       {
         "topic": "vũ trụ",
         "traffic": "100+",
@@ -1286,12 +1291,12 @@
       {
         "topic": "bệnh viện",
         "traffic": "1000+",
-        "headline": "2 bệnh viện lớn tại TPHCM phẫu thuật khối u giữ thị lực và thẩm mỹ cho cô gái"
+        "headline": "Mô hình 'một bệnh viện, hai cơ sở' của Bệnh viện Đa khoa Bình Dương: Lượt khám tăng 237%, chuyển viện còn 1,1%"
       },
       {
         "topic": "an ninh",
         "traffic": "2000+",
-        "headline": "Giữ nhịp phong trào từ cơ sở"
+        "headline": "Công an túc trực 24/24, đảm bảo an ninh tại bệnh viện lớn nhất Nghệ An"
       },
       {
         "topic": "tổng thống ukraina",
@@ -1312,14 +1317,24 @@
         "topic": "triển lãm quốc phòng quốc tế việt nam 2026",
         "traffic": "500+",
         "headline": "Thiết giáp chống UAV mang màu ngụy trang sa mạc"
-      },
-      {
-        "topic": "nguyễn thành long",
-        "traffic": "100+",
-        "headline": "Ban Bí thư Trung ương Đảng chỉ định, chuẩn y nhân sự ở Hà Nội, Cần Thơ"
       }
     ],
     "US": [
+      {
+        "topic": "shane winnings promise keepers",
+        "traffic": "200+",
+        "headline": "CEO of evangelical group Promise Keepers departs over marital unfaithfulness, porn use"
+      },
+      {
+        "topic": "misty aalto",
+        "traffic": "100+",
+        "headline": "Body found on Oregon Coast belongs to missing woman Misty Aalto"
+      },
+      {
+        "topic": "michelle yeoh",
+        "traffic": "100+",
+        "headline": "Where Winds Meet × Michelle Yeoh - Official The Way of \"Xia\" Teaser"
+      },
       {
         "topic": "back 4 blood 2",
         "traffic": "200+",
@@ -1346,35 +1361,20 @@
         "headline": "The New PJ.2.1 ‘Perijove’ COVID Variant Is Spreading in 30 States. What Are the Symptoms?"
       },
       {
-        "topic": "matt damon",
-        "traffic": "2000+",
-        "headline": "Does Odysseus Love Prada? Matt Damon and Emily Blunt ‘Fangirl’ Over Christopher Nolan, Steven Spielberg, Anne Hathaway — And Each Other"
-      },
-      {
-        "topic": "bekir bozdağ",
-        "traffic": "200+",
-        "headline": "Son Dakika... Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti"
-      },
-      {
         "topic": "parenting",
         "traffic": "200+",
         "headline": "Teacher Blames This Parenting Trend For ‘Ruining’ Educators’ Lives"
       },
       {
-        "topic": "rockstar games",
-        "traffic": "1000+",
-        "headline": "Rockstar Rejects Claims of Unlimited GTA 6 Development Budget"
-      },
-      {
-        "topic": "miami vice",
+        "topic": "bekir bozdağ",
         "traffic": "200+",
-        "headline": "See cars from Saddam Hussein, last Shah of Iran in this vault"
+        "headline": "Son Dakika... Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti"
       }
     ]
   },
   "early_news_and_tech_signals": [
     {
-      "item_id": "gnews:3933655327379185267",
+      "item_id": "gnews:4263351493907565034",
       "source": "google_news_rss",
       "market": "GLOBAL",
       "title": "AI Inspo Launches AI Video Generator Anyone Can Use to Make Viral TikTok and Reels Videos - 24-7 Press Release",
@@ -1382,7 +1382,7 @@
       "author_name": "Google News",
       "author_handle": "",
       "published_at": "Thu, 07 May 2026 07:00:00 GMT",
-      "age_hours": 5160.12,
+      "age_hours": 5160.3,
       "duration_sec": null,
       "views": null,
       "likes": null,
@@ -1401,7 +1401,7 @@
       }
     },
     {
-      "item_id": "gnews:1556500741821185958",
+      "item_id": "gnews:7033071572602133098",
       "source": "google_news_rss",
       "market": "GLOBAL",
       "title": "Report: AI videos and memes turn antisemitism into viral content for kids - Ynetnews",
@@ -1409,7 +1409,7 @@
       "author_name": "Google News",
       "author_handle": "",
       "published_at": "Mon, 18 May 2026 07:00:00 GMT",
-      "age_hours": 4896.12,
+      "age_hours": 4896.3,
       "duration_sec": null,
       "views": null,
       "likes": null,
@@ -1428,7 +1428,7 @@
       }
     },
     {
-      "item_id": "gnews:7628036206576680946",
+      "item_id": "gnews:5740351095229814552",
       "source": "google_news_rss",
       "market": "GLOBAL",
       "title": "“Korean Baseball Trend”: The New AI Trend That Imposes Unreal Beauty Standards On Networks - ELLE India",
@@ -1436,7 +1436,7 @@
       "author_name": "Google News",
       "author_handle": "",
       "published_at": "Thu, 14 May 2026 07:00:00 GMT",
-      "age_hours": 4992.12,
+      "age_hours": 4992.3,
       "duration_sec": null,
       "views": null,
       "likes": null,
@@ -1455,7 +1455,7 @@
       }
     },
     {
-      "item_id": "gnews:9168774021150659686",
+      "item_id": "gnews:7965028804779155616",
       "source": "google_news_rss",
       "market": "GLOBAL",
       "title": "Racist AI content is spreading fast — and swaying political opinions - Axios",
@@ -1463,7 +1463,7 @@
       "author_name": "Google News",
       "author_handle": "",
       "published_at": "Sat, 27 Dec 2025 08:00:00 GMT",
-      "age_hours": 8303.12,
+      "age_hours": 8303.3,
       "duration_sec": null,
       "views": null,
       "likes": null,
@@ -1482,7 +1482,7 @@
       }
     },
     {
-      "item_id": "gnews:6724526774215888968",
+      "item_id": "gnews:6961854702434554090",
       "source": "google_news_rss",
       "market": "GLOBAL",
       "title": "The ‘TikTok of AI’ – why OpenAI’s Sora 2 will disrupt social media - MIDiA Research",
@@ -1490,7 +1490,7 @@
       "author_name": "Google News",
       "author_handle": "",
       "published_at": "Thu, 09 Oct 2025 07:00:00 GMT",
-      "age_hours": 10200.12,
+      "age_hours": 10200.3,
       "duration_sec": null,
       "views": null,
       "likes": null,
@@ -1509,7 +1509,7 @@
       }
     },
     {
-      "item_id": "gnews:6851842962097758823",
+      "item_id": "gnews:255525459704653242",
       "source": "google_news_rss",
       "market": "GLOBAL",
       "title": "Go viral: How to create your own AI stadium video like the Korean trend - Khaleej Times",
@@ -1517,7 +1517,7 @@
       "author_name": "Google News",
       "author_handle": "",
       "published_at": "Wed, 13 May 2026 07:00:00 GMT",
-      "age_hours": 5016.12,
+      "age_hours": 5016.3,
       "duration_sec": null,
       "views": null,
       "likes": null,
@@ -1536,7 +1536,7 @@
       }
     },
     {
-      "item_id": "gnews:4108591783518217322",
+      "item_id": "gnews:3859371475671800913",
       "source": "google_news_rss",
       "market": "VN",
       "title": "Exolyt – Nền tảng phân tích TikTok, lắng nghe mạng xã hội và theo dõi xu hướng - quasa.io",
@@ -1544,7 +1544,7 @@
       "author_name": "Google News",
       "author_handle": "",
       "published_at": "Thu, 03 Dec 2026 19:29:26 GMT",
-      "age_hours": 107.63,
+      "age_hours": 107.81,
       "duration_sec": null,
       "views": null,
       "likes": null,
@@ -1563,7 +1563,7 @@
       }
     },
     {
-      "item_id": "gnews:7942541283998298555",
+      "item_id": "gnews:1379402869662468718",
       "source": "google_news_rss",
       "market": "VN",
       "title": "Top 5 xu hướng ẩm thực trên TikTok: Hàng triệu clip gắn thẻ \"review\" - Tin tức 24h",
@@ -1571,7 +1571,7 @@
       "author_name": "Google News",
       "author_handle": "",
       "published_at": "Sat, 03 Oct 2026 07:00:00 GMT",
-      "age_hours": 1584.12,
+      "age_hours": 1584.3,
       "duration_sec": null,
       "views": null,
       "likes": null,
@@ -1590,7 +1590,7 @@
       }
     },
     {
-      "item_id": "gnews:6170515395800962948",
+      "item_id": "gnews:4082631603028830101",
       "source": "google_news_rss",
       "market": "VN",
       "title": "Báo cáo Video Commerce và AI Video 2026: 50+ số liệu về tương lai thương mại điện tử - Brands Vietnam",
@@ -1598,7 +1598,7 @@
       "author_name": "Google News",
       "author_handle": "",
       "published_at": "Fri, 31 Jul 2026 07:00:00 GMT",
-      "age_hours": 3120.12,
+      "age_hours": 3120.3,
       "duration_sec": null,
       "views": null,
       "likes": null,
@@ -1617,34 +1617,7 @@
       }
     },
     {
-      "item_id": "gnews:2472206192785265299",
-      "source": "google_news_rss",
-      "market": "VN",
-      "title": "TikTok Beauty Fest trở lại, mở ra không gian kết nối thương hiệu, nhà sáng tạo, và cộng đồng yêu làm đẹp - Tạp chí Công Thương",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaHR1Q3hXQ05tTnU2X3pESF93T1Jhd1lLRHB4ZE12R3BlZV8wU1ZqWkw0ZDlKWFFNMG5qWXpRWnRFNUdvSWY3Q1pQdm1xeHFwWWFXNjk4bGFFNWFrTnY2dVVXd2kxNHFTbllBMDVwLVRwT1hEVlQxNUI4TEl1M2tFM0dITGkxQ1VGcUlJZDRZV3ZlcE9yUWFkRjMtMHVTc0MwOFRVSVJlLUZPNUQ4Ml9ySDVZdW1kWUFyS3pOM2lpaGZxM3FMYzVyU0U2YTk2WElkZDBpdmdOS282RjA?oc=5",
-      "author_name": "Google News",
-      "author_handle": "",
-      "published_at": "Sat, 15 Aug 2026 07:00:00 GMT",
-      "age_hours": 2760.12,
-      "duration_sec": null,
-      "views": null,
-      "likes": null,
-      "comments": null,
-      "saves": null,
-      "shares": null,
-      "author_followers": null,
-      "channel_median_views": null,
-      "is_ai_labeled": false,
-      "archetype_hint": "",
-      "description": "",
-      "hashtags": [],
-      "observed_comments": [],
-      "raw_extra": {
-        "query": "video AI xu hướng TikTok OR Veo OR Kling"
-      }
-    },
-    {
-      "item_id": "gnews:3093766079415614802",
+      "item_id": "gnews:2479313568879156153",
       "source": "google_news_rss",
       "market": "VN",
       "title": "Xem video nội dung chất lượng cao trên TikTok trở thành xu hướng - Vietnam+ (VietnamPlus)",
@@ -1652,7 +1625,7 @@
       "author_name": "Google News",
       "author_handle": "",
       "published_at": "Fri, 21 Aug 2026 07:00:00 GMT",
-      "age_hours": 2616.12,
+      "age_hours": 2616.3,
       "duration_sec": null,
       "views": null,
       "likes": null,
@@ -1671,7 +1644,7 @@
       }
     },
     {
-      "item_id": "gnews:3277153764392589458",
+      "item_id": "gnews:1580274387084973067",
       "source": "google_news_rss",
       "market": "VN",
       "title": "TikTok ra mắt bộ công cụ AI mới hỗ trợ tạo quảng cáo tự động cho Marketer - Advertising Vietnam",
@@ -1679,7 +1652,34 @@
       "author_name": "Google News",
       "author_handle": "",
       "published_at": "Sat, 11 Jul 2026 07:00:00 GMT",
-      "age_hours": 3600.12,
+      "age_hours": 3600.3,
+      "duration_sec": null,
+      "views": null,
+      "likes": null,
+      "comments": null,
+      "saves": null,
+      "shares": null,
+      "author_followers": null,
+      "channel_median_views": null,
+      "is_ai_labeled": false,
+      "archetype_hint": "",
+      "description": "",
+      "hashtags": [],
+      "observed_comments": [],
+      "raw_extra": {
+        "query": "video AI xu hướng TikTok OR Veo OR Kling"
+      }
+    },
+    {
+      "item_id": "gnews:8354366243215051956",
+      "source": "google_news_rss",
+      "market": "VN",
+      "title": "Cuộc đua kiếm tiền trên TikTok Shop: AI đe dọa \"nồi cơm\" của KOL - Báo Dân trí",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNWFGdUtCM2JqOG9qRzJNVWdEYndCR0pvTEdkOFVfODhpTnZsNXdsMGpmaEEycmNjZE43aFpYNlZLY2tNTlFkdDczSkRack8xTGF3Y3V3VllRZG9fWXE1VldmUlRSZnV4SHRuempOcDdhcmFmZ0tzWkhrdUFqRHRKdmZYMXNac2VOQXphQ3JXSE5ncGVIQlJmQXhaSGs5TElmdV96TXhDRGZMWUt6OUkxZW9nY3RxY0E?oc=5",
+      "author_name": "Google News",
+      "author_handle": "",
+      "published_at": "Tue, 21 Jul 2026 07:00:00 GMT",
+      "age_hours": 3360.3,
       "duration_sec": null,
       "views": null,
       "likes": null,
@@ -1706,7 +1706,7 @@
       "author_name": "jay_kyburz",
       "author_handle": "",
       "published_at": "2026-12-01T00:09:02Z",
-      "age_hours": 174.97,
+      "age_hours": 175.15,
       "duration_sec": null,
       "views": null,
       "likes": 13,
@@ -1733,7 +1733,7 @@
       "author_name": "tbenst",
       "author_handle": "",
       "published_at": "2026-12-04T16:15:37Z",
-      "age_hours": 86.86,
+      "age_hours": 87.04,
       "duration_sec": null,
       "views": null,
       "likes": 12,
@@ -1754,6 +1754,156 @@
   ],
   "tiktok_verifications": [
     {
+      "format_slug": "miniature_asmr_timelapse",
+      "format_title": "AI Construction / Interior Renovation Timelapse (House X5 & Miniature ASMR)",
+      "tiktok_query_or_url": "https://www.tiktok.com/@house.x5",
+      "market": "GLOBAL",
+      "verified_at": "2026-12-08",
+      "vn_saturation_level": "medium_growing",
+      "observed_videos": [
+        {
+          "item_id": "tk_obs:house_x5_7586056889906056470",
+          "source": "tiktok_browser",
+          "market": "GLOBAL",
+          "title": "AI Interior Renovation Timelapse Pinned Showcase (@house.x5)",
+          "url": "https://www.tiktok.com/@house.x5/video/7586056889906056470",
+          "author_name": "ECOOS HOME PARTNERS",
+          "author_handle": "@house.x5",
+          "published_at": "2025-12-21T00:00:00Z",
+          "age_hours": null,
+          "duration_sec": null,
+          "views": 2300000,
+          "likes": 212700,
+          "comments": 186,
+          "saves": 18000,
+          "shares": 15200,
+          "author_followers": 3212,
+          "channel_median_views": 1189.0,
+          "is_ai_labeled": true,
+          "archetype_hint": "miniature_asmr_timelapse",
+          "description": "Quan sát trực tiếp trên @house.x5 (3,212 followers, 225.7K likes): video AI timelapse pinned đạt 2.3M views (Breakout 716x followers), 212.7K likes, 18K saves, 15.2K shares; trong khi 5 video quay thi công thực tế mới nhất chỉ đạt 836–1,267 views.",
+          "hashtags": [
+            "#realestatetiktok",
+            "#interiordesign",
+            "#aiart",
+            "#ViralAI",
+            "#videoviral"
+          ],
+          "observed_comments": [
+            "Perfection (14.5K likes)",
+            "Y'all don't see this as AI??? (3,571 likes)",
+            "Wrong wall color (2,960 likes)",
+            "It was more pretty when it was not finished 😅 (647 likes)",
+            "Which ai are you using?"
+          ],
+          "raw_extra": {}
+        }
+      ],
+      "trending_sounds": [],
+      "trending_hashtags": [
+        "#realestatetiktok",
+        "#interiordesign",
+        "#aiart",
+        "#ViralAI"
+      ],
+      "audience_pain_points": [
+        "Người xem cực kỳ tò mò công cụ tạo timelapse ('Which ai are you using?') và tranh luận sôi nổi về độ thật giả AI ('Y'all don't see this as AI???' - 3,571 likes).",
+        "Video AI timelapse cải tạo nhà vượt trội 100x–2,000x so với video quay thi công thường trên cùng kênh 3.2K followers (2.3M vs ~1K views)."
+      ],
+      "original_weaknesses": [
+        "Lệch màu tường giữa các chặng biến đổi khiến khán giả soi ngay trong comment ('Wrong wall color' - 2,960 likes).",
+        "Giai đoạn hoàn thiện cuối đôi lúc kém đẹp/kém ấm cúng hơn giai đoạn giữa ('It was more pretty when it was not finished 😅' - 647 likes)."
+      ],
+      "notes": "Xác minh trực tiếp qua browser subagent không gặp CAPTCHA trên @house.x5. Các video AI timelapse cũ hơn trên cùng lưới cũng đạt 400.1K / 227.8K / 196.5K / 62.1K views."
+    },
+    {
+      "format_slug": "stickman_what_if_story",
+      "format_title": "Stickman What-If / Case-Study Ngách YouTube View Ngoại tại VN",
+      "tiktok_query_or_url": "https://www.tiktok.com/@loglee846",
+      "market": "VN",
+      "verified_at": "2026-12-08",
+      "vn_saturation_level": "medium_growing",
+      "observed_videos": [
+        {
+          "item_id": "tk_obs:loglee846_7705299091256773906",
+          "source": "tiktok_browser",
+          "market": "VN",
+          "title": "Dạng Stickman What If đang trend 4,7 triệu view trong 4 tuần (@loglee846)",
+          "url": "https://www.tiktok.com/@loglee846/video/7705299091256773906",
+          "author_name": "Minh Vương Creator",
+          "author_handle": "@loglee846",
+          "published_at": null,
+          "age_hours": null,
+          "duration_sec": null,
+          "views": 25800,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "shares": null,
+          "author_followers": 369,
+          "channel_median_views": 886.0,
+          "is_ai_labeled": false,
+          "archetype_hint": "stickman_what_if_story",
+          "description": "Quan sát trực tiếp trên @loglee846 (369 followers, 2,522 likes): video phân tích Stickman What If ('TOO SLOW. What If Your Reaction Time Was 10x Faster? - 4,7 triệu view trong 4 tuần') đạt 25.8K views (Breakout 69.9x followers).",
+          "hashtags": [
+            "#capcut",
+            "#tiktokviral",
+            "#hottiktok",
+            "#xuhuong"
+          ],
+          "observed_comments": [],
+          "raw_extra": {}
+        },
+        {
+          "item_id": "tk_obs:loglee846_7707535227308084498",
+          "source": "tiktok_browser",
+          "market": "VN",
+          "title": "Phân tích kênh 9 triệu view chỉ 7 video (@loglee846)",
+          "url": "https://www.tiktok.com/@loglee846/video/7707535227308084498",
+          "author_name": "Minh Vương Creator",
+          "author_handle": "@loglee846",
+          "published_at": null,
+          "age_hours": null,
+          "duration_sec": null,
+          "views": 12100,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "shares": null,
+          "author_followers": 369,
+          "channel_median_views": 886.0,
+          "is_ai_labeled": false,
+          "archetype_hint": "stickman_what_if_story",
+          "description": "Video phân tích kênh YouTube tăng trưởng nhanh (9 triệu view chỉ 7 video) đạt 12.1K views trên kênh 369 followers.",
+          "hashtags": [
+            "#ytb",
+            "#tiktok",
+            "#ai",
+            "#youtube",
+            "#hoclamyoutube"
+          ],
+          "observed_comments": [],
+          "raw_extra": {}
+        }
+      ],
+      "trending_sounds": [],
+      "trending_hashtags": [
+        "#stickman",
+        "#khampha",
+        "#khoahoc",
+        "#youtubeviewngoai"
+      ],
+      "audience_pain_points": [
+        "Ngách Stickman What-If đang rất nóng trong cộng đồng creator VN: video share key trên @loglee846 nổ 25.8K views trên kênh chỉ 369 followers; trên đề xuất TikTok VN còn xuất hiện kênh Stickman tiếng Việt TITITAKA (@mrpennn83) đạt 108.8K likes trong 3 ngày.",
+        "Khán giả tò mò các giả định so sánh con số cụ thể ('10x Faster', 'What If You Were Born in...') và muốn tham gia bình luận chọn chủ đề tập tiếp theo."
+      ],
+      "original_weaknesses": [
+        "Nhiều nhóm MMO VN đang share key làm bản sao Stickman cơ bản ('Share cho nát thị trường') nên bản dựng ảnh tĩnh/ít chuyển động sẽ nhanh bão hòa.",
+        "Một số kênh còn dùng hashtag rác (#xuhuong, #hottiktok) và thiếu Poll chọn phe cụ thể ở giây cuối để giữ bình luận tự nhiên."
+      ],
+      "notes": "Xác minh trực tiếp qua browser subagent không gặp CAPTCHA trên @loglee846; ghi nhận thêm tín hiệu gợi ý TikTok VN @mrpennn83 (TITITAKA, 108.8K likes)."
+    },
+    {
       "format_slug": "ai_daily_life_family",
       "format_title": "AI Đời thường Gia đình / Couple Viral với Google Flow (VN)",
       "tiktok_query_or_url": "https://www.tiktok.com/@linhmitdaily & https://www.tiktok.com/@hieuanca",
@@ -1762,11 +1912,11 @@
       "vn_saturation_level": "medium_growing",
       "observed_videos": [
         {
-          "item_id": "tk_obs:linhmitdaily_latest_3",
+          "item_id": "tk_obs:linhmitdaily_7715270650901941505",
           "source": "tiktok_browser",
           "market": "VN",
-          "title": "Video AI đời thường gia đình nổi bật trên lưới @linhmitdaily (Latest #3)",
-          "url": "https://www.tiktok.com/@linhmitdaily",
+          "title": "Mới có 2 lứa thôi á (@linhmitdaily)",
+          "url": "https://www.tiktok.com/@linhmitdaily/video/7715270650901941505",
           "author_name": "Linh Mít Daily",
           "author_handle": "@linhmitdaily",
           "published_at": null,
@@ -1777,27 +1927,31 @@
           "comments": null,
           "saves": null,
           "shares": null,
-          "author_followers": 53500,
-          "channel_median_views": 2795.0,
+          "author_followers": 53600,
+          "channel_median_views": 2842.0,
           "is_ai_labeled": true,
           "archetype_hint": "ai_daily_life_family",
-          "description": "Quan sát trực tiếp trên lưới Latest của @linhmitdaily (53.5K followers, 505.6K likes): 3 video mới nhất đạt 1,052 / 2,795 / 156,400 views.",
-          "hashtags": [],
+          "description": "Quan sát trực tiếp trên lưới @linhmitdaily (53.6K followers, 505.7K likes): 4 video mới nhất đạt 1,091 / 2,842 / 156,400 / 9,804 views.",
+          "hashtags": [
+            "#baby",
+            "#viral",
+            "#funny"
+          ],
           "observed_comments": [],
           "raw_extra": {}
         },
         {
-          "item_id": "tk_obs:hieuanca_couple_flow",
+          "item_id": "tk_obs:hieuanca_7715315138031258901",
           "source": "tiktok_browser",
           "market": "VN",
-          "title": "Hướng dẫn làm dạng video couple đang viral với flow",
-          "url": "https://www.tiktok.com/@hieuanca#couple_flow",
+          "title": "Hướng dẫn làm dạng video couple đang viral với flow (@hieuanca)",
+          "url": "https://www.tiktok.com/@hieuanca/video/7715315138031258901",
           "author_name": "Hiếu AI",
           "author_handle": "@hieuanca",
           "published_at": null,
           "age_hours": null,
           "duration_sec": null,
-          "views": 930,
+          "views": 932,
           "likes": null,
           "comments": null,
           "saves": null,
@@ -1806,7 +1960,7 @@
           "channel_median_views": null,
           "is_ai_labeled": true,
           "archetype_hint": "ai_daily_life_family",
-          "description": "Tín hiệu sớm từ @hieuanca: định dạng video Couple AI dựng bằng Google Flow đang bắt đầu nổi sóng tại VN.",
+          "description": "Tín hiệu thực tế từ @hieuanca (218.5K followers, 2.2M likes): clip hướng dẫn video Couple AI bằng Google Flow (932 views) và Thời trang AI affiliate cuối năm (516 views) có view thấp hơn hẳn dạng kể chuyện/ngách kiếm tiền.",
           "hashtags": [
             "#hieuai",
             "#veo3",
@@ -1826,44 +1980,44 @@
         "#saletochotnam"
       ],
       "audience_pain_points": [
-        "Kênh @linhmitdaily chỉ 53.5K follow nhưng video hay vẫn nổ 156.4K views (gấp 2.9x lượng follow), trong khi 2 video khác chỉ 1K–2.8K views → biến số quyết định nằm ở tình huống Hook 0–2s.",
-        "Định dạng video Couple AI bằng Google Flow vừa được cộng đồng hướng dẫn làm theo → cửa sổ đón đầu tại VN còn rất sớm."
+        "Kênh @linhmitdaily 53.6K follow vẫn nổ 156.4K views (gấp 2.9x lượng follow) khi đúng tình huống hài gia đình chạm tâm lý, trong khi 2 clip mới nhất chỉ đạt 1,091 và 2,842 views → Hook tình huống 0–2s là biến số sống còn.",
+        "Dạng hướng dẫn affiliate/couple đơn thuần đang có reach thấp (516–932 views trên kênh 218.5K follow) → phải dẫn bằng câu chuyện Traffic-First trước khi lồng sản phẩm."
       ],
       "original_weaknesses": [
-        "Biên độ view dao động mạnh giữa tập thắng (156.4K) và tập thường (1K–2.8K) khi tình huống mở đầu thiếu xung đột/twist đời thường rõ ngay 2 giây đầu.",
+        "Biên độ view dao động cực mạnh giữa tập có punchline rõ (156.4K) và tập trải dài thiếu xung đột (1K–2.8K).",
         "Nhiều bản mới chạy theo trend Couple Flow chưa khóa nhất quán nhân vật đa cảnh nên dễ lệch mặt giữa các tập."
       ],
-      "notes": "Xác minh thực tế qua browser subagent không gặp CAPTCHA trên tiktok.com. TikTok Creative Center VN (guest mode) hiển thị Top 3 hashtag 7 ngày: #liveiseasy (48.9M), #saletochotnam (635.1M), #boruto (20.9M); yêu cầu đăng nhập từ hạng 4 trở đi."
+      "notes": "Xác minh trực tiếp qua browser subagent không gặp CAPTCHA trên @linhmitdaily và @hieuanca."
     },
     {
       "format_slug": "ai_tool_workflow_carousel",
-      "format_title": "Ngách YouTube Triệu View bằng Claude Skill & Thời trang AI Affiliate Cuối năm",
-      "tiktok_query_or_url": "https://www.tiktok.com/@hieuanca & TikTok Creative Center VN",
+      "format_title": "Ngách YouTube Triệu View bằng Claude Skill & Dark Carousel AI Tool tại VN",
+      "tiktok_query_or_url": "https://www.tiktok.com/@hieuanca & https://www.tiktok.com/@marketingthucchien & Creative Center VN",
       "market": "VN",
       "verified_at": "2026-12-08",
       "vn_saturation_level": "low_blue_ocean",
       "observed_videos": [
         {
-          "item_id": "tk_obs:hieuanca_claude_yt_skill",
+          "item_id": "tk_obs:hieuanca_7713943260175158536",
           "source": "tiktok_browser",
           "market": "VN",
-          "title": "Hướng dẫn tạo ngách YT triệu view trên Claude - kèm skill miễn phí",
-          "url": "https://www.tiktok.com/@hieuanca#claude_yt_skill",
+          "title": "Hướng dẫn tạo ngách YT triệu view trên Claude - kèm skill miễn phí (@hieuanca)",
+          "url": "https://www.tiktok.com/@hieuanca/video/7713943260175158536",
           "author_name": "Hiếu AI",
           "author_handle": "@hieuanca",
           "published_at": null,
           "age_hours": null,
           "duration_sec": null,
-          "views": 59500,
+          "views": 59600,
           "likes": null,
           "comments": null,
           "saves": null,
           "shares": null,
           "author_followers": 218500,
-          "channel_median_views": 930.0,
+          "channel_median_views": 932.0,
           "is_ai_labeled": true,
           "archetype_hint": "ai_tool_workflow_carousel",
-          "description": "Quan sát trực tiếp trên @hieuanca: video chia sẻ tạo ngách YouTube triệu view bằng Claude kèm skill miễn phí đạt 59.5K views vượt trội các clip mới gần đó.",
+          "description": "Quan sát trực tiếp trên @hieuanca: video chia sẻ tạo ngách YouTube triệu view bằng Claude kèm skill miễn phí đạt 59.6K views — vượt 64x so với các clip AI gần kề (516–933 views).",
           "hashtags": [
             "#hieuai",
             "#ai",
@@ -1873,24 +2027,57 @@
           ],
           "observed_comments": [],
           "raw_extra": {}
+        },
+        {
+          "item_id": "tk_obs:marketingthucchien_7711266019553119509",
+          "source": "tiktok_browser",
+          "market": "VN",
+          "title": "Skill, MCP, Sub-agent trong Claude khác nhau thế nào? (@marketingthucchien)",
+          "url": "https://www.tiktok.com/@marketingthucchien/photo/7711266019553119509",
+          "author_name": "Hoàng Mạnh Cường Marketing",
+          "author_handle": "@marketingthucchien",
+          "published_at": null,
+          "age_hours": null,
+          "duration_sec": null,
+          "views": 2191,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "shares": null,
+          "author_followers": 1000000,
+          "channel_median_views": 1252.0,
+          "is_ai_labeled": false,
+          "archetype_hint": "ai_tool_workflow_carousel",
+          "description": "Quan sát trực tiếp trên @marketingthucchien (1M followers, 8.1M likes): 6 bài Dark Carousel kỹ thuật Claude/Meta gần nhất chỉ đạt 1,014–2,191 views.",
+          "hashtags": [
+            "#claude",
+            "#hoangmanhcuong",
+            "#10XBusiness",
+            "#ClaudeSkills",
+            "#MCP",
+            "#SubAgent"
+          ],
+          "observed_comments": [],
+          "raw_extra": {}
         }
       ],
       "trending_sounds": [],
       "trending_hashtags": [
         "#saletochotnam",
+        "#liveiseasy",
+        "#boruto",
         "#claude",
-        "#veo3",
         "#aivideo"
       ],
       "audience_pain_points": [
-        "Nhu cầu tìm ngách YouTube triệu view bằng AI + xin skill/workflow miễn phí tại VN đang rất nóng (59.5K views).",
-        "Làn sóng mua sắm cuối năm (#saletochotnam đạt 635.1M views trên Creative Center VN) tạo lực đẩy lớn cho mảng Thời trang / Gia dụng AI Affiliate."
+        "Khán giả VN phản hồi cực mạnh với bài AI gắn kết quả kiếm tiền/tạo kênh cụ thể (59.6K views khi kèm skill miễn phí làm ngách YT triệu view) hơn hẳn bài giải thích thuật ngữ thuần kỹ thuật (1K–2.2K views ngay cả trên kênh 1M followers).",
+        "Làn sóng mua sắm cuối năm trên Creative Center VN (Last 7 days): #saletochotnam dẫn đầu áp đảo với 184.4K bài đăng và 635.1M views (tiếp theo #liveiseasy 48.9M, #boruto 20.9M)."
       ],
       "original_weaknesses": [
-        "Đa số bài hướng dẫn tool AI chỉ nói lý thuyết hoặc thiếu bộ slide/so sánh định lượng dễ Lưu (Save-Trap).",
-        "Video AI Affiliate mùa sale cuối năm dễ bị bóp reach nếu bán thô ngay giây 1 thay vì dẫn bằng câu chuyện AI Traffic-First."
+        "Dark Carousel thuần giải thích kỹ thuật Claude (Claude Ship, giới hạn 5 tiếng, MCP/Sub-agent) đang chững view (1K–2.2K) vì thiếu câu móc lợi ích trực tiếp cho số đông creator.",
+        "Video AI Affiliate mùa #saletochotnam dễ tụt view (~516 views) nếu nói thẳng về bán hàng ngay giây đầu thay vì dùng câu chuyện AI kéo traffic."
       ],
-      "notes": "Kết hợp tín hiệu Creative Center VN (#saletochotnam 635.1M) và watchlist VN (@hieuanca)."
+      "notes": "Xác minh trực tiếp qua browser subagent trên @hieuanca, @marketingthucchien và TikTok Creative Center VN (guest mode hiển thị Top 3 Last 7 days: #liveiseasy 48.9M, #saletochotnam 635.1M, #boruto 20.9M; hạng 4+ yêu cầu đăng nhập)."
     }
   ]
 }
