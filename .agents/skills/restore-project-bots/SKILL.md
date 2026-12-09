@@ -11,7 +11,7 @@ description: >-
 
 # Restore Project Bot Conversations (`restore-project-bots`)
 
-Khôi phục nhanh toàn bộ **12 Bot Conversation chuyên biệt** của dự án `AI_video_tiktok` trên sidebar Antigravity khi mở dự án trên thiết bị mới (hoặc sau khi cài lại máy), dựa trên danh bạ phiên bản hóa trong Git tại [.agents/bot_roster.json](../../bot_roster.json).
+Khôi phục nhanh toàn bộ **13 Bot Conversation chuyên biệt** của dự án `AI_video_tiktok` trên sidebar Antigravity khi mở dự án trên thiết bị mới (hoặc sau khi cài lại máy), dựa trên danh bạ phiên bản hóa trong Git tại [.agents/bot_roster.json](../../bot_roster.json).
 
 > **Nguyên tắc an toàn & chống trùng:**
 > - **Mặc định DRY-RUN:** Luôn kiểm tra danh sách conversation hiện có trước để không bao giờ tạo trùng bot đã tồn tại.
@@ -21,7 +21,7 @@ Khôi phục nhanh toàn bộ **12 Bot Conversation chuyên biệt** của dự 
 
 ---
 
-## Danh sách 12 Bot trong `.agents/bot_roster.json`
+## Danh sách 13 Bot trong `.agents/bot_roster.json`
 
 | `bot_id` | Tên hiển thị trên Sidebar | Vai trò chính |
 |---|---|---|
@@ -37,6 +37,7 @@ Khôi phục nhanh toàn bộ **12 Bot Conversation chuyên biệt** của dự 
 | `bot_stickman_motion_studio` | `Bot_stickman_motion_studio` | Bot độc lập 100% sản xuất phim hoạt hình Stickman 60fps chuyển động mượt (Skia HTML5 Canvas + 2-Bone IK + Parallax + Lip-Sync) cho Lịch sử & Kể chuyện/Sinh tồn (`stickman_motion_bot`) |
 | `bot_mini_build_asmr_studio` | `Bot_mini_build_asmr_studio` | Bot độc lập 100% sản xuất kịch bản & prompt nối xích khung hình mô hình mini ASMR trên Google Flow Ultra (`ai-miniature-construction-asmr`, Tool `Mini Build ASMR Studio`) |
 | `bot_tiktok_ai_trend_radar` | `Bot_tiktok_ai_trend_radar` | Bot độc lập 100% săn xu hướng content AI viral bằng Combo Free 3 lớp (`$0`: YouTube RSS + YouTube API v3 lọc VN/EN + Google Trends/News/HN + kiểm chứng TikTok an toàn + Bản Nâng cấp 5 trục `Beat-the-Original`, `tiktok_trend_radar_bot`) |
+| `bot_cinematic_3d_story_studio` | `Bot_cinematic_3d_story_studio` | Bot độc lập 100% sản xuất phim kể chuyện cốt truyện dài 10–20 phút (`16:9` YouTube & `9:16` Shorts) phong cách Thế giới 3D Three.js + Nhân vật 2D biểu cảm Lip-Sync kiểu Ricks Clips (`cinematic_3d_story_bot`, `$0`, 6 World Kits & 3 A/B Thumbnail) |
 
 ---
 

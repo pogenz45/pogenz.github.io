@@ -10,11 +10,23 @@ WorldKitName = Literal[
     "street_paris_1925",
     "table_map_paris_1925",
     "interior_crillon_1925",
+    "eiffel_plaza_1925",
+    "train_europe_1925",
+    "police_office_paris_1925",
 ]
 
-ExpressionName = Literal["neutral", "smug", "shocked", "worried", "determined", "whisper"]
-HatStyle = Literal["top_hat", "bowler", "beret", "none"]
-PropKind = Literal["none", "newspaper", "decree", "briefcase", "magnifying_glass", "stamp"]
+ExpressionName = Literal["neutral", "smug", "shocked", "worried", "determined", "whisper", "suspicious"]
+HatStyle = Literal["top_hat", "bowler", "beret", "kepi", "lady_hat", "fedora", "none"]
+PropKind = Literal[
+    "none",
+    "newspaper",
+    "decree",
+    "briefcase",
+    "cash_stack",
+    "wanted_poster",
+    "magnifying_glass",
+    "stamp",
+]
 
 
 class CameraPath3D(BaseModel):
@@ -30,6 +42,7 @@ class Character2DPlacement(BaseModel):
     char_id: str
     name: str
     screen_x: float = 0.5  # 0..1 normalized
+    walk_from_x: float | None = None  # optional smooth walk-in start X (triggers walking leg/arm cycle!)
     screen_y: float = 0.80  # foot position 0..1 normalized
     scale: float = 1.0
     facing: Literal["right", "left"] = "right"
@@ -39,8 +52,9 @@ class Character2DPlacement(BaseModel):
     hat: HatStyle = "top_hat"
     mustache: bool = True
     glasses: bool = False
+    is_female: bool = False
     expression: ExpressionName = "neutral"
-    gesture: Literal["idle", "point_up", "hold_prop", "open_hands", "thinking", "shock_raise"] = "idle"
+    gesture: Literal["idle", "point_up", "hold_prop", "open_hands", "thinking", "shock_raise", "walk"] = "idle"
     speaking: bool = True
     prop: PropKind = "none"
     prop_title: str = ""
@@ -61,9 +75,10 @@ class Scene3D(BaseModel):
     hero_callout: str = ""
     hero_callout_accent: str = "#FACC15"
     narration: str
-    sfx_cue: Literal["whoosh", "paper", "coins", "knock", "stamp", "payoff_boom", "none"] = "whoosh"
+    sfx_cue: Literal["whoosh", "paper", "coins", "knock", "stamp", "train_whistle", "payoff_boom", "none"] = "whoosh"
     silence_before_sec: float = 0.0
     pause_after_sec: float = 0.35
+    chapter_index: int = 1
 
 
 class ChapterOutline(BaseModel):
@@ -86,6 +101,7 @@ class StoryProject(BaseModel):
     thumbnail_kicker: str = "PARIS · 1925"
     thumbnail_headline: str = "BÁN THÁP EIFFEL"
     thumbnail_subline: str = "VÀ QUAY LẠI BÁN LẦN HAI"
+    thumbnail_variants: list[dict[str, Any]] = Field(default_factory=list)
     youtube_description: str = ""
     hashtags: list[str] = Field(default_factory=list)
     full_8_chapter_outline: list[ChapterOutline] = Field(default_factory=list)

@@ -80,12 +80,14 @@ async def _synthesize_edge_line(
 
     clean_text = _sanitize_tts_text(text)
     last_err: Exception | None = None
-    for attempt in range(3):
-        boundary = "WordBoundary" if attempt < 2 else "SentenceBoundary"
+    tmp_mp3 = out_mp3.with_suffix(".tmp.mp3")
+    backoffs = [1.0, 2.0, 3.0, 4.5, 6.0, 8.0, 10.0, 12.0]
+    for attempt in range(len(backoffs)):
+        boundary = "WordBoundary" if attempt in (0, 1, 2, 4, 6) else "SentenceBoundary"
         try:
             comm = edge_tts.Communicate(text=clean_text, voice=voice, rate=rate, boundary=boundary)
             words: list[dict[str, Any]] = []
-            with out_mp3.open("wb") as f:
+            with tmp_mp3.open("wb") as f:
                 async for chunk in comm.stream():
                     ctype = chunk.get("type")
                     if ctype == "audio":
@@ -102,7 +104,8 @@ async def _synthesize_edge_line(
                                     "end": round(start_s + max(0.04, dur_s), 4),
                                 }
                             )
-            if out_mp3.exists() and out_mp3.stat().st_size > 500:
+            if tmp_mp3.exists() and tmp_mp3.stat().st_size > 500:
+                tmp_mp3.replace(out_mp3)
                 if not words:
                     dur = _probe_duration(out_mp3)
                     words = _estimate_word_timings(text, dur)
@@ -110,9 +113,14 @@ async def _synthesize_edge_line(
                 return words
         except Exception as exc:
             last_err = exc
-            await asyncio.sleep(0.8 * (attempt + 1))
+            if tmp_mp3.exists():
+                try:
+                    tmp_mp3.unlink()
+                except OSError:
+                    pass
+            await asyncio.sleep(backoffs[attempt])
 
-    raise RuntimeError(f"Edge TTS failed after 3 retries: {last_err}")
+    raise RuntimeError(f"Edge TTS failed after {len(backoffs)} retries: {last_err}")
 
 
 def _write_wav_float(path: Path, samples: list[float], sample_rate: int = SAMPLE_RATE) -> None:
@@ -232,6 +240,17 @@ def _synthesize_procedural_bgm_and_sfx(
                 tk = k / sr
                 freq = 130.0 * exp(-tk * 12.0) + 48.0
                 buf[idx] += (0.34 * exp(-tk * 16.0)) * sin(two_pi * freq * tk)
+        elif cue == "train_whistle":
+            n = int(0.65 * sr)
+            for k in range(n):
+                idx = start_idx + k
+                if idx >= n_samples:
+                    break
+                u = k / n
+                env = sin(pi * u) ** 0.6
+                tk = k / sr
+                # Vintage steam train minor-third whistle (D5 + F5)
+                buf[idx] += 0.14 * env * (sin(two_pi * 587.33 * tk) + 0.75 * sin(two_pi * 698.46 * tk))
         elif cue == "payoff_boom":
             n = int(0.72 * sr)
             for k in range(n):
@@ -270,11 +289,25 @@ def build_story_audio(project: StoryProject, work_dir: Path) -> dict[str, Any]:
 
     async def _gen_all() -> list[tuple[Path, list[dict[str, Any]]]]:
         results = []
+        total_sc = len(project.scenes)
         for idx, sc in enumerate(project.scenes, start=1):
             h = hashlib.sha256(f"{voice}|{rate}|{sc.narration}".encode("utf-8")).hexdigest()[:12]
-            mp3_path = audio_dir / f"scene_{idx:02d}_{h}.mp3"
-            words_path = audio_dir / f"scene_{idx:02d}_{h}.words.json"
+            mp3_path = audio_dir / f"tts_{h}.mp3"
+            words_path = audio_dir / f"tts_{h}.words.json"
+            # Reuse legacy index-prefixed cache files if already synthesized for this exact narration hash
+            if not (mp3_path.exists() and mp3_path.stat().st_size > 1000 and words_path.exists()):
+                legacy_mp3s = [p for p in audio_dir.glob(f"*_{h}.mp3") if p.stat().st_size > 1000]
+                if legacy_mp3s:
+                    cand_mp3 = legacy_mp3s[0]
+                    cand_words = cand_mp3.with_suffix(".words.json")
+                    if cand_words.exists():
+                        mp3_path = cand_mp3
+                        words_path = cand_words
+            was_cached = mp3_path.exists() and mp3_path.stat().st_size > 1000 and words_path.exists()
             words = await _synthesize_edge_line(sc.narration, voice, rate, mp3_path, words_path)
+            if not was_cached:
+                print(f"[audio] TTS {idx:02d}/{total_sc} ({sc.scene_id}) OK", flush=True)
+                await asyncio.sleep(0.45)
             results.append((mp3_path, words))
         return results
 

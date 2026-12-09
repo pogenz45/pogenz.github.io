@@ -171,22 +171,27 @@ function makeParisMapTexture(THREE) {
 
 function makeBillboardSignTexture(THREE, text, bgColor = '#111827', borderColor = '#EAB308', textColor = '#FFFFFF') {
   const c = document.createElement('canvas');
-  c.width = 512;
-  c.height = 128;
+  c.width = 768;
+  c.height = 140;
   const ctx = c.getContext('2d');
-  ctx.clearRect(0, 0, 512, 128);
+  ctx.clearRect(0, 0, c.width, c.height);
   ctx.fillStyle = bgColor;
   ctx.beginPath();
-  ctx.roundRect(10, 14, 492, 100, 24);
+  ctx.roundRect(14, 14, c.width - 28, c.height - 28, 26);
   ctx.fill();
   ctx.strokeStyle = borderColor;
-  ctx.lineWidth = 6;
+  ctx.lineWidth = 7;
   ctx.stroke();
   ctx.fillStyle = textColor;
-  ctx.font = 'bold 34px "Segoe UI", Arial, sans-serif';
+  let fontPx = 40;
+  while (fontPx > 22) {
+    ctx.font = `bold ${fontPx}px "Segoe UI", Arial, sans-serif`;
+    if (ctx.measureText(text).width <= c.width - 80) break;
+    fontPx -= 2;
+  }
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  ctx.fillText(text, 256, 65);
+  ctx.fillText(text, c.width / 2, c.height / 2 + 2);
   const tex = new THREE.CanvasTexture(c);
   tex.colorSpace = THREE.SRGBColorSpace;
   return tex;
@@ -832,6 +837,369 @@ function buildInteriorCrillon1925(THREE) {
   };
 }
 
+function buildEiffelPlaza1925(THREE) {
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x6da6e2);
+  scene.fog = new THREE.FogExp2(0x88b9eb, 0.014);
+
+  const hemi = new THREE.HemisphereLight(0xfef9c3, 0x3b4d7a, 1.9);
+  scene.add(hemi);
+  const sun = new THREE.DirectionalLight(0xfff1cc, 1.4);
+  sun.position.set(10, 16, 12);
+  scene.add(sun);
+
+  // Grand Champ de Mars stone plaza & manicured lawns
+  const plaza = new THREE.Mesh(
+    new THREE.PlaneGeometry(50, 36),
+    new THREE.MeshStandardMaterial({ map: makeCobblestoneTexture(THREE, true), roughness: 0.85 })
+  );
+  plaza.rotation.x = -Math.PI / 2;
+  scene.add(plaza);
+
+  const lawnMat = new THREE.MeshStandardMaterial({ color: 0x3f7d4c, roughness: 0.9 });
+  for (const lx of [-11.5, 11.5]) {
+    const lawn = new THREE.Mesh(new THREE.BoxGeometry(11, 0.16, 26), lawnMat);
+    lawn.position.set(lx, 0.08, -2);
+    addInkEdges(THREE, lawn, 0x1d3b24);
+    scene.add(lawn);
+  }
+
+  // Stylized low-poly park trees lining Champ de Mars
+  const trunkMat = new THREE.MeshStandardMaterial({ color: 0x5c3a21, roughness: 0.85 });
+  const leafMat = new THREE.MeshStandardMaterial({ color: 0x2f6b3e, roughness: 0.8 });
+  for (const tx of [-8.2, -9.8, 8.2, 9.8]) {
+    for (const tz of [-6.0, -1.0, 3.5]) {
+      const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.24, 1.6, 8), trunkMat);
+      trunk.position.set(tx, 0.8, tz);
+      const foliage = new THREE.Mesh(new THREE.DodecahedronGeometry(1.05, 0), leafMat);
+      foliage.position.set(tx, 2.35, tz);
+      addInkEdges(THREE, foliage, 0x16321e);
+      scene.add(trunk, foliage);
+    }
+  }
+
+  // GIANT Hero 3D Eiffel Tower close-up right behind the plaza!
+  const heroEiffel = buildStylizedEiffelTower(THREE, 1.75, 0xf59e0b);
+  heroEiffel.position.set(0.0, 0, -9.2);
+  scene.add(heroEiffel);
+
+  // Vintage black limousine parked near plaza edge (Lustig rented a limo for the 5 tycoons!)
+  const limo = buildVintageCarriage(THREE, 1);
+  limo.position.set(-5.8, 0.05, -2.5);
+  limo.rotation.y = 0.28;
+  scene.add(limo);
+
+  // In-world 3D monument info plaque
+  const sign = new THREE.Sprite(
+    new THREE.SpriteMaterial({
+      map: makeBillboardSignTexture(THREE, '7.300 TẤN SẮT · THÁP EIFFEL', '#111827', '#FACC15', '#FEF08A'),
+    })
+  );
+  sign.scale.set(5.4, 1.0, 1);
+  sign.position.set(3.9, 5.1, -5.2);
+  scene.add(sign);
+
+  return {
+    scene,
+    update(sceneSpec, localT, progress, globalT) {
+      const isDusk = sceneSpec.time_of_day === 'dusk' || sceneSpec.time_of_day === 'night';
+      scene.background.setHex(isDusk ? 0x1f254d : 0x6da6e2);
+      scene.fog.color.setHex(isDusk ? 0x2c2e59 : 0x88b9eb);
+      hemi.intensity = isDusk ? 1.25 : 1.9;
+      sign.position.y = 5.2 + Math.sin(globalT * 1.8) * 0.12;
+    },
+  };
+}
+
+function buildTrainEurope1925(THREE) {
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x0b1129);
+  scene.fog = new THREE.FogExp2(0x101836, 0.022);
+
+  const hemi = new THREE.HemisphereLight(0x88a8f0, 0x1c2042, 1.1);
+  scene.add(hemi);
+  const moon = new THREE.DirectionalLight(0xc7dcff, 1.0);
+  moon.position.set(8, 14, 10);
+  scene.add(moon);
+
+  // Glowing full moon in night sky
+  const moonDisc = new THREE.Mesh(
+    new THREE.SphereGeometry(1.6, 18, 18),
+    new THREE.MeshBasicMaterial({ color: 0xfef3c7 })
+  );
+  moonDisc.position.set(7.5, 7.2, -22);
+  scene.add(moonDisc);
+
+  // Rolling Alpine night ground + steel rails
+  const ground = new THREE.Mesh(
+    new THREE.PlaneGeometry(80, 34),
+    new THREE.MeshStandardMaterial({ color: 0x1e294a, roughness: 0.9 })
+  );
+  ground.rotation.x = -Math.PI / 2;
+  scene.add(ground);
+
+  const railMat = new THREE.MeshStandardMaterial({ color: 0x94a3b8, metalness: 0.6, roughness: 0.4 });
+  for (const rz of [-1.2, 0.2]) {
+    const rail = new THREE.Mesh(new THREE.BoxGeometry(60, 0.12, 0.14), railMat);
+    rail.position.set(0, 0.06, rz);
+    scene.add(rail);
+  }
+
+  // Scrolling dark pine trees + rolling hills for authentic moving train feel!
+  const treeGroup = new THREE.Group();
+  const pineMat = new THREE.MeshStandardMaterial({ color: 0x172540, roughness: 0.9 });
+  const hillMat = new THREE.MeshStandardMaterial({ color: 0x192347, roughness: 0.9 });
+  for (let i = 0; i < 20; i++) {
+    const px = -28 + i * 3.0;
+    const cone = new THREE.Mesh(new THREE.ConeGeometry(0.95, 3.6 + (i % 3) * 0.7, 7), pineMat);
+    cone.position.set(px, 1.8, -6.5 - (i % 4) * 1.5);
+    addInkEdges(THREE, cone, 0x0b1024);
+    treeGroup.add(cone);
+  }
+  for (let h = 0; h < 6; h++) {
+    const hill = new THREE.Mesh(new THREE.ConeGeometry(6.5, 5.2, 6), hillMat);
+    hill.position.set(-24 + h * 10, 2.5, -16);
+    treeGroup.add(hill);
+  }
+  scene.add(treeGroup);
+
+  // Vintage 1925 Orient Express Locomotive + Passenger Coach
+  const trainGroup = new THREE.Group();
+  const coachBodyMat = new THREE.MeshStandardMaterial({ color: 0x1e3a5f, roughness: 0.55 });
+  const goldTrimMat = new THREE.MeshStandardMaterial({ color: 0xeab308, metalness: 0.5, roughness: 0.35 });
+  const roofDarkMat = new THREE.MeshStandardMaterial({ color: 0x1e2436, roughness: 0.75 });
+  const warmWinMat = new THREE.MeshStandardMaterial({
+    color: 0xffe68a,
+    emissive: 0xf59e0b,
+    emissiveIntensity: 0.95,
+  });
+
+  // Passenger Coach
+  const coach = new THREE.Mesh(new THREE.BoxGeometry(7.2, 2.55, 2.1), coachBodyMat);
+  coach.position.set(-2.6, 2.0, -0.5);
+  addInkEdges(THREE, coach, 0x0b0f1c);
+  trainGroup.add(coach);
+  const coachRoof = new THREE.Mesh(new THREE.BoxGeometry(7.45, 0.38, 2.24), roofDarkMat);
+  coachRoof.position.set(-2.6, 3.42, -0.5);
+  addInkEdges(THREE, coachRoof);
+  trainGroup.add(coachRoof);
+  const goldStripe = new THREE.Mesh(new THREE.BoxGeometry(7.24, 0.16, 2.14), goldTrimMat);
+  goldStripe.position.set(-2.6, 1.35, -0.5);
+  trainGroup.add(goldStripe);
+
+  for (let w = 0; w < 5; w++) {
+    const win = new THREE.Mesh(new THREE.PlaneGeometry(0.92, 0.95), warmWinMat);
+    win.position.set(-5.2 + w * 1.3, 2.32, 0.57);
+    trainGroup.add(win);
+  }
+
+  // Steam Engine Front
+  const engine = new THREE.Mesh(new THREE.CylinderGeometry(0.92, 0.92, 4.2, 14), roofDarkMat);
+  engine.rotation.z = Math.PI / 2;
+  engine.position.set(3.4, 2.0, -0.5);
+  addInkEdges(THREE, engine);
+  trainGroup.add(engine);
+  const chimney = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.22, 1.4, 10), roofDarkMat);
+  chimney.position.set(4.8, 3.2, -0.5);
+  trainGroup.add(chimney);
+  const headlight = new THREE.Mesh(new THREE.SphereGeometry(0.26, 10, 10), warmWinMat);
+  headlight.position.set(5.55, 2.1, -0.5);
+  trainGroup.add(headlight);
+  const headBeam = new THREE.PointLight(0xffd670, 32, 14, 1.4);
+  headBeam.position.set(6.5, 2.1, -0.5);
+  trainGroup.add(headBeam);
+
+  // Train wheels
+  for (const wx of [-5.2, -3.5, -1.6, 0.0, 2.2, 3.8, 5.0]) {
+    const wh = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.5, 2.25, 14), goldTrimMat);
+    wh.rotation.x = Math.PI / 2;
+    wh.position.set(wx, 0.55, -0.5);
+    trainGroup.add(wh);
+  }
+  scene.add(trainGroup);
+
+  // Drifting steam puffs from chimney
+  const puffs = [];
+  const puffMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, transparent: true, opacity: 0.65, roughness: 1.0 });
+  for (let p = 0; p < 8; p++) {
+    const sp = new THREE.Mesh(new THREE.SphereGeometry(0.35 + p * 0.08, 10, 10), puffMat);
+    scene.add(sp);
+    puffs.push(sp);
+  }
+
+  // In-world route billboard
+  const routeSign = new THREE.Sprite(
+    new THREE.SpriteMaterial({
+      map: makeBillboardSignTexture(THREE, 'ORIENT EXPRESS · PARIS ➔ VIÊN', '#111827', '#FACC15', '#FFFFFF'),
+    })
+  );
+  routeSign.scale.set(5.8, 1.05, 1);
+  routeSign.position.set(-0.2, 5.35, -3.0);
+  scene.add(routeSign);
+
+  return {
+    scene,
+    update(sceneSpec, localT, progress, globalT) {
+      // Seamless scrolling trees to simulate moving Orient Express
+      const scroll = (globalT * 5.2) % 6.0;
+      treeGroup.position.x = -scroll;
+      // Subtle rhythmic rail bounce
+      trainGroup.position.y = Math.abs(Math.sin(globalT * 11.0)) * 0.06;
+      // Steam puffs trailing behind chimney
+      for (let p = 0; p < puffs.length; p++) {
+        const u = ((globalT * 1.1 + p / puffs.length) % 1);
+        puffs[p].position.set(4.8 - u * 8.5, 3.8 + u * 2.2, -0.5 + Math.sin(u * 6 + p) * 0.2);
+        puffs[p].scale.setScalar(0.5 + u * 1.4);
+      }
+    },
+  };
+}
+
+function makeWantedBoardTexture(THREE) {
+  const c = document.createElement('canvas');
+  c.width = 640;
+  c.height = 420;
+  const ctx = c.getContext('2d');
+  // Corkboard brown
+  ctx.fillStyle = '#7C5332';
+  ctx.fillRect(0, 0, 640, 420);
+  ctx.strokeStyle = '#3B2314';
+  ctx.lineWidth = 14;
+  ctx.strokeRect(7, 7, 626, 406);
+
+  // Red strings connecting evidence cards
+  ctx.strokeStyle = '#DC2626';
+  ctx.lineWidth = 4;
+  ctx.beginPath();
+  ctx.moveTo(150, 145); ctx.lineTo(320, 210); ctx.lineTo(500, 140);
+  ctx.moveTo(320, 210); ctx.lineTo(485, 305);
+  ctx.stroke();
+
+  // Left card: Eiffel Sketch
+  ctx.fillStyle = '#F5ECD7';
+  ctx.fillRect(55, 65, 170, 180);
+  ctx.fillStyle = '#1E293B';
+  ctx.font = 'bold 20px Arial';
+  ctx.fillText('THÁP EIFFEL', 75, 102);
+  ctx.fillStyle = '#B91C1C';
+  ctx.font = 'bold 18px Arial';
+  ctx.fillText('BÁN LẦN 1 & 2', 75, 134);
+  ctx.fillStyle = '#334155';
+  ctx.font = '15px Arial';
+  ctx.fillText('• 70.000 Franc', 75, 174);
+  ctx.fillText('• Hôtel Crillon', 75, 202);
+
+  // Center card: WANTED VICTOR LUSTIG
+  ctx.fillStyle = '#FEF3C7';
+  ctx.fillRect(245, 55, 195, 250);
+  ctx.fillStyle = '#DC2626';
+  ctx.fillRect(255, 65, 175, 40);
+  ctx.fillStyle = '#FFFFFF';
+  ctx.font = '900 26px Arial';
+  ctx.textAlign = 'center';
+  ctx.fillText('TRUY NÃ', 342, 93);
+  // Mini top-hat head sketch
+  ctx.fillStyle = '#1E2233';
+  ctx.fillRect(318, 122, 48, 30);
+  ctx.fillRect(306, 148, 72, 8);
+  ctx.fillStyle = '#FFFFFF';
+  ctx.strokeStyle = '#161822';
+  ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.arc(342, 188, 28, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#161822';
+  ctx.font = 'bold 20px Arial';
+  ctx.fillText('VICTOR LUSTIG', 342, 246);
+  ctx.fillStyle = '#B91C1C';
+  ctx.font = 'bold 16px Arial';
+  ctx.fillText('47 BÍ DANH GIẢ', 342, 276);
+
+  // Right card: Case file
+  ctx.textAlign = 'left';
+  ctx.fillStyle = '#E2E8F0';
+  ctx.fillRect(460, 80, 140, 150);
+  ctx.fillStyle = '#0F172A';
+  ctx.font = 'bold 18px Arial';
+  ctx.fillText('CẢNH SÁT', 478, 114);
+  ctx.fillText('PARIS', 478, 138);
+  ctx.fillStyle = '#DC2626';
+  ctx.font = 'bold 16px Arial';
+  ctx.fillText('KHẨN CẤP!', 478, 178);
+
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+
+function buildPoliceOfficeParis1925(THREE) {
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x131b2e);
+  scene.fog = new THREE.FogExp2(0x131b2e, 0.024);
+
+  const hemi = new THREE.HemisphereLight(0x93c5fd, 0x1e293b, 1.15);
+  scene.add(hemi);
+  const lamp = new THREE.PointLight(0xfde68a, 34, 18, 1.4);
+  lamp.position.set(0, 4.8, 1.8);
+  scene.add(lamp);
+
+  // Office floor & slate-blue walls
+  const floor = new THREE.Mesh(
+    new THREE.PlaneGeometry(24, 18),
+    new THREE.MeshStandardMaterial({ map: makeWoodTexture(THREE), roughness: 0.8 })
+  );
+  floor.rotation.x = -Math.PI / 2;
+  scene.add(floor);
+
+  const backWall = new THREE.Mesh(
+    new THREE.BoxGeometry(22, 9.5, 0.4),
+    new THREE.MeshStandardMaterial({ color: 0x243049, roughness: 0.85 })
+  );
+  backWall.position.set(0, 4.75, -5.0);
+  scene.add(backWall);
+
+  // Giant Wanted Corkboard on center wall
+  const board = new THREE.Mesh(
+    new THREE.PlaneGeometry(5.6, 3.65),
+    new THREE.MeshBasicMaterial({ map: makeWantedBoardTexture(THREE) })
+  );
+  board.position.set(0, 4.0, -4.72);
+  scene.add(board);
+
+  // Steel filing cabinets on left & right
+  const cabMat = new THREE.MeshStandardMaterial({ color: 0x475569, roughness: 0.55, metalness: 0.3 });
+  for (const cx of [-5.8, 5.8]) {
+    const cab = new THREE.Mesh(new THREE.BoxGeometry(2.1, 4.4, 1.6), cabMat);
+    cab.position.set(cx, 2.2, -4.0);
+    addInkEdges(THREE, cab);
+    scene.add(cab);
+  }
+
+  // Inspector desk
+  const desk = new THREE.Mesh(
+    new THREE.BoxGeometry(6.4, 1.45, 2.1),
+    new THREE.MeshStandardMaterial({ color: 0x3f2a1d, roughness: 0.7 })
+  );
+  desk.position.set(0, 0.72, -1.6);
+  addInkEdges(THREE, desk);
+  scene.add(desk);
+
+  // Header sign
+  const sign = new THREE.Sprite(
+    new THREE.SpriteMaterial({
+      map: makeBillboardSignTexture(THREE, 'SỞ CẢNH SÁT PARIS', '#1E293B', '#EF4444', '#FCA5A5'),
+    })
+  );
+  sign.scale.set(4.6, 0.85, 1);
+  sign.position.set(0, 6.08, -4.5);
+  scene.add(sign);
+
+  return {
+    scene,
+    update(sceneSpec, localT, progress, globalT) {
+      lamp.intensity = 33 + Math.sin(globalT * 3.1) * 2.8;
+    },
+  };
+}
+
 export function createWorldController(THREE, canvas, width, height) {
   const renderer = new THREE.WebGLRenderer({
     canvas,
@@ -850,6 +1218,9 @@ export function createWorldController(THREE, canvas, width, height) {
     street_paris_1925: buildStreetParis1925(THREE),
     table_map_paris_1925: buildTableMapParis1925(THREE),
     interior_crillon_1925: buildInteriorCrillon1925(THREE),
+    eiffel_plaza_1925: buildEiffelPlaza1925(THREE),
+    train_europe_1925: buildTrainEurope1925(THREE),
+    police_office_paris_1925: buildPoliceOfficeParis1925(THREE),
   };
 
   return {

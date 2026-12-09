@@ -66,9 +66,12 @@ def _write_longform_blueprint_md(project: StoryProject, audio_meta: dict[str, An
             f"| {idx} | `{_format_mmss(tm['start'])}–{_format_mmss(tm['end'])}` | `{sc.world_kit}` ({sc.time_of_day}) | {chars} | {sc.narration} |"
         )
 
-    lines.extend(["", "## 3. Mốc Chương YouTube (Chapters cho Tập Pilot)", ""])
+    lines.extend(["", "## 3. Mốc Chương YouTube (Chapters)", ""])
+    seen_labels: set[str] = set()
     for sc, tm in zip(project.scenes, audio_meta["scene_timings"]):
-        lines.append(f"- `{_format_mmss(tm['start'])}` {sc.chapter_label}")
+        if sc.chapter_label not in seen_labels:
+            seen_labels.add(sc.chapter_label)
+            lines.append(f"- `{_format_mmss(tm['start'])}` {sc.chapter_label}")
     lines.append("")
     out_path.write_text("\n".join(lines), encoding="utf-8")
 
@@ -148,8 +151,11 @@ async def _render_webgl_chunk(
     total_frames: int,
     workers: int = 2,
     capture_cover_path: Path | None = None,
+    thumbnail_variants: list[dict[str, Any]] | None = None,
     qa_sample_times: list[tuple[str, float]] | None = None,
     contact_sheet_path: Path | None = None,
+    crf: int = 18,
+    maxrate_kbps: int | None = None,
 ) -> dict[str, Any]:
     cdp_port = _pick_free_port()
     user_data = tempfile.mkdtemp(prefix="cinematic_3d_cdp_")
@@ -227,11 +233,23 @@ async def _render_webgl_chunk(
                 out_info: dict[str, Any] = {}
                 if capture_cover_path is not None:
                     cover_bytes = await tabs[0].eval_b64(
-                        "(() => { window.renderCover(); return document.getElementById('stage').toDataURL('image/png').split(',')[1]; })()"
+                        "(() => { window.renderCover(0); return document.getElementById('stage').toDataURL('image/png').split(',')[1]; })()"
                     )
                     capture_cover_path.parent.mkdir(parents=True, exist_ok=True)
                     capture_cover_path.write_bytes(cover_bytes)
                     out_info["cover_thumbnail"] = str(capture_cover_path)
+
+                if thumbnail_variants and capture_cover_path is not None:
+                    saved_thumbs: list[str] = []
+                    for v_idx, var in enumerate(thumbnail_variants):
+                        fname = str(var.get("filename") or f"thumb_{v_idx + 1}.png")
+                        t_path = capture_cover_path.parent / fname
+                        t_bytes = await tabs[0].eval_b64(
+                            f"(() => {{ window.renderCover({v_idx}); return document.getElementById('stage').toDataURL('image/png').split(',')[1]; }})()"
+                        )
+                        t_path.write_bytes(t_bytes)
+                        saved_thumbs.append(str(t_path))
+                    out_info["ab_thumbnails"] = saved_thumbs
 
                 if qa_sample_times and contact_sheet_path is not None:
                     qa_captures: list[tuple[str, bytes]] = []
@@ -240,7 +258,8 @@ async def _render_webgl_chunk(
                             f"(() => {{ window.renderAt({t_sample:.4f}); return document.getElementById('stage').toDataURL('image/png').split(',')[1]; }})()"
                         )
                         qa_captures.append((label, img_b))
-                    _build_contact_sheet(qa_captures, contact_sheet_path, cols=3)
+                    cols = 4 if len(qa_captures) > 12 else 3
+                    _build_contact_sheet(qa_captures, contact_sheet_path, cols=cols)
                     out_info["contact_sheet"] = str(contact_sheet_path)
                     out_info["scenes_captured"] = len(qa_captures)
 
@@ -264,11 +283,11 @@ async def _render_webgl_chunk(
                     "-preset",
                     "medium",
                     "-crf",
-                    "18",
-                    "-pix_fmt",
-                    "yuv420p",
-                    str(out_chunk_mp4),
+                    str(crf),
                 ]
+                if maxrate_kbps:
+                    ff_cmd.extend(["-maxrate", f"{maxrate_kbps}k", "-bufsize", f"{maxrate_kbps * 2}k"])
+                ff_cmd.extend(["-pix_fmt", "yuv420p", str(out_chunk_mp4)])
                 with ffmpeg_log.open("ab") as logf:
                     ff_proc = subprocess.Popen(ff_cmd, stdin=subprocess.PIPE, stdout=logf, stderr=logf)
                     assert ff_proc.stdin is not None
@@ -323,6 +342,11 @@ async def _run_browser_render(
     workers: int = 2,
     qa_only: bool = False,
     chunk_size_frames: int = 600,
+    thumbnail_variants: list[dict[str, Any]] | None = None,
+    resume_chunks: bool = True,
+    crf: int = 18,
+    maxrate_kbps: int | None = None,
+    audio_bitrate: str = "192k",
 ) -> dict[str, Any]:
     three_js_path = find_three_module_js()
     browser_exe = find_headless_browser()
@@ -370,25 +394,31 @@ async def _run_browser_render(
                 total_frames=total_frames,
                 workers=1,
                 capture_cover_path=cover_png_path,
+                thumbnail_variants=thumbnail_variants,
                 qa_sample_times=qa_sample_times,
                 contact_sheet_path=contact_sheet_path,
             )
             res["mode"] = "qa_only"
             return res
 
-        # Chunked WebGL render (fresh Chrome GPU memory every <=600 frames -> rock-solid for 10-20 min videos!)
+        # Chunked WebGL render with automatic per-chunk resume (rock-solid for 10-20 min videos!)
         chunks_dir = ffmpeg_log.parent / "chunks"
         chunks_dir.mkdir(parents=True, exist_ok=True)
         chunk_files: list[Path] = []
-        if ffmpeg_log.exists():
-            ffmpeg_log.unlink()
+        ab_thumbs_out: list[str] = []
 
         chunk_idx = 0
         for s_frame in range(0, total_frames, chunk_size_frames):
             e_frame = min(total_frames, s_frame + chunk_size_frames)
             c_path = chunks_dir / f"chunk_{chunk_idx:03d}.mp4"
+            if resume_chunks and c_path.exists() and c_path.stat().st_size > 20_000 and chunk_idx > 0:
+                print(f"[Chunk {chunk_idx + 1}] Reusing cached {c_path.name} ({s_frame}..{e_frame - 1})", flush=True)
+                chunk_files.append(c_path)
+                chunk_idx += 1
+                continue
+
             print(f"[Chunk {chunk_idx + 1}] Rendering frames {s_frame}..{e_frame - 1}...", flush=True)
-            await _render_webgl_chunk(
+            c_info = await _render_webgl_chunk(
                 stage_url=stage_url,
                 browser_exe=browser_exe,
                 ffmpeg=ffmpeg,
@@ -402,9 +432,14 @@ async def _run_browser_render(
                 total_frames=total_frames,
                 workers=workers,
                 capture_cover_path=cover_png_path if chunk_idx == 0 else None,
+                thumbnail_variants=thumbnail_variants if chunk_idx == 0 else None,
                 qa_sample_times=qa_sample_times if chunk_idx == 0 else None,
                 contact_sheet_path=contact_sheet_path if chunk_idx == 0 else None,
+                crf=crf,
+                maxrate_kbps=maxrate_kbps,
             )
+            if c_info.get("ab_thumbnails"):
+                ab_thumbs_out = list(c_info["ab_thumbnails"])
             chunk_files.append(c_path)
             chunk_idx += 1
 
@@ -436,7 +471,7 @@ async def _run_browser_render(
                 "-c:a",
                 "aac",
                 "-b:a",
-                "192k",
+                audio_bitrate,
                 "-ar",
                 "48000",
                 "-movflags",
@@ -453,6 +488,7 @@ async def _run_browser_render(
             "video_path": str(out_mp4),
             "size_bytes": out_mp4.stat().st_size,
             "cover_thumbnail": str(cover_png_path),
+            "ab_thumbnails": ab_thumbs_out,
             "contact_sheet": str(contact_sheet_path),
             "total_frames": total_frames,
             "chunks": len(chunk_files),
@@ -470,8 +506,9 @@ def render_story_project(
     *,
     workers: int = 2,
     qa_only: bool = False,
+    resume_chunks: bool = True,
 ) -> dict[str, Any]:
-    """End-to-end 3D World + 2D Ricks Character render pipeline with Contact Sheet QA."""
+    """End-to-end 3D World + 2D Ricks Character render pipeline with Contact Sheet QA & chunk resume."""
     out_dir.mkdir(parents=True, exist_ok=True)
     work_dir = out_dir / "_work"
     work_dir.mkdir(parents=True, exist_ok=True)
@@ -494,6 +531,7 @@ def render_story_project(
         "thumbnailKicker": project.thumbnail_kicker,
         "thumbnailHeadline": project.thumbnail_headline,
         "thumbnailSubline": project.thumbnail_subline,
+        "thumbnailVariants": project.thumbnail_variants,
         "scenes": [s.model_dump(mode="json") for s in project.scenes],
         "timings": audio_meta["scene_timings"],
     }
@@ -510,16 +548,24 @@ def render_story_project(
     contact_sheet = out_dir / "qa_contact_sheet.png"
     ffmpeg_log = work_dir / "ffmpeg_render.log"
 
-    # Export full 8-chapter 14-min blueprint & YouTube Chapters file
+    # Export full 8-chapter blueprint & deduplicated YouTube Chapters file
     blueprint_md = out_dir / "full_8_chapter_blueprint.md"
     _write_longform_blueprint_md(project, audio_meta, blueprint_md)
 
     chapters_txt = out_dir / "youtube_chapters.txt"
-    chapters_txt.write_text(
-        "\n".join(f"{_format_mmss(tm['start'])} {sc.chapter_label}" for sc, tm in zip(project.scenes, audio_meta["scene_timings"]))
-        + "\n",
-        encoding="utf-8",
-    )
+    chapter_lines: list[str] = []
+    seen_ch: set[str] = set()
+    for sc, tm in zip(project.scenes, audio_meta["scene_timings"]):
+        if sc.chapter_label not in seen_ch:
+            seen_ch.add(sc.chapter_label)
+            chapter_lines.append(f"{_format_mmss(tm['start'])} {sc.chapter_label}")
+    chapters_txt.write_text("\n".join(chapter_lines) + "\n", encoding="utf-8")
+
+    # Adaptive quality control: keep 10-15 min 1080p MP4 crisp AND cleanly under 95 MB for GitHub!
+    is_longform = total_duration >= 180.0
+    crf = 22 if is_longform else 18
+    maxrate_kbps = 950 if is_longform else None
+    audio_bitrate = "128k" if is_longform else "192k"
 
     render_res = asyncio.run(
         _run_browser_render(
@@ -536,6 +582,11 @@ def render_story_project(
             qa_sample_times=qa_samples,
             workers=workers,
             qa_only=qa_only,
+            thumbnail_variants=project.thumbnail_variants or None,
+            resume_chunks=resume_chunks,
+            crf=crf,
+            maxrate_kbps=maxrate_kbps,
+            audio_bitrate=audio_bitrate,
         )
     )
     render_res["duration_seconds"] = total_duration

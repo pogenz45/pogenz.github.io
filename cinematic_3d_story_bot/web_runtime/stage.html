@@ -90,16 +90,19 @@
       drawRicksCompositeLayer(ctx, W, H, DATA, scene, timing, index, localT, progress, tSec);
     };
 
-    window.renderCover = function () {
-      const coverScene = DATA.scenes[0];
-      worldCtrl.renderScene(coverScene, 1.5, 0.25, 1.5);
+    window.renderCover = function (variantIdx = 0) {
+      const variants = DATA.thumbnailVariants || [];
+      const variant = variants[variantIdx] || {};
+      const sceneIdx = typeof variant.scene_index === 'number' ? Math.min(DATA.scenes.length - 1, Math.max(0, variant.scene_index)) : 0;
+      const coverScene = DATA.scenes[sceneIdx] || DATA.scenes[0];
+      worldCtrl.renderScene(coverScene, 1.8, 0.35, 1.8);
       ctx.save();
       ctx.clearRect(0, 0, W, H);
       ctx.filter = 'blur(2.2px)';
       ctx.drawImage(glCanvas, -W * 0.01, -H * 0.01, W * 1.02, H * 1.02);
       ctx.filter = 'none';
       ctx.restore();
-      drawCoverPosterLayer(ctx, W, H, DATA, coverScene);
+      drawCoverPosterLayer(ctx, W, H, DATA, coverScene, variant);
     };
 
     window.__STAGE_READY__ = true;

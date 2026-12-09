@@ -50,6 +50,16 @@ function drawInWorldProp(ctx, propKind, title, subtitle, x, y, s, localT) {
     ctx.font = `800 ${Math.round(11 * s)}px "Segoe UI", Arial, sans-serif`;
     ctx.fillText(subtitle || 'BÁN THÁP EIFFEL?', 0, -ph / 2 + 44 * s);
 
+    // Subtle animated page-flip corner fold!
+    const fold = (Math.sin(localT * 3.8) * 0.5 + 0.5) * 14 * s;
+    ctx.fillStyle = '#E5D8BA';
+    ctx.beginPath();
+    ctx.moveTo(pw / 2 - fold, ph / 2);
+    ctx.lineTo(pw / 2, ph / 2 - fold);
+    ctx.lineTo(pw / 2, ph / 2);
+    ctx.closePath();
+    ctx.fill();
+
     // Faux newsprint columns
     ctx.strokeStyle = '#6B7280';
     ctx.lineWidth = 2.4 * s;
@@ -60,6 +70,74 @@ function drawInWorldProp(ctx, propKind, title, subtitle, x, y, s, localT) {
       ctx.lineTo(pw / 2 - 12 * s, ly);
       ctx.stroke();
     }
+  } else if (propKind === 'cash_stack') {
+    // Animated fluttering Franc banknotes fanning out (center bill drawn last on top!)
+    const fanOrder = [-2, 2, -1, 1, 0];
+    for (const b of fanOrder) {
+      ctx.save();
+      const flutter = Math.sin(localT * 5.2 + b) * 0.05;
+      ctx.rotate(b * 0.15 + flutter);
+      ctx.translate(b * 11 * s, -Math.abs(b) * 3 * s);
+      ctx.fillStyle = b === 0 ? '#ECFCCB' : '#D9F99D';
+      ctx.strokeStyle = '#14532D';
+      ctx.lineWidth = 3.2 * s;
+      ctx.beginPath();
+      ctx.roundRect(-58 * s, -28 * s, 116 * s, 56 * s, 7 * s);
+      ctx.fill();
+      ctx.stroke();
+      if (b === 0) {
+        ctx.fillStyle = '#15803D';
+        ctx.font = `900 ${Math.round(14 * s)}px "Segoe UI", Arial, sans-serif`;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(title || '1000 F', 0, -4 * s);
+      }
+      ctx.restore();
+    }
+  } else if (propKind === 'wanted_poster') {
+    const pw = 118 * s;
+    const ph = 144 * s;
+    ctx.fillStyle = '#FEF3C7';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 4 * s;
+    ctx.beginPath();
+    ctx.roundRect(-pw / 2, -ph / 2, pw, ph, 6 * s);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = '#DC2626';
+    ctx.fillRect(-pw / 2 + 8 * s, -ph / 2 + 8 * s, pw - 16 * s, 24 * s);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = `900 ${Math.round(14 * s)}px "Segoe UI", Arial, sans-serif`;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(title || 'TRUY NÃ', 0, -ph / 2 + 20 * s);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 2.8 * s;
+    ctx.beginPath();
+    ctx.arc(0, 6 * s, 24 * s, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = '#161822';
+    ctx.font = `800 ${Math.round(11 * s)}px "Segoe UI", Arial, sans-serif`;
+    ctx.fillText(subtitle || 'VICTOR LUSTIG', 0, ph / 2 - 22 * s);
+  } else if (propKind === 'magnifying_glass') {
+    const sway = Math.sin(localT * 3.5) * 0.22;
+    ctx.rotate(sway);
+    ctx.strokeStyle = '#78350F';
+    ctx.lineWidth = 10 * s;
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(18 * s, 18 * s);
+    ctx.lineTo(52 * s, 52 * s);
+    ctx.stroke();
+    ctx.fillStyle = 'rgba(186, 230, 253, 0.45)';
+    ctx.strokeStyle = '#D97706';
+    ctx.lineWidth = 7 * s;
+    ctx.beginPath();
+    ctx.arc(0, 0, 32 * s, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
   } else if (propKind === 'decree') {
     const pw = 108 * s;
     const ph = 128 * s;
@@ -147,15 +225,24 @@ function drawInWorldProp(ctx, propKind, title, subtitle, x, y, s, localT) {
 function drawRicksCharacter(ctx, ch, W, H, localT, globalT, speechState) {
   const s = (ch.scale || 1.0) * (H / 1080);
   let cx = ch.screen_x * W;
-  const footY = ch.screen_y * H;
+  let isWalking = false;
 
-  // Smooth entrance slide if configured
-  if (ch.enter_from && ch.enter_from !== 'none') {
+  // Smooth walking arrival cycle if walk_from_x is set!
+  if (typeof ch.walk_from_x === 'number') {
+    const walkDur = 2.2;
+    const u = Math.max(0, Math.min(1, localT / walkDur));
+    const eased = u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;
+    cx = (ch.walk_from_x + (ch.screen_x - ch.walk_from_x) * eased) * W;
+    isWalking = u < 0.96;
+  } else if (ch.enter_from && ch.enter_from !== 'none') {
     const p = springPop(Math.min(1, localT * 1.9));
     if (ch.enter_from === 'left') cx -= (1 - p) * 240 * s;
     if (ch.enter_from === 'right') cx += (1 - p) * 240 * s;
   }
+  if (ch.gesture === 'walk') isWalking = true;
 
+  const walkBob = isWalking ? Math.abs(Math.sin(globalT * 9.0)) * 9 * s : 0;
+  const footY = ch.screen_y * H - walkBob;
   const breathe = Math.sin(globalT * 2.6 + cx * 0.01) * 3.5 * s;
   const dir = ch.facing === 'left' ? -1 : 1;
 
@@ -175,23 +262,27 @@ function drawRicksCharacter(ctx, ch, W, H, localT, globalT, speechState) {
   // 1. Colored cast shadow ellipse beneath feet (never pure black!)
   ctx.fillStyle = 'rgba(22, 28, 66, 0.48)';
   ctx.beginPath();
-  ctx.ellipse(cx, footY + 4 * s, 68 * s, 16 * s, 0, 0, Math.PI * 2);
+  ctx.ellipse(cx, ch.screen_y * H + 4 * s, 68 * s, 16 * s, 0, 0, Math.PI * 2);
   ctx.fill();
 
-  // 2. Thin stick legs with tiny shoes
+  // 2. Thin stick legs with animated walking stride + tiny shoes
   ctx.strokeStyle = INK;
   ctx.lineWidth = 6.5 * s;
   ctx.lineCap = 'round';
   const legSpread = 22 * s;
-  for (const lx of [-legSpread, legSpread]) {
+  const stride = isWalking ? Math.sin(globalT * 9.0) * 26 * s : 0;
+  const legTargets = [
+    { startX: cx - legSpread * 0.75, endX: cx - legSpread + stride, liftY: isWalking ? Math.max(0, Math.sin(globalT * 9.0)) * 12 * s : 0 },
+    { startX: cx + legSpread * 0.75, endX: cx + legSpread - stride, liftY: isWalking ? Math.max(0, -Math.sin(globalT * 9.0)) * 12 * s : 0 },
+  ];
+  for (const lg of legTargets) {
     ctx.beginPath();
-    ctx.moveTo(cx + lx * 0.75, hipY + 4 * s);
-    ctx.lineTo(cx + lx, footY);
+    ctx.moveTo(lg.startX, hipY + 4 * s);
+    ctx.lineTo(lg.endX, footY - lg.liftY);
     ctx.stroke();
-    // Little flat shoe
     ctx.beginPath();
-    ctx.moveTo(cx + lx, footY);
-    ctx.lineTo(cx + lx + dir * 16 * s, footY);
+    ctx.moveTo(lg.endX, footY - lg.liftY);
+    ctx.lineTo(lg.endX + dir * 16 * s, footY - lg.liftY);
     ctx.stroke();
   }
 
@@ -379,6 +470,13 @@ function drawRicksCharacter(ctx, ch, W, H, localT, globalT, speechState) {
     ctx.moveTo(cx + 10 * s + eyeOffsetX, browY + 4 * s);
     ctx.lineTo(cx + 32 * s + eyeOffsetX, browY - 4 * s);
     ctx.stroke();
+  } else if (ch.expression === 'suspicious') {
+    ctx.beginPath();
+    ctx.moveTo(cx - 32 * s + eyeOffsetX, browY + 3 * s);
+    ctx.lineTo(cx - 10 * s + eyeOffsetX, browY + 3 * s);
+    ctx.moveTo(cx + 10 * s + eyeOffsetX, browY - 6 * s);
+    ctx.lineTo(cx + 32 * s + eyeOffsetX, browY + 1 * s);
+    ctx.stroke();
   } else if (ch.expression === 'shocked') {
     ctx.beginPath();
     ctx.arc(cx - 21 * s + eyeOffsetX, browY - 2 * s, 12 * s, Math.PI * 1.15, Math.PI * 1.85);
@@ -414,6 +512,11 @@ function drawRicksCharacter(ctx, ch, W, H, localT, globalT, speechState) {
     ctx.beginPath();
     ctx.ellipse(cx + eyeOffsetX, mouthY + 5 * s, 11 * s, openAmt, 0, 0, Math.PI * 2);
     ctx.fill();
+    ctx.stroke();
+  } else if (ch.expression === 'suspicious') {
+    ctx.beginPath();
+    ctx.moveTo(cx - 13 * s + eyeOffsetX, mouthY + 6 * s);
+    ctx.lineTo(cx + 13 * s + eyeOffsetX, mouthY + 1 * s);
     ctx.stroke();
   } else if (ch.expression === 'shocked') {
     ctx.beginPath();
@@ -471,6 +574,58 @@ function drawRicksCharacter(ctx, ch, W, H, localT, globalT, speechState) {
     ctx.ellipse(cx - 6 * s, hatBaseY - 12 * s, 62 * s, 22 * s, -0.12, 0, Math.PI * 2);
     ctx.fill();
     ctx.stroke();
+  } else if (ch.hat === 'kepi') {
+    ctx.fillStyle = '#1E3A8A';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 5 * s;
+    ctx.beginPath();
+    ctx.roundRect(cx - 52 * s, hatBaseY - 46 * s, 104 * s, 44 * s, [10 * s, 10 * s, 4 * s, 4 * s]);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = '#0F172A';
+    ctx.beginPath();
+    ctx.roundRect(cx - 56 * s, hatBaseY - 6 * s, 120 * s, 14 * s, 6 * s);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = '#FACC15';
+    ctx.beginPath();
+    ctx.arc(cx, hatBaseY - 24 * s, 9 * s, 0, Math.PI * 2);
+    ctx.fill();
+  } else if (ch.hat === 'lady_hat') {
+    ctx.fillStyle = '#881337';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 5 * s;
+    ctx.beginPath();
+    ctx.ellipse(cx, hatBaseY + 2 * s, 84 * s, 16 * s, -0.05, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(cx, hatBaseY + 2 * s, 48 * s, Math.PI, 0);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = '#FDE047';
+    ctx.beginPath();
+    ctx.arc(cx + 38 * s, hatBaseY - 10 * s, 10 * s, 0, Math.PI * 2);
+    ctx.fill();
+  } else if (ch.hat === 'fedora') {
+    ctx.fillStyle = '#334155';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 5 * s;
+    ctx.beginPath();
+    ctx.roundRect(cx - 76 * s, hatBaseY - 4 * s, 152 * s, 15 * s, 8 * s);
+    ctx.fill();
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(cx - 48 * s, hatBaseY - 4 * s);
+    ctx.lineTo(cx - 38 * s, hatBaseY - 52 * s);
+    ctx.lineTo(cx, hatBaseY - 44 * s);
+    ctx.lineTo(cx + 38 * s, hatBaseY - 52 * s);
+    ctx.lineTo(cx + 48 * s, hatBaseY - 4 * s);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = '#0F172A';
+    ctx.fillRect(cx - 45 * s, hatBaseY - 18 * s, 90 * s, 12 * s);
   }
 
   // 7. In-World Held Prop + Round Hands on top
@@ -564,7 +719,7 @@ function drawSyncedSubtitle(ctx, W, H, scene, timing, globalT) {
   const chunk = words.slice(chunkStart, chunkStart + chunkSize);
 
   const s = H / 1080;
-  const fontSize = Math.round(36 * s);
+  const fontSize = Math.round(40 * s);
   ctx.save();
   ctx.font = `800 ${fontSize}px "Segoe UI", Arial, sans-serif`;
 
@@ -572,11 +727,11 @@ function drawSyncedSubtitle(ctx, W, H, scene, timing, globalT) {
   const widths = chunk.map((w) => ctx.measureText(w.word).width);
   const totalW = widths.reduce((a, b) => a + b, 0) + spaceW * Math.max(0, chunk.length - 1);
 
-  const padX = 32 * s;
-  const boxW = Math.min(W * 0.88, totalW + padX * 2);
-  const boxH = 74 * s;
+  const padX = 36 * s;
+  const boxW = Math.min(W * 0.90, totalW + padX * 2);
+  const boxH = 82 * s;
   const bx = (W - boxW) / 2;
-  const by = H - 108 * s;
+  const by = H - 114 * s;
 
   ctx.fillStyle = 'rgba(7, 10, 22, 0.80)';
   ctx.strokeStyle = 'rgba(255, 255, 255, 0.16)';
@@ -642,10 +797,15 @@ export function drawRicksCompositeLayer(ctx, W, H, data, scene, timing, sceneIdx
   }
 }
 
-export function drawCoverPosterLayer(ctx, W, H, data, coverScene) {
+export function drawCoverPosterLayer(ctx, W, H, data, coverScene, variant) {
   const s = H / 1080;
+  const v = variant || {};
+  const kicker = v.kicker || data.thumbnailKicker || 'PARIS · 1925';
+  const line1 = v.headline || data.thumbnailHeadline || 'BÁN THÁP EIFFEL';
+  const line2 = v.subline || data.thumbnailSubline || 'VÀ BÁN LẦN HAI!';
+  const ribbonText = v.ribbon || '7.300 TẤN SẮT · CÓ THẬT 100%';
+  const ribbonBg = v.ribbonBg || '#DC2626';
 
-  // Dramatic left-side dark gradient for giant high-CTR YouTube Thumbnail text
   const grad = ctx.createLinearGradient(0, 0, W * 0.72, 0);
   grad.addColorStop(0, 'rgba(8, 12, 28, 0.92)');
   grad.addColorStop(0.65, 'rgba(8, 12, 28, 0.58)');
@@ -653,51 +813,56 @@ export function drawCoverPosterLayer(ctx, W, H, data, coverScene) {
   ctx.fillStyle = grad;
   ctx.fillRect(0, 0, W, H);
 
-  // Draw main character large on right side holding newspaper
   if (coverScene.characters && coverScene.characters.length > 0) {
     const hero = {
       ...coverScene.characters[0],
-      screen_x: 0.76,
+      screen_x: 0.78,
       screen_y: 0.94,
-      scale: 1.55,
-      expression: 'smug',
+      scale: 1.52,
+      walk_from_x: null,
+      expression: v.expression || 'smug',
       gesture: 'hold_prop',
       enter_from: 'none',
     };
     drawRicksCharacter(ctx, hero, W, H, 2.0, 2.0, { speaking: false, wordIndex: -1, word: '' });
   }
 
-  // Left-side Thumbnail Kicker Pill
-  drawTopLeftPill(ctx, W, H, data.thumbnailKicker || 'PARIS · 1925');
+  drawTopLeftPill(ctx, W, H, kicker);
 
-  // Giant bold high-CTR headline (3 words max per line!)
   ctx.save();
   ctx.textAlign = 'left';
   ctx.textBaseline = 'top';
 
   const hx = 68 * s;
-  ctx.font = `900 ${Math.round(132 * s)}px "Segoe UI", Arial, sans-serif`;
+  const maxTextW = W * 0.60;
+  let f1 = Math.round(124 * s);
+  while (f1 > 64 * s) {
+    ctx.font = `900 ${f1}px "Segoe UI", Arial, sans-serif`;
+    if (ctx.measureText(line1).width <= maxTextW) break;
+    f1 -= Math.round(4 * s);
+  }
   ctx.lineWidth = 14 * s;
   ctx.strokeStyle = '#090D1B';
   ctx.lineJoin = 'round';
 
-  const line1 = data.thumbnailHeadline || 'BÁN THÁP EIFFEL';
-  ctx.strokeText(line1, hx, 250 * s);
+  ctx.strokeText(line1, hx, 248 * s);
   ctx.fillStyle = '#FFFFFF';
-  ctx.fillText(line1, hx, 250 * s);
+  ctx.fillText(line1, hx, 248 * s);
 
-  const line2 = data.thumbnailSubline || 'VÀ BÁN LẦN HAI!';
-  ctx.font = `900 ${Math.round(92 * s)}px "Segoe UI", Arial, sans-serif`;
+  let f2 = Math.round(86 * s);
+  while (f2 > 48 * s) {
+    ctx.font = `900 ${f2}px "Segoe UI", Arial, sans-serif`;
+    if (ctx.measureText(line2).width <= maxTextW) break;
+    f2 -= Math.round(3 * s);
+  }
   ctx.strokeText(line2, hx, 412 * s);
   ctx.fillStyle = '#FACC15';
   ctx.fillText(line2, hx, 412 * s);
 
-  // Red impact ribbon badge (auto-sized to text width so zero clipping!)
-  const ribbonText = '7.300 TẤN SẮT · CÓ THẬT 100%';
   ctx.font = `900 ${Math.round(42 * s)}px "Segoe UI", Arial, sans-serif`;
   const rtw = ctx.measureText(ribbonText).width;
   const rBoxW = rtw + 64 * s;
-  ctx.fillStyle = '#DC2626';
+  ctx.fillStyle = ribbonBg;
   ctx.beginPath();
   ctx.roundRect(hx, 558 * s, rBoxW, 88 * s, 16 * s);
   ctx.fill();

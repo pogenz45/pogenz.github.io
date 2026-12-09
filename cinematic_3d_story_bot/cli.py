@@ -17,9 +17,15 @@ from cinematic_3d_story_bot.config import (
     find_headless_browser,
     find_three_module_js,
 )
+from cinematic_3d_story_bot.full_eiffel_1925 import build_eiffel_1925_full_10min
 from cinematic_3d_story_bot.pilot_eiffel_1925 import PILOT_BUILDERS
 from cinematic_3d_story_bot.renderer_3d import render_story_project
 from cinematic_3d_story_bot.schemas import StoryProject
+
+EPISODE_BUILDERS = {
+    **PILOT_BUILDERS,
+    "eiffel_1925_full": build_eiffel_1925_full_10min,
+}
 
 
 def _cmd_doctor(_args: argparse.Namespace) -> int:
@@ -48,7 +54,7 @@ def _cmd_doctor(_args: argparse.Namespace) -> int:
         "bot": "cinematic_3d_story_bot (Three.js 3D Worlds + 2D Ricks-Style Code Character + Edge TTS -14 LUFS)",
         "checks": checks,
         "voices": VOICE_PROFILES,
-        "pilots_available": sorted(PILOT_BUILDERS.keys()),
+        "pilots_available": sorted(EPISODE_BUILDERS.keys()),
         "output_root": str(OUTPUT_ROOT),
     }
     print(json.dumps(payload, ensure_ascii=False, indent=2))
@@ -56,19 +62,25 @@ def _cmd_doctor(_args: argparse.Namespace) -> int:
 
 
 def _cmd_list_pilots(_args: argparse.Namespace) -> int:
-    for key, builder in PILOT_BUILDERS.items():
+    for key, builder in EPISODE_BUILDERS.items():
         proj = builder()
         print(f"- {key} | {len(proj.scenes)} scenes | {len(proj.full_8_chapter_outline)} chapters outline | {proj.title}")
     return 0
 
 
 def _cmd_render_pilot(args: argparse.Namespace) -> int:
-    builder = PILOT_BUILDERS[args.name]
+    builder = EPISODE_BUILDERS[args.name]
     proj = builder(ratio=args.ratio, language=args.lang)
     if args.fps:
         proj.fps = args.fps
     out_dir = Path(args.output_root) / proj.slug
-    res = render_story_project(proj, out_dir, workers=args.workers, qa_only=args.qa_only)
+    res = render_story_project(
+        proj,
+        out_dir,
+        workers=args.workers,
+        qa_only=args.qa_only,
+        resume_chunks=not args.no_resume,
+    )
     print(json.dumps(res, ensure_ascii=False, indent=2))
     return 0
 
@@ -96,13 +108,14 @@ def build_parser() -> argparse.ArgumentParser:
     p_ls = sub.add_parser("list-pilots", help="Xem danh sách tập Pilot có sẵn")
     p_ls.set_defaults(func=_cmd_list_pilots)
 
-    p_rp = sub.add_parser("render-pilot", help="Render ảnh QA Contact Sheet hoặc video MP4 cho 1 tập Pilot")
-    p_rp.add_argument("name", choices=sorted(PILOT_BUILDERS.keys()))
+    p_rp = sub.add_parser("render-pilot", help="Render ảnh QA Contact Sheet hoặc video MP4 cho 1 tập")
+    p_rp.add_argument("name", choices=sorted(EPISODE_BUILDERS.keys()))
     p_rp.add_argument("--ratio", choices=["16:9", "16:9_720p", "9:16"], default="16:9")
     p_rp.add_argument("--lang", choices=["vi", "en"], default="vi")
     p_rp.add_argument("--fps", type=int, default=30)
     p_rp.add_argument("--workers", type=int, default=2)
     p_rp.add_argument("--qa-only", action="store_true", help="Chỉ xuất cover + Contact Sheet QA để duyệt hình trước")
+    p_rp.add_argument("--no-resume", action="store_true", help="Render lại từ đầu tất cả các khúc WebGL")
     p_rp.add_argument("--output-root", default=str(OUTPUT_ROOT))
     p_rp.set_defaults(func=_cmd_render_pilot)
 
