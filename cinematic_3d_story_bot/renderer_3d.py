@@ -287,7 +287,7 @@ async def _render_webgl_chunk(
         async with aiohttp.ClientSession() as sess:
             base_http = f"http://127.0.0.1:{cdp_port}"
             first_ws: str | None = None
-            for _ in range(80):
+            for _ in range(150):
                 try:
                     async with sess.get(f"{base_http}/json/list") as resp:
                         tab_list = await resp.json()
@@ -540,6 +540,12 @@ async def _run_browser_render(
 
         chunks_dir = ffmpeg_log.parent / chunks_subdir
         chunks_dir.mkdir(parents=True, exist_ok=True)
+        if not resume_chunks:
+            for stale_chunk in chunks_dir.glob("chunk_*.mp4"):
+                try:
+                    stale_chunk.unlink()
+                except OSError:
+                    pass
         chunk_files: list[Path] = []
         ab_thumbs_out: list[str] = []
 
@@ -547,35 +553,47 @@ async def _run_browser_render(
         for s_frame in range(0, total_frames, chunk_size_frames):
             e_frame = min(total_frames, s_frame + chunk_size_frames)
             c_path = chunks_dir / f"chunk_{chunk_idx:03d}.mp4"
-            if resume_chunks and c_path.exists() and c_path.stat().st_size > 20_000 and chunk_idx > 0:
+            if resume_chunks and c_path.exists() and c_path.stat().st_size > 20_000:
                 print(f"[Chunk {chunk_idx + 1}] Reusing cached {c_path.name} ({s_frame}..{e_frame - 1})", flush=True)
                 chunk_files.append(c_path)
                 chunk_idx += 1
                 continue
 
             print(f"[Chunk {chunk_idx + 1}] Rendering frames {s_frame}..{e_frame - 1}...", flush=True)
-            c_info = await _render_webgl_chunk(
-                stage_url=stage_url,
-                browser_exe=browser_exe,
-                ffmpeg=ffmpeg,
-                out_chunk_mp4=c_path,
-                ffmpeg_log=ffmpeg_log,
-                width=width,
-                height=height,
-                fps=fps,
-                start_frame=s_frame,
-                end_frame=e_frame,
-                total_frames=total_frames,
-                workers=workers,
-                capture_cover_path=cover_png_path if chunk_idx == 0 else None,
-                thumbnail_variants=thumbnail_variants if chunk_idx == 0 else None,
-                qa_sample_times=qa_sample_times if chunk_idx == 0 else None,
-                contact_sheet_path=contact_sheet_path if chunk_idx == 0 else None,
-                highlight_sample_times=highlight_sample_times if chunk_idx == 0 else None,
-                highlights_sheet_path=highlights_sheet_path if chunk_idx == 0 else None,
-                crf=crf,
-                maxrate_kbps=maxrate_kbps,
-            )
+            c_info: dict[str, Any] = {}
+            last_chunk_err: Exception | None = None
+            for attempt in range(1, 4):
+                try:
+                    c_info = await _render_webgl_chunk(
+                        stage_url=stage_url,
+                        browser_exe=browser_exe,
+                        ffmpeg=ffmpeg,
+                        out_chunk_mp4=c_path,
+                        ffmpeg_log=ffmpeg_log,
+                        width=width,
+                        height=height,
+                        fps=fps,
+                        start_frame=s_frame,
+                        end_frame=e_frame,
+                        total_frames=total_frames,
+                        workers=workers,
+                        capture_cover_path=cover_png_path if chunk_idx == 0 else None,
+                        thumbnail_variants=thumbnail_variants if chunk_idx == 0 else None,
+                        qa_sample_times=qa_sample_times if chunk_idx == 0 else None,
+                        contact_sheet_path=contact_sheet_path if chunk_idx == 0 else None,
+                        highlight_sample_times=highlight_sample_times if chunk_idx == 0 else None,
+                        highlights_sheet_path=highlights_sheet_path if chunk_idx == 0 else None,
+                        crf=crf,
+                        maxrate_kbps=maxrate_kbps,
+                    )
+                    last_chunk_err = None
+                    break
+                except Exception as exc:
+                    last_chunk_err = exc
+                    print(f"  [Chunk {chunk_idx + 1}] Retry {attempt}/3 after Chrome/CDP hiccup: {exc}", flush=True)
+                    await asyncio.sleep(2.5 * attempt)
+            if last_chunk_err is not None:
+                raise last_chunk_err
             if c_info.get("ab_thumbnails"):
                 ab_thumbs_out = list(c_info["ab_thumbnails"])
             chunk_files.append(c_path)
