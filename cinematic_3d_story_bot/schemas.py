@@ -13,7 +13,29 @@ WorldKitName = Literal[
     "eiffel_plaza_1925",
     "train_europe_1925",
     "police_office_paris_1925",
+    "chicago_1920s_night",
 ]
+
+AudioMoodName = Literal[
+    "mystery",
+    "story",
+    "tension",
+    "climax",
+    "chase",
+    "resolution",
+]
+
+AmbienceName = Literal[
+    "none",
+    "paris_night",
+    "paris_day",
+    "indoor_room",
+    "train_ride",
+    "tension_heartbeat",
+    "chicago_night",
+]
+
+TransitionName = Literal["none", "fade", "whip_left", "whip_right", "iris"]
 
 ExpressionName = Literal["neutral", "smug", "shocked", "worried", "determined", "whisper", "suspicious"]
 HatStyle = Literal["top_hat", "bowler", "beret", "kepi", "lady_hat", "fedora", "none"]
@@ -49,6 +71,7 @@ class Character2DPlacement(BaseModel):
     coat_color: str = "#1E3A5F"
     vest_color: str = "#D9A441"
     tie_color: str = "#B91C1C"
+    hair_color: str = "#3B2314"
     hat: HatStyle = "top_hat"
     mustache: bool = True
     glasses: bool = False
@@ -70,11 +93,22 @@ class Scene3D(BaseModel):
     time_of_day: Literal["night", "day", "dusk", "warm_indoor"] = "night"
     weather: Literal["snow", "dust", "none"] = "snow"
     camera: CameraPath3D = Field(default_factory=CameraPath3D)
+    camera_beat_cuts: list[dict[str, Any]] = Field(default_factory=list)
     characters: list[Character2DPlacement] = Field(default_factory=list)
     world_extra: dict[str, Any] = Field(default_factory=dict)
+    infographic: dict[str, Any] = Field(default_factory=dict)
+    foreground_desk: bool = False
+    foreground_desk_theme: Literal["mahogany", "police"] = "mahogany"
+    chapter_intro_sec: float = 0.0
+    chapter_intro_title: str = ""
+    chapter_intro_subtitle: str = ""
+    transition_in: TransitionName = "fade"
+    transition_out: TransitionName = "fade"
     hero_callout: str = ""
     hero_callout_accent: str = "#FACC15"
     narration: str
+    mood: AudioMoodName = "story"
+    ambience: AmbienceName = "none"
     sfx_cue: Literal["whoosh", "paper", "coins", "knock", "stamp", "train_whistle", "payoff_boom", "none"] = "whoosh"
     silence_before_sec: float = 0.0
     pause_after_sec: float = 0.35
@@ -98,6 +132,7 @@ class StoryProject(BaseModel):
     language: Literal["vi", "en"] = "vi"
     ratio: Literal["16:9", "16:9_720p", "9:16"] = "16:9"
     fps: int = 30
+    burn_subtitles: bool = True
     thumbnail_kicker: str = "PARIS · 1925"
     thumbnail_headline: str = "BÁN THÁP EIFFEL"
     thumbnail_subline: str = "VÀ QUAY LẠI BÁN LẦN HAI"

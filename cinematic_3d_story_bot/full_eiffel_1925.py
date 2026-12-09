@@ -11,9 +11,12 @@ from cinematic_3d_story_bot.schemas import (
 
 def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> StoryProject:
     """
-    Full 8-Chapter (~10.5 minute, 30 scenes, ~2,550 Vietnamese words) YouTube Documentary Story:
+    Full 8-Chapter (~11 minute, 31 scenes incl. 14s YouTube End Screen, ~2,550 Vietnamese words)
+    YouTube Documentary Story v2:
     'Kẻ Lừa Đảo Bán Đứt Tháp Eiffel… Hai Lần (Paris, 1925 — Victor Lustig)'.
-    Uses all 6 Three.js 3D World Kits + 6 distinct 2D Ricks-Style characters + 3 A/B Thumbnails.
+    Uses all 7 Three.js 3D World Kits (incl. Chicago 1920s), Chapter Title Cards,
+    5 Animated Infographics, Mid-Scene Close-Up Beat Cuts, Foreground Desks,
+    Multi-Mood Documentary BGM + Ambience/Foley, Punctuated Subtitles + SRT, & 3 High-CTR A/B Thumbnails.
     """
     base = build_eiffel_1925_pilot(ratio=ratio, language=language)
 
@@ -40,9 +43,10 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
     wife_poisson = dict(
         char_id="madame_poisson",
         name="Vợ André Poisson",
-        coat_color="#7F1D1D",
+        coat_color="#881337",
         vest_color="#FDE68A",
         tie_color="#991B1B",
+        hair_color="#3B2314",
         hat="lady_hat",
         mustache=False,
         glasses=False,
@@ -80,7 +84,7 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
     )
 
     scenes: list[Scene3D] = [
-        # ======================== CHƯƠNG 1: COLD OPEN (00:00 - 01:20) ========================
+        # ======================== CHƯƠNG 1: COLD OPEN ========================
         Scene3D(
             chapter_index=1,
             scene_id="c01_s01_paris_paradox",
@@ -89,14 +93,21 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="street_paris_1925",
             time_of_day="night",
             weather="snow",
+            mood="mystery",
+            ambience="paris_night",
+            world_extra={"street_sign": "PARIS · THÁNG 5 / 1925", "eiffel_glow_boost": True},
             camera=CameraPath3D(
                 start_pos=[-1.8, 2.5, 9.8],
                 end_pos=[0.9, 2.6, 8.6],
                 start_look=[-0.3, 2.3, -1.5],
                 end_look=[0.5, 2.5, -2.5],
                 fov=42.0,
-                bg_blur_px=2.2,
+                bg_blur_px=2.1,
             ),
+            camera_beat_cuts=[
+                {"at_progress": 0.0, "zoom_2d": 1.0},
+                {"at_progress": 0.56, "zoom_2d": 1.32, "focus_x": 0.50, "focus_y": 0.58},
+            ],
             characters=[
                 Character2DPlacement(
                     **victor,
@@ -131,6 +142,9 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="eiffel_plaza_1925",
             time_of_day="dusk",
             weather="none",
+            mood="mystery",
+            ambience="paris_night",
+            world_extra={"plaque_text": "7.300 TẤN SẮT · THÁP EIFFEL", "show_limo": True},
             camera=CameraPath3D(
                 start_pos=[-1.5, 2.8, 10.5],
                 end_pos=[1.4, 3.1, 9.2],
@@ -139,6 +153,17 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 fov=43.0,
                 bg_blur_px=1.8,
             ),
+            camera_beat_cuts=[
+                {"at_progress": 0.0, "zoom_2d": 1.0},
+                {
+                    "at_progress": 0.45,
+                    "zoom_2d": 1.34,
+                    "focus_x": 0.66,
+                    "focus_y": 0.58,
+                    "char_overrides": {"andre_poisson": {"expression": "determined", "gesture": "open_hands"}},
+                },
+                {"at_progress": 0.78, "zoom_2d": 1.0},
+            ],
             characters=[
                 Character2DPlacement(
                     **victor,
@@ -180,6 +205,10 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="interior_crillon_1925",
             time_of_day="warm_indoor",
             weather="dust",
+            mood="mystery",
+            ambience="indoor_room",
+            foreground_desk=True,
+            world_extra={"show_money_tag": False, "show_briefcase": True, "painting_mode": "crillon_crest"},
             camera=CameraPath3D(
                 start_pos=[0.0, 2.5, 6.2],
                 end_pos=[0.0, 2.4, 5.2],
@@ -199,7 +228,7 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                     gesture="hold_prop",
                     speaking=True,
                     prop="briefcase",
-                    prop_title="70.000 F",
+                    prop_title="TỐI MẬT",
                 )
             ],
             hero_callout="CÚ LẬT TÂM LÝ KINH ĐIỂN",
@@ -211,20 +240,36 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             ),
             sfx_cue="payoff_boom",
             silence_before_sec=0.35,
+            transition_out="fade",
         ),
 
-        # ======================== CHƯƠNG 2: THÁP EIFFEL 1925 TỪNG BỊ GHÉT (01:20 - 02:55) ========================
+        # ======================== CHƯƠNG 2: THÁP EIFFEL 1925 TỪNG BỊ GHÉT ========================
         Scene3D(
             chapter_index=2,
             scene_id="c02_s01_temporary_tower",
             chapter_label="Chương 2 · Biểu tượng từng bị người Paris ghét bỏ",
             pill_badge="CHƯƠNG 2 · CÔNG TRÌNH XÂY TẠM 1889",
+            chapter_intro_sec=2.0,
+            chapter_intro_title="Biểu Tượng Từng Bị Ghét Bỏ",
+            chapter_intro_subtitle="Vì sao cả Paris tin rằng Tháp Eiffel sắp bị tháo dỡ?",
             world_kit="eiffel_plaza_1925",
             time_of_day="day",
             weather="none",
+            mood="story",
+            ambience="paris_day",
+            world_extra={"plaque_text": "TRIỂN LÃM THẾ GIỚI · 1889", "hide_plaque": True, "show_limo": False},
+            infographic={
+                "kind": "timeline",
+                "title": "GIẤY PHÉP TỒN TẠI CỦA THÁP EIFFEL",
+                "nodes": [
+                    {"year": "1889", "label": "Xây cổng tạm", "sub": "Triển lãm Thế giới", "accent": "#38BDF8"},
+                    {"year": "1909", "label": "Hết hạn 20 năm", "sub": "Suýt bị tháo dỡ", "accent": "#F59E0B"},
+                    {"year": "1925", "label": "Rỉ sét nặng", "sub": "Báo chí tranh cãi", "accent": "#EF4444"},
+                ],
+            },
             camera=CameraPath3D(
                 start_pos=[1.6, 2.9, 10.6],
-                end_pos=[-1.2, 3.0, 9.4],
+                end_pos=[-1.0, 3.0, 9.4],
                 start_look=[0.0, 3.2, -4.0],
                 end_look=[0.0, 3.4, -4.5],
                 fov=42.0,
@@ -233,13 +278,13 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             characters=[
                 Character2DPlacement(
                     **tycoon,
-                    screen_x=0.34,
+                    screen_x=0.28,
                     screen_y=0.83,
                     scale=1.04,
                     facing="right",
                     expression="suspicious",
                     gesture="point_up",
-                    speaking=True,
+                    speaking=False,
                     prop="none",
                 )
             ],
@@ -260,6 +305,9 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="street_paris_1925",
             time_of_day="day",
             weather="none",
+            mood="story",
+            ambience="paris_day",
+            world_extra={"street_sign": "PARIS · 1889 – 1925"},
             camera=CameraPath3D(
                 start_pos=[-1.4, 2.6, 9.4],
                 end_pos=[1.2, 2.6, 8.6],
@@ -268,6 +316,10 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 fov=42.0,
                 bg_blur_px=2.0,
             ),
+            camera_beat_cuts=[
+                {"at_progress": 0.0, "zoom_2d": 1.0},
+                {"at_progress": 0.52, "zoom_2d": 1.28, "focus_x": 0.36, "focus_y": 0.58},
+            ],
             characters=[
                 Character2DPlacement(
                     **wife_poisson,
@@ -276,8 +328,8 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                     scale=1.02,
                     facing="right",
                     expression="suspicious",
-                    gesture="open_hands",
-                    speaking=True,
+                    gesture="hold_prop",
+                    speaking=False,
                     prop="newspaper",
                     prop_title="PARIS 1925",
                     prop_subtitle="GÁNH NẶNG NGÂN SÁCH",
@@ -311,6 +363,9 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="street_paris_1925",
             time_of_day="day",
             weather="none",
+            mood="story",
+            ambience="paris_day",
+            world_extra={"street_sign": "PARIS · MÙA XUÂN 1925"},
             camera=CameraPath3D(
                 start_pos=[1.2, 2.6, 8.8],
                 end_pos=[-0.8, 2.6, 8.2],
@@ -319,6 +374,16 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 fov=41.0,
                 bg_blur_px=2.1,
             ),
+            camera_beat_cuts=[
+                {"at_progress": 0.0, "zoom_2d": 1.0},
+                {
+                    "at_progress": 0.62,
+                    "zoom_2d": 1.38,
+                    "focus_x": 0.48,
+                    "focus_y": 0.57,
+                    "char_overrides": {"victor_lustig": {"expression": "smug"}},
+                },
+            ],
             characters=[
                 Character2DPlacement(
                     **victor,
@@ -353,6 +418,8 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="table_map_paris_1925",
             time_of_day="warm_indoor",
             weather="none",
+            mood="story",
+            ambience="indoor_room",
             camera=CameraPath3D(
                 start_pos=[-3.3, 6.8, 7.6],
                 end_pos=[-1.8, 5.8, 6.4],
@@ -372,15 +439,21 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             sfx_cue="coins",
         ),
 
-        # ======================== CHƯƠNG 3: CHÂN DUNG BÁ TƯỚC VICTOR LUSTIG (02:55 - 04:20) ========================
+        # ======================== CHƯƠNG 3: CHÂN DUNG BÁ TƯỚC VICTOR LUSTIG ========================
         Scene3D(
             chapter_index=3,
             scene_id="c03_s01_meet_victor",
             chapter_label="Chương 3 · Chân dung 'Bá tước' Victor Lustig",
             pill_badge="CHƯƠNG 3 · BÁ TƯỚC 47 BÍ DANH",
+            chapter_intro_sec=2.0,
+            chapter_intro_title="Chân Dung 'Bá Tước' Victor Lustig",
+            chapter_intro_subtitle="Nói 5 thứ tiếng, 47 bí danh giả và cẩm nang lừa đảo khét tiếng",
             world_kit="street_paris_1925",
             time_of_day="night",
             weather="snow",
+            mood="story",
+            ambience="paris_night",
+            world_extra={"street_sign": "PARIS · 1925"},
             camera=CameraPath3D(
                 start_pos=[-1.4, 2.5, 9.2],
                 end_pos=[0.6, 2.5, 8.4],
@@ -420,9 +493,23 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="interior_crillon_1925",
             time_of_day="warm_indoor",
             weather="dust",
+            mood="story",
+            ambience="indoor_room",
+            foreground_desk=True,
+            world_extra={"show_money_tag": False, "painting_mode": "money_box_1920"},
+            infographic={
+                "kind": "stat_card",
+                "title": "CHIÊU HỘP IN TIỀN RUMANI",
+                "accent": "#38BDF8",
+                "steps": [
+                    {"text": "1. Cho $100 thật vào hộp gỗ chạm khắc", "accent": "#86EFAC"},
+                    {"text": "2. Chờ 6 giờ → nhả ra 2 tờ $100 giấu sẵn", "accent": "#FACC15"},
+                    {"text": "3. Bán chiếc hộp giá hàng chục nghìn USD!", "accent": "#F87171"},
+                ],
+            },
             camera=CameraPath3D(
                 start_pos=[-0.9, 2.5, 6.4],
-                end_pos=[0.8, 2.5, 5.7],
+                end_pos=[0.6, 2.5, 5.7],
                 start_look=[0.0, 2.3, -1.6],
                 end_look=[0.1, 2.3, -1.6],
                 fov=42.0,
@@ -431,7 +518,7 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             characters=[
                 Character2DPlacement(
                     **victor,
-                    screen_x=0.45,
+                    screen_x=0.30,
                     screen_y=0.84,
                     scale=1.06,
                     facing="right",
@@ -439,7 +526,7 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                     gesture="hold_prop",
                     speaking=True,
                     prop="cash_stack",
-                    prop_title="1000 F",
+                    prop_title="100 USD",
                 )
             ],
             hero_callout="LỪA CẢ CẢNH SÁT TRƯỞNG MỸ",
@@ -459,9 +546,21 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="street_paris_1925",
             time_of_day="day",
             weather="none",
+            mood="story",
+            ambience="paris_day",
+            world_extra={"street_sign": "CẨM NANG TÂM LÝ · LUSTIG"},
+            infographic={
+                "kind": "checklist",
+                "title": "10 ĐIỀU RĂN CỦA LUSTIG",
+                "items": [
+                    "Kiên nhẫn lắng nghe con mồi nói",
+                    "Không bao giờ vội vã hay khoe khoang",
+                    "Tránh tranh cãi chính trị & tôn giáo",
+                ],
+            },
             camera=CameraPath3D(
                 start_pos=[-1.2, 2.6, 9.2],
-                end_pos=[1.0, 2.6, 8.5],
+                end_pos=[0.8, 2.6, 8.5],
                 start_look=[0.0, 2.4, -2.0],
                 end_look=[0.4, 2.4, -2.5],
                 fov=42.0,
@@ -470,8 +569,8 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             characters=[
                 Character2DPlacement(
                     **victor,
-                    screen_x=0.48,
-                    walk_from_x=0.26,
+                    screen_x=0.30,
+                    walk_from_x=0.14,
                     screen_y=0.83,
                     scale=1.08,
                     facing="right",
@@ -500,6 +599,10 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="interior_crillon_1925",
             time_of_day="warm_indoor",
             weather="dust",
+            mood="story",
+            ambience="indoor_room",
+            foreground_desk=True,
+            world_extra={"show_money_tag": False, "painting_mode": "eiffel_blueprint"},
             camera=CameraPath3D(
                 start_pos=[0.8, 2.5, 5.8],
                 end_pos=[-0.6, 2.4, 5.1],
@@ -540,6 +643,8 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="table_map_paris_1925",
             time_of_day="warm_indoor",
             weather="none",
+            mood="story",
+            ambience="indoor_room",
             camera=CameraPath3D(
                 start_pos=[2.6, 5.6, 5.2],
                 end_pos=[0.5, 4.6, 4.0],
@@ -559,15 +664,20 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             sfx_cue="whoosh",
         ),
 
-        # ======================== CHƯƠNG 4: BÀN CỜ 5 ÔNG TRÙM PHẾ LIỆU (04:20 - 05:55) ========================
+        # ======================== CHƯƠNG 4: BÀN CỜ 5 ÔNG TRÙM PHẾ LIỆU ========================
         Scene3D(
             chapter_index=4,
             scene_id="c04_s01_five_tycoons_map",
             chapter_label="Chương 4 · Bàn cờ 5 ông trùm phế liệu",
             pill_badge="CHƯƠNG 4 · 5 LÁ THƯ TỐI MẬT",
+            chapter_intro_sec=2.0,
+            chapter_intro_title="Bàn Cờ 5 Ông Trùm Phế Liệu",
+            chapter_intro_subtitle="Cách Lustig sàng lọc duy nhất 1 con mồi hoàn hảo",
             world_kit="table_map_paris_1925",
             time_of_day="warm_indoor",
             weather="none",
+            mood="story",
+            ambience="indoor_room",
             camera=CameraPath3D(
                 start_pos=[-2.2, 7.6, 8.4],
                 end_pos=[1.8, 6.8, 7.2],
@@ -594,6 +704,9 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="eiffel_plaza_1925",
             time_of_day="day",
             weather="none",
+            mood="story",
+            ambience="paris_day",
+            world_extra={"plaque_text": "7.300 TẤN SẮT · THÁP EIFFEL", "show_limo": True},
             camera=CameraPath3D(
                 start_pos=[-2.0, 2.8, 10.2],
                 end_pos=[1.5, 3.0, 9.0],
@@ -602,6 +715,11 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 fov=42.0,
                 bg_blur_px=1.6,
             ),
+            camera_beat_cuts=[
+                {"at_progress": 0.0, "zoom_2d": 1.0},
+                {"at_progress": 0.50, "zoom_2d": 1.32, "focus_x": 0.56, "focus_y": 0.58},
+                {"at_progress": 0.80, "zoom_2d": 1.0},
+            ],
             characters=[
                 Character2DPlacement(
                     **victor,
@@ -655,6 +773,20 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="interior_crillon_1925",
             time_of_day="warm_indoor",
             weather="dust",
+            mood="story",
+            ambience="indoor_room",
+            foreground_desk=True,
+            world_extra={"show_money_tag": False, "painting_mode": "crillon_crest"},
+            infographic={
+                "kind": "elimination_grid",
+                "items": [
+                    {"name": "ĐẠI GIA #1", "status": "Quá thận trọng", "winner": False},
+                    {"name": "ĐẠI GIA #2", "status": "Ít nói, dè chừng", "winner": False},
+                    {"name": "ANDRÉ POISSON", "status": "MỤC TIÊU #1 ★", "winner": True},
+                    {"name": "ĐẠI GIA #4", "status": "Hoài nghi cao", "winner": False},
+                    {"name": "ĐẠI GIA #5", "status": "Rút lui sớm", "winner": False},
+                ],
+            },
             camera=CameraPath3D(
                 start_pos=[-0.8, 2.5, 6.4],
                 end_pos=[0.6, 2.5, 5.6],
@@ -705,6 +837,10 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="interior_crillon_1925",
             time_of_day="warm_indoor",
             weather="dust",
+            mood="story",
+            ambience="indoor_room",
+            foreground_desk=True,
+            world_extra={"show_money_tag": False, "painting_mode": "eiffel_blueprint"},
             camera=CameraPath3D(
                 start_pos=[0.6, 2.5, 5.8],
                 end_pos=[-0.5, 2.4, 5.2],
@@ -713,6 +849,17 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 fov=40.0,
                 bg_blur_px=2.2,
             ),
+            camera_beat_cuts=[
+                {"at_progress": 0.0, "zoom_2d": 1.0},
+                {"at_progress": 0.42, "zoom_2d": 1.34, "focus_x": 0.35, "focus_y": 0.58},
+                {
+                    "at_progress": 0.72,
+                    "zoom_2d": 1.34,
+                    "focus_x": 0.66,
+                    "focus_y": 0.58,
+                    "char_overrides": {"andre_poisson": {"expression": "smug", "gesture": "open_hands"}},
+                },
+            ],
             characters=[
                 Character2DPlacement(
                     **victor,
@@ -746,17 +893,24 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 "Mọi thứ tưởng chừng đã nằm gọn trong túi kẻ lừa đảo. Thế nhưng ngay trước giờ ký hợp đồng giao tiền, một nhân vật bất ngờ xuất hiện và suýt nữa phá tan toàn bộ kế hoạch."
             ),
             sfx_cue="knock",
+            transition_out="fade",
         ),
 
-        # ======================== CHƯƠNG 5: SỰ NGHI NGỜ CỦA NGƯỜI VỢ & CƠN NGUY KỊCH (05:55 - 07:15) ========================
+        # ======================== CHƯƠNG 5: SỰ NGHI NGỜ CỦA NGƯỜI VỢ & CƠN NGUY KỊCH ========================
         Scene3D(
             chapter_index=5,
             scene_id="c05_s01_wife_suspicion",
             chapter_label="Chương 5 · Cú lật giữa phim & Sự nghi ngờ của người vợ",
             pill_badge="CHƯƠNG 5 · CÒI BÁO ĐỘNG TỪ NGƯỜI VỢ",
+            chapter_intro_sec=2.0,
+            chapter_intro_title="Còi Báo Động Phút Chót",
+            chapter_intro_subtitle="Người vợ nhìn thấu kẽ hở suýt khiến Lustig vào tù",
             world_kit="street_paris_1925",
             time_of_day="night",
             weather="snow",
+            mood="tension",
+            ambience="paris_night",
+            world_extra={"street_sign": "PARIS · ĐÊM TRƯỚC NGÀY KÝ"},
             camera=CameraPath3D(
                 start_pos=[-1.0, 2.5, 9.0],
                 end_pos=[0.8, 2.5, 8.4],
@@ -765,6 +919,11 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 fov=42.0,
                 bg_blur_px=2.2,
             ),
+            camera_beat_cuts=[
+                {"at_progress": 0.0, "zoom_2d": 1.0},
+                {"at_progress": 0.44, "zoom_2d": 1.36, "focus_x": 0.36, "focus_y": 0.56},
+                {"at_progress": 0.74, "zoom_2d": 1.36, "focus_x": 0.64, "focus_y": 0.56},
+            ],
             characters=[
                 Character2DPlacement(
                     **wife_poisson,
@@ -808,6 +967,10 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="interior_crillon_1925",
             time_of_day="warm_indoor",
             weather="dust",
+            mood="tension",
+            ambience="tension_heartbeat",
+            foreground_desk=True,
+            world_extra={"show_money_tag": False, "painting_mode": "crillon_crest"},
             camera=CameraPath3D(
                 start_pos=[-0.5, 2.5, 6.0],
                 end_pos=[0.4, 2.5, 5.4],
@@ -816,6 +979,11 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 fov=41.0,
                 bg_blur_px=2.2,
             ),
+            camera_beat_cuts=[
+                {"at_progress": 0.0, "zoom_2d": 1.0},
+                {"at_progress": 0.36, "zoom_2d": 1.38, "focus_x": 0.67, "focus_y": 0.56},
+                {"at_progress": 0.70, "zoom_2d": 1.38, "focus_x": 0.33, "focus_y": 0.56},
+            ],
             characters=[
                 Character2DPlacement(
                     **victor,
@@ -835,7 +1003,7 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                     scale=1.03,
                     facing="left",
                     expression="suspicious",
-                    gesture="open_hands",
+                    gesture="hold_prop",
                     speaking=True,
                     prop="briefcase",
                     prop_title="GIỮ LẠI?",
@@ -858,14 +1026,28 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="interior_crillon_1925",
             time_of_day="warm_indoor",
             weather="dust",
+            mood="tension",
+            ambience="tension_heartbeat",
+            foreground_desk=True,
+            world_extra={"show_money_tag": False, "painting_mode": "crillon_crest"},
             camera=CameraPath3D(
                 start_pos=[0.4, 2.5, 5.4],
                 end_pos=[-0.3, 2.4, 4.7],
                 start_look=[-0.4, 2.3, -1.6],
                 end_look=[-0.2, 2.3, -1.6],
                 fov=39.0,
-                bg_blur_px=2.4,
+                bg_blur_px=2.5,
             ),
+            camera_beat_cuts=[
+                {"at_progress": 0.0, "zoom_2d": 1.12, "focus_x": 0.50, "focus_y": 0.56},
+                {
+                    "at_progress": 0.52,
+                    "zoom_2d": 1.44,
+                    "focus_x": 0.50,
+                    "focus_y": 0.52,
+                    "char_overrides": {"victor_lustig": {"expression": "smug", "gesture": "point_up"}},
+                },
+            ],
             characters=[
                 Character2DPlacement(
                     **victor,
@@ -889,15 +1071,22 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             sfx_cue="whoosh",
         ),
 
-        # ======================== CHƯƠNG 6: CHIÊU ĐÒI HỐI LỘ THIÊN TÀI (07:15 - 08:45) ========================
+        # ======================== CHƯƠNG 6: CHIÊU ĐÒI HỐI LỘ THIÊN TÀI ========================
         Scene3D(
             chapter_index=6,
             scene_id="c06_s01_the_bribe_twist",
             chapter_label="Chương 6 · Chiêu tâm lý thiên tài — Đòi tiền hối lộ",
             pill_badge="CHƯƠNG 6 · CÚ LẬT TÂM LÝ THIÊN TÀI",
+            chapter_intro_sec=1.9,
+            chapter_intro_title="Đòi Tiền Hối Lộ Để Chứng Minh Mình Thật",
+            chapter_intro_subtitle="Cú đánh tâm lý đảo ngược 180 độ tại phòng VIP Hôtel de Crillon",
             world_kit="interior_crillon_1925",
             time_of_day="warm_indoor",
             weather="dust",
+            mood="climax",
+            ambience="tension_heartbeat",
+            foreground_desk=True,
+            world_extra={"show_money_tag": False, "painting_mode": "eiffel_blueprint"},
             camera=CameraPath3D(
                 start_pos=[-0.4, 2.4, 5.6],
                 end_pos=[0.3, 2.4, 4.8],
@@ -906,6 +1095,11 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 fov=39.0,
                 bg_blur_px=2.5,
             ),
+            camera_beat_cuts=[
+                {"at_progress": 0.0, "zoom_2d": 1.0},
+                {"at_progress": 0.34, "zoom_2d": 1.38, "focus_x": 0.34, "focus_y": 0.56},
+                {"at_progress": 0.66, "zoom_2d": 1.40, "focus_x": 0.67, "focus_y": 0.55},
+            ],
             characters=[
                 Character2DPlacement(
                     **victor,
@@ -914,7 +1108,7 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                     scale=1.08,
                     facing="right",
                     expression="smug",
-                    gesture="open_hands",
+                    gesture="hold_prop",
                     speaking=True,
                     prop="cash_stack",
                     prop_title="LÓT TAY?",
@@ -949,6 +1143,10 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="interior_crillon_1925",
             time_of_day="warm_indoor",
             weather="dust",
+            mood="climax",
+            ambience="indoor_room",
+            foreground_desk=True,
+            world_extra={"show_money_tag": True, "money_tag_text": "70.000 FRANC · TIỀN MẶT", "painting_mode": "eiffel_blueprint"},
             camera=CameraPath3D(
                 start_pos=[0.4, 2.5, 5.6],
                 end_pos=[-0.4, 2.5, 5.2],
@@ -957,6 +1155,10 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 fov=41.0,
                 bg_blur_px=2.2,
             ),
+            camera_beat_cuts=[
+                {"at_progress": 0.0, "zoom_2d": 1.0},
+                {"at_progress": 0.46, "zoom_2d": 1.34, "focus_x": 0.62, "focus_y": 0.57},
+            ],
             characters=[
                 Character2DPlacement(
                     **poisson,
@@ -1001,6 +1203,10 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="interior_crillon_1925",
             time_of_day="warm_indoor",
             weather="dust",
+            mood="climax",
+            ambience="indoor_room",
+            foreground_desk=True,
+            world_extra={"show_money_tag": True, "money_tag_text": "70.000 FRANC · ĐÃ GIAO", "painting_mode": "eiffel_blueprint"},
             camera=CameraPath3D(
                 start_pos=[-0.5, 2.4, 5.2],
                 end_pos=[0.6, 2.5, 5.8],
@@ -1031,24 +1237,31 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 "Lustig lịch sự bắt tay chúc mừng tân chủ nhân của Tháp Eiffel, cầm chiếc vali tiền nặng trĩu, bước thẳng ra cửa rồi biến mất vào màn đêm Paris."
             ),
             sfx_cue="coins",
+            transition_out="whip_left",
         ),
 
-        # ======================== CHƯƠNG 7: TRỐN SANG VIÊN & BÁN LẦN HAI (08:45 - 10:15) ========================
+        # ======================== CHƯƠNG 7: TRỐN SANG VIÊN & BÁN LẦN HAI ========================
         Scene3D(
             chapter_index=7,
             scene_id="c07_s01_orient_express_escape",
             chapter_label="Chương 7 · Chuyến tàu sang Viên & Lần bán thứ hai",
             pill_badge="CHƯƠNG 7 · CHUYẾN TÀU ĐÊM PARIS ➔ VIÊN",
+            chapter_intro_sec=2.0,
+            chapter_intro_title="Chuyến Tàu Đêm & Lần Bán Thứ Hai",
+            chapter_intro_subtitle="Sự im lặng vì xấu hổ khiến kẻ gian táo tợn quay lại Paris",
             world_kit="train_europe_1925",
             time_of_day="night",
             weather="none",
+            mood="chase",
+            ambience="train_ride",
+            world_extra={"route_text": "ORIENT EXPRESS · PARIS ➔ VIÊN", "reverse_direction": False},
             camera=CameraPath3D(
                 start_pos=[-1.8, 3.0, 10.6],
                 end_pos=[2.0, 3.2, 9.6],
-                start_look=[0.0, 2.1, -0.5],
-                end_look=[0.4, 2.2, -0.5],
+                start_look=[0.0, 2.2, -0.5],
+                end_look=[0.4, 2.3, -0.5],
                 fov=42.0,
-                bg_blur_px=1.6,
+                bg_blur_px=1.5,
             ),
             characters=[
                 Character2DPlacement(
@@ -1061,7 +1274,7 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                     gesture="hold_prop",
                     speaking=True,
                     prop="newspaper",
-                    prop_title="TIN TỨC PARIS",
+                    prop_title="TIN PARIS",
                     prop_subtitle="IM ẮNG LẠ THƯỜNG",
                 )
             ],
@@ -1082,6 +1295,9 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="street_paris_1925",
             time_of_day="day",
             weather="none",
+            mood="tension",
+            ambience="paris_day",
+            world_extra={"street_sign": "PARIS · 1 THÁNG SAU"},
             camera=CameraPath3D(
                 start_pos=[-1.0, 2.6, 9.0],
                 end_pos=[0.8, 2.6, 8.6],
@@ -1090,6 +1306,10 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 fov=42.0,
                 bg_blur_px=2.0,
             ),
+            camera_beat_cuts=[
+                {"at_progress": 0.0, "zoom_2d": 1.0},
+                {"at_progress": 0.45, "zoom_2d": 1.34, "focus_x": 0.42, "focus_y": 0.56},
+            ],
             characters=[
                 Character2DPlacement(
                     **poisson,
@@ -1131,13 +1351,16 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="train_europe_1925",
             time_of_day="night",
             weather="none",
+            mood="chase",
+            ambience="train_ride",
+            world_extra={"route_text": "QUAY LẠI PARIS · VIÊN ➔ PARIS", "reverse_direction": True},
             camera=CameraPath3D(
                 start_pos=[2.0, 3.2, 9.6],
                 end_pos=[-1.6, 3.0, 10.4],
                 start_look=[0.3, 2.2, -0.5],
-                end_look=[-0.2, 2.1, -0.5],
+                end_look=[-0.2, 2.2, -0.5],
                 fov=42.0,
-                bg_blur_px=1.6,
+                bg_blur_px=1.5,
             ),
             characters=[
                 Character2DPlacement(
@@ -1170,6 +1393,9 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="street_paris_1925",
             time_of_day="night",
             weather="snow",
+            mood="chase",
+            ambience="paris_night",
+            world_extra={"street_sign": "PARIS · 6 THÁNG SAU"},
             camera=CameraPath3D(
                 start_pos=[1.2, 2.5, 9.2],
                 end_pos=[-1.0, 2.6, 8.5],
@@ -1201,6 +1427,7 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 "gửi lại xấp thư mời giả cho năm ông trùm phế liệu mới và diễn y nguyên kịch bản bán Tháp Eiffel lần thứ hai!"
             ),
             sfx_cue="stamp",
+            transition_out="iris",
         ),
         Scene3D(
             chapter_index=7,
@@ -1210,6 +1437,12 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="police_office_paris_1925",
             time_of_day="warm_indoor",
             weather="none",
+            mood="chase",
+            ambience="indoor_room",
+            foreground_desk=True,
+            foreground_desk_theme="police",
+            world_extra={"office_sign": "SỞ CẢNH SÁT PARIS", "board_mode": "paris_wanted"},
+            transition_in="iris",
             camera=CameraPath3D(
                 start_pos=[-0.8, 2.7, 6.6],
                 end_pos=[0.7, 2.6, 5.5],
@@ -1218,6 +1451,10 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 fov=42.0,
                 bg_blur_px=1.6,
             ),
+            camera_beat_cuts=[
+                {"at_progress": 0.0, "zoom_2d": 1.0},
+                {"at_progress": 0.48, "zoom_2d": 1.36, "focus_x": 0.36, "focus_y": 0.56},
+            ],
             characters=[
                 Character2DPlacement(
                     **inspector,
@@ -1256,22 +1493,52 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             silence_before_sec=0.40,
         ),
 
-        # ======================== CHƯƠNG 8: DI SẢN TÂM LÝ & CẦU NỐI AL CAPONE (10:15 - 11:30) ========================
+        # ======================== CHƯƠNG 8: DI SẢN TÂM LÝ & CẦU NỐI AL CAPONE ========================
         Scene3D(
             chapter_index=8,
             scene_id="c08_s01_three_psychology_lessons",
             chapter_label="Chương 8 · 3 Bài học tâm lý & Cầu nối Al Capone",
             pill_badge="CHƯƠNG 8 · 3 CƠ CHẾ THAO TÚNG KINH ĐIỂN",
+            chapter_intro_sec=2.0,
+            chapter_intro_title="3 Đòn Bẩy Tâm Lý & Cái Kết",
+            chapter_intro_subtitle="Bài học nhận diện thao túng tâm lý còn nguyên giá trị sau 100 năm",
             world_kit="table_map_paris_1925",
             time_of_day="warm_indoor",
             weather="none",
+            mood="resolution",
+            ambience="indoor_room",
+            world_extra={"hide_labels": True},
+            infographic={
+                "kind": "three_pillars",
+                "blur_bg": True,
+                "pillars": [
+                    {
+                        "title": "UY QUYỀN GIẢ",
+                        "accent": "#FACC15",
+                        "lines": ["Mượn khách sạn 5 sao,", "danh thiếp Bộ Bưu chính", "để tắt còi báo động lý trí"],
+                        "tag": "ĐÒN BẨY #1 · BỐI CẢNH",
+                    },
+                    {
+                        "title": "BÍ MẬT & KHAN HIẾM",
+                        "accent": "#38BDF8",
+                        "lines": ["Cấm tiết lộ ra ngoài,", "tạo áp lực chốt nhanh", "không cho kiểm chứng"],
+                        "tag": "ĐÒN BẨY #2 · GẤP GÁP",
+                    },
+                    {
+                        "title": "LÁ CHẮN XẤU HỔ",
+                        "accent": "#F472B6",
+                        "lines": ["Lợi dụng sĩ diện nạn nhân", "khiến họ tự im lặng", "không dám báo cảnh sát"],
+                        "tag": "ĐÒN BẨY #3 · IM LẶNG",
+                    },
+                ],
+            },
             camera=CameraPath3D(
                 start_pos=[1.8, 7.2, 7.6],
                 end_pos=[-1.6, 6.8, 8.0],
                 start_look=[0.0, 0.4, 0.0],
                 end_look=[-0.2, 0.5, 0.2],
                 fov=38.0,
-                bg_blur_px=0.0,
+                bg_blur_px=1.2,
             ),
             characters=[],
             hero_callout="UY QUYỀN · KHAN HIẾM · XẤU HỔ",
@@ -1291,6 +1558,11 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             world_kit="police_office_paris_1925",
             time_of_day="warm_indoor",
             weather="none",
+            mood="resolution",
+            ambience="indoor_room",
+            foreground_desk=True,
+            foreground_desk_theme="police",
+            world_extra={"office_sign": "SỞ MẬT VỤ HOA KỲ · ALCATRAZ", "board_mode": "alcatraz_file"},
             camera=CameraPath3D(
                 start_pos=[0.6, 2.7, 6.2],
                 end_pos=[-0.5, 2.7, 5.8],
@@ -1321,23 +1593,33 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 "Một dấu chấm hết nghiệt ngã cho kẻ từng tự tin rằng mình có thể qua mặt cả thế giới."
             ),
             sfx_cue="stamp",
+            transition_out="whip_right",
         ),
         Scene3D(
             chapter_index=8,
             scene_id="c08_s03_al_capone_bridge",
             chapter_label="Chương 8 · 3 Bài học tâm lý & Cầu nối Al Capone",
-            pill_badge="TẬP TIẾP THEO · LUSTIG VS AL CAPONE",
-            world_kit="street_paris_1925",
+            pill_badge="TẬP TIẾP THEO · CHICAGO 1926 · AL CAPONE",
+            world_kit="chicago_1920s_night",
             time_of_day="night",
-            weather="snow",
+            weather="none",
+            mood="mystery",
+            ambience="chicago_night",
+            world_extra={"marquee_text": "CHICAGO · 1926 · LEXINGTON CLUB"},
+            transition_in="whip_right",
             camera=CameraPath3D(
-                start_pos=[0.8, 2.5, 8.6],
-                end_pos=[-1.4, 2.9, 10.4],
-                start_look=[0.3, 2.2, -1.5],
+                start_pos=[0.8, 2.6, 9.2],
+                end_pos=[-1.2, 2.9, 10.6],
+                start_look=[0.2, 2.3, -1.5],
                 end_look=[0.0, 2.7, -3.5],
                 fov=43.0,
-                bg_blur_px=2.2,
+                bg_blur_px=2.0,
             ),
+            camera_beat_cuts=[
+                {"at_progress": 0.0, "zoom_2d": 1.0},
+                {"at_progress": 0.42, "zoom_2d": 1.36, "focus_x": 0.68, "focus_y": 0.56},
+                {"at_progress": 0.72, "zoom_2d": 1.0},
+            ],
             characters=[
                 Character2DPlacement(
                     **victor,
@@ -1373,7 +1655,45 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
             ),
             sfx_cue="payoff_boom",
             silence_before_sec=0.35,
-            pause_after_sec=0.7,
+            pause_after_sec=0.5,
+        ),
+        # Dedicated 14-second YouTube End Screen (clean safe zones for 2 video cards + Subscribe button!)
+        Scene3D(
+            chapter_index=8,
+            scene_id="c08_s04_end_screen",
+            chapter_label="Chương 8 · 3 Bài học tâm lý & Cầu nối Al Capone",
+            pill_badge="",
+            world_kit="chicago_1920s_night",
+            time_of_day="night",
+            weather="none",
+            mood="resolution",
+            ambience="chicago_night",
+            world_extra={"hide_signs": True},
+            infographic={
+                "kind": "end_screen",
+                "blur_bg": True,
+                "kicker": "TẬP TIẾP THEO TRONG SERIES HỒ SƠ LỊCH SỬ 3D",
+                "title": "VICTOR LUSTIG VS TRÙM MAFIA AL CAPONE",
+                "left_slot": "XEM NGAY TẬP TIẾP THEO",
+                "right_slot": "DANH SÁCH PHÁT LỊCH SỬ KỲ LẠ",
+                "cta": "Bình luận đoán thử: Lustig đã dùng chiêu gì để lấy $50.000 của Al Capone mà vẫn sống sót?",
+            },
+            camera=CameraPath3D(
+                start_pos=[-1.0, 2.8, 10.6],
+                end_pos=[1.0, 3.0, 11.4],
+                start_look=[0.0, 2.7, -3.5],
+                end_look=[0.0, 2.8, -4.0],
+                fov=43.0,
+                bg_blur_px=3.5,
+            ),
+            characters=[],
+            hero_callout="",
+            narration="",
+            sfx_cue="none",
+            silence_before_sec=0.0,
+            pause_after_sec=14.0,
+            transition_in="fade",
+            transition_out="fade",
         ),
     ]
 
@@ -1398,6 +1718,7 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 "subline": "VÀ QUAY LẠI BÁN LẦN HAI",
                 "ribbon": "7.300 TẤN SẮT · CÓ THẬT 100%",
                 "ribbonBg": "#DC2626",
+                "heroGlow": "rgba(250, 204, 21, 0.40)",
                 "expression": "smug",
             },
             {
@@ -1409,24 +1730,32 @@ def build_eiffel_1925_full_10min(ratio: str = "16:9", language: str = "vi") -> S
                 "subline": "ĐỂ CHỨNG MINH MÌNH THẬT",
                 "ribbon": "VALI 70.000 FRANC · HÔTEL CRILLON",
                 "ribbonBg": "#B91C1C",
+                "heroGlow": "rgba(239, 68, 68, 0.34)",
                 "expression": "smug",
             },
             {
                 "id": "C",
                 "filename": "thumb_C_truy_na_paris.png",
                 "scene_index": 26,
-                "kicker": "HỒ SƠ CẢNH SÁT PARIS",
+                "kicker": "HỒ SƠ TRUY NÃ PARIS",
                 "headline": "47 BÍ DANH GIẢ",
                 "subline": "LỪA CẢ PARIS LẪN AL CAPONE",
                 "ribbon": "BẢN ĐẦY ĐỦ 8 CHƯƠNG · LỊCH SỬ THẬT",
                 "ribbonBg": "#1D4ED8",
-                "expression": "determined",
+                "heroGlow": "rgba(56, 189, 248, 0.36)",
+                "expression": "smug",
+                "hero_char_override": {
+                    **victor,
+                    "prop": "wanted_poster",
+                    "prop_title": "TRUY NÃ",
+                    "prop_subtitle": "47 BÍ DANH",
+                },
             },
         ],
         youtube_description=(
             "Bản đầy đủ 8 chương câu chuyện lịch sử có thật năm 1925 tại Paris: làm sao 'Bá tước' Victor Lustig "
             "lừa bán 7.300 tấn sắt của Tháp Eiffel cho ông trùm phế liệu André Poisson bằng đúng một cú lật tâm lý ngược đời, "
-            "táo tợn quay lại bán lần thứ hai, và mở màn cho cuộc đấu trí với trùm mafia Al Capone.\n\n"
+            "táo tợn quay lại bán lần thứ hai, và mở màn cho cuộc đấu trí với trùm mafia Al Capone tại Chicago.\n\n"
             "#lichsukyla #victorlustig #thapeiffel #kechuyenlichsu #tamlyhoc"
         ),
         hashtags=["lichsukyla", "victorlustig", "thapeiffel", "kechuyenlichsu", "tamlyhoc"],

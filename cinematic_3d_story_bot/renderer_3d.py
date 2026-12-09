@@ -15,7 +15,7 @@ import aiohttp
 from aiohttp import web
 from PIL import Image, ImageDraw
 
-from cinematic_3d_story_bot.audio_engine import build_story_audio
+from cinematic_3d_story_bot.audio_engine import build_story_audio, export_srt
 from cinematic_3d_story_bot.config import (
     RATIO_DIMENSIONS,
     WEB_RUNTIME_ROOT,
@@ -38,14 +38,17 @@ def _format_mmss(sec: float) -> str:
 
 
 def _write_longform_blueprint_md(project: StoryProject, audio_meta: dict[str, Any], out_path: Path) -> None:
+    dur_str = _format_mmss(float(audio_meta["total_duration"]))
+    is_full = len(project.scenes) >= 12
+    heading_kind = f"Bản Đầy Đủ ({dur_str} · {len(project.full_8_chapter_outline)} Chương)" if is_full else f"Bản Pilot ({dur_str})"
     lines: list[str] = [
-        f"# Dàn Ý Kịch Bản YouTube Dài (14 Phút · 8 Chương): {project.title}",
+        f"# Dàn Ý & Bảng Phân Cảnh YouTube {heading_kind}: {project.title}",
         "",
-        f"> **Slug:** `{project.slug}` · **Phong cách:** Three.js 3D Stylized World + 2D Ricks-Style Code Character · **Giọng đọc:** `{audio_meta['voice']}` (`{audio_meta['rate']}`) · **Chuẩn âm thanh:** `-14 LUFS`",
+        f"> **Slug:** `{project.slug}` · **Thời lượng thực:** `{dur_str}` ({len(project.scenes)} cảnh) · **Phong cách:** Three.js 3D Stylized World + 2D Ricks-Style Code Character · **Giọng đọc:** `{audio_meta['voice']}` (`{audio_meta['rate']}`) · **Chuẩn âm thanh:** `-14.0 LUFS` (2-pass linear)",
         "",
-        "## 1. Dàn Ý Tổng Thể 8 Chương (14 Phút · Segment Chunking)",
+        "## 1. Dàn Ý Tổng Thể 8 Chương (Segment Chunking)",
         "",
-        "| Chương | Mốc thời gian | Tiêu đề | World Kit 3D | Nhiệm vụ cốt truyện & Open Loop / Twist |",
+        "| Chương | Mốc thời gian dự kiến | Tiêu đề | World Kit 3D | Nhiệm vụ cốt truyện & Open Loop / Twist |",
         "|---:|---|---|---|---|",
     ]
     for ch in project.full_8_chapter_outline:
@@ -54,25 +57,79 @@ def _write_longform_blueprint_md(project: StoryProject, audio_meta: dict[str, An
             f"| **Ch.{ch.chapter_number}** | `{ch.time_range}` | {ch.title} | {kits} | {ch.narrative_goal} *({ch.open_loop_or_twist})* |"
         )
 
-    lines.extend(["", "## 2. Bảng Phân Cảnh Tập Pilot Đã Dựng (Audio-Synced)", ""])
-    lines.append("| # | Mốc thời gian | Bối cảnh 3D | Nhân vật & Đạo cụ | Lời thoại |")
-    lines.append("|---:|---|---|---|---|")
+    lines.extend(["", f"## 2. Bảng Phân Cảnh Đã Dựng ({len(project.scenes)} Cảnh · Audio-Synced)", ""])
+    lines.append("| # | Mốc thời gian | Bối cảnh 3D | Mood / Ambience / Overlay | Nhân vật & Đạo cụ | Lời thoại |")
+    lines.append("|---:|---|---|---|---|---|")
     for idx, (sc, tm) in enumerate(zip(project.scenes, audio_meta["scene_timings"]), start=1):
         chars = ", ".join(
             f"{c.name} ({c.expression}" + (f", {c.prop}" if c.prop != "none" else "") + ")"
             for c in sc.characters
-        ) or "_Chỉ không gian 3D & Bản đồ_"
+        ) or "_Chỉ không gian 3D / Infographic_"
+        meta_bits = [f"mood:`{sc.mood}`"]
+        if sc.ambience != "none":
+            meta_bits.append(f"amb:`{sc.ambience}`")
+        if sc.chapter_intro_sec > 0:
+            meta_bits.append(f"card:`{sc.chapter_intro_sec:.1f}s`")
+        if sc.camera_beat_cuts:
+            meta_bits.append(f"cuts:`{len(sc.camera_beat_cuts)}`")
+        if sc.infographic and sc.infographic.get("kind"):
+            meta_bits.append(f"info:`{sc.infographic['kind']}`")
+        if sc.foreground_desk:
+            meta_bits.append("desk")
+        nar_disp = sc.narration if sc.narration.strip() else "_[Nhạc nền kết phim + YouTube End Screen]_"
         lines.append(
-            f"| {idx} | `{_format_mmss(tm['start'])}–{_format_mmss(tm['end'])}` | `{sc.world_kit}` ({sc.time_of_day}) | {chars} | {sc.narration} |"
+            f"| {idx} | `{_format_mmss(tm['start'])}–{_format_mmss(tm['end'])}` | `{sc.world_kit}` ({sc.time_of_day}) | {' · '.join(meta_bits)} | {chars} | {nar_disp} |"
         )
 
     lines.extend(["", "## 3. Mốc Chương YouTube (Chapters)", ""])
     seen_labels: set[str] = set()
     for sc, tm in zip(project.scenes, audio_meta["scene_timings"]):
+        if sc.infographic and sc.infographic.get("kind") == "end_screen":
+            continue
         if sc.chapter_label not in seen_labels:
             seen_labels.add(sc.chapter_label)
             lines.append(f"- `{_format_mmss(tm['start'])}` {sc.chapter_label}")
     lines.append("")
+    out_path.write_text("\n".join(lines), encoding="utf-8")
+
+
+def _write_youtube_upload_pack_md(
+    project: StoryProject,
+    chapter_lines: list[str],
+    total_duration: float,
+    out_path: Path,
+) -> None:
+    dur_str = _format_mmss(total_duration)
+    hashtags_str = " ".join(f"#{h.lstrip('#')}" for h in project.hashtags)
+    lines = [
+        f"# Gói Xuất Bản YouTube: {project.title}",
+        "",
+        f"- **Thời lượng:** `{dur_str}`",
+        f"- **Phụ đề CC kèm theo:** `subtitles.srt` (tự động đồng bộ dấu câu theo mệnh đề)",
+        f"- **Số biến thể A/B Thumbnail:** `{len(project.thumbnail_variants) or 1}`",
+        "",
+        "## 1. Tiêu đề đề xuất (A/B Test)",
+        f"- **Bản chính:** `{project.title}`",
+        "- **Bản tò mò CTR cao:** `Kẻ Bán Đứt Tháp Eiffel 2 Lần: Cú Lật Tâm Lý Đỉnh Nhất Lịch Sử (Paris 1925)`",
+        "",
+        "## 2. Mô tả YouTube (Copy-Paste kèm Chapters)",
+        "```text",
+        project.youtube_description.strip(),
+        "",
+        "MỐC THỜI GIAN (CHAPTERS):",
+        *chapter_lines,
+        "",
+        hashtags_str,
+        "```",
+        "",
+        "## 3. Bình luận ghim (Pinned Comment kích thảo luận)",
+        "> Theo bạn, nếu là ông trùm phế liệu André Poisson năm 1925, lúc thấy vị 'quan chức' hạ giọng đòi tiền hối lộ riêng, bạn có tin sái cổ không? Và bạn đoán Victor Lustig đã dùng chiêu gì để lấy $50.000 của trùm mafia Al Capone mà vẫn sống sót? Bình luận bên dưới nhé!",
+        "",
+        "## 4. Hướng dẫn gắn YouTube End Screen (14 giây cuối)",
+        "- Mở YouTube Studio → **Màn hình kết thúc (End Screen)** tại 14 giây cuối video.",
+        "- Đặt **1 thẻ Video tập tiếp theo** vào khung nét đứt **bên trái**, **1 thẻ Danh sách phát** vào khung nét đứt **bên phải**, và **nút Đăng ký kênh** ngay vào **vòng tròn vàng ở giữa**.",
+        "",
+    ]
     out_path.write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -105,6 +162,52 @@ def _build_contact_sheet(frames: list[tuple[str, bytes]], out_png: Path, cols: i
 
     out_png.parent.mkdir(parents=True, exist_ok=True)
     sheet.save(out_png)
+
+
+def _pick_highlight_samples(project: StoryProject, scene_timings: list[dict[str, Any]]) -> list[tuple[str, float]]:
+    """Select key showcase frames (Chapter Card, Infographics, Close-Up Cut, Female, Chicago, End Screen) for QA."""
+    picks: list[tuple[str, float]] = []
+    added_keys: set[str] = set()
+
+    def _add(key: str, label: str, t_val: float) -> None:
+        if key not in added_keys:
+            added_keys.add(key)
+            picks.append((label, t_val))
+
+    for idx, (sc, tm) in enumerate(zip(project.scenes, scene_timings), start=1):
+        start = float(tm["start"])
+        sp_start = float(tm["speech_start"])
+        sp_end = float(tm["speech_end"])
+        sp_dur = max(1.0, sp_end - sp_start)
+
+        if sc.chapter_intro_sec > 0.2 and "chapter_card" not in added_keys:
+            _add("chapter_card", f"CHAPTER CARD Ch.{sc.chapter_index} (S{idx:02d})", start + sc.chapter_intro_sec * 0.48)
+
+        info_kind = (sc.infographic or {}).get("kind")
+        if info_kind == "end_screen":
+            _add("end_screen", f"END SCREEN (S{idx:02d})", start + min(5.0, float(tm["duration"]) * 0.4))
+        elif info_kind:
+            _add(f"info_{info_kind}_{idx}", f"INFOGRAPHIC {info_kind} (S{idx:02d})", sp_start + sp_dur * 0.65)
+
+        if sc.camera_beat_cuts and len([k for k in added_keys if k.startswith("closeup_")]) < 2:
+            # Find first zoom beat cut
+            for cut in sc.camera_beat_cuts:
+                if float(cut.get("zoom_2d", 1.0)) > 1.1:
+                    at_p = float(cut.get("at_progress", 0.4))
+                    t_cut = sp_start + sp_dur * min(0.88, at_p + 0.12)
+                    _add(f"closeup_{idx}", f"CLOSE-UP CUT (S{idx:02d})", t_cut)
+                    break
+
+        if any(c.is_female for c in sc.characters) and "female_char" not in added_keys:
+            _add("female_char", f"FEMALE CHAR (S{idx:02d})", sp_start + sp_dur * 0.45)
+
+        if sc.world_kit == "train_europe_1925" and "train_v2" not in added_keys:
+            _add("train_v2", f"TRAIN 3D v2 (S{idx:02d})", sp_start + sp_dur * 0.45)
+
+        if sc.world_kit == "chicago_1920s_night" and "chicago_1920s" not in added_keys:
+            _add("chicago_1920s", f"CHICAGO 1920s (S{idx:02d})", sp_start + sp_dur * 0.48)
+
+    return picks[:12]
 
 
 class _CDPTab:
@@ -154,6 +257,8 @@ async def _render_webgl_chunk(
     thumbnail_variants: list[dict[str, Any]] | None = None,
     qa_sample_times: list[tuple[str, float]] | None = None,
     contact_sheet_path: Path | None = None,
+    highlight_sample_times: list[tuple[str, float]] | None = None,
+    highlights_sheet_path: Path | None = None,
     crf: int = 18,
     maxrate_kbps: int | None = None,
 ) -> dict[str, Any]:
@@ -263,10 +368,21 @@ async def _render_webgl_chunk(
                     out_info["contact_sheet"] = str(contact_sheet_path)
                     out_info["scenes_captured"] = len(qa_captures)
 
+                if highlight_sample_times and highlights_sheet_path is not None:
+                    hl_captures: list[tuple[str, bytes]] = []
+                    for label, t_sample in highlight_sample_times:
+                        img_b = await tabs[0].eval_b64(
+                            f"(() => {{ window.renderAt({t_sample:.4f}); return document.getElementById('stage').toDataURL('image/png').split(',')[1]; }})()"
+                        )
+                        hl_captures.append((label, img_b))
+                    _build_contact_sheet(hl_captures, highlights_sheet_path, cols=3)
+                    out_info["highlights_sheet"] = str(highlights_sheet_path)
+
                 if chunk_frames == 0:
                     return out_info
 
                 out_chunk_mp4.parent.mkdir(parents=True, exist_ok=True)
+                # Explicit YouTube-standard bt709 TV-range yuv420p encoding (eliminates yuvj420p/bt470bg shift!)
                 ff_cmd = [
                     ffmpeg,
                     "-y",
@@ -278,6 +394,8 @@ async def _render_webgl_chunk(
                     str(fps),
                     "-i",
                     "-",
+                    "-vf",
+                    "scale=in_range=full:out_range=tv,format=yuv420p",
                     "-c:v",
                     "libx264",
                     "-preset",
@@ -287,7 +405,21 @@ async def _render_webgl_chunk(
                 ]
                 if maxrate_kbps:
                     ff_cmd.extend(["-maxrate", f"{maxrate_kbps}k", "-bufsize", f"{maxrate_kbps * 2}k"])
-                ff_cmd.extend(["-pix_fmt", "yuv420p", str(out_chunk_mp4)])
+                ff_cmd.extend(
+                    [
+                        "-colorspace",
+                        "bt709",
+                        "-color_primaries",
+                        "bt709",
+                        "-color_trc",
+                        "bt709",
+                        "-color_range",
+                        "tv",
+                        "-pix_fmt",
+                        "yuv420p",
+                        str(out_chunk_mp4),
+                    ]
+                )
                 with ffmpeg_log.open("ab") as logf:
                     ff_proc = subprocess.Popen(ff_cmd, stdin=subprocess.PIPE, stdout=logf, stderr=logf)
                     assert ff_proc.stdin is not None
@@ -300,7 +432,7 @@ async def _render_webgl_chunk(
                                 t_s = f_idx / float(fps)
                                 expr = (
                                     f"(() => {{ window.renderAt({t_s:.6f}); "
-                                    f"return document.getElementById('stage').toDataURL('image/jpeg', 0.93).split(',')[1]; }})()"
+                                    f"return document.getElementById('stage').toDataURL('image/jpeg', 0.94).split(',')[1]; }})()"
                                 )
                                 tasks.append(tabs[k].eval_b64(expr))
                             jpg_batch = await asyncio.gather(*tasks)
@@ -332,6 +464,7 @@ async def _run_browser_render(
     out_mp4: Path,
     cover_png_path: Path,
     contact_sheet_path: Path,
+    highlights_sheet_path: Path,
     ffmpeg_log: Path,
     *,
     width: int,
@@ -339,6 +472,7 @@ async def _run_browser_render(
     fps: int,
     total_frames: int,
     qa_sample_times: list[tuple[str, float]],
+    highlight_sample_times: list[tuple[str, float]],
     workers: int = 2,
     qa_only: bool = False,
     chunk_size_frames: int = 600,
@@ -347,6 +481,7 @@ async def _run_browser_render(
     crf: int = 18,
     maxrate_kbps: int | None = None,
     audio_bitrate: str = "192k",
+    chunks_subdir: str = "chunks",
 ) -> dict[str, Any]:
     three_js_path = find_three_module_js()
     browser_exe = find_headless_browser()
@@ -397,12 +532,13 @@ async def _run_browser_render(
                 thumbnail_variants=thumbnail_variants,
                 qa_sample_times=qa_sample_times,
                 contact_sheet_path=contact_sheet_path,
+                highlight_sample_times=highlight_sample_times,
+                highlights_sheet_path=highlights_sheet_path,
             )
             res["mode"] = "qa_only"
             return res
 
-        # Chunked WebGL render with automatic per-chunk resume (rock-solid for 10-20 min videos!)
-        chunks_dir = ffmpeg_log.parent / "chunks"
+        chunks_dir = ffmpeg_log.parent / chunks_subdir
         chunks_dir.mkdir(parents=True, exist_ok=True)
         chunk_files: list[Path] = []
         ab_thumbs_out: list[str] = []
@@ -435,6 +571,8 @@ async def _run_browser_render(
                 thumbnail_variants=thumbnail_variants if chunk_idx == 0 else None,
                 qa_sample_times=qa_sample_times if chunk_idx == 0 else None,
                 contact_sheet_path=contact_sheet_path if chunk_idx == 0 else None,
+                highlight_sample_times=highlight_sample_times if chunk_idx == 0 else None,
+                highlights_sheet_path=highlights_sheet_path if chunk_idx == 0 else None,
                 crf=crf,
                 maxrate_kbps=maxrate_kbps,
             )
@@ -443,7 +581,6 @@ async def _run_browser_render(
             chunk_files.append(c_path)
             chunk_idx += 1
 
-        # Stitch chunks losslessly and mux master -14 LUFS audio
         concat_txt = chunks_dir / "chunks_concat.txt"
         concat_txt.write_text(
             "\n".join(f"file '{p.resolve().as_posix()}'" for p in chunk_files),
@@ -490,6 +627,7 @@ async def _run_browser_render(
             "cover_thumbnail": str(cover_png_path),
             "ab_thumbnails": ab_thumbs_out,
             "contact_sheet": str(contact_sheet_path),
+            "highlights_sheet": str(highlights_sheet_path),
             "total_frames": total_frames,
             "chunks": len(chunk_files),
             "fps": fps,
@@ -507,17 +645,21 @@ def render_story_project(
     workers: int = 2,
     qa_only: bool = False,
     resume_chunks: bool = True,
+    quality_preset: str = "github_compact",
 ) -> dict[str, Any]:
-    """End-to-end 3D World + 2D Ricks Character render pipeline with Contact Sheet QA & chunk resume."""
+    """End-to-end 3D World + 2D Ricks Character render pipeline with Contact Sheet QA, SRT, & chunk resume."""
     out_dir.mkdir(parents=True, exist_ok=True)
     work_dir = out_dir / "_work"
     work_dir.mkdir(parents=True, exist_ok=True)
 
     project.save_json(out_dir / "project.json")
 
-    # 1. Build Edge TTS + WordBoundary + Procedural BGM/SFX (-14 LUFS)
+    # 1. Build Edge TTS + Punctuated WordBoundary + Multi-Mood BGM/Ambience/SFX (2-pass -14.0 LUFS)
     audio_meta = build_story_audio(project, work_dir)
     total_duration = float(audio_meta["total_duration"])
+
+    # Export clean punctuated .srt for YouTube CC / SEO
+    srt_path = export_srt(audio_meta["scene_timings"], out_dir / "subtitles.srt")
 
     width, height = RATIO_DIMENSIONS[project.ratio]
     fps = int(project.fps or 30)
@@ -528,6 +670,7 @@ def render_story_project(
         "height": height,
         "fps": fps,
         "totalDuration": total_duration,
+        "burnSubtitles": project.burn_subtitles,
         "thumbnailKicker": project.thumbnail_kicker,
         "thumbnailHeadline": project.thumbnail_headline,
         "thumbnailSubline": project.thumbnail_subline,
@@ -537,18 +680,25 @@ def render_story_project(
     }
     payload_bytes = json.dumps(payload, ensure_ascii=False).encode("utf-8")
 
-    # Pick crisp midpoint of each scene for Contact Sheet QA
+    # Pick crisp live midpoint of each scene (after chapter intro card!) for Contact Sheet QA
     qa_samples: list[tuple[str, float]] = []
     for idx, (sc, tm) in enumerate(zip(project.scenes, audio_meta["scene_timings"]), start=1):
-        mid_t = float(tm["speech_start"]) + max(0.8, (float(tm["speech_end"]) - float(tm["speech_start"])) * 0.45)
+        if sc.infographic and sc.infographic.get("kind") == "end_screen":
+            mid_t = float(tm["start"]) + min(5.0, float(tm["duration"]) * 0.45)
+        else:
+            sp_dur = max(1.0, float(tm["speech_end"]) - float(tm["speech_start"]))
+            mid_t = float(tm["speech_start"]) + max(0.9, sp_dur * 0.48)
         qa_samples.append((f"S{idx:02d} {sc.world_kit} ({_format_mmss(mid_t)})", mid_t))
 
-    out_mp4 = out_dir / f"{project.slug}.mp4"
+    highlight_samples = _pick_highlight_samples(project, audio_meta["scene_timings"])
+
+    is_master = quality_preset == "youtube_master"
+    out_mp4 = out_dir / (f"{project.slug}_youtube_master.mp4" if is_master else f"{project.slug}.mp4")
     cover_png = out_dir / "cover_thumbnail_16x9.png"
     contact_sheet = out_dir / "qa_contact_sheet.png"
+    highlights_sheet = out_dir / "qa_highlights_sheet.png"
     ffmpeg_log = work_dir / "ffmpeg_render.log"
 
-    # Export full 8-chapter blueprint & deduplicated YouTube Chapters file
     blueprint_md = out_dir / "full_8_chapter_blueprint.md"
     _write_longform_blueprint_md(project, audio_meta, blueprint_md)
 
@@ -556,16 +706,27 @@ def render_story_project(
     chapter_lines: list[str] = []
     seen_ch: set[str] = set()
     for sc, tm in zip(project.scenes, audio_meta["scene_timings"]):
+        if sc.infographic and sc.infographic.get("kind") == "end_screen":
+            continue
         if sc.chapter_label not in seen_ch:
             seen_ch.add(sc.chapter_label)
             chapter_lines.append(f"{_format_mmss(tm['start'])} {sc.chapter_label}")
     chapters_txt.write_text("\n".join(chapter_lines) + "\n", encoding="utf-8")
 
-    # Adaptive quality control: keep 10-15 min 1080p MP4 crisp AND cleanly under 95 MB for GitHub!
+    upload_pack_md = out_dir / "youtube_upload_pack.md"
+    _write_youtube_upload_pack_md(project, chapter_lines, total_duration, upload_pack_md)
+
     is_longform = total_duration >= 180.0
-    crf = 22 if is_longform else 18
-    maxrate_kbps = 950 if is_longform else None
-    audio_bitrate = "128k" if is_longform else "192k"
+    if is_master:
+        crf = 18
+        maxrate_kbps = 6000
+        audio_bitrate = "192k"
+        chunks_subdir = "chunks_master"
+    else:
+        crf = 22 if is_longform else 18
+        maxrate_kbps = 950 if is_longform else None
+        audio_bitrate = "128k" if is_longform else "192k"
+        chunks_subdir = "chunks"
 
     render_res = asyncio.run(
         _run_browser_render(
@@ -574,12 +735,14 @@ def render_story_project(
             out_mp4=out_mp4,
             cover_png_path=cover_png,
             contact_sheet_path=contact_sheet,
+            highlights_sheet_path=highlights_sheet,
             ffmpeg_log=ffmpeg_log,
             width=width,
             height=height,
             fps=fps,
             total_frames=total_frames,
             qa_sample_times=qa_samples,
+            highlight_sample_times=highlight_samples,
             workers=workers,
             qa_only=qa_only,
             thumbnail_variants=project.thumbnail_variants or None,
@@ -587,10 +750,14 @@ def render_story_project(
             crf=crf,
             maxrate_kbps=maxrate_kbps,
             audio_bitrate=audio_bitrate,
+            chunks_subdir=chunks_subdir,
         )
     )
     render_res["duration_seconds"] = total_duration
     render_res["voice"] = audio_meta["voice"]
+    render_res["quality_preset"] = quality_preset
+    render_res["srt_path"] = str(srt_path)
     render_res["blueprint_md"] = str(blueprint_md)
     render_res["chapters_txt"] = str(chapters_txt)
+    render_res["upload_pack_md"] = str(upload_pack_md)
     return render_res

@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8" />
-  <title>Cinematic 3D Story Stage</title>
+  <title>Cinematic 3D Story Stage v2</title>
   <style>
     * { box-sizing: border-box; }
     html, body {
@@ -29,7 +29,11 @@
   <script type="module">
     import * as THREE from './three.module.min.js';
     import { createWorldController } from './three_worlds.js';
-    import { drawRicksCompositeLayer, drawCoverPosterLayer } from './ricks_characters.js';
+    import {
+      drawRicksWorldLayer,
+      drawRicksHudLayer,
+      drawCoverPosterLayer,
+    } from './ricks_characters.js';
 
     const resp = await fetch('./job_payload.json');
     const DATA = await resp.json();
@@ -62,23 +66,77 @@
       return { index: last, scene: DATA.scenes[last], timing: timings[last] };
     }
 
+    function resolveBeatCut(scene, progress) {
+      const cuts = scene.camera_beat_cuts || [];
+      if (!cuts.length) {
+        return { beat: null, beatProgress: progress };
+      }
+      let activeIdx = -1;
+      for (let i = 0; i < cuts.length; i++) {
+        const atP = typeof cuts[i].at_progress === 'number' ? cuts[i].at_progress : 0;
+        if (progress >= atP) activeIdx = i;
+      }
+      if (activeIdx < 0) {
+        return { beat: null, beatProgress: progress };
+      }
+      const beat = cuts[activeIdx];
+      const startP = typeof beat.at_progress === 'number' ? beat.at_progress : 0;
+      const nextP = activeIdx + 1 < cuts.length && typeof cuts[activeIdx + 1].at_progress === 'number'
+        ? cuts[activeIdx + 1].at_progress
+        : 1.0;
+      const span = Math.max(0.001, nextP - startP);
+      const beatProgress = Math.max(0, Math.min(1, (progress - startP) / span));
+      return { beat, beatProgress };
+    }
+
     window.renderAt = function (tSec) {
       const { index, scene, timing } = findActiveScene(tSec);
       const localT = Math.max(0, tSec - timing.start);
-      const progress = Math.max(0, Math.min(1, localT / Math.max(0.001, timing.duration)));
+      const duration = Math.max(0.001, timing.duration);
+      const progress = Math.max(0, Math.min(1, localT / duration));
+
+      const introSec = typeof scene.chapter_intro_sec === 'number' ? scene.chapter_intro_sec : 0;
+      const inIntro = introSec > 0.05 && localT < introSec;
+      const postIntroProgress = introSec > 0.05
+        ? Math.max(0, Math.min(1, (localT - introSec) / Math.max(0.001, duration - introSec)))
+        : progress;
+
+      const { beat, beatProgress } = inIntro
+        ? { beat: null, beatProgress: 0 }
+        : resolveBeatCut(scene, postIntroProgress);
 
       // 1. Render real 3D Three.js WebGL world frame
-      worldCtrl.renderScene(scene, localT, progress, tSec);
+      worldCtrl.renderScene(scene, localT, progress, tSec, {
+        isThumbnailMode: false,
+        cameraOverride: beat && beat.camera ? beat.camera : null,
+        beatProgress,
+      });
 
-      // 2. Composite 3D background onto 2D stage with subtle Ricks-style Depth-of-Field blur
+      // 2. Composite 3D background + 2D characters (with optional mid-scene Close-Up zoom_2d!)
+      const zoom2d = beat && typeof beat.zoom_2d === 'number' ? beat.zoom_2d : 1.0;
+      const focusX = beat && typeof beat.focus_x === 'number' ? beat.focus_x : 0.5;
+      const focusY = beat && typeof beat.focus_y === 'number' ? beat.focus_y : 0.58;
+      // Subtle smooth push-in during a close-up beat
+      const liveZoom = zoom2d > 1.01 ? zoom2d + beatProgress * 0.045 : 1.0;
+
       ctx.save();
       ctx.clearRect(0, 0, W, H);
-      const blurPx = (scene.camera && typeof scene.camera.bg_blur_px === 'number') ? scene.camera.bg_blur_px : 2.0;
+      if (liveZoom > 1.001) {
+        const fx = focusX * W;
+        const fy = focusY * H;
+        ctx.translate(W / 2, H / 2);
+        ctx.scale(liveZoom, liveZoom);
+        ctx.translate(-fx, -fy);
+      }
+
+      const baseBlur = (scene.camera && typeof scene.camera.bg_blur_px === 'number') ? scene.camera.bg_blur_px : 2.0;
+      const blurPx = inIntro ? baseBlur + 3.6 : (scene.infographic && scene.infographic.blur_bg ? baseBlur + 2.8 : baseBlur);
+
+      ctx.save();
       if (blurPx > 0.05) {
         ctx.filter = `blur(${blurPx.toFixed(2)}px)`;
-        // Slight overscale (1.015x) prevents blurred dark edges
-        const padX = W * 0.008;
-        const padY = H * 0.008;
+        const padX = W * 0.012;
+        const padY = H * 0.012;
         ctx.drawImage(glCanvas, -padX, -padY, W + padX * 2, H + padY * 2);
         ctx.filter = 'none';
       } else {
@@ -86,19 +144,25 @@
       }
       ctx.restore();
 
-      // 3. Composite crisp 2D Ricks-Style Characters, In-World Props, Pill Badge & Subtitles
-      drawRicksCompositeLayer(ctx, W, H, DATA, scene, timing, index, localT, progress, tSec);
+      // 3. Draw 2D Characters + Foreground Desk inside the camera space (so close-up cuts frame naturally!)
+      drawRicksWorldLayer(ctx, W, H, DATA, scene, timing, index, localT, postIntroProgress, tSec, beat);
+      ctx.restore();
+
+      // 4. Draw crisp native-1080p HUD, Infographics, Chapter Card, Punctuated Subtitles & Transitions on top
+      drawRicksHudLayer(ctx, W, H, DATA, scene, timing, index, localT, duration, postIntroProgress, tSec, inIntro);
     };
 
     window.renderCover = function (variantIdx = 0) {
       const variants = DATA.thumbnailVariants || [];
       const variant = variants[variantIdx] || {};
-      const sceneIdx = typeof variant.scene_index === 'number' ? Math.min(DATA.scenes.length - 1, Math.max(0, variant.scene_index)) : 0;
+      const sceneIdx = typeof variant.scene_index === 'number'
+        ? Math.min(DATA.scenes.length - 1, Math.max(0, variant.scene_index))
+        : 0;
       const coverScene = DATA.scenes[sceneIdx] || DATA.scenes[0];
-      worldCtrl.renderScene(coverScene, 1.8, 0.35, 1.8);
+      worldCtrl.renderScene(coverScene, 1.8, 0.35, 1.8, { isThumbnailMode: true });
       ctx.save();
       ctx.clearRect(0, 0, W, H);
-      ctx.filter = 'blur(2.2px)';
+      ctx.filter = 'blur(2.0px)';
       ctx.drawImage(glCanvas, -W * 0.01, -H * 0.01, W * 1.02, H * 1.02);
       ctx.filter = 'none';
       ctx.restore();

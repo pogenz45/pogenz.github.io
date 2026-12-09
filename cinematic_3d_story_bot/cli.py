@@ -51,7 +51,7 @@ def _cmd_doctor(_args: argparse.Namespace) -> int:
     ok = all(v["ok"] for v in checks.values())
     payload = {
         "ok": ok,
-        "bot": "cinematic_3d_story_bot (Three.js 3D Worlds + 2D Ricks-Style Code Character + Edge TTS -14 LUFS)",
+        "bot": "cinematic_3d_story_bot v2 (7 Three.js 3D Worlds + 2D Ricks-Style Characters + Multi-Mood Audio -14.0 LUFS + SRT)",
         "checks": checks,
         "voices": VOICE_PROFILES,
         "pilots_available": sorted(EPISODE_BUILDERS.keys()),
@@ -73,6 +73,8 @@ def _cmd_render_pilot(args: argparse.Namespace) -> int:
     proj = builder(ratio=args.ratio, language=args.lang)
     if args.fps:
         proj.fps = args.fps
+    if args.no_burn_subs:
+        proj.burn_subtitles = False
     out_dir = Path(args.output_root) / proj.slug
     res = render_story_project(
         proj,
@@ -80,6 +82,7 @@ def _cmd_render_pilot(args: argparse.Namespace) -> int:
         workers=args.workers,
         qa_only=args.qa_only,
         resume_chunks=not args.no_resume,
+        quality_preset=args.quality,
     )
     print(json.dumps(res, ensure_ascii=False, indent=2))
     return 0
@@ -89,8 +92,17 @@ def _cmd_render_json(args: argparse.Namespace) -> int:
     proj = StoryProject.load_json(Path(args.project_json))
     if args.fps:
         proj.fps = args.fps
+    if args.no_burn_subs:
+        proj.burn_subtitles = False
     out_dir = Path(args.output_root) / proj.slug if args.output_root else Path(args.project_json).parent
-    res = render_story_project(proj, out_dir, workers=args.workers, qa_only=args.qa_only)
+    res = render_story_project(
+        proj,
+        out_dir,
+        workers=args.workers,
+        qa_only=args.qa_only,
+        resume_chunks=not args.no_resume,
+        quality_preset=args.quality,
+    )
     print(json.dumps(res, ensure_ascii=False, indent=2))
     return 0
 
@@ -98,14 +110,14 @@ def _cmd_render_json(args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="cinematic_3d_story_bot",
-        description="Isolated Three.js 3D-World + 2D Ricks-Style Code-Drawn Storytelling Studio",
+        description="Isolated Three.js 3D-World + 2D Ricks-Style Code-Drawn Storytelling Studio (v2)",
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
     p_doc = sub.add_parser("doctor", help="Kiểm tra Three.js, Chrome WebGL, FFmpeg và Edge TTS")
     p_doc.set_defaults(func=_cmd_doctor)
 
-    p_ls = sub.add_parser("list-pilots", help="Xem danh sách tập Pilot có sẵn")
+    p_ls = sub.add_parser("list-pilots", help="Xem danh sách tập dựng sẵn")
     p_ls.set_defaults(func=_cmd_list_pilots)
 
     p_rp = sub.add_parser("render-pilot", help="Render ảnh QA Contact Sheet hoặc video MP4 cho 1 tập")
@@ -114,8 +126,15 @@ def build_parser() -> argparse.ArgumentParser:
     p_rp.add_argument("--lang", choices=["vi", "en"], default="vi")
     p_rp.add_argument("--fps", type=int, default=30)
     p_rp.add_argument("--workers", type=int, default=2)
-    p_rp.add_argument("--qa-only", action="store_true", help="Chỉ xuất cover + Contact Sheet QA để duyệt hình trước")
+    p_rp.add_argument("--qa-only", action="store_true", help="Chỉ xuất cover + Contact Sheet + Highlights QA + SRT")
     p_rp.add_argument("--no-resume", action="store_true", help="Render lại từ đầu tất cả các khúc WebGL")
+    p_rp.add_argument(
+        "--quality",
+        choices=["github_compact", "youtube_master"],
+        default="github_compact",
+        help="github_compact (<95MB lưu Git) hoặc youtube_master (CRF 18 ~6Mbps chuẩn upload YouTube)",
+    )
+    p_rp.add_argument("--no-burn-subs", action="store_true", help="Tắt phụ đề burn-in để chỉ dùng file subtitles.srt trên YouTube")
     p_rp.add_argument("--output-root", default=str(OUTPUT_ROOT))
     p_rp.set_defaults(func=_cmd_render_pilot)
 
@@ -124,6 +143,9 @@ def build_parser() -> argparse.ArgumentParser:
     p_rj.add_argument("--fps", type=int, default=0)
     p_rj.add_argument("--workers", type=int, default=2)
     p_rj.add_argument("--qa-only", action="store_true")
+    p_rj.add_argument("--no-resume", action="store_true")
+    p_rj.add_argument("--quality", choices=["github_compact", "youtube_master"], default="github_compact")
+    p_rj.add_argument("--no-burn-subs", action="store_true")
     p_rj.add_argument("--output-root", default="")
     p_rj.set_defaults(func=_cmd_render_json)
 
