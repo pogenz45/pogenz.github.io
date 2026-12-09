@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>Cinematic 3D Story Stage</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: #090d1b;
+      width: 100%;
+      height: 100%;
+    }
+    #gl {
+      position: absolute;
+      left: -99999px;
+      top: 0;
+    }
+    #stage {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="gl"></canvas>
+  <canvas id="stage"></canvas>
+  <script type="module">
+    import * as THREE from './three.module.min.js';
+    import { createWorldController } from './three_worlds.js';
+    import { drawRicksCompositeLayer, drawCoverPosterLayer } from './ricks_characters.js';
+
+    const resp = await fetch('./job_payload.json');
+    const DATA = await resp.json();
+
+    const W = DATA.width;
+    const H = DATA.height;
+
+    const glCanvas = document.getElementById('gl');
+    glCanvas.width = W;
+    glCanvas.height = H;
+
+    const stageCanvas = document.getElementById('stage');
+    stageCanvas.width = W;
+    stageCanvas.height = H;
+    stageCanvas.style.width = W + 'px';
+    stageCanvas.style.height = H + 'px';
+
+    const ctx = stageCanvas.getContext('2d');
+    const worldCtrl = createWorldController(THREE, glCanvas, W, H);
+
+    function findActiveScene(tSec) {
+      const timings = DATA.timings;
+      for (let i = 0; i < timings.length; i++) {
+        const tm = timings[i];
+        if (tSec >= tm.start && tSec < tm.end) {
+          return { index: i, scene: DATA.scenes[i], timing: tm };
+        }
+      }
+      const last = timings.length - 1;
+      return { index: last, scene: DATA.scenes[last], timing: timings[last] };
+    }
+
+    window.renderAt = function (tSec) {
+      const { index, scene, timing } = findActiveScene(tSec);
+      const localT = Math.max(0, tSec - timing.start);
+      const progress = Math.max(0, Math.min(1, localT / Math.max(0.001, timing.duration)));
+
+      // 1. Render real 3D Three.js WebGL world frame
+      worldCtrl.renderScene(scene, localT, progress, tSec);
+
+      // 2. Composite 3D background onto 2D stage with subtle Ricks-style Depth-of-Field blur
+      ctx.save();
+      ctx.clearRect(0, 0, W, H);
+      const blurPx = (scene.camera && typeof scene.camera.bg_blur_px === 'number') ? scene.camera.bg_blur_px : 2.0;
+      if (blurPx > 0.05) {
+        ctx.filter = `blur(${blurPx.toFixed(2)}px)`;
+        // Slight overscale (1.015x) prevents blurred dark edges
+        const padX = W * 0.008;
+        const padY = H * 0.008;
+        ctx.drawImage(glCanvas, -padX, -padY, W + padX * 2, H + padY * 2);
+        ctx.filter = 'none';
+      } else {
+        ctx.drawImage(glCanvas, 0, 0, W, H);
+      }
+      ctx.restore();
+
+      // 3. Composite crisp 2D Ricks-Style Characters, In-World Props, Pill Badge & Subtitles
+      drawRicksCompositeLayer(ctx, W, H, DATA, scene, timing, index, localT, progress, tSec);
+    };
+
+    window.renderCover = function () {
+      const coverScene = DATA.scenes[0];
+      worldCtrl.renderScene(coverScene, 1.5, 0.25, 1.5);
+      ctx.save();
+      ctx.clearRect(0, 0, W, H);
+      ctx.filter = 'blur(2.2px)';
+      ctx.drawImage(glCanvas, -W * 0.01, -H * 0.01, W * 1.02, H * 1.02);
+      ctx.filter = 'none';
+      ctx.restore();
+      drawCoverPosterLayer(ctx, W, H, DATA, coverScene);
+    };
+
+    window.__STAGE_READY__ = true;
+  </script>
+</body>
+</html>
