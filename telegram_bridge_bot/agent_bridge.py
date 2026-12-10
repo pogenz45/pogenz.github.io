@@ -95,12 +95,30 @@ class AgentBridge:
         self.config = config
         self.store = store
 
+    @staticmethod
+    def _unwrap_agentapi_bat(bat_path: str) -> str | None:
+        """Extract the underlying language_server.exe path from Windows agentapi.BAT."""
+        p = Path(bat_path)
+        if p.suffix.lower() not in (".bat", ".cmd") or not p.is_file():
+            return None
+        try:
+            text = p.read_text(encoding="utf-8", errors="replace")
+        except OSError:
+            return None
+        m = re.search(r'"([^"]+language_server\.exe)"\s+agentapi', text, re.IGNORECASE)
+        if m and Path(m.group(1)).is_file():
+            return m.group(1)
+        return None
+
     def find_agentapi(self) -> str | None:
         """Locate direct agentapi executable (preferred on Windows) or `agentapi` on PATH."""
         exe = os.environ.get("ANTIGRAVITY_AGENTAPI_EXE", "").strip()
         if exe and Path(exe).is_file():
             return exe
-        return shutil.which("agentapi")
+        bat = shutil.which("agentapi")
+        if bat:
+            return self._unwrap_agentapi_bat(bat) or bat
+        return None
 
     def _build_agentapi_cmd(self, subargs: list[str]) -> list[str] | None:
         """Build direct argv bypassing Windows .BAT shell mangling for multi-line Unicode prompts."""
@@ -109,6 +127,9 @@ class AgentBridge:
             return [exe, "agentapi", *subargs]
         bat = shutil.which("agentapi")
         if bat:
+            unwrapped = self._unwrap_agentapi_bat(bat)
+            if unwrapped:
+                return [unwrapped, "agentapi", *subargs]
             return [bat, *subargs]
         return None
 
