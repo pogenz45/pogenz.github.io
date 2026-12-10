@@ -16,6 +16,10 @@
 # Runtime State, Local Databases, Logs & Lockfiles
 # ==============================================================================
 .secrets_backup/
+telegram_bridge_bot/.env
+telegram_bridge_bot/data/
+telegram_bridge_bot/inbox/
+telegram_bridge_bot/logs/
 publisher/data/
 *.db
 *.db-journal

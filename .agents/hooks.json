@@ -1,0 +1,16 @@
+{
+  "telegram-bridge-stop-notify": {
+    "enabled": true,
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"D:/Project/AI_video_tiktok/.venv/Scripts/python.exe\" \"D:/Project/AI_video_tiktok/telegram_bridge_bot/hook_stop.py\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
