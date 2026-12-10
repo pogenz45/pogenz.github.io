@@ -39,7 +39,7 @@ ENV_VAULT_REPO_VAR = "AI_VIDEO_TIKTOK_SECRETS_REPO"
 # Hard-blocked substrings so secrets can NEVER be pushed into the main code repo
 FORBIDDEN_VAULT_MARKERS: tuple[str, ...] = ("pogenz.github.io",)
 
-# Core 7 gitignored local config & credential files required on every device
+# Core 8 gitignored local config & credential files required on every device
 REQUIRED_SECRET_FILES: tuple[str, ...] = (
     "publisher/.env",
     "publisher/config/channels.json",
@@ -48,6 +48,7 @@ REQUIRED_SECRET_FILES: tuple[str, ...] = (
     "publisher/.secrets/youtube_token.json",
     "publisher/.secrets/youtube_token_stickman.json",
     "mit_family_uploader_bot/.env",
+    "telegram_bridge_bot/.env",
 )
 
 # Optional anti-duplicate runtime state files (synced only when --include-state is passed)
@@ -436,6 +437,11 @@ def _run_doctors(workspace_root: Path) -> None:
     print("\n--- Chạy mit_family_uploader_bot.cli doctor ---")
     subprocess.run([str(root_py), "-m", "mit_family_uploader_bot.cli", "doctor"], cwd=str(workspace_root), check=False)
 
+    tg_cli = workspace_root / "telegram_bridge_bot" / "cli.py"
+    if tg_cli.exists():
+        print("\n--- Chạy telegram_bridge_bot doctor ---")
+        subprocess.run([str(root_py), str(tg_cli), "doctor"], cwd=str(workspace_root), check=False)
+
 
 def cmd_pull(
     workspace_root: Path,
@@ -515,7 +521,7 @@ def cmd_pull(
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     default_repo = os.environ.get(ENV_VAULT_REPO_VAR, "").strip() or DEFAULT_VAULT_REPO
     parser = argparse.ArgumentParser(
-        description="Đồng bộ an toàn 7 file .env/.secrets/channels.json giữa máy cục bộ và repo Git Private."
+        description="Đồng bộ an toàn 8 file .env/.secrets/channels.json giữa máy cục bộ và repo Git Private."
     )
     parser.add_argument(
         "--repo",
@@ -532,21 +538,21 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 
     sub = parser.add_subparsers(dest="command", required=True)
 
-    p_st = sub.add_parser("status", help="Kiểm tra tình trạng 7 file cấu hình bí mật trên máy cục bộ (không in nội dung).")
+    p_st = sub.add_parser("status", help="Kiểm tra tình trạng 8 file cấu hình bí mật trên máy cục bộ (không in nội dung).")
     p_st.add_argument("--include-state", action="store_true", help="Kiểm tra thêm các file trạng thái chống trùng.")
     p_st.add_argument("--json", dest="as_json", action="store_true", help="Xuất JSON.")
 
-    p_push = sub.add_parser("push", help="Đẩy 7 file cấu hình bí mật từ máy cục bộ lên repo Git Private.")
+    p_push = sub.add_parser("push", help="Đẩy 8 file cấu hình bí mật từ máy cục bộ lên repo Git Private.")
     p_push.add_argument("--include-state", action="store_true", help="Đẩy kèm các file trạng thái chống trùng.")
     p_push.add_argument("--dry-run", action="store_true", help="Chỉ mô phỏng danh sách file sẽ đẩy, không thay đổi remote.")
     p_push.add_argument("--message", "-m", default=None, help="Commit message tùy chỉnh cho repo Private.")
-    p_push.add_argument("--allow-missing", action="store_true", help="Vẫn đẩy nếu máy cục bộ thiếu 1 vài file trong 7 file.")
+    p_push.add_argument("--allow-missing", action="store_true", help="Vẫn đẩy nếu máy cục bộ thiếu 1 vài file trong 8 file.")
 
-    p_pull = sub.add_parser("pull", help="Kéo 7 file cấu hình bí mật từ repo Git Private về đúng vị trí trên máy này.")
+    p_pull = sub.add_parser("pull", help="Kéo 8 file cấu hình bí mật từ repo Git Private về đúng vị trí trên máy này.")
     p_pull.add_argument("--include-state", action="store_true", help="Kéo kèm các file trạng thái chống trùng nếu có trong vault.")
     p_pull.add_argument("--dry-run", action="store_true", help="Chỉ xem trước file nào sẽ tạo/cập nhật, chưa ghi ổ đĩa.")
     p_pull.add_argument("--no-backup", action="store_true", help="Không sao lưu file cũ vào .secrets_backup/ khi ghi đè.")
-    p_pull.add_argument("--run-doctor", action="store_true", help="Tự chạy uploader_bot & mit_family doctor sau khi kéo xong.")
+    p_pull.add_argument("--run-doctor", action="store_true", help="Tự chạy uploader_bot, mit_family & telegram_bridge doctor sau khi kéo xong.")
 
     return parser.parse_args(argv)
 
