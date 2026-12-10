@@ -4,11 +4,14 @@ from __future__ import annotations
 
 import json
 import re
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
 from typing import Any
+
+from .formatting import markdown_to_clean_plain, render_telegram_html_chunks
 
 TELEGRAM_API_BASE = "https://api.telegram.org"
 DEFAULT_MAX_MESSAGE_LEN = 3900
@@ -71,32 +74,45 @@ class TelegramClient:
         method: str,
         payload: dict[str, Any] | None = None,
         timeout: float | None = None,
+        retries: int = 3,
     ) -> Any:
         if not self.bot_token:
             raise TelegramAPIError(method, "Missing TELEGRAM_BOT_TOKEN")
         url = f"{TELEGRAM_API_BASE}/bot{self.bot_token}/{method}"
         data = json.dumps(payload or {}, ensure_ascii=False).encode("utf-8")
-        req = urllib.request.Request(
-            url,
-            data=data,
-            headers={"Content-Type": "application/json; charset=utf-8"},
-            method="POST",
-        )
         req_timeout = timeout if timeout is not None else self.default_timeout
-        try:
-            with urllib.request.urlopen(req, timeout=req_timeout) as resp:
-                raw = resp.read().decode("utf-8", errors="replace")
-        except urllib.error.HTTPError as exc:
-            body = exc.read().decode("utf-8", errors="replace")
-            desc = body
+        max_attempts = 1 if method == "getUpdates" else max(1, int(retries))
+
+        raw = ""
+        for attempt in range(max_attempts):
+            req = urllib.request.Request(
+                url,
+                data=data,
+                headers={"Content-Type": "application/json; charset=utf-8"},
+                method="POST",
+            )
             try:
-                parsed = json.loads(body)
-                desc = str(parsed.get("description") or body)
-            except json.JSONDecodeError:
-                pass
-            raise TelegramAPIError(method, desc, status_code=exc.code) from exc
-        except urllib.error.URLError as exc:
-            raise TelegramAPIError(method, str(exc.reason)) from exc
+                with urllib.request.urlopen(req, timeout=req_timeout) as resp:
+                    raw = resp.read().decode("utf-8", errors="replace")
+                break
+            except urllib.error.HTTPError as exc:
+                body = exc.read().decode("utf-8", errors="replace")
+                desc = body
+                try:
+                    parsed = json.loads(body)
+                    desc = str(parsed.get("description") or body)
+                except json.JSONDecodeError:
+                    pass
+                if exc.code >= 500 and attempt + 1 < max_attempts:
+                    time.sleep(1.0 * (attempt + 1))
+                    continue
+                raise TelegramAPIError(method, desc, status_code=exc.code) from exc
+            except (urllib.error.URLError, OSError, TimeoutError) as exc:
+                if attempt + 1 < max_attempts:
+                    time.sleep(1.0 * (attempt + 1))
+                    continue
+                reason = getattr(exc, "reason", exc)
+                raise TelegramAPIError(method, str(reason)) from exc
 
         try:
             parsed_resp = json.loads(raw)
@@ -169,6 +185,45 @@ class TelegramClient:
             except TelegramAPIError as exc:
                 if parse_mode and exc.status_code == 400:
                     payload.pop("parse_mode", None)
+                    res = self._call("sendMessage", payload)
+                else:
+                    raise
+            if isinstance(res, dict):
+                sent.append(res)
+        return sent
+
+    def send_markdown(
+        self,
+        chat_id: int,
+        markdown_text: str,
+        *,
+        header_html: str = "",
+        reply_markup: dict[str, Any] | None = None,
+        disable_web_page_preview: bool = True,
+    ) -> list[dict[str, Any]]:
+        """Render Markdown to block-safe Telegram HTML chunks with clean plain-text fallback."""
+        html_chunks = render_telegram_html_chunks(markdown_text, header_html=header_html)
+        sent: list[dict[str, Any]] = []
+        total = len(html_chunks)
+        for idx, chunk in enumerate(html_chunks):
+            payload: dict[str, Any] = {
+                "chat_id": int(chat_id),
+                "text": chunk,
+                "parse_mode": "HTML",
+                "disable_web_page_preview": disable_web_page_preview,
+            }
+            if reply_markup and idx == total - 1:
+                payload["reply_markup"] = reply_markup
+            try:
+                res = self._call("sendMessage", payload)
+            except TelegramAPIError as exc:
+                if exc.status_code == 400:
+                    # Fallback cleanly to readable plain text without raw HTML/Markdown noise
+                    plain_fallback = markdown_to_clean_plain(
+                        re.sub(r"<[^>]+>", "", chunk)
+                    )
+                    payload.pop("parse_mode", None)
+                    payload["text"] = plain_fallback[:DEFAULT_MAX_MESSAGE_LEN]
                     res = self._call("sendMessage", payload)
                 else:
                     raise

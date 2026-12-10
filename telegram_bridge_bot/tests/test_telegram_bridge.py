@@ -11,6 +11,11 @@ from unittest.mock import MagicMock
 from telegram_bridge_bot.agent_bridge import AgentBridge, ConversationSummary, infer_alias
 from telegram_bridge_bot.bot_service import TelegramBridgeBot, deliver_conversation_reply
 from telegram_bridge_bot.config import BridgeConfig, load_config
+from telegram_bridge_bot.formatting import (
+    format_inline_html,
+    markdown_to_clean_plain,
+    render_telegram_html_chunks,
+)
 from telegram_bridge_bot.hook_stop import process_stop_event
 from telegram_bridge_bot.sidecar_setup import (
     HOOK_NAME,
@@ -173,15 +178,15 @@ class TestTelegramBridge(unittest.TestCase):
                 tg=tg,
             )
             self.assertTrue(res1["sent"])
-            self.assertEqual(tg.send_message.call_count, 1)
-            sent_chat, sent_text = tg.send_message.call_args[0]
+            self.assertEqual(tg.send_markdown.call_count, 1)
+            sent_chat, sent_md = tg.send_markdown.call_args[0]
             self.assertEqual(sent_chat, 5109801583)
-            self.assertIn("Đã render xong tập Stickman 60 FPS!", sent_text)
+            self.assertIn("Đã render xong tập Stickman 60 FPS!", sent_md)
 
             # Second Stop/watcher call for same step_index -> deduped (0 extra messages!)
             res2 = deliver_conversation_reply(cfg, store, tg, cid, require_final=False, mark_idle=True)
             self.assertFalse(res2)
-            self.assertEqual(tg.send_message.call_count, 1)
+            self.assertEqual(tg.send_markdown.call_count, 1)
 
     def test_bot_routing_and_unauthorized_block(self) -> None:
         with tempfile.TemporaryDirectory() as td:
@@ -297,6 +302,62 @@ class TestTelegramBridge(unittest.TestCase):
                 env = bridge._build_agentapi_env()
                 self.assertEqual(env["ANTIGRAVITY_LS_ADDRESS"], "127.0.0.1:28041")
                 self.assertIsNotNone(bridge._parse_agentapi_json('{"response": {}, "error": "boom"}'))
+
+    def test_markdown_to_telegram_html_rendering(self) -> None:
+        md = (
+            "### **1. Tổng quan `AI_video_tiktok`**\n\n"
+            "Xem [bot_service.py](file:///d:/Project/AI_video_tiktok/telegram_bridge_bot/bot_service.py#L10-L20) "
+            "và [Trang chủ](https://antigravity.google) với `x < y & z > 0`.\n\n"
+            "> [!TIP]\n"
+            "> Dùng `Win + L` kèm **Sleep = Never**.\n\n"
+            "| Kênh | Trạng thái | Tần suất |\n"
+            "| :--- | :---: | :--- |\n"
+            "| `@gialap.game` | **OK** | 2 bài/ngày |\n"
+            "| `@stickman.what_if` | **OK** | 4 bài/ngày |\n\n"
+            "```python\n"
+            "if a < b and c > 0:\n"
+            "    print('OK')\n"
+            "```\n"
+            "- [x] Hoàn tất format\n"
+            "- Mục thường với `snake_case_var`\n"
+        )
+        chunks = render_telegram_html_chunks(md, header_html="🤖 <b>Bot Demo</b>")
+        self.assertEqual(len(chunks), 1)
+        out = chunks[0]
+        # Clean heading without nested <b><b>
+        self.assertIn("<b>▸ 1. Tổng quan <code>AI_video_tiktok</code></b>", out)
+        self.assertNotIn("<b><b>", out)
+        self.assertNotIn("<code><code>", out)
+        # Local file:/// URLs converted to clean filename pill (no ugly file:/// path)
+        self.assertIn("<code>bot_service.py</code>", out)
+        self.assertNotIn("file:///", out)
+        # Real HTTP link preserved
+        self.assertIn('<a href="https://antigravity.google">Trang chủ</a>', out)
+        # Escaped HTML entities inside inline code and fenced code
+        self.assertIn("<code>x &lt; y &amp; z &gt; 0</code>", out)
+        self.assertIn('<pre><code class="language-python">if a &lt; b and c &gt; 0:', out)
+        # Alert blockquote + mobile-friendly table card + checkbox
+        self.assertIn("<blockquote>💡 <b>Mẹo</b>", out)
+        self.assertIn("<b>▸ <code>@gialap.game</code></b>", out)
+        self.assertIn("☑️ Hoàn tất format", out)
+        # snake_case_var untouched
+        self.assertIn("<code>snake_case_var</code>", out)
+
+        # Inline bold link with backticks never produces nested <code><code>
+        inline = format_inline_html("Xem [`README.md`](file:///d:/README.md)")
+        self.assertEqual(inline, "Xem <code>README.md</code>")
+
+        # Multi-chunk HTML splitting keeps every chunk <= max_len with balanced tags
+        big_md = "\n\n".join(f"### Mục {i}\n\n" + ("Nội dung **rất dài** cần chia đoạn sạch. " * 25) for i in range(10))
+        big_chunks = render_telegram_html_chunks(big_md, max_len=1200)
+        self.assertGreater(len(big_chunks), 3)
+        for ch in big_chunks:
+            self.assertLessEqual(len(ch), 1200)
+            self.assertEqual(ch.count("<b>"), ch.count("</b>"))
+
+        # Clean plain fallback strips ugly file:/// and **
+        plain = markdown_to_clean_plain("Xem **[a.py](file:///d:/a.py)**")
+        self.assertEqual(plain, "Xem a.py")
 
 
 if __name__ == "__main__":

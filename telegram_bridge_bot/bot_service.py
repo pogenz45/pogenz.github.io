@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import html
 import logging
 import signal
 import threading
@@ -106,11 +107,11 @@ def deliver_conversation_reply(
             entry["awaiting_reply"] = False
         watched_map[conversation_id] = entry
 
-        header = f"🤖 [{title}]\n\n"
         return {
             "chat_id": int(chat_id),
             "title": title,
-            "text": header + reply["content"],
+            "markdown": reply["content"],
+            "header_html": f"🤖 <b>{html.escape(title, quote=False)}</b>",
             "step_index": step_index,
         }
 
@@ -119,7 +120,14 @@ def deliver_conversation_reply(
         return False
 
     try:
-        tg.send_message(delivery_plan["chat_id"], delivery_plan["text"])
+        if "markdown" in delivery_plan:
+            tg.send_markdown(
+                delivery_plan["chat_id"],
+                delivery_plan["markdown"],
+                header_html=delivery_plan.get("header_html", ""),
+            )
+        else:
+            tg.send_message(delivery_plan["chat_id"], delivery_plan["text"])
         return True
     except TelegramAPIError as exc:
         LOG.warning("Failed to send Telegram reply for %s: %s", conversation_id[:8], exc)
@@ -467,8 +475,12 @@ class TelegramBridgeBot:
             self.tg.send_message(chat_id, f"Chưa tìm thấy câu trả lời nào trong transcript của {active_id[:8]}.")
             return
         known = (self.store.load().get("known_conversations") or {}).get(active_id) or {}
-        title = known.get("title") or active_id[:8]
-        self.tg.send_message(chat_id, f"📥 Câu trả lời gần nhất [{title}]:\n\n{reply['content']}")
+        title = str(known.get("title") or active_id[:8])
+        self.tg.send_markdown(
+            chat_id,
+            reply["content"],
+            header_html=f"📥 <b>{html.escape(title, quote=False)}</b> <i>(mới nhất)</i>",
+        )
 
     def _cmd_history(self, chat_id: int, arg: str) -> None:
         active_id = self._get_active_conversation_id(chat_id)
@@ -483,14 +495,18 @@ class TelegramBridgeBot:
         if not turns:
             self.tg.send_message(chat_id, "Chưa có lịch sử hội thoại để hiển thị.")
             return
-        lines = [f"🕘 {len(turns)} tin nhắn gần nhất ({active_id[:8]}):", ""]
+        md_parts: list[str] = []
         for item in turns:
-            prefix = "👤 Bạn:" if item["role"] == "user" else "🤖 Agent:"
+            prefix = "### 👤 Bạn" if item["role"] == "user" else "### 🤖 Agent"
             snippet = item["text"]
-            if len(snippet) > 650:
-                snippet = snippet[:650].rstrip() + "..."
-            lines.append(f"{prefix}\n{snippet}\n")
-        self.tg.send_message(chat_id, "\n".join(lines))
+            if len(snippet) > 750:
+                snippet = snippet[:750].rstrip() + "..."
+            md_parts.append(f"{prefix}\n{snippet}")
+        self.tg.send_markdown(
+            chat_id,
+            "\n\n---\n\n".join(md_parts),
+            header_html=f"🕘 <b>{len(turns)} tin nhắn gần nhất</b> (<code>{active_id[:8]}</code>)",
+        )
 
     def _cmd_notify(self, chat_id: int, arg: str) -> None:
         mode = arg.strip().lower()

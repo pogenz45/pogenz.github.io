@@ -101,7 +101,10 @@ def cmd_test_send(args: argparse.Namespace) -> int:
         return 1
     chat_id = args.chat_id or sorted(cfg.allowed_user_ids)[0]
     tg = TelegramClient(cfg.bot_token)
-    sent = tg.send_message(chat_id, args.text)
+    if args.markdown:
+        sent = tg.send_markdown(chat_id, args.text, header_html=args.header or "")
+    else:
+        sent = tg.send_message(chat_id, args.text)
     print(f"Sent {len(sent)} message(s) to chat_id={chat_id}.")
     return 0
 
@@ -185,6 +188,8 @@ def build_parser() -> argparse.ArgumentParser:
     p_send = sub.add_parser("test-send", help="Send a test Telegram message to whitelisted owner")
     p_send.add_argument("--text", default="✅ Antigravity Telegram Bridge kết nối thành công!", help="Message text")
     p_send.add_argument("--chat-id", type=int, default=None, help="Override target chat_id")
+    p_send.add_argument("--markdown", action="store_true", help="Render text as Antigravity-style Telegram HTML")
+    p_send.add_argument("--header", default="", help="Optional HTML header line when --markdown is used")
 
     p_sim = sub.add_parser("simulate-stop", help="Inspect/test Stop hook reply extraction for a conversation")
     p_sim.add_argument("--conversation-id", required=True, help="Antigravity conversation UUID")
