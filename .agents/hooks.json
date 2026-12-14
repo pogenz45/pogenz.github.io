@@ -12,5 +12,20 @@
         ]
       }
     ]
+  },
+  "telegram-bridge-confirmation-notify": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "ask_question|write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"D:/Project/AI_video_tiktok/.venv/Scripts/python.exe\" \"D:/Project/AI_video_tiktok/telegram_bridge_bot/hook_prompt.py\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
   }
 }

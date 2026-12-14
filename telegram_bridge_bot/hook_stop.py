@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import sys
+import time
 from pathlib import Path
 from typing import Any
 
@@ -69,9 +70,16 @@ def main() -> int:
         payload = json.loads(raw) if raw.strip() else {}
         if isinstance(payload, dict):
             process_stop_event(payload)
-    except Exception:
-        # Never break Antigravity's Stop lifecycle
-        pass
+    except Exception as exc:
+        # Never break Antigravity's Stop lifecycle, but keep diagnostic trace
+        try:
+            data_dir = load_config().data_dir
+            data_dir.mkdir(parents=True, exist_ok=True)
+            ts = time.strftime("%Y-%m-%d %H:%M:%S")
+            with (data_dir / "hook_errors.log").open("a", encoding="utf-8") as fh:
+                fh.write(f"{ts} [hook_stop] {exc!r}\n")
+        except Exception:
+            pass
     sys.stdout.write(json.dumps({"decision": "allow"}) + "\n")
     sys.stdout.flush()
     return 0

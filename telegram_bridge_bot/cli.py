@@ -49,6 +49,7 @@ def cmd_doctor(args: argparse.Namespace) -> int:
     print(f"Sidecar manifest    : {inst['sidecar_manifest_exists']} ({inst['sidecar_manifest_path']})")
     print(f"Sidecar enabled     : {inst['sidecar_enabled_in_config']} (projectId={inst['sidecar_project_id'] or '<unset>'})")
     print(f"Stop hook wired     : {inst['stop_hook_registered']} ({inst['stop_hook_path']})")
+    print(f"PreToolUse hook     : {inst.get('prompt_hook_registered', False)} (ask_question|write_file|edit_file)")
 
     convs = bridge.list_conversations(refresh_service=False)
     print(f"Cached conversations: {len(convs)}")

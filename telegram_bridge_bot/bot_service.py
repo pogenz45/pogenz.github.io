@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import html
 import logging
 import signal
@@ -17,6 +18,7 @@ from .telegram_api import TelegramAPIError, TelegramClient
 from .transcript_reader import (
     extract_latest_reply,
     extract_recent_turns,
+    find_pending_confirmation,
     get_latest_step_index,
     resolve_best_transcript,
 )
@@ -36,6 +38,118 @@ TELEGRAM_COMMANDS = [
 ]
 
 
+def _confirmation_digest(kind: str, content: str) -> str:
+    return hashlib.sha256(f"{kind}:{content}".encode("utf-8", errors="replace")).hexdigest()[:16]
+
+
+def _resolve_target_chat_id(
+    state: dict[str, Any],
+    config: BridgeConfig,
+    conversation_id: str,
+) -> int | None:
+    """Resolve destination Telegram chat_id if conversation is watched, active, or notify_all."""
+    watched = (state.get("watched_conversations") or {}).get(conversation_id)
+    if isinstance(watched, dict) and watched.get("chat_id"):
+        return int(watched["chat_id"])
+
+    active_map = state.get("active_conversation_by_chat") or {}
+    for cid_str, active_cid in active_map.items():
+        if active_cid == conversation_id:
+            try:
+                return int(cid_str)
+            except ValueError:
+                continue
+
+    if state.get("notify_all"):
+        primary = state.get("primary_chat_id")
+        if primary:
+            return int(primary)
+        if config.allowed_user_ids:
+            return sorted(config.allowed_user_ids)[0]
+    return None
+
+
+def _build_header_html(title: str, kind: str) -> str:
+    safe_title = html.escape(title, quote=False)
+    if kind == "ask_question":
+        return f"❓ <b>{safe_title}</b> — <i>Cần bạn xác nhận</i>"
+    if kind == "artifact_feedback":
+        return f"📋 <b>{safe_title}</b> — <i>Duyệt kế hoạch / tài liệu</i>"
+    return f"🤖 <b>{safe_title}</b>"
+
+
+def deliver_confirmation_prompt(
+    config: BridgeConfig,
+    store: StateStore,
+    tg: TelegramClient,
+    conversation_id: str,
+    confirmation: dict[str, Any],
+    *,
+    hint_transcript_path: str | Path | None = None,
+) -> bool:
+    """Atomically deduplicate and push an interactive confirmation prompt (`PreToolUse`)."""
+    kind = str(confirmation.get("kind") or "ask_question")
+    content = str(confirmation.get("content") or "").strip()
+    if not content:
+        return False
+    digest = _confirmation_digest(kind, content)
+    tool_call_id = str(confirmation.get("tool_call_id") or "")
+    blocking_ui = bool(confirmation.get("blocking_ui", kind == "ask_question"))
+
+    transcript_path = resolve_best_transcript(
+        config.app_data_dir,
+        conversation_id,
+        hint_transcript_path=hint_transcript_path,
+    )
+    latest_step_on_disk = get_latest_step_index(transcript_path)
+
+    def _claim(state: dict[str, Any]) -> dict[str, Any] | None:
+        chat_id = _resolve_target_chat_id(state, config, conversation_id)
+        if not chat_id:
+            return None
+
+        watched_map = state.setdefault("watched_conversations", {})
+        existing = watched_map.get(conversation_id) or {}
+        if tool_call_id and existing.get("last_prompt_tool_call_id") == tool_call_id:
+            return None
+        if existing.get("last_confirmation_digest") == digest:
+            return None
+
+        known = (state.get("known_conversations") or {}).get(conversation_id) or {}
+        title = str(existing.get("title") or known.get("title") or f"Chat {conversation_id[:8]}")
+
+        entry = dict(existing)
+        entry["chat_id"] = int(chat_id)
+        entry["title"] = title
+        entry["last_confirmation_digest"] = digest
+        if tool_call_id:
+            entry["last_prompt_tool_call_id"] = tool_call_id
+        # Record planner step index if already written, without skipping future post-answer steps
+        prev_sent = int(entry.get("last_sent_step_index", -1))
+        if latest_step_on_disk > prev_sent:
+            entry["last_sent_step_index"] = latest_step_on_disk
+        entry["awaiting_confirmation"] = blocking_ui
+        entry["awaiting_reply"] = False
+        watched_map[conversation_id] = entry
+
+        return {
+            "chat_id": int(chat_id),
+            "markdown": content,
+            "header_html": _build_header_html(title, kind),
+        }
+
+    plan = store.update(_claim)
+    if not plan:
+        return False
+
+    try:
+        tg.send_markdown(plan["chat_id"], plan["markdown"], header_html=plan["header_html"])
+        return True
+    except TelegramAPIError as exc:
+        LOG.warning("Failed to send confirmation prompt for %s: %s", conversation_id[:8], exc)
+        return False
+
+
 def deliver_conversation_reply(
     config: BridgeConfig,
     store: StateStore,
@@ -48,31 +162,23 @@ def deliver_conversation_reply(
     termination_reason: str = "",
     error_text: str = "",
 ) -> bool:
-    """Atomically read and deliver any unsent assistant reply to Telegram (dedup-safe)."""
+    """Atomically read and deliver any unsent reply or confirmation prompt to Telegram."""
     transcript_path = resolve_best_transcript(
         config.app_data_dir,
         conversation_id,
         hint_transcript_path=hint_transcript_path,
     )
 
-    delivery_plan: dict[str, Any] | None = None
-
     def _inspect_and_claim(state: dict[str, Any]) -> dict[str, Any] | None:
         watched_map = state.setdefault("watched_conversations", {})
         watched = watched_map.get(conversation_id)
-        notify_all = bool(state.get("notify_all"))
         known = (state.get("known_conversations") or {}).get(conversation_id) or {}
         title = str((watched or {}).get("title") or known.get("title") or f"Chat {conversation_id[:8]}")
 
         if mark_idle and conversation_id in (state.get("known_conversations") or {}):
             state["known_conversations"][conversation_id]["run_state"] = "RUN_STATE_IDLE"
 
-        if not watched and not notify_all:
-            return None
-
-        chat_id = (watched or {}).get("chat_id") or state.get("primary_chat_id")
-        if not chat_id and config.allowed_user_ids:
-            chat_id = sorted(config.allowed_user_ids)[0]
+        chat_id = _resolve_target_chat_id(state, config, conversation_id)
         if not chat_id:
             return None
 
@@ -81,6 +187,7 @@ def deliver_conversation_reply(
             transcript_path,
             after_step_index=last_sent,
             require_final=require_final,
+            include_confirmations=True,
         )
 
         if reply is None:
@@ -94,24 +201,44 @@ def deliver_conversation_reply(
                     }
             return None
 
+        kind = str(reply.get("kind") or "reply")
         step_index = int(reply["step_index"])
-        entry = watched or {
+        entry = dict(watched) if isinstance(watched, dict) else {
             "chat_id": int(chat_id),
             "title": title,
             "last_sent_step_index": -1,
             "awaiting_reply": False,
         }
-        entry["last_sent_step_index"] = step_index
+        entry["chat_id"] = int(chat_id)
         entry["title"] = title
-        if mark_idle or not reply.get("has_tool_calls"):
+
+        if kind in ("ask_question", "artifact_feedback"):
+            digest = _confirmation_digest(kind, reply["content"])
+            if entry.get("last_confirmation_digest") == digest:
+                # Already delivered instantaneously by PreToolUse hook; just sync step_index
+                entry["last_sent_step_index"] = max(int(entry.get("last_sent_step_index", -1)), step_index)
+                entry["awaiting_confirmation"] = bool(reply.get("blocking_ui"))
+                entry["awaiting_reply"] = False
+                watched_map[conversation_id] = entry
+                return None
+            entry["last_confirmation_digest"] = digest
+            entry["last_sent_step_index"] = step_index
+            entry["awaiting_confirmation"] = bool(reply.get("blocking_ui"))
             entry["awaiting_reply"] = False
-        watched_map[conversation_id] = entry
+            watched_map[conversation_id] = entry
+        else:
+            entry["last_sent_step_index"] = step_index
+            entry["last_confirmation_digest"] = ""
+            entry["awaiting_confirmation"] = False
+            if mark_idle or not reply.get("has_tool_calls"):
+                entry["awaiting_reply"] = False
+            watched_map[conversation_id] = entry
 
         return {
             "chat_id": int(chat_id),
             "title": title,
             "markdown": reply["content"],
-            "header_html": f"🤖 <b>{html.escape(title, quote=False)}</b>",
+            "header_html": _build_header_html(title, kind),
             "step_index": step_index,
         }
 
@@ -158,25 +285,39 @@ class TelegramBridgeBot:
         state = self.store.load()
         return (state.get("active_conversation_by_chat") or {}).get(str(chat_id))
 
-    def _set_active_conversation(self, chat_id: int, conv: ConversationSummary) -> None:
+    def _set_active_conversation(self, chat_id: int, conv: ConversationSummary) -> dict[str, Any] | None:
         tr = resolve_best_transcript(self.config.app_data_dir, conv.id)
         latest_idx = get_latest_step_index(tr)
+        pending = find_pending_confirmation(tr)
 
         def _mut(state: dict[str, Any]) -> None:
             state["primary_chat_id"] = int(chat_id)
             state.setdefault("active_conversation_by_chat", {})[str(chat_id)] = conv.id
             watched = state.setdefault("watched_conversations", {})
             existing = watched.get(conv.id) or {}
-            watched[conv.id] = {
-                "chat_id": int(chat_id),
-                "title": conv.title,
-                "last_sent_step_index": max(int(existing.get("last_sent_step_index", -1)), latest_idx),
-                "awaiting_reply": bool(existing.get("awaiting_reply", False)),
-                "pending_since": existing.get("pending_since", 0.0),
-            }
+            entry = dict(existing)
+            entry["chat_id"] = int(chat_id)
+            entry["title"] = conv.title
+            entry["last_sent_step_index"] = max(int(existing.get("last_sent_step_index", -1)), latest_idx)
+            entry["awaiting_reply"] = bool(existing.get("awaiting_reply", False))
+            entry["awaiting_confirmation"] = bool(pending and pending.get("blocking_ui"))
+            entry["pending_since"] = existing.get("pending_since", 0.0)
+            if pending is not None:
+                entry["last_confirmation_digest"] = _confirmation_digest(pending["kind"], pending["content"])
+            watched[conv.id] = entry
             state.setdefault("known_conversations", {})[conv.id] = conv.to_dict()
 
         self.store.update(_mut)
+        return pending
+
+    def _notify_pending_confirmation(self, chat_id: int, title: str, pending: dict[str, Any] | None) -> None:
+        if not pending:
+            return
+        self.tg.send_markdown(
+            chat_id,
+            pending["content"],
+            header_html=_build_header_html(title, str(pending.get("kind") or "ask_question")),
+        )
 
     def _mark_awaiting_reply(self, chat_id: int, conv_id: str, title: str, prompt: str) -> None:
         tr = resolve_best_transcript(self.config.app_data_dir, conv_id)
@@ -269,7 +410,7 @@ class TelegramBridgeBot:
             convs = self.bridge.list_conversations()
             target = self.bridge.resolve_conversation(prefix, convs)
             if target:
-                self._set_active_conversation(int(chat_id), target)
+                pending = self._set_active_conversation(int(chat_id), target)
                 self.tg.answer_callback_query(cb_id, f"Đã chuyển sang {target.title[:40]}")
                 self.tg.send_message(
                     int(chat_id),
@@ -278,6 +419,7 @@ class TelegramBridgeBot:
                     f"• Trạng thái: {self.bridge.get_conversation_state(target.id)}\n\n"
                     "Nhắn tin bình thường để gửi lệnh cho cuộc hội thoại này (hoặc gõ /last để xem câu trả lời mới nhất).",
                 )
+                self._notify_pending_confirmation(int(chat_id), target.title, pending)
             else:
                 self.tg.answer_callback_query(cb_id, "Không tìm thấy hội thoại.")
             return
@@ -412,13 +554,14 @@ class TelegramBridgeBot:
                 f"Không tìm thấy cuộc hội thoại khớp `{query}`. Dùng /bots hoặc /list để xem danh sách.",
             )
             return
-        self._set_active_conversation(chat_id, target)
+        pending = self._set_active_conversation(chat_id, target)
         self.tg.send_message(
             chat_id,
             f"✅ Đã chuyển sang: {target.title}\n"
             f"• ID: {target.id}\n"
             f"• Trạng thái: {self.bridge.get_conversation_state(target.id)}",
         )
+        self._notify_pending_confirmation(chat_id, target.title, pending)
 
     def _cmd_new(self, chat_id: int, prompt: str) -> None:
         if not prompt:
@@ -459,9 +602,18 @@ class TelegramBridgeBot:
             f"• Hội thoại đang chọn: {known.get('title') or active_id or 'Chưa chọn'}",
         ]
         if active_id:
+            tr = resolve_best_transcript(self.config.app_data_dir, active_id)
+            pending_conf = find_pending_confirmation(tr)
             lines.append(f"• Active ID: {active_id}")
             lines.append(f"• Trạng thái chạy: {self.bridge.get_conversation_state(active_id)}")
             lines.append(f"• Đang chờ phản hồi: {'Có' if watched.get('awaiting_reply') else 'Không'}")
+            lines.append(
+                f"• Đang chờ bạn xác nhận: {'⚠️ CÓ (' + pending_conf['kind'] + ')' if pending_conf else 'Không'}"
+            )
+            self.tg.send_message(chat_id, "\n".join(lines))
+            if pending_conf:
+                self._notify_pending_confirmation(chat_id, str(known.get("title") or active_id[:8]), pending_conf)
+            return
         self.tg.send_message(chat_id, "\n".join(lines))
 
     def _cmd_last(self, chat_id: int) -> None:
@@ -497,7 +649,12 @@ class TelegramBridgeBot:
             return
         md_parts: list[str] = []
         for item in turns:
-            prefix = "### 👤 Bạn" if item["role"] == "user" else "### 🤖 Agent"
+            if item["role"] == "user":
+                prefix = "### 👤 Bạn"
+            elif item["role"] == "confirmation":
+                prefix = "### ❓ Agent hỏi xác nhận"
+            else:
+                prefix = "### 🤖 Agent"
             snippet = item["text"]
             if len(snippet) > 750:
                 snippet = snippet[:750].rstrip() + "..."
@@ -532,6 +689,8 @@ class TelegramBridgeBot:
 
         known = (self.store.load().get("known_conversations") or {}).get(active_id) or {}
         title = str(known.get("title") or active_id[:8])
+        tr = resolve_best_transcript(self.config.app_data_dir, active_id)
+        blocking_conf = find_pending_confirmation(tr)
         self._mark_awaiting_reply(chat_id, active_id, title, prompt)
         self.tg.send_chat_action(chat_id, "typing")
 
@@ -545,21 +704,60 @@ class TelegramBridgeBot:
             self.tg.send_message(chat_id, f"❌ Gửi tới [{title}] thất bại:\n{res.get('error')}")
             return
 
+        if blocking_conf and blocking_conf.get("blocking_ui"):
+            def _mark_conf(st: dict[str, Any]) -> None:
+                w = (st.get("watched_conversations") or {}).get(active_id)
+                if w:
+                    w["awaiting_confirmation"] = True
+                    w["awaiting_reply"] = False
+                    w["last_confirmation_digest"] = _confirmation_digest(
+                        blocking_conf["kind"], blocking_conf["content"]
+                    )
+            self.store.update(_mark_conf)
+            self.tg.send_message(
+                chat_id,
+                f"⏳ Đã xếp hàng tin nhắn tới [{title}], nhưng cuộc hội thoại này đang bị chặn bởi hộp thoại xác nhận bên dưới:",
+            )
+            self._notify_pending_confirmation(chat_id, title, blocking_conf)
+            return
+
         self.tg.send_message(chat_id, f"⏳ Đã gửi tới [{title}]. Đang chờ Agent xử lý...")
 
     def _watcher_loop(self) -> None:
-        """Background loop sending typing indicator and delivering replies if hook didn't."""
+        """Background loop watching active & pending conversations for replies and confirmations."""
         while not self._stop_event.is_set():
             try:
                 state = self.store.load()
                 watched_map = state.get("watched_conversations") or {}
+                active_cids = set((state.get("active_conversation_by_chat") or {}).values())
+                candidate_cids = set(active_cids)
+                for cid, info in watched_map.items():
+                    if isinstance(info, dict) and (info.get("awaiting_reply") or info.get("awaiting_confirmation")):
+                        candidate_cids.add(cid)
+
                 now = time.time()
-                for cid, info in list(watched_map.items()):
-                    if not isinstance(info, dict) or not info.get("awaiting_reply"):
-                        continue
-                    chat_id = info.get("chat_id")
+                for cid in list(candidate_cids):
+                    info = watched_map.get(cid) if isinstance(watched_map.get(cid), dict) else {}
+                    chat_id = _resolve_target_chat_id(state, self.config, cid)
                     if not chat_id:
                         continue
+
+                    # If previously paused on blocking ask_question, detect when user answered on PC/Remote Control
+                    if info.get("awaiting_confirmation"):
+                        tr = resolve_best_transcript(self.config.app_data_dir, cid)
+                        still_pending = find_pending_confirmation(tr)
+                        if still_pending is None:
+                            def _resume_watch(st: dict[str, Any], target_cid: str = cid, ts: float = now) -> None:
+                                w = (st.get("watched_conversations") or {}).get(target_cid)
+                                if w:
+                                    w["awaiting_confirmation"] = False
+                                    w["awaiting_reply"] = True
+                                    w["pending_since"] = ts
+                            self.store.update(_resume_watch)
+                            info = dict(info)
+                            info["awaiting_confirmation"] = False
+                            info["awaiting_reply"] = True
+                            info["pending_since"] = now
 
                     delivered = deliver_conversation_reply(
                         self.config,
@@ -570,6 +768,9 @@ class TelegramBridgeBot:
                         mark_idle=False,
                     )
                     if delivered:
+                        continue
+
+                    if not info.get("awaiting_reply") or info.get("awaiting_confirmation"):
                         continue
 
                     pending_since = float(info.get("pending_since") or now)
@@ -590,7 +791,7 @@ class TelegramBridgeBot:
                             pass
                         continue
 
-                    # Keep Telegram 'typing...' indicator alive every ~4.5s
+                    # Keep Telegram 'typing...' indicator alive every ~4.5s while Agent works
                     if now - self._last_typing_sent.get(cid, 0.0) >= 4.5:
                         self.tg.send_chat_action(int(chat_id), "typing")
                         self._last_typing_sent[cid] = now

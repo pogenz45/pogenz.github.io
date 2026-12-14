@@ -16,9 +16,11 @@ from telegram_bridge_bot.formatting import (
     markdown_to_clean_plain,
     render_telegram_html_chunks,
 )
+from telegram_bridge_bot.hook_prompt import process_pre_tool_event
 from telegram_bridge_bot.hook_stop import process_stop_event
 from telegram_bridge_bot.sidecar_setup import (
     HOOK_NAME,
+    PROMPT_HOOK_NAME,
     install_sidecar_and_hook,
     merge_global_config,
     merge_hooks_config,
@@ -29,6 +31,7 @@ from telegram_bridge_bot.transcript_reader import (
     extract_latest_reply,
     extract_recent_turns,
     extract_user_request_text,
+    find_pending_confirmation,
 )
 
 
@@ -195,6 +198,7 @@ class TestTelegramBridge(unittest.TestCase):
             store = StateStore(cfg.state_path)
             tg = MagicMock()
             bridge = AgentBridge(cfg, store)
+            bridge.has_conversation_service_env = MagicMock(return_value=False)
             bridge.find_agentapi = MagicMock(return_value="C:/bin/agentapi.exe")
             bridge.send_message = MagicMock(return_value={"ok": True, "method": "agentapi"})
             bridge.create_conversation = MagicMock(
@@ -270,6 +274,8 @@ class TestTelegramBridge(unittest.TestCase):
             hooks = json.loads(Path(res["hooks_json"]).read_text(encoding="utf-8"))
             self.assertTrue(hooks[HOOK_NAME]["enabled"])
             self.assertIn("Stop", hooks[HOOK_NAME])
+            self.assertTrue(hooks[PROMPT_HOOK_NAME]["enabled"])
+            self.assertIn("PreToolUse", hooks[PROMPT_HOOK_NAME])
 
             # Ensure merge preserves pre-existing hooks too
             merged_hooks = merge_hooks_config({"other-hook": {"enabled": True}}, cfg.workspace_root)
@@ -358,6 +364,204 @@ class TestTelegramBridge(unittest.TestCase):
         # Clean plain fallback strips ugly file:/// and **
         plain = markdown_to_clean_plain("Xem **[a.py](file:///d:/a.py)**")
         self.assertEqual(plain, "Xem a.py")
+
+    def test_ask_question_and_pre_tool_hook_dedup_and_resume(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            cfg = _make_config(tmp)
+            store = StateStore(cfg.state_path)
+            tg = MagicMock()
+
+            cid = "f35a1e12-0c69-4cc7-abc2-339476c259ae"
+            logs_dir = cfg.app_data_dir / "brain" / cid / ".system_generated" / "logs"
+            logs_dir.mkdir(parents=True, exist_ok=True)
+            tr_full = logs_dir / "transcript_full.jsonl"
+
+            questions = [
+                {
+                    "question": "Bạn muốn triển khai theo chế độ nào?",
+                    "is_multi_select": False,
+                    "options": [
+                        "(Recommended) Chạy DRY-RUN trước khi bật --live",
+                        "Bật --live ngay lập tức",
+                    ],
+                }
+            ]
+            step_123 = {
+                "step_index": 123,
+                "source": "MODEL",
+                "type": "PLANNER_RESPONSE",
+                "status": "DONE",
+                "created_at": "2026-12-11T03:16:25Z",
+                "model": "gemini-4",
+                "tool_calls": [{"name": "ask_question", "args": {"questions": questions}}],
+            }
+            tr_full.write_text(json.dumps(step_123, ensure_ascii=False) + "\n", encoding="utf-8")
+
+            # Pending confirmation detected even though `content` is completely absent
+            pending = find_pending_confirmation(tr_full)
+            self.assertIsNotNone(pending)
+            self.assertEqual(pending["kind"], "ask_question")
+            self.assertIn("⭐ **(Đề xuất)** Chạy DRY-RUN", pending["content"])
+
+            latest = extract_latest_reply(tr_full, after_step_index=-1, require_final=True)
+            self.assertIsNotNone(latest)
+            self.assertEqual(latest["kind"], "ask_question")
+            self.assertEqual(latest["step_index"], 123)
+
+            # History includes confirmation turn
+            turns = extract_recent_turns(tr_full, limit=3)
+            self.assertEqual(len(turns), 1)
+            self.assertEqual(turns[0]["role"], "confirmation")
+
+            # Mark conversation active for owner
+            store.update(lambda st: st["active_conversation_by_chat"].__setitem__("5109801583", cid))
+
+            # 1) PreToolUse hook fires instantaneously and delivers ask_question to Telegram
+            hook_res = process_pre_tool_event(
+                {
+                    "conversationId": cid,
+                    "transcriptPath": str(logs_dir / "transcript.jsonl"),
+                    "stepIdx": 124,
+                    "toolCall": {
+                        "id": "call_ask_1",
+                        "name": "ask_question",
+                        "args": {"questions": questions},
+                    },
+                },
+                config=cfg,
+                store=store,
+                tg=tg,
+            )
+            self.assertTrue(hook_res["sent"])
+            self.assertEqual(tg.send_markdown.call_count, 1)
+            self.assertIn("Cần bạn xác nhận", tg.send_markdown.call_args.kwargs.get("header_html", ""))
+
+            # 2) Watcher reading transcript step 123 right after must NOT double-send (digest dedup!)
+            dup_sent = deliver_conversation_reply(cfg, store, tg, cid, require_final=True, mark_idle=False)
+            self.assertFalse(dup_sent)
+            self.assertEqual(tg.send_markdown.call_count, 1)
+
+            # 3) User answers on PC -> GENERIC DONE + subsequent PLANNER_RESPONSE arrives -> delivered cleanly!
+            step_124 = {
+                "step_index": 124,
+                "source": "MODEL",
+                "type": "GENERIC",
+                "status": "DONE",
+                "content": "A1: Chạy DRY-RUN trước khi bật --live",
+            }
+            step_125 = {
+                "step_index": 125,
+                "source": "MODEL",
+                "type": "PLANNER_RESPONSE",
+                "status": "DONE",
+                "content": "Đã nhận xác nhận, bắt đầu triển khai DRY-RUN ngay!",
+            }
+            with tr_full.open("a", encoding="utf-8") as fh:
+                fh.write(json.dumps(step_124, ensure_ascii=False) + "\n")
+                fh.write(json.dumps(step_125, ensure_ascii=False) + "\n")
+
+            self.assertIsNone(find_pending_confirmation(tr_full))
+            after_sent = deliver_conversation_reply(cfg, store, tg, cid, require_final=True, mark_idle=True)
+            self.assertTrue(after_sent)
+            self.assertEqual(tg.send_markdown.call_count, 2)
+            self.assertIn("bắt đầu triển khai DRY-RUN", tg.send_markdown.call_args[0][1])
+
+    def test_artifact_request_feedback_confirmation_and_switch_alert(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            cfg = _make_config(tmp)
+            store = StateStore(cfg.state_path)
+            tg = MagicMock()
+            bridge = AgentBridge(cfg, store)
+            bridge.has_conversation_service_env = MagicMock(return_value=False)
+
+            cid = "11111111-2222-3333-4444-555555555555"
+            bridge.register_known_conversation(cid, "Bot_custom_video_creator", run_state="RUN_STATE_IDLE")
+            store.update(lambda st: st["active_conversation_by_chat"].__setitem__("5109801583", cid))
+
+            # Regular write_file without RequestFeedback -> ignored by PreToolUse hook
+            res_plain = process_pre_tool_event(
+                {
+                    "conversationId": cid,
+                    "toolCall": {
+                        "id": "w1",
+                        "name": "write_file",
+                        "args": {"Path": "d:/foo.py", "Content": "print(1)"},
+                    },
+                },
+                config=cfg,
+                store=store,
+                tg=tg,
+            )
+            self.assertFalse(res_plain["sent"])
+            self.assertEqual(tg.send_markdown.call_count, 0)
+
+            # Plan artifact write_file WITH RequestFeedback=True -> forwarded to Telegram!
+            res_fb = process_pre_tool_event(
+                {
+                    "conversationId": cid,
+                    "toolCall": {
+                        "id": "w2",
+                        "name": "write_file",
+                        "args": {
+                            "Path": "C:/brain/implementation_plan.md",
+                            "Content": "# Plan",
+                            "ArtifactMetadata": {
+                                "RequestFeedback": True,
+                                "UserFacing": True,
+                                "Summary": "Kế hoạch dựng 3 video thử nghiệm trước khi chạy thật.",
+                            },
+                        },
+                    },
+                },
+                config=cfg,
+                store=store,
+                tg=tg,
+            )
+            self.assertTrue(res_fb["sent"])
+            self.assertEqual(res_fb["kind"], "artifact_feedback")
+            self.assertEqual(tg.send_markdown.call_count, 1)
+            self.assertIn("implementation_plan.md", tg.send_markdown.call_args[0][1])
+
+            # Switching to a conversation with an unanswered ask_question surfaces it immediately
+            cid2 = "22222222-3333-4444-5555-666666666666"
+            bridge.register_known_conversation(cid2, "Bot_tiktok_ai_trend_radar", run_state="RUN_STATE_RUNNING")
+            logs2 = cfg.app_data_dir / "brain" / cid2 / ".system_generated" / "logs"
+            logs2.mkdir(parents=True, exist_ok=True)
+            (logs2 / "transcript_full.jsonl").write_text(
+                json.dumps(
+                    {
+                        "step_index": 7,
+                        "source": "MODEL",
+                        "type": "PLANNER_RESPONSE",
+                        "status": "DONE",
+                        "tool_calls": [
+                            {
+                                "name": "ask_question",
+                                "args": {
+                                    "questions": [
+                                        {
+                                            "question": "Xác nhận chạy ngay không?",
+                                            "options": ["(Recommended) Có", "Không"],
+                                            "is_multi_select": False,
+                                        }
+                                    ]
+                                },
+                            }
+                        ],
+                    },
+                    ensure_ascii=False,
+                )
+                + "\n",
+                encoding="utf-8",
+            )
+            bot = TelegramBridgeBot(cfg, store=store, tg=tg, bridge=bridge)
+            bot.handle_update(
+                {"message": {"from": {"id": 5109801583}, "chat": {"id": 5109801583}, "text": "/switch trend"}}
+            )
+            self.assertEqual(tg.send_markdown.call_count, 2)
+            self.assertIn("Xác nhận chạy ngay không?", tg.send_markdown.call_args[0][1])
 
 
 if __name__ == "__main__":

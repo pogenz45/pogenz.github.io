@@ -12,6 +12,7 @@ from .config import BridgeConfig
 
 SIDECAR_DISPLAY_NAME = "Telegram Bridge (AI_video_tiktok)"
 HOOK_NAME = "telegram-bridge-stop-notify"
+PROMPT_HOOK_NAME = "telegram-bridge-confirmation-notify"
 
 
 def resolve_python_executable(workspace_root: Path) -> str:
@@ -75,9 +76,10 @@ def merge_hooks_config(
     workspace_root: Path,
     python_exe: str | None = None,
 ) -> dict[str, Any]:
-    """Additively register the `Stop` hook in .agents/hooks.json without touching other hooks."""
+    """Additively register `Stop` and `PreToolUse` confirmation hooks in .agents/hooks.json."""
     py = (python_exe or resolve_python_executable(workspace_root)).replace("\\", "/")
-    hook_script = (workspace_root / "telegram_bridge_bot" / "hook_stop.py").as_posix()
+    stop_script = (workspace_root / "telegram_bridge_bot" / "hook_stop.py").as_posix()
+    prompt_script = (workspace_root / "telegram_bridge_bot" / "hook_prompt.py").as_posix()
     updated = json.loads(json.dumps(existing)) if isinstance(existing, dict) else {}
     updated[HOOK_NAME] = {
         "enabled": True,
@@ -86,10 +88,25 @@ def merge_hooks_config(
                 "hooks": [
                     {
                         "type": "command",
-                        "command": f'"{py}" "{hook_script}"',
+                        "command": f'"{py}" "{stop_script}"',
                         "timeout": 15,
                     }
                 ]
+            }
+        ],
+    }
+    updated[PROMPT_HOOK_NAME] = {
+        "enabled": True,
+        "PreToolUse": [
+            {
+                "matcher": "ask_question|write_file|edit_file",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": f'"{py}" "{prompt_script}"',
+                        "timeout": 15,
+                    }
+                ],
             }
         ],
     }
@@ -169,10 +186,12 @@ def inspect_installation(
             pass
 
     hook_registered = False
+    prompt_hook_registered = False
     if hooks_json_path.is_file():
         try:
             hcfg = json.loads(hooks_json_path.read_text(encoding="utf-8"))
             hook_registered = bool((hcfg.get(HOOK_NAME) or {}).get("enabled", False))
+            prompt_hook_registered = bool((hcfg.get(PROMPT_HOOK_NAME) or {}).get("enabled", False))
         except (OSError, json.JSONDecodeError):
             pass
 
@@ -182,5 +201,6 @@ def inspect_installation(
         "sidecar_enabled_in_config": sidecar_enabled,
         "sidecar_project_id": sidecar_project_id,
         "stop_hook_registered": hook_registered,
+        "prompt_hook_registered": prompt_hook_registered,
         "stop_hook_path": str(hooks_json_path),
     }

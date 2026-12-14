@@ -6,7 +6,7 @@ Nhánh độc lập 100% (zero-impact, thuần chuẩn Python không cần cài 
 1. **Telegram → Antigravity:** Chạy dạng **Antigravity Sidecar** (`~/.gemini/config/sidecars/telegram_bridge/sidecar.json`), gọi trực tiếp CLI `agentapi`:
    - `agentapi new-conversation -- <prompt>` (tạo hội thoại mới trong đúng `projectId`)
    - `agentapi send-message <conversation_id> <prompt>` (gửi tiếp vào hội thoại đang chọn)
-2. **Antigravity → Telegram:** Kết hợp **Hook `Stop`** (`.agents/hooks.json` → `hook_stop.py`) và bộ theo dõi `transcript_full.jsonl` nền, tự chống gửi trùng theo `step_index` và tự chia nhỏ tin nhắn dài `<= 3900` ký tự.
+2. **Antigravity → Telegram:** Kết hợp **Hook `Stop`** (`hook_stop.py`), **Hook `PreToolUse`** (`hook_prompt.py` cho `ask_question` & `ArtifactMetadata.RequestFeedback`) và bộ theo dõi `transcript_full.jsonl` nền, tự chống gửi trùng theo `step_index` + digest và tự định dạng sang Telegram HTML chia nhỏ `<= 3900` ký tự.
 3. **Bảo mật:** Khóa cứng danh sách `TELEGRAM_ALLOWED_USER_IDS`; mọi tài khoản ngoài whitelist đều bị từ chối im lặng. Tệp `telegram_bridge_bot/.env` được khóa trong `.gitignore`.
 
 ## Các lệnh trên Telegram
