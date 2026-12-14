@@ -22,7 +22,7 @@
   "timezone": "Asia/Ho_Chi_Minh",
   "is_ai_generated": true,
   "normalize_video": false,
-  "dry_run": true,
+  "dry_run": false,
   "target_channels": [
     "tiktok_3"
   ],

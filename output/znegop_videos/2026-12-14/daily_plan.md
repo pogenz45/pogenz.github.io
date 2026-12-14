@@ -8,8 +8,8 @@
 
 | Slot | Giờ hẹn | Engine | Điểm Radar | Rubric | Trạng thái | Tiêu đề Việt hóa |
 |---|---|---|---|---:|---|---|
-| `morning` | `09:00` | `google_flow_ultra` | `82.7` | **100/100** | `DRY_RUN_READY` | Cải tạo & Xây dựng AI Timelapse siêu mượt (lấy cảm hứng 1.2 triệu view): Abandoned Farmhouse to Dream Home! 🏡 |
-| `evening` | `20:00` | `google_flow_ultra` | `75.1` | **93/100** | `DRY_RUN_READY` | POV Điện ảnh AI: Xuyên không về đêm hội đèn lồng Thăng Long 1010 |
+| `morning` | `09:00` | `google_flow_ultra` | `82.7` | **100/100** | `SCHEDULED_LIVE` | Cải tạo & Xây dựng AI Timelapse siêu mượt (lấy cảm hứng 1.2 triệu view): Abandoned Farmhouse to Dream Home! 🏡 |
+| `evening` | `20:00` | `google_flow_ultra` | `75.1` | **93/100** | `SCHEDULED_LIVE` | POV Điện ảnh AI: Xuyên không về đêm hội đèn lồng Thăng Long 1010 |
 
 ### Slot `MORNING` (`09:00`) — Cải tạo & Xây dựng AI Timelapse siêu mượt (lấy cảm hứng 1.2 triệu view): Abandoned Farmhouse to Dream Home! 🏡
 - **Thư mục:** `D:\Project\AI_video_tiktok\output\znegop_videos\2026-12-14\morning_abandoned_farmhouse_to_dream_home_re`

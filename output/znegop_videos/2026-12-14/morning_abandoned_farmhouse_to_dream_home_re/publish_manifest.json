@@ -18,11 +18,11 @@
     "znegopstudio"
   ],
   "video_cover_timestamp_ms": 60,
-  "scheduled_at": "2026-12-14T09:00:00",
+  "scheduled_at": "2026-12-14T09:59:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "is_ai_generated": true,
   "normalize_video": false,
-  "dry_run": true,
+  "dry_run": false,
   "target_channels": [
     "tiktok_3"
   ],
@@ -37,7 +37,7 @@
         "znegopstudio"
       ],
       "video_cover_timestamp_ms": 60,
-      "scheduled_at": "2026-12-14T09:00:00"
+      "scheduled_at": "2026-12-14T09:59:00"
     }
   }
 }
