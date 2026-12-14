@@ -57,7 +57,7 @@ def build_upgrade_blueprint(
         ]
         studio_cmd = (
             "Dùng skill `.agents/skills/ai-miniature-construction-asmr/SKILL.md` + Google Flow Ultra "
-            "(Nano Banana 2.1 `0` credit + Omni 1.2 Flash 720p 10s / Veo 3.1 - Lite 8s, nối Start/End Frame)."
+            "(Nano Banana 3.0 keyframe + Omni 1.2 Flash 720p 10s / Veo 3.1 - Lite 8s, nối Start/End Frame)."
         )
         poll_ideas = [
             "Tập sau bạn muốn mình xây (1) Nhà gỗ bên suối hay (2) Hầm trú ẩn dưới lòng đất? Comment số 1 hoặc 2!",
@@ -79,7 +79,7 @@ def build_upgrade_blueprint(
     elif scored.archetype == "ai_daily_life_family":
         hook_upgrades = [
             "0.0–2.0s: Vào thẳng tình huống đời thường VN gây sốc nhẹ hoặc cười ngay câu thoại đầu tiên, khung hình 9:16 sạch 0 chữ banner.",
-            "Khóa nhất quán khuôn mặt + trang phục bằng bộ ảnh tham chiếu `Nano Banana 2.1` (`0` credit) trước khi gen video.",
+            "Khóa nhất quán khuôn mặt + trang phục bằng bộ ảnh tham chiếu `Nano Banana 3.0` trước khi gen video.",
             "Cài một tình tiết 'đời quá thật' khiến người xem muốn tag vợ/chồng/bạn thân vào xác nhận.",
         ]
         studio_cmd = (

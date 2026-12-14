@@ -22,7 +22,7 @@ DEFAULT_USER_AGENT = "AI_Video_TikTok_TrendRadar/0.1 (+https://github.com/local-
 FORMAT_STUDIO_MAP: dict[str, dict[str, str | int]] = {
     "miniature_asmr_timelapse": {
         "label": "AI Miniature Construction ASMR / Timelapse",
-        "studio": "Google Flow Ultra — Mini Build ASMR / House X5 Timelapse Studio (Nano Banana 2.1 + Omni 1.2 Flash / Veo 3.1 - Lite)",
+        "studio": "Google Flow Ultra — Mini Build ASMR / House X5 Timelapse Studio (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite)",
         "skill": ".agents/skills/ai-miniature-construction-asmr/SKILL.md",
         "replicability_score": 15,
     },
@@ -40,13 +40,13 @@ FORMAT_STUDIO_MAP: dict[str, dict[str, str | int]] = {
     },
     "impossible_asmr_visual": {
         "label": "Impossible AI ASMR / Crystal / Oddly Satisfying",
-        "studio": "Google Flow Ultra (Nano Banana 2.1 keyframe + Veo 3.1 - Lite / Omni 1.2 Flash native ASMR audio)",
+        "studio": "Google Flow Ultra (Nano Banana 3.0 keyframe + Veo 3.1 - Lite / Omni 1.2 Flash native ASMR audio)",
         "skill": ".agents/skills/ai-miniature-construction-asmr/SKILL.md",
         "replicability_score": 14,
     },
     "pov_history_cinema_ai": {
         "label": "POV History / Cinematic AI Micro-Story",
-        "studio": "Google Flow Ultra (Nano Banana 2.1 + Veo 3.1 - Lite / Omni 1.2 Flash) + custom_video_bot narration",
+        "studio": "Google Flow Ultra (Nano Banana 3.0 + Veo 3.1 - Lite / Omni 1.2 Flash) + custom_video_bot narration",
         "skill": ".agents/skills/ai-daily-life-family-video/SKILL.md",
         "replicability_score": 13,
     },

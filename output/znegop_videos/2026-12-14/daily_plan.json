@@ -1,0 +1,449 @@
+{
+  "run_date": "2026-12-14",
+  "generated_at": "2026-12-14 08:44:00",
+  "radar_source_path": "D:\\Project\\AI_video_tiktok\\output\\tiktok_trend_radar\\daily_radar_2026-12-14.json",
+  "mode": "hybrid",
+  "channel_key": "tiktok_3",
+  "channel_handle": "@znegop.studio",
+  "daily_limit": 2,
+  "episodes": [
+    {
+      "slot": "morning",
+      "scheduled_time": "09:00",
+      "scheduled_at_iso": "2026-12-14T09:00:00",
+      "slug": "morning_what_if_you_were_born_in_indonesia_s",
+      "engine_track": "local_remotion",
+      "status": "DRY_RUN_READY",
+      "source_item_id": "yt_api:J3PewuWvMIw",
+      "source_title": "What If You Were Born in Indonesia? 🇮🇩 #shorts #viral #indonesia #animation",
+      "source_url": "https://www.youtube.com/watch?v=J3PewuWvMIw",
+      "source_platform": "youtube_api",
+      "source_author": "Stick Verse",
+      "source_archetype": "stickman_what_if_story",
+      "source_archetype_label": "Stickman What-If / Survival / History Storytelling",
+      "radar_score": 85.2,
+      "vn_saturation_level": "unknown",
+      "title_vi": "Giả thuyết gây sốc 169 nghìn view: What If You Were Born in Indonesia? 🇮🇩",
+      "hook_top_pill": "GIẢ THUYẾT ĐANG GÂY BÃO TOÀN CẦU",
+      "hook_bottom_pill": "NẾU CHUYỆN NÀY XẢY RA THẬT TRONG 24 GIỜ?",
+      "tiktok_caption": "Bóc tách giả thuyết What If You Were Born in Indonesia? 🇮🇩 đang đạt 169 nghìn view — bạn chọn (1) hay (2)?",
+      "hashtags": [
+        "giathuyet",
+        "khamphakhoahoc",
+        "tuongtuong",
+        "kechuyen60s",
+        "znegopstudio"
+      ],
+      "comment_poll_cta": "Nếu được chọn ngay lúc này, bạn chọn (1) Trải nghiệm thử 24 giờ hay (2) Từ chối tuyệt đối?",
+      "voice_profile": "vi-VN-NamMinhNeural (+14%)",
+      "upgrade_matrix_5_axes": [
+        {
+          "axis": "1. Siết Hook 0–3s (Chặn lướt ngay cả khi tắt tiếng)",
+          "original_gap": "Bản gốc thường mất 2–3 giây đầu để nhập đề hoặc thiếu chữ neo/mỏ neo thị giác cho người tắt tiếng.",
+          "better_version_plan": "0.0–2.5s: Đập thẳng con số/giới hạn sốc ('10x phản xạ', '72 giờ phòng trắng', '1 triệu/bước') + Cover Poster 0.20s."
+        },
+        {
+          "axis": "2. Nâng cấp Hình ảnh, Khóa DNA & Safe Zone",
+          "original_gap": "Dễ biến dạng nhân vật/bối cảnh giữa các cảnh hoặc bị đè Safe Zone TikTok (mép phải 18%, đáy 25%).",
+          "better_version_plan": "Chèn 0.42s khoảng lặng tuyệt đối ngay trước cú Twist ở cảnh 5 (1.45x payoff) để đẩy tỷ lệ xem hết. Giữ sạch vùng an toàn TikTok (mép phải >= 18%, đáy >= 25%), độ phân giải chuẩn 9:16."
+        },
+        {
+          "axis": "3. Kịch bản, Twist & Bản địa hóa Chống trùng lặp",
+          "original_gap": "Bản gốc thường là clip AI ngắn cụt 8–10s thiếu cú ngoặt (Twist) hoặc chưa bản địa hóa đúng ngữ cảnh Việt Nam.",
+          "better_version_plan": "Không copy nguyên bản: đổi bối cảnh/nhân vật sang ngữ cảnh mới, thêm Pattern Interrupt trước mốc 45% và cài 1 cú Twist ở 20% cuối."
+        },
+        {
+          "axis": "4. Âm thanh & Nhịp dựng (-14 LUFS)",
+          "original_gap": "Bản gốc thường âm lượng không đều, nhạc nền át thoại/ASMR hoặc nhịp nghỉ chậm gây tụt retention.",
+          "better_version_plan": "Chuẩn hóa âm lượng -14 LUFS; nếu có thuyết minh dùng giọng Nam miền Nam `vi-VN-NamMinhNeural` (+14%) hoặc giữ ASMR thuần sắc nét."
+        },
+        {
+          "axis": "5. Khai thác Comment gốc thành Phễu Tương tác",
+          "original_gap": "Bản gốc kết cụt, bỏ lỡ đòn bẩy kéo Comment/Save tự nhiên ở 3 giây cuối.",
+          "better_version_plan": "Cài CTA cụ thể 1 chạm: Nếu là bạn, bạn chọn (1) Nhận năng lực nhưng mất ký ức hay (2) Từ chối? Bình luận nhiều like nhất làm ngay Phần 2! + dùng đúng 4–5 hashtag ngách sạch (cấm #xuhuong/#viral/#fyp)."
+        }
+      ],
+      "script_beats": [
+        {
+          "index": 1,
+          "label": "Hook 0-3s",
+          "card_style": "hook_release",
+          "banner_top": "GIẢ THUYẾT ĐANG GÂY BÃO TOÀN CẦU",
+          "banner_bottom": "NẾU CHUYỆN NÀY XẢY RA THẬT TRONG 24 GIỜ?",
+          "card_title": "What If You Were Born in Indonesia? 🇮🇩",
+          "card_subtitle": "Đạt 169 nghìn lượt xem vì đánh trúng trí tò mò",
+          "callout_badge": "BREAKOUT 17X",
+          "bullets": [
+            "Hơn 169 nghìn người đã dừng lại vì câu hỏi mở đầu cực gắt",
+            "Đừng vội chọn phe trước khi biết cái giá thật ở cuối clip"
+          ],
+          "red_flash": false,
+          "narration": "Một câu hỏi giả định trong What If You Were Born in Indonesia? 🇮🇩 vừa thu về 169 nghìn lượt xem vì quá cuốn. Thoạt nghe tưởng đơn giản, nhưng hậu quả sau hai mươi bốn giờ lại đảo lộn mọi dự đoán.",
+          "sfx_cue": "whoosh_pop"
+        },
+        {
+          "index": 2,
+          "label": "3 Cấp leo thang",
+          "card_style": "comparison",
+          "banner_top": "GIỜ ĐẦU TIÊN VS SAU 24 GIỜ",
+          "banner_bottom": "CÀNG VỀ SAU CÀNG KHÓ LƯỜNG",
+          "card_title": "DIỄN BIẾN LEO THANG 3 GIAI ĐOẠN",
+          "card_subtitle": "Từ phấn khích sang áp lực cực đại",
+          "callout_badge": "PATTERN INTERRUPT",
+          "bullets": [
+            "Giờ thứ 1 -> Cảm giác mới lạ, mọi thứ đều nằm trong tầm kiểm soát",
+            "Giờ thứ 12 -> Quy luật cũ phá vỡ, hệ quả dây chuyền bắt đầu lộ rõ",
+            "Giờ thứ 24 -> Xuất hiện biến số không ai lường trước được"
+          ],
+          "red_flash": true,
+          "narration": "Ở giờ đầu tiên, đa số đều nghĩ mình sẽ thích nghi cực nhanh và tận dụng lợi thế. Nhưng sang giờ thứ mười hai, hiệu ứng dây chuyền bùng phát khiến mọi tính toán ban đầu sụp đổ.",
+          "sfx_cue": "glitch_alert"
+        },
+        {
+          "index": 3,
+          "label": "Góc nhìn dữ liệu",
+          "card_style": "game_grid",
+          "banner_top": "4 SỰ THẬT ÍT NGƯỜI BIẾT",
+          "banner_bottom": "PHÂN TÍCH THEO GÓC NHÌN KHOA HỌC",
+          "card_title": "ĐIỀU GÌ THỰC SỰ XẢY RA?",
+          "card_subtitle": "Đối chiếu dữ liệu thực tế & tâm lý",
+          "callout_badge": "DATA PROOF",
+          "bullets": [
+            "1. Ngưỡng chịu đựng|Cơ thể và tâm lý đều có giới hạn cứng",
+            "2. Chi phí ẩn|Mỗi lợi thế lớn đều đi kèm cái giá tương xứng",
+            "3. Hiệu ứng đám đông|Xã hội phản ứng nhanh hơn ta nghĩ",
+            "4. Cú ngoặt cuối|Lựa chọn an toàn nhất chưa chắc là đúng nhất"
+          ],
+          "red_flash": false,
+          "narration": "Nếu đặt lên bàn cân thực tế, có bốn rào cản lớn nhất: giới hạn thích nghi sinh học, cái giá ẩn đi kèm, phản ứng dây chuyền của đám đông và một cú ngoặt đảo ngược toàn bộ lợi thế ban đầu.",
+          "sfx_cue": "tick_pop"
+        },
+        {
+          "index": 4,
+          "label": "Cú ngoặt & Bài học",
+          "card_style": "steps_guide",
+          "banner_top": "CÁI GIÁ THẬT Ở PHÚT CUỐI",
+          "banner_bottom": "BẠN CÓ CÒN MUỐN ĐÁNH ĐỔI KHÔNG?",
+          "card_title": "3 ĐIỀU KHIẾN 80% NGƯỜI ĐỔI Ý",
+          "card_subtitle": "Góc nhìn bất ngờ ở đoạn kết",
+          "callout_badge": "PLOT TWIST",
+          "bullets": [
+            "1. Lợi thế ban đầu biến thành áp lực liên tục không lối thoát",
+            "2. Không thể quay lại trạng thái bình thường như trước",
+            "3. Người thắng cuộc là người biết dừng đúng lúc"
+          ],
+          "red_flash": false,
+          "narration": "Cú ngoặt lớn nhất là khi bạn nhận ra thứ tưởng là siêu lợi thế lại trở thành chiếc lồng khóa chặt chính mình. Đó là lý do gần tám mươi phần trăm người xem đã đổi lựa chọn ở giây cuối.",
+          "sfx_cue": "chime_soft"
+        },
+        {
+          "index": 5,
+          "label": "Comment Poll CTA",
+          "card_style": "comment_cta",
+          "banner_top": "TỚI LƯỢT BẠN QUYẾT ĐỊNH",
+          "banner_bottom": "CHỌN SỐ 1 HOẶC 2 BÊN DƯỚI",
+          "card_title": "BẠN CHỌN PHE NÀO?",
+          "card_subtitle": "Bình luận nhiều like nhất làm ngay Phần 2",
+          "callout_badge": "POLL (1) VS (2)",
+          "bullets": [
+            "(1) Dám thử trải nghiệm 24 giờ cho biết",
+            "(2) Từ chối tuyệt đối để giữ cuộc sống bình thường"
+          ],
+          "red_flash": false,
+          "narration": "Nếu được chọn ngay lúc này, bạn chọn (1) Trải nghiệm thử 24 giờ hay (2) Từ chối tuyệt đối? Bình luận số bạn chọn để mình làm tiếp Phần hai trên Znegop Studio nhé!",
+          "sfx_cue": "outro_hit"
+        }
+      ],
+      "flow_kit": null,
+      "rubric": {
+        "criteria": [
+          {
+            "name": "1. Hook 0–3s & 2-Tier Visual Anchor",
+            "max_score": 25,
+            "score": 25,
+            "notes": "2-tier=True, câu mở 13 từ."
+          },
+          {
+            "name": "2. Giá trị & 5 Trục Beat-the-Original",
+            "max_score": 20,
+            "score": 20,
+            "notes": "5 trục nâng cấp, 5 nhịp."
+          },
+          {
+            "name": "3. Cấu trúc Pattern Interrupt / Flow Chain",
+            "max_score": 20,
+            "score": 20,
+            "notes": "Track=local_remotion."
+          },
+          {
+            "name": "4. Kỹ thuật Safe Zone, Model chuẩn & Audio",
+            "max_score": 15,
+            "score": 15,
+            "notes": "Image=Remotion v4, Voice=vi-VN-NamMinhNeural (+14%)."
+          },
+          {
+            "name": "5. Poll (1) vs (2), Caption & Hashtag sạch",
+            "max_score": 20,
+            "score": 20,
+            "notes": "5 hashtag sạch, caption 23 từ."
+          }
+        ],
+        "total_score": 100,
+        "fatal_errors": [],
+        "checks": {
+          "has_two_tier_hook": true,
+          "has_5_axes_upgrade": true,
+          "clean_tiktok_caption": true,
+          "clean_4_5_hashtags": true,
+          "model_compliance": true
+        },
+        "passed": true
+      },
+      "output_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_what_if_you_were_born_in_indonesia_s",
+      "brief_json_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_what_if_you_were_born_in_indonesia_s\\brief.json",
+      "flow_prompts_md_path": "",
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_what_if_you_were_born_in_indonesia_s\\morning_what_if_you_were_born_in_indonesia_s.mp4",
+      "video_sha256": "b72f3e965b038be43a36a5aed78c12ab6d035660de80c075e515da0ea65208cd",
+      "manifest_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_what_if_you_were_born_in_indonesia_s\\publish_manifest.json",
+      "extra": {
+        "selection_reason": "Slot Sáng (09:00) — Tự động dựng cục bộ $0 (Remotion v4) ngay lúc 07:45",
+        "custom_video_bot_rubric_score": 98,
+        "custom_video_bot_rubric_passed": true
+      }
+    },
+    {
+      "slot": "evening",
+      "scheduled_time": "20:00",
+      "scheduled_at_iso": "2026-12-14T20:00:00",
+      "slug": "evening_abandoned_farmhouse_to_dream_home_re",
+      "engine_track": "google_flow_ultra",
+      "status": "PENDING_FLOW_GEN",
+      "source_item_id": "yt_api:3hQEkWxjRpk",
+      "source_title": "Abandoned Farmhouse to Dream Home! 🏡✨ Renovation farmhouse | Timelapse",
+      "source_url": "https://www.youtube.com/shorts/3hQEkWxjRpk",
+      "source_platform": "youtube_api",
+      "source_author": "Mono Build",
+      "source_archetype": "miniature_asmr_timelapse",
+      "source_archetype_label": "AI Miniature Construction ASMR / Timelapse",
+      "radar_score": 82.7,
+      "vn_saturation_level": "unknown",
+      "title_vi": "Cải tạo & Xây dựng AI Timelapse siêu mượt (lấy cảm hứng 1.2 triệu view): Abandoned Farmhouse to Dream Home! 🏡",
+      "hook_top_pill": "TỪ PHẾ TÍCH → KHÔNG GIAN MƠ ƯỚC",
+      "hook_bottom_pill": "TIMELAPSE AI ASMR SIÊU MƯỢT (NANO BANANA 3.0)",
+      "tiktok_caption": "Biến phế tích thành không gian mơ ước chỉ trong 45s ASMR — bạn chọn (1) hay (2) cho tập sau?",
+      "hashtags": [
+        "mohinhmini",
+        "xaydungmini",
+        "timelapseai",
+        "asmrthugian",
+        "znegopstudio"
+      ],
+      "comment_poll_cta": "Tập sau bạn muốn mình cải tạo (1) Nhà gỗ bên suối hay (2) Căn hộ gác mái giữa rừng thông?",
+      "voice_profile": "Native ASMR / Flow Audio (-14 LUFS)",
+      "upgrade_matrix_5_axes": [
+        {
+          "axis": "1. Siết Hook 0–3s (Chặn lướt ngay cả khi tắt tiếng)",
+          "original_gap": "Bản gốc thường mất 2–3 giây đầu để nhập đề hoặc thiếu chữ neo/mỏ neo thị giác cho người tắt tiếng.",
+          "better_version_plan": "0.0–1.5s: Mở ngay khung cảnh đổ nát/trống trơn đối lập mạnh với công trình cuối (Before vs After flash 0.4s)."
+        },
+        {
+          "axis": "2. Nâng cấp Hình ảnh, Khóa DNA & Safe Zone",
+          "original_gap": "Dễ biến dạng nhân vật/bối cảnh giữa các cảnh hoặc bị đè Safe Zone TikTok (mép phải 18%, đáy 25%).",
+          "better_version_plan": "Khóa góc máy tĩnh 45° + 2–3 mỏ neo vật lý cố định (cây nhỏ, tảng đá, dòng suối) để khung hình siêu mượt không rung. Giữ sạch vùng an toàn TikTok (mép phải >= 18%, đáy >= 25%), độ phân giải chuẩn 9:16."
+        },
+        {
+          "axis": "3. Kịch bản, Twist & Bản địa hóa Chống trùng lặp",
+          "original_gap": "Bản gốc thường là clip AI ngắn cụt 8–10s thiếu cú ngoặt (Twist) hoặc chưa bản địa hóa đúng ngữ cảnh Việt Nam.",
+          "better_version_plan": "Không copy nguyên bản: đổi bối cảnh/nhân vật sang ngữ cảnh mới, thêm Pattern Interrupt trước mốc 45% và cài 1 cú Twist ở 20% cuối."
+        },
+        {
+          "axis": "4. Âm thanh & Nhịp dựng (-14 LUFS)",
+          "original_gap": "Bản gốc thường âm lượng không đều, nhạc nền át thoại/ASMR hoặc nhịp nghỉ chậm gây tụt retention.",
+          "better_version_plan": "Chuẩn hóa âm lượng -14 LUFS; nếu có thuyết minh dùng giọng Nam miền Nam `vi-VN-NamMinhNeural` (+14%) hoặc giữ ASMR thuần sắc nét."
+        },
+        {
+          "axis": "5. Khai thác Comment gốc thành Phễu Tương tác",
+          "original_gap": "Bản gốc kết cụt, bỏ lỡ đòn bẩy kéo Comment/Save tự nhiên ở 3 giây cuối.",
+          "better_version_plan": "Cài CTA cụ thể 1 chạm: Tập sau bạn muốn mình xây (1) Nhà gỗ bên suối hay (2) Hầm trú ẩn dưới lòng đất? Comment số 1 hoặc 2! + dùng đúng 4–5 hashtag ngách sạch (cấm #xuhuong/#viral/#fyp)."
+        }
+      ],
+      "script_beats": [
+        {
+          "index": 1,
+          "label": "Cảnh 1 (0-10s)",
+          "card_style": "flow_scene",
+          "banner_top": "TỪ PHẾ TÍCH → KHÔNG GIAN MƠ ƯỚC",
+          "banner_bottom": "TIMELAPSE AI ASMR SIÊU MƯỢT (NANO BANANA 3.0)",
+          "card_title": "Dọn sạch phế tích & Khóa góc máy 45°",
+          "card_subtitle": "",
+          "callout_badge": "",
+          "bullets": [],
+          "red_flash": false,
+          "narration": "Cảnh 1 ASMR thuần không thoại: lướt 0.4s ánh sáng trước sau rồi dọn sạch rêu mốc phế tích trong khung hình tĩnh.",
+          "sfx_cue": "asmr_sweep_stone"
+        },
+        {
+          "index": 2,
+          "label": "Cảnh 2 (10-20s)",
+          "card_style": "flow_scene",
+          "banner_top": "",
+          "banner_bottom": "",
+          "card_title": "Đổ móng & Xếp từng viên gạch siêu khít",
+          "card_subtitle": "",
+          "callout_badge": "",
+          "bullets": [],
+          "red_flash": false,
+          "narration": "Cảnh 2 ASMR thuần: đổ vữa, xếp từng viên gạch mini theo nhịp 1 giây rõ tiếng gõ gạch cực đã tai.",
+          "sfx_cue": "asmr_brick_mortar"
+        },
+        {
+          "index": 3,
+          "label": "Cảnh 3 (20-30s)",
+          "card_style": "flow_scene",
+          "banner_top": "",
+          "banner_bottom": "",
+          "card_title": "Trát tường khóa màu chuẩn & Lợp mái gỗ",
+          "card_subtitle": "",
+          "callout_badge": "",
+          "bullets": [],
+          "red_flash": false,
+          "narration": "Cảnh 3 ASMR thuần: trát tường màu trắng kem đồng nhất tuyệt đối với Keyframe C, lợp mái gỗ và lắp kính.",
+          "sfx_cue": "asmr_plaster_wood"
+        },
+        {
+          "index": 4,
+          "label": "Cảnh 4 (30-40s)",
+          "card_style": "flow_scene",
+          "banner_top": "",
+          "banner_bottom": "",
+          "card_title": "Đổ nước hồ, bật đèn hoàng hôn & Chốt Poll",
+          "card_subtitle": "",
+          "callout_badge": "",
+          "bullets": [],
+          "red_flash": false,
+          "narration": "Cảnh 4 ASMR thuần: đặt tiểu cảnh, đổ nước trong vắt, bật đèn vàng ấm hoàng hôn giữ khung hình sạch 2 giây cuối.",
+          "sfx_cue": "asmr_water_switch"
+        }
+      ],
+      "flow_kit": {
+        "image_model": "Nano Banana 3.0",
+        "video_primary_model": "Omni 1.2 Flash",
+        "video_fallback_model": "Veo 3.1 - Lite",
+        "forbidden_models": [
+          "Omni 1.1 Flash",
+          "Nano Banana 2.1"
+        ],
+        "aspect_ratio": "9:16",
+        "target_duration_sec": 39,
+        "workflow_style": "House X5 Reverse-Keyframe (C -> B2 -> B1 -> A) + Start/End Frame Chaining",
+        "dna_lock_sheet": "DIORAMA / ARCHITECTURE DNA LOCK (Nano Banana 3.0): Fixed 45-degree locked tripod camera, vertical 9:16 framing, 3 immutable physical anchors (left moss boulder / concrete pillar, right bamboo grove / window frame, warm golden-hour sunlight at 35-degree angle), strictly locked natural lime-white & warm cedar palette (fixes original 'Wrong wall color' complaint), photorealistic tactile micro-textures, ZERO on-screen text or watermarks.",
+        "cleanup_rule": ".agents/rules/google-flow-download-cleanup.md (tải đủ keyframe + video 720p, ffprobe pass, xóa đúng phiên trên Flow)",
+        "scenes": [
+          {
+            "scene_index": 1,
+            "duration_sec": 10,
+            "keyframe_model": "Nano Banana 3.0",
+            "video_model": "Omni 1.2 Flash",
+            "fallback_video_model": "Veo 3.1 - Lite",
+            "keyframe_prompt": "[Nano Banana 3.0 — KEYFRAME C (Final Dream State FIRST for Reverse-Keyframe Lock)] Ultra-photorealistic 9:16 vertical architectural photograph inspired by 'Abandoned Farmhouse to Dream Home! 🏡✨ Renovation farmhouse | Timelapse' reimagined as a tranquil Vietnamese highland timber-and-stone sanctuary beside a clear stream. Warm lime-white plaster walls, handcrafted dark teak roof beams, glowing warm interior lantern light, crystal clear water reflections, lush green ferns. DIORAMA / ARCHITECTURE DNA LOCK (Nano Banana 3.0): Fixed 45-degree locked tripod camera, vertical 9:16 framing, 3 immutable physical anchors (left moss boulder / concrete pillar, right bamboo grove / window frame, warm golden-hour sunlight at 35-degree angle), strictly locked natural lime-white & warm cedar palette (fixes original 'Wrong wall color' complaint), photorealistic tactile micro-textures, ZERO on-screen text or watermarks.",
+            "video_prompt": "00:00-00:02: Dramatic hyper-clean reveal of overgrown abandoned ruin shell in exact locked 45-degree tripod frame; 00:02-00:09: Fast smooth timelapse cleanup — moss swept away, rotted planks lifted cleanly by subtle hands/tools, foundation swept spotless with crisp brushing and stone scraping ASMR; 00:09-00:10: Clean pause on cleared stone foundation, zero hands in frame. Pure natural ASMR audio only, NO music.",
+            "camera_and_anchors": "Locked tripod 45°, anchors: left stone boulder + stream edge + background pine silhouette.",
+            "audio_cue": "Crisp sweeping bristles, dry wood snaps, subtle stream water trickle. NO BGM.",
+            "chain_instruction": "Tạo Keyframe C (đẹp nhất) trước bằng Nano Banana 3.0 -> dùng C làm tham chiếu tạo ngược B (đang xây) và A (đổ nát) -> nối A -> B1 bằng Start/End Frame."
+          },
+          {
+            "scene_index": 2,
+            "duration_sec": 10,
+            "keyframe_model": "Nano Banana 3.0",
+            "video_model": "Omni 1.2 Flash",
+            "fallback_video_model": "Veo 3.1 - Lite",
+            "keyframe_prompt": "[Nano Banana 3.0 — KEYFRAME B1 (Structural Frame)] Exact same locked 45-degree camera and anchors as Keyframe C. Fresh grey mortar poured into neat stone foundation, precision-cut miniature timber columns rising cleanly, same warm afternoon daylight, zero color shift on walls.",
+            "video_prompt": "Start from saved last frame of Scene 1 -> End on Keyframe B1. Smooth rhythmic brick-by-brick masonry and fresh wet concrete pouring in crisp 1-second micro-beats. Each brick clicks neatly into mortar line; tools exit frame cleanly at 00:09-00:10. Pure tactile ASMR, NO BGM.",
+            "camera_and_anchors": "Same locked 45° tripod; zero zoom or pan drift.",
+            "audio_cue": "Wet mortar trowel scrape, sharp brick tap-tap-tap, soft gravel settle. NO BGM.",
+            "chain_instruction": "Lưu khung hình cuối Cảnh 1 -> đặt làm Start Frame Cảnh 2, Keyframe B1 làm End Frame."
+          },
+          {
+            "scene_index": 3,
+            "duration_sec": 10,
+            "keyframe_model": "Nano Banana 3.0",
+            "video_model": "Omni 1.2 Flash",
+            "fallback_video_model": "Veo 3.1 - Lite",
+            "keyframe_prompt": "[Nano Banana 3.0 — KEYFRAME B2 (Walls, Roof & Glass)] Exact same locked 45-degree camera and anchors as Keyframe C. Walls smoothly plastered in locked warm lime-white color (matching Keyframe C 100%), dark teak roof slats installed, clear panoramic glass window panels gleaming.",
+            "video_prompt": "Start from saved last frame of Scene 2 -> End on Keyframe B2. Smooth lime-white wall plastering glide, crisp timber roof beams locking into place, glass windows sliding cleanly. No warping, no wall-color shift, clean hand withdrawal at 00:09-00:10. Pure crisp ASMR, NO BGM.",
+            "camera_and_anchors": "Same locked 45° tripod + locked lime-white wall color match with Keyframe C.",
+            "audio_cue": "Plaster blade smooth glide, crisp wooden click-lock, subtle glass thud. NO BGM.",
+            "chain_instruction": "Lưu khung hình cuối Cảnh 2 -> Start Frame Cảnh 3, Keyframe B2 làm End Frame."
+          },
+          {
+            "scene_index": 4,
+            "duration_sec": 10,
+            "keyframe_model": "Nano Banana 3.0",
+            "video_model": "Omni 1.2 Flash",
+            "fallback_video_model": "Veo 3.1 - Lite",
+            "keyframe_prompt": "[Nano Banana 3.0 — KEYFRAME C (Final Warm Cozy Sanctuary)] Reuse exact Keyframe C generated in Step 1: completed dream house, warm lantern glow turning on at twilight, crystal-clear koi pond/stream flowing beside wooden deck, lush moss garden, cozy and clearly superior to mid-construction stage.",
+            "video_prompt": "Start from saved last frame of Scene 3 -> End on exact Keyframe C. Final miniature furniture, stone pathway tiles, and lush moss placement; gentle water fills the crystal pond; at 00:07 warm amber indoor lights switch on as golden dusk falls, gentle mist rises over water; hold clean hero frame 00:08-00:10. Pure soothing ASMR, NO BGM.",
+            "camera_and_anchors": "Same locked 45° tripod; golden dusk glow payoff at 00:07-00:10.",
+            "audio_cue": "Pebble placement clicks, pouring clear water splash, soft light switch click, gentle twilight stream. NO BGM.",
+            "chain_instruction": "Lưu khung hình cuối Cảnh 3 -> Start Frame Cảnh 4, Keyframe C gốc làm End Frame để khóa tuyệt đối độ nét & màu tường."
+          }
+        ],
+        "post_process_note": "Sau khi tải 4 clip 720p về thư mục flow_raw/, chạy `python -m znegop_trend_bot.cli ingest-flow <slot_dir> --trim-overlap 0.3` để cắt chồng lặp 0.3s, giữ nguyên âm thanh ASMR thuần (-14 LUFS) và xuất 1080x1920 H.264."
+      },
+      "rubric": {
+        "criteria": [
+          {
+            "name": "1. Hook 0–3s & 2-Tier Visual Anchor",
+            "max_score": 25,
+            "score": 25,
+            "notes": "2-tier=True, câu mở 8 từ."
+          },
+          {
+            "name": "2. Giá trị & 5 Trục Beat-the-Original",
+            "max_score": 20,
+            "score": 20,
+            "notes": "5 trục nâng cấp, 4 nhịp."
+          },
+          {
+            "name": "3. Cấu trúc Pattern Interrupt / Flow Chain",
+            "max_score": 20,
+            "score": 20,
+            "notes": "Track=google_flow_ultra."
+          },
+          {
+            "name": "4. Kỹ thuật Safe Zone, Model chuẩn & Audio",
+            "max_score": 15,
+            "score": 15,
+            "notes": "Image=Nano Banana 3.0, Voice=Native ASMR / Flow Audio (-14 LUFS)."
+          },
+          {
+            "name": "5. Poll (1) vs (2), Caption & Hashtag sạch",
+            "max_score": 20,
+            "score": 20,
+            "notes": "5 hashtag sạch, caption 21 từ."
+          }
+        ],
+        "total_score": 100,
+        "fatal_errors": [],
+        "checks": {
+          "has_two_tier_hook": true,
+          "has_5_axes_upgrade": true,
+          "clean_tiktok_caption": true,
+          "clean_4_5_hashtags": true,
+          "model_compliance": true
+        },
+        "passed": true
+      },
+      "output_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\evening_abandoned_farmhouse_to_dream_home_re",
+      "brief_json_path": "",
+      "flow_prompts_md_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\evening_abandoned_farmhouse_to_dream_home_re\\flow_prompts.md",
+      "video_path": "",
+      "video_sha256": "",
+      "manifest_path": "",
+      "extra": {
+        "selection_reason": "Slot Tối (20:00) — Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite)",
+        "flow_raw_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\evening_abandoned_farmhouse_to_dream_home_re\\flow_raw"
+      }
+    }
+  ]
+}

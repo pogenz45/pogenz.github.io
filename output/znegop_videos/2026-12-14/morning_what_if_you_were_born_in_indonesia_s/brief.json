@@ -1,0 +1,143 @@
+{
+  "slug": "morning_what_if_you_were_born_in_indonesia_s",
+  "topic": "Giả thuyết gây sốc 169 nghìn view: What If You Were Born in Indonesia? 🇮🇩",
+  "niche": "Stickman What-If / Survival / History Storytelling",
+  "channel_name": "ZNEGOP STUDIO",
+  "source_label": "znegop-radar/youtube_api",
+  "source_url": "https://www.youtube.com/watch?v=J3PewuWvMIw",
+  "funnel": "TOFU",
+  "template": "E",
+  "hook_top_pill": "GIẢ THUYẾT ĐANG GÂY BÃO TOÀN CẦU",
+  "hook_bottom_pill": "NẾU CHUYỆN NÀY XẢY RA THẬT TRONG 24 GIỜ?",
+  "key_points": [],
+  "comparison_pairs": [],
+  "action_steps": [],
+  "beats": [
+    {
+      "label": "Hook 0-3s",
+      "card_style": "hook_release",
+      "banner_top": "GIẢ THUYẾT ĐANG GÂY BÃO TOÀN CẦU",
+      "banner_bottom": "NẾU CHUYỆN NÀY XẢY RA THẬT TRONG 24 GIỜ?",
+      "show_banner": true,
+      "card_title": "What If You Were Born in Indonesia? 🇮🇩",
+      "card_subtitle": "Đạt 169 nghìn lượt xem vì đánh trúng trí tò mò",
+      "callout_badge": "BREAKOUT 17X",
+      "bullets": [
+        "Hơn 169 nghìn người đã dừng lại vì câu hỏi mở đầu cực gắt",
+        "Đừng vội chọn phe trước khi biết cái giá thật ở cuối clip"
+      ],
+      "highlight_index": 0,
+      "red_flash": false,
+      "narration": "Một câu hỏi giả định trong What If You Were Born in Indonesia? 🇮🇩 vừa thu về 169 nghìn lượt xem vì quá cuốn. Thoạt nghe tưởng đơn giản, nhưng hậu quả sau hai mươi bốn giờ lại đảo lộn mọi dự đoán.",
+      "sfx_cue": "whoosh_pop",
+      "editorial": {}
+    },
+    {
+      "label": "3 Cấp leo thang",
+      "card_style": "comparison",
+      "banner_top": "GIỜ ĐẦU TIÊN VS SAU 24 GIỜ",
+      "banner_bottom": "CÀNG VỀ SAU CÀNG KHÓ LƯỜNG",
+      "show_banner": true,
+      "card_title": "DIỄN BIẾN LEO THANG 3 GIAI ĐOẠN",
+      "card_subtitle": "Từ phấn khích sang áp lực cực đại",
+      "callout_badge": "PATTERN INTERRUPT",
+      "bullets": [
+        "Giờ thứ 1 -> Cảm giác mới lạ, mọi thứ đều nằm trong tầm kiểm soát",
+        "Giờ thứ 12 -> Quy luật cũ phá vỡ, hệ quả dây chuyền bắt đầu lộ rõ",
+        "Giờ thứ 24 -> Xuất hiện biến số không ai lường trước được"
+      ],
+      "highlight_index": 0,
+      "red_flash": true,
+      "narration": "Ở giờ đầu tiên, đa số đều nghĩ mình sẽ thích nghi cực nhanh và tận dụng lợi thế. Nhưng sang giờ thứ mười hai, hiệu ứng dây chuyền bùng phát khiến mọi tính toán ban đầu sụp đổ.",
+      "sfx_cue": "glitch_alert",
+      "editorial": {}
+    },
+    {
+      "label": "Góc nhìn dữ liệu",
+      "card_style": "game_grid",
+      "banner_top": "4 SỰ THẬT ÍT NGƯỜI BIẾT",
+      "banner_bottom": "PHÂN TÍCH THEO GÓC NHÌN KHOA HỌC",
+      "show_banner": true,
+      "card_title": "ĐIỀU GÌ THỰC SỰ XẢY RA?",
+      "card_subtitle": "Đối chiếu dữ liệu thực tế & tâm lý",
+      "callout_badge": "DATA PROOF",
+      "bullets": [
+        "1. Ngưỡng chịu đựng|Cơ thể và tâm lý đều có giới hạn cứng",
+        "2. Chi phí ẩn|Mỗi lợi thế lớn đều đi kèm cái giá tương xứng",
+        "3. Hiệu ứng đám đông|Xã hội phản ứng nhanh hơn ta nghĩ",
+        "4. Cú ngoặt cuối|Lựa chọn an toàn nhất chưa chắc là đúng nhất"
+      ],
+      "highlight_index": 0,
+      "red_flash": false,
+      "narration": "Nếu đặt lên bàn cân thực tế, có bốn rào cản lớn nhất: giới hạn thích nghi sinh học, cái giá ẩn đi kèm, phản ứng dây chuyền của đám đông và một cú ngoặt đảo ngược toàn bộ lợi thế ban đầu.",
+      "sfx_cue": "tick_pop",
+      "editorial": {}
+    },
+    {
+      "label": "Cú ngoặt & Bài học",
+      "card_style": "steps_guide",
+      "banner_top": "CÁI GIÁ THẬT Ở PHÚT CUỐI",
+      "banner_bottom": "BẠN CÓ CÒN MUỐN ĐÁNH ĐỔI KHÔNG?",
+      "show_banner": true,
+      "card_title": "3 ĐIỀU KHIẾN 80% NGƯỜI ĐỔI Ý",
+      "card_subtitle": "Góc nhìn bất ngờ ở đoạn kết",
+      "callout_badge": "PLOT TWIST",
+      "bullets": [
+        "1. Lợi thế ban đầu biến thành áp lực liên tục không lối thoát",
+        "2. Không thể quay lại trạng thái bình thường như trước",
+        "3. Người thắng cuộc là người biết dừng đúng lúc"
+      ],
+      "highlight_index": 0,
+      "red_flash": false,
+      "narration": "Cú ngoặt lớn nhất là khi bạn nhận ra thứ tưởng là siêu lợi thế lại trở thành chiếc lồng khóa chặt chính mình. Đó là lý do gần tám mươi phần trăm người xem đã đổi lựa chọn ở giây cuối.",
+      "sfx_cue": "chime_soft",
+      "editorial": {}
+    },
+    {
+      "label": "Comment Poll CTA",
+      "card_style": "comment_cta",
+      "banner_top": "TỚI LƯỢT BẠN QUYẾT ĐỊNH",
+      "banner_bottom": "CHỌN SỐ 1 HOẶC 2 BÊN DƯỚI",
+      "show_banner": true,
+      "card_title": "BẠN CHỌN PHE NÀO?",
+      "card_subtitle": "Bình luận nhiều like nhất làm ngay Phần 2",
+      "callout_badge": "POLL (1) VS (2)",
+      "bullets": [
+        "(1) Dám thử trải nghiệm 24 giờ cho biết",
+        "(2) Từ chối tuyệt đối để giữ cuộc sống bình thường"
+      ],
+      "highlight_index": 0,
+      "red_flash": false,
+      "narration": "Nếu được chọn ngay lúc này, bạn chọn (1) Trải nghiệm thử 24 giờ hay (2) Từ chối tuyệt đối? Bình luận số bạn chọn để mình làm tiếp Phần hai trên Znegop Studio nhé!",
+      "sfx_cue": "outro_hit",
+      "editorial": {}
+    }
+  ],
+  "youtube_title": "Giả thuyết gây sốc 169 nghìn view: What If You Were Born in Indonesia? 🇮🇩",
+  "youtube_description": "Bóc tách giả thuyết What If You Were Born in Indonesia? 🇮🇩 đang đạt 169 nghìn view — bạn chọn (1) hay (2)?\n\n#giathuyet #khamphakhoahoc #tuongtuong #kechuyen60s #znegopstudio",
+  "tiktok_caption": "Bóc tách giả thuyết What If You Were Born in Indonesia? 🇮🇩 đang đạt 169 nghìn view — bạn chọn (1) hay (2)?",
+  "hashtags": [
+    "giathuyet",
+    "khamphakhoahoc",
+    "tuongtuong",
+    "kechuyen60s",
+    "znegopstudio"
+  ],
+  "keyword_comment_prompt": "1",
+  "seeding_24h_plan": [],
+  "avatar_image": null,
+  "proof_image": null,
+  "tts_provider": "edge",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "renderer": "auto",
+  "visual_theme": "classic",
+  "accent_color": "",
+  "topic_pill": "",
+  "topic_icon": "",
+  "cover_poster": {},
+  "is_ai_generated": true,
+  "target_channels": [
+    "tiktok_3"
+  ]
+}

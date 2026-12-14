@@ -1,0 +1,43 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_what_if_you_were_born_in_indonesia_s\\morning_what_if_you_were_born_in_indonesia_s.mp4",
+  "title": "Giả thuyết gây sốc 169 nghìn view: What If You Were Born in Indonesia? 🇮🇩",
+  "description": "Bóc tách giả thuyết What If You Were Born in Indonesia? 🇮🇩 đang đạt 169 nghìn view — bạn chọn (1) hay (2)?",
+  "caption": "Bóc tách giả thuyết What If You Were Born in Indonesia? 🇮🇩 đang đạt 169 nghìn view — bạn chọn (1) hay (2)?",
+  "hashtags": [
+    "giathuyet",
+    "khamphakhoahoc",
+    "tuongtuong",
+    "kechuyen60s",
+    "znegopstudio"
+  ],
+  "tags": [
+    "giathuyet",
+    "khamphakhoahoc",
+    "tuongtuong",
+    "kechuyen60s",
+    "znegopstudio"
+  ],
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-14T09:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "dry_run": true,
+  "target_channels": [
+    "tiktok_3"
+  ],
+  "channel_overrides": {
+    "tiktok_3": {
+      "caption": "Bóc tách giả thuyết What If You Were Born in Indonesia? 🇮🇩 đang đạt 169 nghìn view — bạn chọn (1) hay (2)?",
+      "hashtags": [
+        "giathuyet",
+        "khamphakhoahoc",
+        "tuongtuong",
+        "kechuyen60s",
+        "znegopstudio"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-14T09:00:00"
+    }
+  }
+}
