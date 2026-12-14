@@ -1,0 +1,43 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_abandoned_farmhouse_to_dream_home_re\\morning_abandoned_farmhouse_to_dream_home_re_flow_master.mp4",
+  "title": "Cải tạo & Xây dựng AI Timelapse siêu mượt (lấy cảm hứng 1.2 triệu view): Abandoned Farmhouse to Drea",
+  "description": "Biến phế tích thành không gian mơ ước chỉ trong 45s ASMR — bạn chọn (1) hay (2) cho tập sau?",
+  "caption": "Biến phế tích thành không gian mơ ước chỉ trong 45s ASMR — bạn chọn (1) hay (2) cho tập sau?",
+  "hashtags": [
+    "mohinhmini",
+    "xaydungmini",
+    "timelapseai",
+    "asmrthugian",
+    "znegopstudio"
+  ],
+  "tags": [
+    "mohinhmini",
+    "xaydungmini",
+    "timelapseai",
+    "asmrthugian",
+    "znegopstudio"
+  ],
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-14T09:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "dry_run": true,
+  "target_channels": [
+    "tiktok_3"
+  ],
+  "channel_overrides": {
+    "tiktok_3": {
+      "caption": "Biến phế tích thành không gian mơ ước chỉ trong 45s ASMR — bạn chọn (1) hay (2) cho tập sau?",
+      "hashtags": [
+        "mohinhmini",
+        "xaydungmini",
+        "timelapseai",
+        "asmrthugian",
+        "znegopstudio"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-14T09:00:00"
+    }
+  }
+}

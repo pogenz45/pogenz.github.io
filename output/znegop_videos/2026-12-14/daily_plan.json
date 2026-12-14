@@ -13,7 +13,7 @@
       "scheduled_at_iso": "2026-12-14T09:00:00",
       "slug": "morning_abandoned_farmhouse_to_dream_home_re",
       "engine_track": "google_flow_ultra",
-      "status": "PENDING_FLOW_GEN",
+      "status": "DRY_RUN_READY",
       "source_item_id": "yt_api:3hQEkWxjRpk",
       "source_title": "Abandoned Farmhouse to Dream Home! 🏡✨ Renovation farmhouse | Timelapse",
       "source_url": "https://www.youtube.com/shorts/3hQEkWxjRpk",
@@ -233,9 +233,9 @@
       "output_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_abandoned_farmhouse_to_dream_home_re",
       "brief_json_path": "",
       "flow_prompts_md_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_abandoned_farmhouse_to_dream_home_re\\flow_prompts.md",
-      "video_path": "",
-      "video_sha256": "",
-      "manifest_path": "",
+      "video_path": "output\\znegop_videos\\2026-12-14\\morning_abandoned_farmhouse_to_dream_home_re\\morning_abandoned_farmhouse_to_dream_home_re_flow_master.mp4",
+      "video_sha256": "4b196f173c1fa321839314101a46e3966b2b1bacddbe971956dd6651b7a21f42",
+      "manifest_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_abandoned_farmhouse_to_dream_home_re\\publish_manifest.json",
       "extra": {
         "selection_reason": "Slot Sáng (09:00) — Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite)",
         "flow_raw_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_abandoned_farmhouse_to_dream_home_re\\flow_raw"
@@ -247,7 +247,7 @@
       "scheduled_at_iso": "2026-12-14T20:00:00",
       "slug": "evening_the_wildest_ai_film_trailer_you_ll_s",
       "engine_track": "google_flow_ultra",
-      "status": "PENDING_FLOW_GEN",
+      "status": "DRY_RUN_READY",
       "source_item_id": "yt_rss:ELwBuZq2dbo",
       "source_title": "The Wildest AI Film Trailer You'll See Today: Terminator Dragon (HappyWan)",
       "source_url": "https://www.youtube.com/watch?v=ELwBuZq2dbo",
@@ -467,9 +467,9 @@
       "output_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\evening_the_wildest_ai_film_trailer_you_ll_s",
       "brief_json_path": "",
       "flow_prompts_md_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\evening_the_wildest_ai_film_trailer_you_ll_s\\flow_prompts.md",
-      "video_path": "",
-      "video_sha256": "",
-      "manifest_path": "",
+      "video_path": "output\\znegop_videos\\2026-12-14\\evening_the_wildest_ai_film_trailer_you_ll_s\\evening_the_wildest_ai_film_trailer_you_ll_s_flow_master.mp4",
+      "video_sha256": "31157f2afe9d2fef149f2058db79352ca4b65204de0c43c4722ab42dadd89d49",
+      "manifest_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\evening_the_wildest_ai_film_trailer_you_ll_s\\publish_manifest.json",
       "extra": {
         "selection_reason": "Slot Tối (20:00) — Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite, khác định dạng/kênh)",
         "flow_raw_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\evening_the_wildest_ai_film_trailer_you_ll_s\\flow_raw"
