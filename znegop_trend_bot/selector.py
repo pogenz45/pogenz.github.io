@@ -103,6 +103,7 @@ def select_daily_two_trends(
     *,
     mode: SelectionMode = DEFAULT_SELECTION_MODE,  # type: ignore[assignment]
     ignore_used: bool = False,
+    focus_archetypes: frozenset[str] | None = None,
 ) -> list[SelectedSlotCandidate]:
     """
     Pick 2 diverse high-viral candidates from DailyRadarReport (default: `flow_only` — 100% Google Flow Ultra):
@@ -158,18 +159,19 @@ def select_daily_two_trends(
             ),
         ]
     else:  # flow_only
+        flow_prefs = focus_archetypes if focus_archetypes else FLOW_ARCHETYPES
         slot_specs = [
             (
                 "morning",
                 "google_flow_ultra",
-                FLOW_ARCHETYPES,
+                flow_prefs,
                 "Slot Sáng (09:00) — Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite)",
             ),
             (
                 "evening",
                 "google_flow_ultra",
-                FLOW_ARCHETYPES,
-                "Slot Tối (20:00) — Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite, khác định dạng/kênh)",
+                flow_prefs,
+                "Slot Tối (20:00) — Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite, cùng ngách chính giữ tệp)",
             ),
         ]
 

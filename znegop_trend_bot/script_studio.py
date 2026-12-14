@@ -101,7 +101,7 @@ def _build_local_content(
         hook_top = "CÔNG CỤ AI MỚI ĐANG GÂY BÃO"
         hook_bottom = f"{clean_title[:34].upper()} — DÙNG SAO CHO RA TIỀN?"
         poll_cta = "Bạn muốn mình làm bài hướng dẫn thực chiến (1) Quy trình 5 phút hay (2) So kèo chất lượng bản cũ?"
-        caption = f"Bóc tách nhanh {clean_title[:42]} theo góc nhìn thực chiến — bạn chọn (1) hay (2)?"
+        caption = f"Bóc tách {clean_title[:36]} — tập sau bạn chọn (1) Quy trình 5 phút hay (2) So kèo bản cũ?"
         keyword = "1"
         beats = [
             ScriptBeatSpec(
@@ -207,7 +207,7 @@ def _build_local_content(
         hook_top = f"VÌ SAO CLIP NÀY ĐẠT {views_label.upper()} VIEW?"
         hook_bottom = "BÓC TÁCH MẸO TÂM LÝ & CÁCH ÁP DỤNG THỰC TẾ"
         poll_cta = "Bạn thấy mẹo này (1) Quá đỉnh, áp dụng ngay hay (2) Chưa chắc hiệu quả ngoài đời?"
-        caption = f"Bóc tách bí mật sau hiện tượng {clean_title[:38]} — bạn chọn (1) hay (2)?"
+        caption = f"Bí mật sau hiện tượng {clean_title[:34]} — bạn thấy (1) Quá đỉnh, thử ngay hay (2) Còn nghi ngờ?"
         keyword = "1"
         beats = [
             ScriptBeatSpec(
@@ -314,7 +314,7 @@ def _build_local_content(
         hook_top = "GIẢ THUYẾT ĐANG GÂY BÃO TOÀN CẦU"
         hook_bottom = "NẾU CHUYỆN NÀY XẢY RA THẬT TRONG 24 GIỜ?"
         poll_cta = "Nếu được chọn ngay lúc này, bạn chọn (1) Trải nghiệm thử 24 giờ hay (2) Từ chối tuyệt đối?"
-        caption = f"Bóc tách giả thuyết {clean_title[:40]} đang đạt {views_label} view — bạn chọn (1) hay (2)?"
+        caption = f"Giả thuyết {clean_title[:36]} — bạn chọn (1) Thử 24 giờ hay (2) Từ chối tuyệt đối?"
         keyword = "1"
         beats = [
             ScriptBeatSpec(
@@ -433,7 +433,7 @@ def _select_timelapse_theme(clean_title: str, source_url: str) -> dict[str, str]
             "title_vi": "Xây hồ cá Koi mini & thác tre ASMR siêu mượt (Nano Banana 3.0)",
             "hook_top": "TỪ HỐ ĐẤT KHÔ → HỒ CÁ KOI MINI",
             "hook_bottom": "XÂY DỰNG ASMR SIÊU MƯỢT TỪNG VIÊN ĐÁ",
-            "caption": "Xây hồ cá Koi mini có ống tre rót nước tự động chỉ trong 40s ASMR — tập sau chọn (1) hay (2)?",
+            "caption": "Xây hồ cá Koi mini ống tre tự rót nước trong 40s ASMR — tập sau xây (1) Hồ thủy sinh thác nước hay (2) Nhà gỗ ven suối?",
             "poll_cta": "Tập sau bạn muốn mình xây (1) Hồ thủy sinh thác nước hay (2) Nhà gỗ ven suối mini?",
             "anchors": "Fixed 45-degree studio macro tripod camera, vertical 9:16, 3 immutable anchors (left mossy bonsai maple, right river stone ledge, warm natural morning sunlight at 35 degrees), strictly locked grey river-slate & natural bamboo palette, ZERO text or watermarks.",
             "kf_c": "Ultra-photorealistic 9:16 vertical architectural macro photograph of a completed handcrafted miniature natural stone koi pond in a serene tabletop garden: crystal-clear water with 4 vivid orange-and-white miniature koi fish swimming, a tiny bamboo shishi-odoshi water-tipping fountain pouring sparkling water, lush emerald moss and pebbles, warm glowing miniature stone lantern at twilight.",
@@ -452,7 +452,7 @@ def _select_timelapse_theme(clean_title: str, source_url: str) -> dict[str, str]
             "title_vi": "Cải tạo nhà đá ven biển bỏ hoang thành biệt thự hoàng hôn ASMR",
             "hook_top": "NHÀ ĐÁ VEN BIỂN BỎ HOANG → MƠ ƯỚC",
             "hook_bottom": "CẢI TẠO TIMELAPSE AI ASMR KHÔNG NHẠC NỀN",
-            "caption": "Biến căn nhà đá ven biển hoang tàn thành chốn nghỉ dưỡng hoàng hôn trong 40s ASMR — bạn chọn (1) hay (2)?",
+            "caption": "Cải tạo nhà đá ven biển bỏ hoang thành biệt thự hoàng hôn 40s ASMR — tập sau làm (1) Nhà gỗ ruộng bậc thang hay (2) Làng tuyết lọ thủy tinh?",
             "poll_cta": "Tập sau bạn muốn cải tạo (1) Nhà gỗ giữa ruộng bậc thang hay (2) Căn chòi tuyết trong lọ thủy tinh?",
             "anchors": "Fixed 45-degree locked tripod camera, vertical 9:16, 3 immutable physical anchors (left weathered coastal cliff boulder, right turquoise ocean horizon & sea-grass slope, warm coastal sunset angle), strictly locked sun-bleached white limestone & warm driftwood cedar palette, ZERO text or watermarks.",
             "kf_c": "Ultra-photorealistic 9:16 vertical architectural photograph of a restored coastal Mediterranean-Vietnamese limestone cottage perched above turquoise sea waves at golden sunset: crisp white lime-plaster walls, weathered cedar pergola veranda, warm glowing amber doorway lanterns, pebble courtyard with bougainvillea and ocean reflection.",
@@ -471,7 +471,7 @@ def _select_timelapse_theme(clean_title: str, source_url: str) -> dict[str, str]
             "title_vi": "Xây làng tuyết mùa đông thu nhỏ trong lọ thủy tinh ASMR",
             "hook_top": "LÀNG TUYẾT MINI TRONG LỌ THỦY TINH",
             "hook_bottom": "TIMELAPSE XÂY DỰNG ASMR SIÊU THƯ GIÃN",
-            "caption": "Dựng cả ngôi làng tuyết có tàu hỏa mini bên trong lọ thủy tinh — tập sau bạn chọn (1) hay (2)?",
+            "caption": "Dựng cả làng tuyết có tàu hỏa mini trong lọ thủy tinh ASMR — tập sau làm (1) Thác nước nhiệt đới hay (2) Phố cổ đèn lồng?",
             "poll_cta": "Tập sau bạn muốn xây trong lọ thủy tinh (1) Thác nước rừng nhiệt đới hay (2) Phố cổ đèn lồng thu nhỏ?",
             "anchors": "Fixed 45-degree tabletop studio macro tripod camera, vertical 9:16, 3 immutable physical anchors (thick crystal-clear open-top glass apothecary jar centered on dark walnut workbench, warm cozy workshop rim light on left, deep blurred cabin background), strictly locked snowy pine & warm amber cottage palette, ZERO text or watermarks.",
             "kf_c": "Ultra-photorealistic 9:16 macro studio photograph of a finished miniature winter snow village crafted inside a clear crystal glass jar on a dark walnut table: two tiny glowing wooden alpine cottages with warm golden windows, snow-dusted miniature pine trees, curved brass railway track with a tiny vintage steam train, delicate glowing fairy snow sparkle at twilight.",
@@ -490,7 +490,7 @@ def _select_timelapse_theme(clean_title: str, source_url: str) -> dict[str, str]
             "title_vi": "Cải tạo chòi cũ giữa cánh đồng lúa xanh thành nhà tre mơ ước ASMR",
             "hook_top": "CHÒI CŨ GIỮA ĐỒNG LÚA → NHÀ TRE MƠ ƯỚC",
             "hook_bottom": "TIMELAPSE CẢI TẠO ASMR SIÊU MƯỢT",
-            "caption": "Biến căn chòi mục giữa ruộng lúa xanh thành nhà tre nghỉ dưỡng cực chill — tập sau chọn (1) hay (2)?",
+            "caption": "Biến chòi mục giữa ruộng lúa thành nhà tre nghỉ dưỡng 40s ASMR — tập sau cải tạo (1) Nhà gỗ hồ sen hay (2) Quán trà sườn đồi?",
             "poll_cta": "Tập sau bạn muốn cải tạo (1) Nhà gỗ bên hồ sen hay (2) Quán trà đá trên sườn đồi?",
             "anchors": "Fixed 45-degree locked tripod camera, vertical 9:16, 3 immutable physical anchors (left tall coconut palm silhouette, right emerald green rice paddies with irrigation canal, golden Vietnamese afternoon sun), strictly locked warm honey-bamboo & natural white plaster palette, ZERO text or watermarks.",
             "kf_c": "Ultra-photorealistic 9:16 vertical architectural photograph of a serene handcrafted Vietnamese bamboo-and-white-plaster retreat house set amid lush emerald rice fields at twilight: curved thatched-and-bamboo eaves, warm glowing woven rattan pendant lamps, raised wooden veranda overlooking reflective paddy water, stone stepping path.",
@@ -511,7 +511,7 @@ def _select_timelapse_theme(clean_title: str, source_url: str) -> dict[str, str]
             "title_vi": "Cải tạo gian nhà cũ bỏ hoang thành trà thất sân vườn Zen ASMR",
             "hook_top": "NHÀ CŨ BỎ HOANG → TRÀ THẤT SÂN VƯỜN",
             "hook_bottom": "TIMELAPSE CẢI TẠO AI ASMR SIÊU MƯỢT",
-            "caption": "Biến gian nhà gỗ bỏ hoang thành trà thất sân vườn cực tĩnh lặng trong 40s ASMR — chọn (1) hay (2)?",
+            "caption": "Biến nhà gỗ bỏ hoang thành trà thất sân vườn Zen trong 40s ASMR — tập sau cải tạo (1) Gác mái rừng thông hay (2) Hồ cá Koi mini?",
             "poll_cta": "Tập sau bạn muốn cải tạo (1) Căn gác mái giữa rừng thông hay (2) Hồ cá Koi sân vườn mini?",
             "anchors": "Fixed 45-degree locked tripod camera, vertical 9:16, 3 immutable anchors (left sculpted red-maple bonsai tree, right moss-covered garden wall, soft golden-hour courtyard light), strictly locked warm cedar & natural sand-plaster palette, ZERO text or watermarks.",
             "kf_c": "Ultra-photorealistic 9:16 vertical architectural photograph of a restored serene cedar-and-sand-plaster garden teahouse at twilight: sliding shoji-inspired lattice doors glowing with warm amber lantern light, raked white-gravel zen garden, tiny clear stone basin reflecting warm eaves, lush moss.",
@@ -529,7 +529,7 @@ def _select_timelapse_theme(clean_title: str, source_url: str) -> dict[str, str]
             "title_vi": "Cải tạo nhà gỗ mục giữa rừng thông thành cabin ấm áp ASMR",
             "hook_top": "NHÀ GỖ MỤC RỪNG THÔNG → CABIN MƠ ƯỚC",
             "hook_bottom": "TIMELAPSE CẢI TẠO AI ASMR SIÊU MƯỢT",
-            "caption": "Biến căn chòi mục giữa rừng thông sương mù thành cabin ánh đèn vàng cực chill — bạn chọn (1) hay (2)?",
+            "caption": "Biến chòi mục giữa rừng thông thành cabin đèn vàng cực chill ASMR — tập sau cải tạo (1) Nhà đá ven biển hay (2) Hồ cá Koi thác tre?",
             "poll_cta": "Tập sau bạn muốn cải tạo (1) Nhà đá ven biển hoàng hôn hay (2) Hồ cá Koi thác tre mini?",
             "anchors": "Fixed 45-degree locked tripod camera, vertical 9:16, 3 immutable anchors (left tall pine tree trunk, right mossy forest boulder & fern slope, crisp misty highland daylight), strictly locked dark roasted-pine & warm stone palette, ZERO text or watermarks.",
             "kf_c": "Ultra-photorealistic 9:16 vertical architectural photograph of a cozy restored A-frame timber-and-stone cabin nestled in misty pine highlands at twilight: tall floor-to-ceiling triangle glass glowing with warm golden hearth light, dark cedar shingle roof, wooden deck with glowing lanterns and stone firepit.",
@@ -547,7 +547,7 @@ def _select_timelapse_theme(clean_title: str, source_url: str) -> dict[str, str]
             "title_vi": "Cải tạo phế tích bên suối thành nhà gỗ sân vườn mơ ước ASMR",
             "hook_top": "TỪ PHẾ TÍCH → NHÀ GỖ BÊN SUỐI MƠ ƯỚC",
             "hook_bottom": "TIMELAPSE AI ASMR SIÊU MƯỢT (NANO BANANA 3.0)",
-            "caption": "Biến phế tích bên suối thành không gian mơ ước chỉ trong 40s ASMR — bạn chọn (1) hay (2) cho tập sau?",
+            "caption": "Biến phế tích bên suối thành nhà gỗ mơ ước trong 40s ASMR — tập sau cải tạo (1) Nhà đá ven biển hay (2) Làng tuyết lọ thủy tinh?",
             "poll_cta": "Tập sau bạn muốn mình cải tạo (1) Nhà đá ven biển hoàng hôn hay (2) Làng tuyết trong lọ thủy tinh?",
             "anchors": "Fixed 45-degree locked tripod camera, vertical 9:16, 3 immutable physical anchors (left moss boulder, right bamboo grove, foreground clear stream edge), strictly locked natural lime-white & dark teak palette, ZERO text or watermarks.",
             "kf_c": "Ultra-photorealistic 9:16 vertical architectural photograph of a tranquil Vietnamese highland timber-and-stone dream sanctuary beside a clear stream at twilight: warm lime-white plaster walls, handcrafted dark teak roof beams, glowing warm amber interior lantern light, crystal-clear water reflections, lush green ferns.",
@@ -571,7 +571,7 @@ def _select_pov_cinema_theme(source_url: str, clean_title: str) -> dict[str, str
             "title_vi": "POV Điện ảnh AI: Xuyên không chiều mưa Sài Gòn thập niên 1960",
             "hook_top": "GÓC NHÌN POV KHÔNG THỂ RỜI MẮT",
             "hook_bottom": "XUYÊN KHÔNG CHIỀU MƯA SÀI GÒN 1960",
-            "caption": "Cảm giác tỉnh dậy giữa chiều mưa đèn neon Sài Gòn 1960 bằng góc nhìn POV siêu thật — chọn (1) hay (2)?",
+            "caption": "Tỉnh dậy giữa chiều mưa đèn neon Sài Gòn 1960 góc nhìn POV siêu thật — tập sau về (1) Hội An thế kỷ 17 hay (2) Kinh thành Huế thế kỷ 19?",
             "poll_cta": "Tập sau bạn muốn xuyên không về (1) Thương cảng Hội An thế kỷ 17 hay (2) Kinh thành Huế thế kỷ 19?",
             "dna_lock": (
                 "WORLD & POV CINEMA DNA LOCK (Nano Banana 3.0): Vertical 9:16 photorealistic 35mm cinema POV framing, "
@@ -588,7 +588,7 @@ def _select_pov_cinema_theme(source_url: str, clean_title: str) -> dict[str, str
             "title_vi": "POV Điện ảnh AI: Xuyên không thương cảng Hội An thế kỷ 17 đêm trăng",
             "hook_top": "GÓC NHÌN POV KHÔNG THỂ RỜI MẮT",
             "hook_bottom": "THƯƠNG CẢNG HỘI AN THẾ KỶ 17 ĐÊM TRĂNG",
-            "caption": "Bước vào thương cảng Hội An thế kỷ 17 rực rỡ đèn lồng đêm trăng — tập sau bạn chọn (1) hay (2)?",
+            "caption": "Bước vào thương cảng Hội An thế kỷ 17 rực rỡ đèn lồng đêm trăng — tập sau về (1) Sài Gòn 1960 hay (2) Kinh thành Huế thế kỷ 19?",
             "poll_cta": "Tập sau bạn muốn xuyên không về (1) Sài Gòn thập niên 1960 hay (2) Kinh thành Huế thế kỷ 19?",
             "dna_lock": (
                 "WORLD & POV CINEMA DNA LOCK (Nano Banana 3.0): Vertical 9:16 photorealistic 35mm cinema POV framing, "
@@ -605,7 +605,7 @@ def _select_pov_cinema_theme(source_url: str, clean_title: str) -> dict[str, str
             "title_vi": "POV Điện ảnh AI: Xuyên không kinh thành Huế thế kỷ 19 sương sớm",
             "hook_top": "GÓC NHÌN POV KHÔNG THỂ RỜI MẮT",
             "hook_bottom": "KINH THÀNH HUẾ THẾ KỶ 19 SƯƠNG SỚM",
-            "caption": "Trải nghiệm bình minh mờ sương bước qua cổng Ngọ Môn thế kỷ 19 bằng POV siêu thật — chọn (1) hay (2)?",
+            "caption": "Bình minh mờ sương bước qua cổng Ngọ Môn thế kỷ 19 góc nhìn POV — tập sau về (1) Sài Gòn 1960 hay (2) Hội An thế kỷ 17?",
             "poll_cta": "Tập sau bạn muốn xuyên không về (1) Sài Gòn thập niên 1960 hay (2) Hội An thế kỷ 17?",
             "dna_lock": (
                 "WORLD & POV CINEMA DNA LOCK (Nano Banana 3.0): Vertical 9:16 photorealistic 35mm cinema POV framing, "
@@ -622,7 +622,7 @@ def _select_pov_cinema_theme(source_url: str, clean_title: str) -> dict[str, str
             "title_vi": "POV Điện ảnh AI: Xuyên không về đêm hội đèn lồng Thăng Long 1010",
             "hook_top": "GÓC NHÌN POV KHÔNG THỂ RỜI MẮT",
             "hook_bottom": "XUYÊN KHÔNG ĐÊM LỄ HỘI ĐÈN LỒNG THĂNG LONG",
-            "caption": "Cảm giác tỉnh dậy giữa đêm hội đèn lồng Thăng Long cổ bằng góc nhìn POV siêu thật — chọn (1) hay (2)?",
+            "caption": "Tỉnh dậy giữa đêm hội đèn lồng Thăng Long 1010 góc nhìn POV siêu thật — tập sau về (1) Sài Gòn 1960 hay (2) Hội An thế kỷ 17?",
             "poll_cta": "Tập sau bạn muốn xuyên không về (1) Sài Gòn thập niên 1960 hay (2) Hội An thế kỷ 17?",
             "dna_lock": (
                 "WORLD & POV CINEMA DNA LOCK (Nano Banana 3.0): Vertical 9:16 photorealistic 35mm cinema POV framing, "
@@ -785,7 +785,7 @@ def _build_flow_kit_and_content(
                 hook_top = "KHOẢNH KHẮC AI CHẠM TIM NGƯỜI XEM"
                 hook_bottom = "MÓN QUÀ NHỎ DƯỚI MƯA CỦA MÈO CON"
                 poll_cta = "Xem xong bạn chấm cái kết này (1) 10 điểm quá ấm lòng hay (2) Làm tiếp Phần 2?"
-                caption = "Chú mèo con đội mưa mang món quà nhỏ về cho mẹ khiến ai xem cũng rưng rưng — chọn (1) hay (2)?"
+                caption = "Chú mèo con đội mưa mang quà nhỏ về cho mẹ cực ấm lòng — bạn chấm (1) 10 điểm hay (2) Làm tiếp Phần 2?"
                 dna_lock = (
                     "PET & WORLD DNA LOCK (Nano Banana 3.0): Vertical 9:16 hyper-photorealistic 35mm cinema framing, "
                     "ZERO text banners or watermarks, consistent tiny fluffy orange tabby kitten with one damp ear and a gentle mother ginger cat "
@@ -812,7 +812,7 @@ def _build_flow_kit_and_content(
                 hook_top = "TÌNH HUỐNG AI ĐỜI THẬT QUÁ CẢM ĐỘNG"
                 hook_bottom = "MÂM CƠM TỐI BẤT NGỜ DƯỚI MÁI HIÊN"
                 poll_cta = "Xem xong bạn chấm cái kết này (1) 10 điểm quá ấm lòng hay (2) Làm tiếp Phần 2 bất ngờ hơn?"
-                caption = "Một khoảnh khắc gia đình nhỏ nhưng chạm tim người xem — bạn chọn (1) hay (2) cho tập tiếp theo?"
+                caption = "Khoảnh khắc mâm cơm tối của hai bố con chạm tim người xem — bạn chấm (1) 10 điểm hay (2) Hóng Phần 2?"
                 dna_lock = (
                     "FAMILY & WORLD DNA LOCK (Nano Banana 3.0): Vertical 9:16 photorealistic Vietnamese cinema framing, "
                     "ZERO text banners or watermarks, natural warm tungsten kitchen/porch lighting, single consistent Vietnamese father (late 30s, simple dark polo) "

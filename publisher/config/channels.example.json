@@ -64,7 +64,7 @@
         "allow_comment": true,
         "allow_duet": true,
         "allow_stitch": true,
-        "is_aigc": false,
+        "is_aigc": true,
         "post_mode": "DIRECT_POST",
         "video_cover_timestamp_ms": 60
       }

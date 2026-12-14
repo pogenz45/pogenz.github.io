@@ -1150,6 +1150,66 @@ _COMBO_SEEDS: dict[str, list[dict[str, str]]] = {
             "prop": "brain_iq",
             "tag": "#doithanxac",
         },
+        {
+            "key": "rewind_10_seconds",
+            "title": "Điều gì xảy ra nếu bạn tua ngược thời gian đúng 10 giây nhưng mất 1 giờ tuổi thọ mỗi lần?",
+            "premise": "tua ngược 10 giây không giới hạn nhưng mỗi lần tốn 1 giờ sống",
+            "thumb": "TUA NGƯỢC 10 GIÂY.",
+            "sub": "MẤT 1 GIỜ TUỔI THỌ",
+            "level1": "Ban đầu bạn chỉ dùng để né lỡ miệng trước sếp, bắt gọn ly nước rơi và thắng sạch mọi ván oẳn tù tì.",
+            "level2": "Quen tay, bạn bắt đầu bấm tua hàng chục lần mỗi ngày để chốt đơn, tán tỉnh và sửa từng câu nói nhỏ nhất.",
+            "catch": "Nhưng sau một năm bạn chợt tính lại: chỉ riêng những lần sửa vặt đã đốt mất gần hai năm tuổi thọ của chính mình!",
+            "twist": "Tới ngày tai nạn thật sự xảy ra và bạn cần tua gấp một phút, cơ thể bạn đã già đi năm tuổi chỉ sau sáu cú bấm liên tiếp!",
+            "choice1": "Chỉ dùng khi sinh tử",
+            "choice2": "Tắt luôn khỏi cám dỗ",
+            "prop": "countdown_clock",
+            "tag": "#tuathoigian",
+        },
+        {
+            "key": "see_price_tag_everything",
+            "title": "Điều gì xảy ra nếu trên đầu mọi người hiện giá tiền họ sẵn sàng bán đứng bạn?",
+            "premise": "nhìn thấy con số tiền khiến bất kỳ ai sẵn sàng phản bội bạn",
+            "thumb": "GIÁ BÁN ĐỨNG BẠN.",
+            "sub": "HIỆN NGAY TRÊN ĐẦU",
+            "level1": "Bạn bước vào văn phòng và lập tức nhận ra đồng nghiệp thân thiết nhất chỉ có giá hai mươi triệu đồng.",
+            "level2": "Nhờ lọc sạch những người số thấp, bạn tránh được ba cú lừa lớn và chỉ hợp tác với ai hiện chữ vô giá.",
+            "catch": "Nhưng càng nhìn rõ con số trên đầu người thân, bạn càng mất khả năng tin tưởng bất kỳ lời khen hay cái ôm nào.",
+            "twist": "Tới lúc soi gương, bạn thấy trên chính đầu mình hiện một con số nhỏ hơn cả tiền lương một tháng!",
+            "choice1": "Muốn biết hết sự thật",
+            "choice2": "Thà không nhìn thấy",
+            "prop": "bar_chart",
+            "tag": "#tamlynguoiquen",
+        },
+        {
+            "key": "never_feel_pain",
+            "title": "Điều gì xảy ra nếu bạn không bao giờ thấy đau hay mệt suốt 1 năm?",
+            "premise": "tắt hoàn toàn cảm giác đau đớn và mệt mỏi trong 365 ngày",
+            "thumb": "TẮT CẢM GIÁC ĐAU.",
+            "sub": "KHÔNG MỆT 365 NGÀY",
+            "level1": "Tuần đầu bạn chạy bộ hai mươi cây số, nâng tạ gấp đôi và làm việc mười tám tiếng mà mặt vẫn tỉnh bơ.",
+            "level2": "Cả phòng gym gọi bạn là siêu nhân vì không đổ giọt mồ hôi sợ hãi nào trước các bài tập khắc nghiệt nhất.",
+            "catch": "Nhưng nỗi đau vốn là còi báo cháy của cơ thể: không đau nên bạn không hề biết dây chằng đã rách và tay đang bỏng nặng!",
+            "twist": "Sang tháng thứ hai, bác sĩ phải trói bạn vào giường vì bạn vẫn cười nói bình thường dù xương bàn chân đã nứt làm đôi!",
+            "choice1": "Thử 1 tuần cho biết",
+            "choice2": "Cần cơn đau để sống",
+            "prop": "lightning",
+            "tag": "#khoahoccothe",
+        },
+        {
+            "key": "speak_every_language_lose_native",
+            "title": "Điều gì xảy ra nếu bạn nói trôi chảy 100 ngoại ngữ nhưng quên sạch tiếng mẹ đẻ?",
+            "premise": "thông thạo mọi ngôn ngữ thế giới nhưng không hiểu nổi tiếng Việt nữa",
+            "thumb": "GIỎI 100 NGOẠI NGỮ.",
+            "sub": "QUÊN TIẾNG MẸ ĐẺ",
+            "level1": "Chỉ sau một đêm bạn phỏng vấn thẳng tập đoàn châu Âu, du lịch khắp năm châu và kiếm thu nhập chục nghìn đô dễ như trở bàn tay.",
+            "level2": "Bạn có thể đọc mọi tài liệu mật và kết bạn với bất kỳ ai trên hành tinh không cần phần mềm dịch.",
+            "catch": "Nhưng khi gọi điện về cho mẹ tối cuối tuần, từng câu hỏi thăm quen thuộc bỗng vang lên như một thứ âm thanh xa lạ hoàn toàn.",
+            "twist": "Bạn phải mở app dịch để hiểu lời mẹ dặn ăn cơm, còn mẹ thì tưởng bạn bị mất trí nhớ thật!",
+            "choice1": "Đổi lấy cơ hội toàn cầu",
+            "choice2": "Không bao giờ đánh đổi",
+            "prop": "brain_iq",
+            "tag": "#ngoaingu",
+        },
     ],
     "explainer": [
         {
@@ -1182,6 +1242,81 @@ _COMBO_SEEDS: dict[str, list[dict[str, str]]] = {
             "prop": "bar_chart",
             "tag": "#taichinhcanhan",
         },
+        {
+            "key": "zeigarnik_open_loop",
+            "title": "Hiệu ứng Zeigarnik: vì sao việc làm dở khiến bạn mất ngủ cả đêm?",
+            "premise": "não bộ ghi nhớ việc bỏ dở gấp đôi việc đã hoàn thành",
+            "thumb": "TẠI SAO KHÓ NGỦ?",
+            "sub": "HIỆU ỨNG ZEIGARNIK",
+            "level1": "Một nhà tâm lý nhận ra nhân viên phục vụ nhớ cực rõ bàn chưa thanh toán, nhưng vừa tính tiền xong là quên sạch trong năm giây.",
+            "level2": "Não bộ coi mỗi việc dang dở như một tab đang mở ngốn RAM liên tục, nên cứ nằm xuống là suy nghĩ lại ùa về.",
+            "catch": "Càng cố ép mình quên đi để ngủ, não lại càng bật báo động sợ bạn đánh rơi nhiệm vụ đó vào sáng mai.",
+            "twist": "Mẹo cực đơn giản: viết đúng ba việc còn dở ra giấy trước khi tắt đèn — não nhận tín hiệu đã lưu ổ cứng và cho bạn ngủ sâu ngay!",
+            "choice1": "Hay thức đêm nghĩ việc",
+            "choice2": "Đặt lưng 5 phút là ngủ",
+            "prop": "brain_iq",
+            "tag": "#tamlyhoc",
+        },
+        {
+            "key": "decoy_pricing_popcorn",
+            "title": "Bẫy giá mồi ở rạp phim: vì sao 85% người tự nguyện mua ly bắp lớn?",
+            "premise": "chiêu định giá 3 cỡ khiến bạn tưởng mình mua hời",
+            "thumb": "BẪY GIÁ MỒI 85%.",
+            "sub": "CHIÊU RẠP CHIẾU PHIM",
+            "level1": "Nếu quầy chỉ bán bắp nhỏ bốn mươi nghìn và bắp lớn tám mươi nghìn, hầu hết khách sẽ chọn cỡ nhỏ cho tiết kiệm.",
+            "level2": "Nhưng chủ rạp chỉ cần chèn thêm cỡ vừa giá bảy mươi lăm nghìn vào giữa — lập tức cỡ lớn trông rẻ một cách khó tin!",
+            "catch": "Cỡ vừa sinh ra không phải để bán chạy, mà làm mồi nhử đánh lừa não bạn so sánh chênh lệch chỉ năm nghìn đồng.",
+            "twist": "Lần tới thấy menu ba mức giá mà cỡ giữa sát nút cỡ lớn, hãy tự hỏi: mình thật sự ăn hết hay đang dính bẫy giá mồi?",
+            "choice1": "Từng chốt cỡ lớn vì hời",
+            "choice2": "Chỉ mua đúng nhu cầu",
+            "prop": "bar_chart",
+            "tag": "#kinhtehanhvi",
+        },
+        {
+            "key": "dunning_kruger_curve",
+            "title": "Hiệu ứng Dunning-Kruger: vì sao người biết ít lại hay cãi hăng nhất?",
+            "premise": "người mới học luôn tự tin đỉnh cao trước khi rơi xuống hố tuyệt vọng",
+            "thumb": "BIẾT ÍT CÃI HĂNG.",
+            "sub": "DUNNING-KRUGER",
+            "level1": "Khi mới đọc vài bài về một ngành mới, bạn tưởng mình đã nắm trọn bí kíp và cực kỳ tự tin đi tranh luận khắp nơi.",
+            "level2": "Tới khi làm thật vài tháng, bạn mới giật mình phát hiện bên dưới còn hàng trăm biến số mình chưa từng nghe tên.",
+            "catch": "Người thiếu kiến thức lại thiếu luôn thước đo để nhận ra chính mình đang sai ở đâu.",
+            "twist": "Còn chuyên gia thực thụ hay nói câu 'tùy trường hợp' — không phải vì họ yếu, mà vì họ đã thấy đủ nhiều ngoại lệ đắt giá!",
+            "choice1": "Từng tự tin thái quá",
+            "choice2": "Học sâu mới thấy mình bé",
+            "prop": "speed_meter",
+            "tag": "#tuduyphanbien",
+        },
+        {
+            "key": "spotlight_effect_90pct",
+            "title": "Hiệu ứng đèn rọi: vì sao sự cố khiến bạn xấu hổ cả tuần nhưng không ai nhớ?",
+            "premise": "con người luôn ảo tưởng cả thế giới đang soi mình",
+            "thumb": "KHÔNG AI NHỚ ĐÂU.",
+            "sub": "HIỆU ỨNG ĐÈN RỌI",
+            "level1": "Thí nghiệm đại học Cornell cho sinh viên mặc chiếc áo cực kỳ quê bước vào lớp đông người và đoán xem bao nhiêu bạn để ý.",
+            "level2": "Họ lo lắng đoán ít nhất một nửa lớp đang cười thầm mình, nhưng khảo sát thật cho thấy chưa tới hai mươi phần trăm nhận ra!",
+            "catch": "Vì mỗi người đều đang mải đứng dưới chiếc đèn rọi của riêng họ và lo lắng xem người khác nghĩ gì về tóc hay áo của chính họ.",
+            "twist": "Cú vấp ngã bạn dằn vặt suốt ba đêm thực tế đã bị người chứng kiến quên sạch chỉ sau mười phút!",
+            "choice1": "Hay ngại ánh nhìn người khác",
+            "choice2": "Kệ luôn sống cho khỏe",
+            "prop": "lightbulb",
+            "tag": "#tamlyxahoi",
+        },
+        {
+            "key": "compound_1_percent_trap",
+            "title": "Quy luật 1% mỗi ngày: vì sao 90% bỏ cuộc ngay trước ngày bùng nổ?",
+            "premise": "thung lũng thất vọng của lãi kép thói quen",
+            "thumb": "THUNG LŨNG 90 NGÀY.",
+            "sub": "QUY LUẬT 1% MỖI NGÀY",
+            "level1": "Đặt một viên đá lạnh ở âm năm độ và tăng dần từng độ: âm bốn, âm ba, âm hai, âm một — bề mặt vẫn cứng ngắc không hề tan.",
+            "level2": "Rất nhiều người tập gym, học ngoại ngữ hay làm kênh đúng ba mươi ngày đầu thấy kết quả bằng không liền nản chí bỏ ngang.",
+            "catch": "Nhưng toàn bộ năng lượng đó không mất đi, nó đang âm thầm tích tụ chờ chạm đúng ngưỡng không độ C.",
+            "twist": "Chỉ cần thêm một độ cuối cùng, tảng băng bỗng tan òa — người ngoài gọi là may mắn, còn thực chất là kết quả của chín mươi ngày im lặng!",
+            "choice1": "Đang kẹt ở giai đoạn đầu",
+            "choice2": "Đã từng vượt ngưỡng tan băng",
+            "prop": "bar_chart",
+            "tag": "#thoiquen",
+        },
     ],
     "prehistoric_satire": [
         {
@@ -1210,9 +1345,84 @@ _COMBO_SEEDS: dict[str, list[dict[str, str]]] = {
             "catch": "Khi có người hỏi thầy bắt được mấy con voi rồi, gã đáp: tôi không săn voi, tôi chỉ đào tạo người săn voi!",
             "twist": "Cuối năm thợ săn chạy mệt bở hơi vẫn đói, còn gã vẽ vách đá mở thêm hẳn ba hang chi nhánh!",
             "choice1": "Cười xỉu quá thực tế",
-            "choice2": "Hóng Phần 2 tiếp nha",
+            "choice2": "Quá đúng thời nay luôn",
             "prop": "lightbulb",
             "tag": "#chambiem",
+        },
+        {
+            "key": "first_rent_landlord",
+            "title": "Kẻ tiền sử đầu tiên vẽ vạch đá nhận chủ hang rồi thu tiền thuê cả bộ lạc!",
+            "premise": "sự ra đời của nghề cho thuê nhà thời đồ đá",
+            "thumb": "CHỦ HANG ĐẦU TIÊN.",
+            "sub": "THU 2 QUẢ TÁO/ĐÊM",
+            "level1": "Xưa thấy hang nào khô ráo là cả bộ lạc cứ dọn vào ngủ chung hoàn toàn miễn phí.",
+            "level2": "Cho tới một sáng, gã lười nhất hang lấy than vẽ một vòng tròn ngoài cửa rồi tuyên bố: tôi tới sớm năm phút nên đây là bất động sản của tôi!",
+            "catch": "Ai muốn ngủ tránh mưa phải nộp ba quả táo mỗi tối, còn gã chỉ nằm võng đếm hoa quả chờ hết tháng.",
+            "twist": "Một tuần sau gã còn thu thêm phí vệ sinh hang và tiền cọc hai tháng quả mọng khiến cả bộ lạc chuyển ra ngủ ngoài cây!",
+            "choice1": "Thấm nỗi đau tiền trọ",
+            "choice2": "Gã này sinh nhầm thời",
+            "prop": "bar_chart",
+            "tag": "#tiensuhai",
+        },
+        {
+            "key": "first_kpi_hunter",
+            "title": "Tộc trưởng đầu tiên phát minh ra KPI săn thú và cú lách luật đi vào lịch sử!",
+            "premise": "tộc trưởng đặt chỉ tiêu đếm đuôi thú và cái kết bất ngờ",
+            "thumb": "KPI THỜI ĐỒ ĐÁ.",
+            "sub": "CÚ LÁCH LUẬT ĐỈNH",
+            "level1": "Tộc trưởng muốn tăng năng suất nên tuyên bố ai mang về nhiều đuôi thú nhất cuối tuần sẽ được thưởng gấp đôi phần thịt.",
+            "level2": "Cả bộ lạc lập tức bỏ săn voi lớn vì mất sức, đồng loạt chuyển sang rình bắt chuột đồng vì dễ kiếm hàng chục chiếc đuôi một ngày!",
+            "catch": "Bảng báo cáo vách đá tăng trưởng ba trăm phần trăm số lượng đuôi, nhưng tối đó cả hang ăn cháo loãng vì chẳng có miếng thịt nào.",
+            "twist": "Thấy vậy tộc trưởng lập tức thành lập thêm ban kiểm toán đuôi — gồm năm người ngồi đếm thay vì đi săn!",
+            "choice1": "Chuẩn văn phòng hiện đại",
+            "choice2": "KPI sai lệch mục tiêu",
+            "prop": "speed_meter",
+            "tag": "#congsohai",
+        },
+        {
+            "key": "first_diet_trend",
+            "title": "Người tiền sử đầu tiên khởi xướng trào lưu nhịn ăn giảm cân giữa nạn đói!",
+            "premise": "trào lưu ăn kiêng đầu tiên xuất hiện khi hang hết thịt",
+            "thumb": "NHỊN ĂN THỜI ĐÁ.",
+            "sub": "DETOX GIỮA NẠN ĐÓI",
+            "level1": "Mùa đông năm đó săn mãi không được con thú nào, cả hang chỉ còn lá cây và nước suối lạnh.",
+            "level2": "Thay vì thừa nhận săn kém, một gã thông minh đứng lên đặt tên cho cảnh đói meo này là phương pháp thanh lọc cơ thể mười sáu tiếng!",
+            "catch": "Gã còn khuyên mọi người chỉ nên ăn lá xanh cho nhẹ bụng, rồi âm thầm giữ phần thịt khô dự trữ cho riêng mình.",
+            "twist": "Cả bộ lạc tin sái cổ khen gã có lối sống tinh hoa cho tới lúc thấy mùi thịt nướng bốc ra sau tảng đá nhà gã!",
+            "choice1": "Quá giống trend hiện đại",
+            "choice2": "Nghe xong hết muốn nhịn",
+            "prop": "lightbulb",
+            "tag": "#chambiem",
+        },
+        {
+            "key": "first_fake_review_stone",
+            "title": "Cửa hàng rìu đá đầu tiên và chiêu thuê người khắc 5 sao lên vách hang!",
+            "premise": "chiêu seeding đánh giá 5 sao đầu tiên thời đồ đá",
+            "thumb": "RÌU ĐÁ 5 SAO FAKE.",
+            "sub": "SEEDING THỜI TIỀN SỬ",
+            "level1": "Hai anh thợ rìu mở tiệm cạnh nhau: người thứ nhất mài đá mất ba ngày cực bén nhưng ít nói, người thứ hai mài vội trong mười phút.",
+            "level2": "Nhưng gã thứ hai biếu mỗi hàng xóm một quả chuối để khắc năm hình ngôi sao khen rìu siêu bền ngay trước cửa hang.",
+            "catch": "Cả bộ lạc đổ xô tới mua rìu năm sao, mang ra rừng bổ đúng hai phát vào cây là lưỡi đá vỡ làm đôi!",
+            "twist": "Khách quay lại bắt đền thì gã bảo rìu chỉ dùng trưng bày, còn muốn bảo hành phải mua thêm gói đá dự phòng!",
+            "choice1": "Từng mua dính hàng 5 sao ảo",
+            "choice2": "Luôn soi review 1 sao trước",
+            "prop": "aura_rings",
+            "tag": "#tiensuhai",
+        },
+        {
+            "key": "first_overtime_fire",
+            "title": "Gã tiền sử phát minh ra lửa vào ban đêm — và vô tình tạo ra ca làm tăng ca!",
+            "premise": "phát minh ánh lửa giúp bộ lạc làm việc tới nửa đêm",
+            "thumb": "TĂNG CA THỜI ĐÁ.",
+            "sub": "TẠI GÃ ĐỐT LỬA!",
+            "level1": "Trước khi có lửa, hễ mặt trời lặn đúng sáu giờ chiều là cả hang được tan làm nằm nghỉ khỏe re.",
+            "level2": "Cho tới khi một anh chàng nhiệt huyết khoe mình vừa đánh ra lửa sáng rực cả hang suốt đêm không cần mặt trời.",
+            "catch": "Sếp bộ lạc vỗ tay rào rào rồi lập tức thông báo: tuyệt vời, từ nay trời tối mình vẫn mài giáo tới mười giờ đêm nhé!",
+            "twist": "Từ hôm đó cả hang đồng loạt nhìn gã phát minh ra lửa bằng ánh mắt hình viên đạn mỗi khi chuông sáu giờ chiều điểm!",
+            "choice1": "Đừng quá nhiệt tình trước sếp",
+            "choice2": "Đúng 6h tắt lửa đi về",
+            "prop": "lightning",
+            "tag": "#congsohai",
         },
     ],
     "survival_clock": [
@@ -1231,6 +1441,81 @@ _COMBO_SEEDS: dict[str, list[dict[str, str]]] = {
             "prop": "countdown_clock",
             "tag": "#sinhton",
         },
+        {
+            "key": "night_train_last_stop",
+            "title": "Quy tắc sinh tồn nếu bạn ngủ quên trên chuyến tàu cuối lúc 00:00!",
+            "premise": "3 quy tắc khi tàu điện chạy qua ga không có trên bản đồ",
+            "thumb": "CHUYẾN TÀU 00:00.",
+            "sub": "GA KHÔNG CÓ TÊN",
+            "level1": "Bạn giật mình tỉnh giấc trên toa tàu trống trơn, bảng điện tử không còn hiện tên ga mà chỉ nhấp nháy bốn dấu chấm hỏi màu đỏ.",
+            "level2": "Quy tắc một: nếu cửa mở ở sân ga không có ánh đèn vàng, tuyệt đối ngồi yên giả vờ ngủ và không nhìn thẳng ra kính.",
+            "catch": "Quy tắc hai: nếu có người soát vé bước vào hỏi bạn xuống ga nào, chỉ được nói đúng một câu là tôi về ga đầu tiên!",
+            "twist": "Bạn vừa gật đầu làm theo thì nhìn xuống kính phản chiếu mới phát hiện toa tàu từ nãy giờ luôn có một người ngồi ngay ghế sau lưng mình!",
+            "choice1": "Ngồi im không quay đầu",
+            "choice2": "Chạy thẳng sang toa trước",
+            "prop": "countdown_clock",
+            "tag": "#quytacsinhton",
+        },
+        {
+            "key": "hotel_room_404_rules",
+            "title": "5 phút kiểm tra phòng khách sạn lúc nửa đêm nếu thấy tờ giấy 3 quy tắc!",
+            "premise": "tờ giấy quy tắc kỳ lạ đặt dưới gối phòng khách sạn",
+            "thumb": "PHÒNG KHÁCH SẠN 2H.",
+            "sub": "3 QUY TẮC DƯỚI GỐI",
+            "level1": "Hai giờ sáng nhận phòng khách sạn ven đèo, bạn kéo gối lên thì thấy một mảnh giấy viết tay: đừng trả lời điện thoại bàn sau hai giờ rưỡi.",
+            "level2": "Dòng thứ hai ghi: nếu vòi sen trong phòng tắm tự chảy nước nóng, chỉ cần đóng cửa nhà tắm lại và bật TV âm lượng vừa đủ.",
+            "catch": "Đúng hai giờ ba mươi phút, điện thoại bàn đổ chuông liên hồi rồi tắt lịm, ngay sau đó có tiếng lễ tân gõ cửa hỏi bạn gọi đồ ăn khuya.",
+            "twist": "Bạn nhìn qua mắt thần thấy hành lang trống không, nhưng màn hình điện thoại di động lại hiện tin nhắn của lễ tân thật: tầng bốn đêm nay không có nhân viên trực!",
+            "choice1": "Chốt xích cửa chờ trời sáng",
+            "choice2": "Gọi thẳng xuống sảnh kiểm tra",
+            "prop": "countdown_clock",
+            "tag": "#bian",
+        },
+        {
+            "key": "bunker_72_hours_knock",
+            "title": "72 giờ trong hầm trú ẩn: quy tắc sống còn khi có giọng người thân gọi ngoài cửa!",
+            "premise": "còi báo động vang lên và giọng nói quen thuộc gọi mở cửa hầm",
+            "thumb": "HẦM TRÚ ẨN 72 GIỜ.",
+            "sub": "ĐỪNG MỞ TRƯỚC GIỜ 0",
+            "level1": "Còi khẩn cấp phát đi lệnh khóa kín hầm bảy mươi hai giờ, tuyệt đối không mở cửa trước khi đồng hồ đếm ngược chạm số không.",
+            "level2": "Bốn mươi tám giờ đầu trôi qua yên tĩnh với đủ nước sạch và đồ hộp, mọi cảm biến bên ngoài đều báo im ắng hoàn toàn.",
+            "catch": "Nhưng sang giờ thứ sáu mươi, có tiếng đập cửa gấp gáp kèm giọng y hệt người bạn thân nhất năn nỉ xin vào trú nhờ.",
+            "twist": "Bạn chuẩn bị gạt chốt mở thì sực nhớ ra người bạn đó vốn đang sống cách đây nửa vòng trái đất và chưa bao giờ biết địa chỉ căn hầm này!",
+            "choice1": "Khóa chặt chờ đủ 72 giờ",
+            "choice2": "Hỏi câu mật khẩu kiểm tra",
+            "prop": "countdown_clock",
+            "tag": "#sinhton",
+        },
+        {
+            "key": "mirror_blink_delay",
+            "title": "Điều gì phải làm ngay nếu hình phản chiếu trong gương chớp mắt chậm hơn bạn 1 giây?",
+            "premise": "phát hiện bóng trong gương chuyển động trễ 1 giây lúc 3 giờ sáng",
+            "thumb": "GƯƠNG TRỄ 1 GIÂY.",
+            "sub": "LÚC 3 GIỜ SÁNG",
+            "level1": "Ba giờ sáng bạn vào rửa mặt, ngẩng đầu lên và giật mình thấy bóng mình trong gương hạ tay xuống chậm hơn đúng một nhịp tim.",
+            "level2": "Phản xạ đầu tiên của nhiều người là hoảng loạn đứng sát mặt vào kính kiểm tra, nhưng đó lại là sai lầm nguy hiểm nhất.",
+            "catch": "Quy tắc giữ bình tĩnh: không nói chuyện, không chạm tay lên mặt kính và từ từ lùi ra khỏi phòng mà không tắt đèn.",
+            "twist": "Khi bạn vừa quay lưng nắm tay cửa phòng tắm, ánh sáng hắt ra cho thấy bóng trong gương vẫn còn đứng nguyên và đang mỉm cười nhìn theo!",
+            "choice1": "Phủ khăn che kín gương ngay",
+            "choice2": "Bật hết đèn nhà gọi người tới",
+            "prop": "aura_rings",
+            "tag": "#truyenngan",
+        },
+        {
+            "key": "solar_storm_10_minutes",
+            "title": "Bạn chỉ còn đúng 10 phút trước khi bão mặt trời đánh sập toàn bộ điện và internet!",
+            "premise": "đếm ngược 10 phút trước khi mất điện và mạng toàn cầu",
+            "thumb": "CÒN ĐÚNG 10 PHÚT.",
+            "sub": "SẬP ĐIỆN TOÀN CẦU",
+            "level1": "Điện thoại toàn cầu đồng loạt rung cảnh báo khẩn: còn đúng mười phút trước khi lưới điện và mạng di động ngắt ít nhất bảy ngày.",
+            "level2": "Phút một tới phút ba: tải ngay bản đồ ngoại tuyến, chụp ảnh giấy tờ quan trọng và nhắn hẹn đúng một điểm tập trung với gia đình.",
+            "catch": "Phút bốn tới phút bảy: rút tiền mặt gần nhất sẽ kẹt cứng hàng trăm người, nên ưu tiên trữ ngay hai mươi lít nước sạch và sạc dự phòng đầy pin.",
+            "twist": "Phút thứ chín mọi người vẫn đang mải quay clip đăng mạng, còn bạn đã tích xong nước, đèn pin và hẹn điểm gặp mặt trước khi màn hình tối đen!",
+            "choice1": "Ưu tiên trữ nước & pin trước",
+            "choice2": "Chạy đi rút tiền mặt trước",
+            "prop": "countdown_clock",
+            "tag": "#kynangsinhton",
+        },
     ],
 }
 
@@ -1248,12 +1533,23 @@ def _style_for_pillar(pillar: str, avoid_style: str | None = None) -> str:
     return options[0]
 
 
+def _truncate_words(text: str, max_len: int) -> str:
+    """Truncate Vietnamese text cleanly at word boundaries so titles never break mid-word."""
+    clean = " ".join(text.split()).strip(" ?!.,:-—")
+    if len(clean) <= max_len:
+        return clean
+    cut = clean[:max_len]
+    if " " in cut:
+        cut = cut.rsplit(" ", 1)[0]
+    return cut.rstrip(" ?!.,:-—")
+
+
 def generate_sequel_episode(
     seen_records: list[dict[str, Any]],
     seen_uids: set[str],
     preferred_pillar: str | None = None,
 ) -> dict[str, Any] | None:
-    """Automatically generate a PART 2 continuation for an earlier PART 1 episode (Ifverse formula)."""
+    """Generate a PART 2 continuation ONLY when explicitly requested (disabled by default in daily auto-gen to prevent repetitive content throttling)."""
     ordered = list(seen_records)
     if preferred_pillar:
         ordered.sort(key=lambda r: 0 if str(r.get("archetype") or "") == preferred_pillar else 1)
@@ -1268,17 +1564,19 @@ def generate_sequel_episode(
         orig_style = str(rec.get("style_id") or "S1_IFVERSE_NOIR")
         orig_arch = str(rec.get("archetype") or "what_if")
         short_name = orig_title.replace("Điều gì xảy ra nếu ", "").rstrip("?!.").strip()
+        clean_title_tail = _truncate_words(short_name, 46)
+        clean_narr_tail = _truncate_words(short_name, 55)
         slug = f"{rec.get('slug', orig_uid)}_part2"
         return {
             "uid": seq_uid,
             "slug": slug,
-            "title": f"Phần 2: 30 ngày sau khi {short_name[:46]}!",
-            "premise": f"phần 2 diễn biến sau 30 ngày của kịch bản {short_name[:50]}",
+            "title": f"Phần 2: 30 ngày sau khi {clean_title_tail}!",
+            "premise": f"phần 2 diễn biến sau 30 ngày của kịch bản {clean_narr_tail}",
             "story_archetype": orig_arch,
             "style_id": orig_style,
             "series_tag": "PART 2",
-            "thumbnail_headline": "PHẦN 2: 30 NGÀY!",
-            "thumbnail_subline": "KẾT CỤC BẤT NGỜ",
+            "thumbnail_headline": "PHẦN 2: NGÀY 30.",
+            "thumbnail_subline": _truncate_words(short_name, 22).upper(),
             "hashtags": ["#stickmanwhatif", "#hoathinhnguoique", "#phan2", "#dieugixayraneu", "#kechuyen"],
             "shots": [
                 {
@@ -1286,7 +1584,7 @@ def generate_sequel_episode(
                     "role": "hook",
                     "headline": "PHẦN 2: NGÀY 30.",
                     "sub_badge": "PART 2",
-                    "narration": f"Tiếp nối Phần 1 được mọi người bình luận nhiều nhất: ba mươi ngày sau khi {short_name[:55]}, mọi thứ đã vượt khỏi tầm kiểm soát!",
+                    "narration": f"Tiếp nối Phần 1 được mọi người bình luận nhiều nhất: ba mươi ngày sau khi {clean_narr_tail}, mọi thứ đã vượt khỏi tầm kiểm soát!",
                     "caption": "Phần 2: Sau đúng 30 ngày\nmọi thứ vượt tầm kiểm soát!",
                     "pose": "aura_powerup",
                     "prop": "countdown_clock",
@@ -1714,8 +2012,15 @@ def generate_fresh_episode(
     seen_uids: set[str] | None = None,
     seen_records: list[dict[str, Any]] | None = None,
     avoid_style: str | None = None,
+    allow_generic_sequel: bool = False,
 ) -> dict[str, Any]:
-    """Generate a guaranteed-fresh, non-duplicate, high-retention Stickman episode for the requested pillar."""
+    """Generate a guaranteed-fresh, non-duplicate, high-retention Stickman episode for the requested pillar.
+
+    NOTE (2026-12-14 fix): Automatic generic PART 2 template generation is disabled by default
+    (`allow_generic_sequel=False`) because repetitive shots 2-6 triggered YouTube 0-view and
+    TikTok <100-view repetitive-content throttling. Always prefer 100% original blueprints,
+    combo seeds, and combinatorial matrix concepts across pillars first.
+    """
     used = set(seen_uids or set())
     records = list(seen_records or [])
 
@@ -1731,25 +2036,30 @@ def generate_fresh_episode(
         if cand["uid"] not in used:
             return cand
 
-    # 3. Try automatic PART 2 sequel matching requested pillar first (high binge retention)
-    sequel = generate_sequel_episode(records, used, preferred_pillar=pillar)
-    if sequel is not None and sequel.get("story_archetype") == pillar:
-        return sequel
-
-    # 4. Try Tier D combinatorial matrix synthesizer for genuinely novel concepts
+    # 3. Try Tier D combinatorial matrix synthesizer for genuinely novel concepts (before any sequel!)
     matrix_ep = _synthesize_matrix_episode(pillar, used, avoid_style)
     if matrix_ep is not None:
         return matrix_ep
 
-    # 5. Try automatic PART 2 sequel from any earlier PART 1 hit
-    if sequel is not None:
-        return sequel
-
-    # 5. Try any unseen bespoke blueprint across other pillars
+    # 4. Try any unseen bespoke blueprint or combo seed across OTHER pillars before ever recycling
     any_fresh = [ep for ep in FRESH_EPISODE_BLUEPRINTS if ep["uid"] not in used]
     if any_fresh:
         diff_style = [ep for ep in any_fresh if ep["style_id"] != avoid_style]
         return dict(diff_style[0] if diff_style else any_fresh[0])
+
+    for other_pillar, seeds in _COMBO_SEEDS.items():
+        if other_pillar == pillar:
+            continue
+        for seed in seeds:
+            cand = _build_combo_episode(seed, other_pillar, avoid_style)
+            if cand["uid"] not in used:
+                return cand
+
+    # 5. Optional legacy generic PART 2 sequel (ONLY if explicitly opted in)
+    if allow_generic_sequel:
+        sequel = generate_sequel_episode(records, used, preferred_pillar=pillar)
+        if sequel is not None:
+            return sequel
 
     # 6. Infinite dynamic variation fallback (unique index hash so it NEVER runs out)
     gen_idx = len(used) + 1

@@ -1,6 +1,7 @@
 param(
     [ValidateSet("flow_only", "hybrid", "local_only")]
     [string]$Mode = "flow_only",
+    [string]$FocusArchetypes = "miniature_asmr_timelapse,impossible_asmr_visual",
     [switch]$Live,
     [int]$NetworkWaitSeconds = 45
 )
@@ -100,6 +101,9 @@ try {
         "--date", $today,
         "--mode", $Mode
     )
+    if ($FocusArchetypes) {
+        $argsList += @("--focus-archetypes", $FocusArchetypes)
+    }
     if ($Live) {
         $argsList += "--live"
     }

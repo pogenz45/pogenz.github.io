@@ -536,3 +536,44 @@ def test_universal_skia_canvas_engine_and_pillow_fallback(tmp_path: Path) -> Non
     )
     assert Path(res_p["video_path"]).exists()
     assert cli_main(["doctor"]) == 0
+
+
+def test_generate_fresh_episode_disables_repetitive_part2_and_truncates_cleanly() -> None:
+    from stickman_video_bot.idea_generator import (
+        _truncate_words,
+        generate_fresh_episode,
+        generate_sequel_episode,
+    )
+
+    # Word-boundary truncation must never slice a Vietnamese word in half
+    long_title = "Vì sao lướt điện thoại 2 tiếng không chán nhưng học 10 phút đã buồn ngủ?"
+    cut = _truncate_words(long_title, 46)
+    assert len(cut) <= 46
+    assert not cut.endswith("nhưn")
+    assert cut.endswith("chán") or cut.endswith("nhưng")
+
+    # Even with prior seen PART 1 records, daily auto-generation must NEVER emit repetitive _part2 templates
+    seen_records = [
+        {
+            "uid": "orig_1",
+            "slug": "orig_1",
+            "title": long_title,
+            "style_id": "S1_IFVERSE_NOIR",
+            "archetype": "explainer",
+        }
+    ]
+    used: set[str] = {"orig_1"}
+    pillars = ("what_if", "explainer", "prehistoric_satire", "survival_clock")
+    for idx in range(28):
+        ep = generate_fresh_episode(
+            pillar=pillars[idx % 4],
+            seen_uids=used,
+            seen_records=seen_records,
+        )
+        assert not ep["uid"].endswith("_part2"), f"Auto-gen must not emit repetitive part2: {ep['uid']}"
+        assert not ep["title"].startswith("Phần 2: 30 ngày sau khi")
+        used.add(ep["uid"])
+
+    # Direct explicit call still works and truncates cleanly at word boundary
+    seq = generate_sequel_episode(seen_records, {"orig_1"}, preferred_pillar="explainer")
+    assert seq is not None and "nhưn!" not in seq["title"]

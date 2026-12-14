@@ -1,6 +1,6 @@
 param(
     [string]$TaskName = "AI_Video_TikTok_StickmanWhatIf_4xDaily",
-    [string[]]$Times = @("08:30", "12:00", "17:30", "21:00"),
+    [string[]]$Times = @("08:30", "17:30"),
     [switch]$DryRun,
     [switch]$PreferFresh
 )
@@ -26,7 +26,7 @@ $Settings = New-ScheduledTaskSettingsSet `
     -StartWhenAvailable `
     -MultipleInstances IgnoreNew
 
-$Desc = "Bot Stickman tu dong 4 bai/ngay (08:30, 12:00, 17:30, 21:00 VN) bang engine Chrome Skia 60fps cho kenh tiktok_2 (@stickman.what_if) + yt_stickman - du 4 tru cot/ngay, caption hoi chon phe rieng tung tap, doc lap 100% voi emulator_bot."
+$Desc = "Bot Stickman tu dong 2 bai/ngay chat luong cao (08:30, 17:30 VN - bo khung 21:00 chet 0 view) bang engine Chrome Skia 60fps cho kenh tiktok_2 (@stickman.what_if) + yt_stickman, doc lap 100% voi emulator_bot."
 $RegisteredName = $TaskName
 
 try {
@@ -49,5 +49,5 @@ try {
         -Force -ErrorAction Stop | Out-Null
 }
 
-$modeText = if ($DryRun) { "DRY-RUN (chay mo phong an toan)" } else { "LIVE 4 bai/ngay @ 60fps (tu dong dang len tiktok_2 @stickman.what_if + yt_stickman)" }
+$modeText = if ($DryRun) { "DRY-RUN (chay mo phong an toan)" } else { "LIVE 2 bai/ngay @ 60fps (tu dong dang len tiktok_2 @stickman.what_if + yt_stickman)" }
 Write-Output "Da dang ky lich Windows Task Scheduler '$RegisteredName' cho user '$env:USERNAME' vao $($Times.Count) khung gio: $($Times -join ', ') | Che do: $modeText"

@@ -140,6 +140,11 @@ def _cmd_slot_status(args: argparse.Namespace) -> int:
     return 0
 
 
+def _parse_focus_archetypes(raw: str) -> frozenset[str] | None:
+    items = [x.strip() for x in (raw or "").split(",") if x.strip()]
+    return frozenset(items) if items else None
+
+
 def _execute_plan_today(
     *,
     run_date: str,
@@ -148,6 +153,7 @@ def _execute_plan_today(
     out_root: Path,
     ignore_used: bool = False,
     replan: bool = False,
+    focus_archetypes: frozenset[str] | None = None,
 ) -> DailyZnegopPlan:
     radar_path = Path(radar_json_arg) if radar_json_arg else find_radar_json(run_date, RADAR_OUTPUT_ROOT)
     report = DailyRadarReport.load_json(radar_path)
@@ -159,6 +165,7 @@ def _execute_plan_today(
         state,
         mode=mode,  # type: ignore[arg-type]
         ignore_used=ignore_used,
+        focus_archetypes=focus_archetypes,
     )
     day_dir, plan_json_path, plan_md_path = _daily_plan_paths(run_date, out_root)
     day_dir.mkdir(parents=True, exist_ok=True)
@@ -209,6 +216,7 @@ def _cmd_plan_today(args: argparse.Namespace) -> int:
         out_root=out_root,
         ignore_used=args.ignore_used,
         replan=args.replan,
+        focus_archetypes=_parse_focus_archetypes(getattr(args, "focus_archetypes", "")),
     )
     _, plan_json_path, plan_md_path = _daily_plan_paths(run_date, out_root)
     print(f"Saved Daily Plan JSON: {plan_json_path}")
@@ -330,6 +338,7 @@ def _cmd_run_daily(args: argparse.Namespace) -> int:
             out_root=out_root,
             ignore_used=args.ignore_used,
             replan=args.replan,
+            focus_archetypes=_parse_focus_archetypes(getattr(args, "focus_archetypes", "")),
         )
 
     render_results: list[dict[str, Any]] = []
@@ -416,6 +425,11 @@ def build_parser() -> argparse.ArgumentParser:
     p_plan.add_argument("--out-root", default=str(OUTPUT_ROOT))
     p_plan.add_argument("--replan", action="store_true", help="Giải phóng kế hoạch chưa đăng live trong ngày để lập lại kế hoạch mới")
     p_plan.add_argument("--ignore-used", action="store_true", help="Bỏ qua lịch sử URL đã dùng (chỉ dùng để test)")
+    p_plan.add_argument(
+        "--focus-archetypes",
+        default="",
+        help="Khóa ngách theo danh sách archetype cách nhau dấu phẩy (vd: miniature_asmr_timelapse,impossible_asmr_visual) để tránh loãng tệp @znegop.studio",
+    )
     p_plan.set_defaults(func=_cmd_plan_today)
 
     p_ren = sub.add_parser("render-local", help="[Legacy tùy chọn] Render slot cục bộ Remotion v4 (mặc định bot dựng 100% bằng Google Flow)")
@@ -456,6 +470,11 @@ def build_parser() -> argparse.ArgumentParser:
     p_run.add_argument("--out-root", default=str(OUTPUT_ROOT))
     p_run.add_argument("--replan", action="store_true", help="Lập lại kế hoạch dù đã có daily_plan.json hôm nay")
     p_run.add_argument("--ignore-used", action="store_true")
+    p_run.add_argument(
+        "--focus-archetypes",
+        default="",
+        help="Khóa ngách theo danh sách archetype cách nhau dấu phẩy (vd: miniature_asmr_timelapse,impossible_asmr_visual)",
+    )
     p_run.add_argument("--skip-render", action="store_true")
     p_run.add_argument("--live", action="store_true", help="Đăng/hẹn lịch thật trên Zernio (mặc định DRY-RUN)")
     p_run.add_argument("--force", action="store_true")

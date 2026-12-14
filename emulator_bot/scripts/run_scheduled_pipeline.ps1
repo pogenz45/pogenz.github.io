@@ -209,6 +209,7 @@ try {
             "--max-per-source", "1",
             "--min-score", "$MinScore",
             "--unseen-only",
+            "--no-gta6-fallback",
             "--commit-seen",
             "--tts-provider", "edge",
             "--voice", "vi-VN-NamMinhNeural",

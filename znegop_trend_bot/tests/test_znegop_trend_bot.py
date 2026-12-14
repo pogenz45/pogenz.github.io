@@ -271,3 +271,25 @@ def test_publish_manifest_is_locked_to_tiktok_3_and_dry_run_default(tmp_path: Pa
     assert "tiktok_3" in manifest["channel_overrides"]
     assert "tiktok_1" not in manifest["channel_overrides"]
     assert "tiktok_2" not in manifest["channel_overrides"]
+
+
+def test_focus_archetypes_niche_lock_and_self_contained_poll_captions(tmp_path: Path) -> None:
+    report = _make_sample_report()
+    state = ZnegopStateStore(state_path=tmp_path / "state.json", history_path=tmp_path / "history.jsonl")
+
+    picks = select_daily_two_trends(
+        report,
+        state,
+        mode="flow_only",
+        focus_archetypes=frozenset({"miniature_asmr_timelapse"}),
+    )
+    assert len(picks) == 2
+    # Slot 1 must honor focused timelapse archetype first
+    assert picks[0].scored.archetype == "miniature_asmr_timelapse"
+
+    date_dir = tmp_path / "2026-12-14-focus"
+    for pick in picks:
+        ep = build_episode_plan(pick, run_date="2026-12-14", date_output_dir=date_dir)
+        # Caption must explicitly explain options (1) and (2), never dangling "chọn (1) hay (2)?"
+        assert "chọn (1) hay (2)?" not in ep.tiktok_caption.lower()
+        assert "(1)" in ep.tiktok_caption and "(2)" in ep.tiktok_caption

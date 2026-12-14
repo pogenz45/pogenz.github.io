@@ -20,7 +20,7 @@
   "allow_comment": true,
   "allow_duet": true,
   "allow_stitch": true,
-  "is_aigc": false,
+  "is_aigc": true,
   "video_cover_timestamp_ms": 500,
   "default_hashtags": [
     "#giadinhviet",
