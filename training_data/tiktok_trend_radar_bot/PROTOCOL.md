@@ -27,3 +27,10 @@ Thực hiện 2–3 lần/tuần cho Top ứng viên từ Lớp 1 & Watchlist Ti
 Chạy `python -m tiktok_trend_radar_bot.cli upgrade output/tiktok_trend_radar/daily_radar_YYYY-MM-DD.json --rank <N>` để tạo:
 - **Ma trận Nâng cấp 5 Trục:** Hook `0–3s` · Hình ảnh/Khóa DNA & Safe Zone · Kịch bản/Twist/Bản địa hóa chống trùng lặp · Âm thanh `-14 LUFS` · Khai thác Comment gốc thành Poll `(1) vs (2)`.
 - **Chỉ định thẳng xưởng sản xuất khớp sẵn** trong dự án (Google Flow Ultra, Stickman 60 FPS, Custom Remotion v4, Dark Finance, hoặc đẩy link sang `Bot_tiktok_format_deep_analyzer` để giải phẫu sâu & ra Skill riêng).
+
+---
+
+### Lớp 4 (Mở rộng Long-Form YouTube View Ngoại — Chuẩn `@anongvn` & ShopAPI)
+- **`yt-niche-scan`:** Quét YouTube Data API v3 (`videoDuration=medium`, `>= 4` phút, dùng riêng `YOUTUBE_RADAR_API_KEY`) theo từ khóa bản địa trong `training_data/tiktok_trend_radar_bot/yt_niche_matrix_seeds.json`, đo đủ `ĐỦ ĐẠN (>= 8 vid >= 100K)`, `CỬA MỞ (% kênh <= 12th, tuổi kênh trung vị, phép thử <= 3th)`, `Dải view chuẩn 150K–600K` (bắt bẫy kênh già `> 1.5M`), `>= 2 kênh khác nhau` (chống tuyến chết) và xuất `output/tiktok_trend_radar/yt_niche_matrix_YYYY-MM-DD.md`.
+- **`yt-diagnose`:** Chẩn đoán chỉ số YouTube Studio theo **Thang 3 Cấp** (`Cấp 0 > 500 imp` · `Cấp 1 >= 100 sub` · `Cấp 2 1K sub + 4K giờ`), **Cổng Thị trường 10 video** (`< 5K imp/vid` đổi thị trường) và **Cổng Dừng 20 video** (`< 50K` max view).
+- Tài liệu chi tiết: [YOUTUBE_LONGFORM_PLAYBOOK_ANONGVN.md](YOUTUBE_LONGFORM_PLAYBOOK_ANONGVN.md).

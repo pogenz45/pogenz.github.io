@@ -36,6 +36,13 @@ from tiktok_trend_radar_bot.upgrader import (
     render_daily_radar_markdown,
     render_upgrade_blueprint_markdown,
 )
+from tiktok_trend_radar_bot.youtube_niche_matrix import (
+    DEFAULT_YT_MATRIX_SEEDS_PATH,
+    NicheMatrixSeedConfig,
+    diagnose_channel_ladder,
+    render_niche_matrix_markdown,
+    scan_youtube_niche_matrix,
+)
 
 
 def _cmd_doctor(args: argparse.Namespace) -> int:
@@ -254,6 +261,61 @@ def _cmd_upgrade(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_yt_niche_scan(args: argparse.Namespace) -> int:
+    cfg = NicheMatrixSeedConfig.load_json(Path(args.seeds))
+    selected = list(cfg.cells)
+    if args.cells:
+        wanted = {c.strip().lower() for c in args.cells.split(",") if c.strip()}
+        selected = [c for c in selected if c.cell_id.lower() in wanted]
+        if not selected:
+            avail = ", ".join(c.cell_id for c in cfg.cells)
+            print(f"ERROR: Không khớp cell_id nào. Danh sách sẵn có: {avail}", file=sys.stderr)
+            return 1
+    elif not args.all_cells and args.max_cells > 0:
+        selected = selected[: args.max_cells]
+
+    report = scan_youtube_niche_matrix(
+        selected,
+        days_back=args.days_back,
+        queries_per_cell=args.queries_per_cell,
+    )
+    out_dir = Path(args.out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    run_date = args.date or report.run_date
+    json_path = out_dir / f"yt_niche_matrix_{run_date}.json"
+    md_path = out_dir / f"yt_niche_matrix_{run_date}.md"
+    report.save_json(json_path)
+    md_path.write_text(render_niche_matrix_markdown(report), encoding="utf-8")
+
+    print(f"Saved YouTube Niche Matrix JSON: {json_path}")
+    print(f"Saved YouTube Niche Matrix MD  : {md_path}")
+    print(f"Cells evaluated: {len(report.cells_evaluated)} | Est. quota: ~{report.quota_units_est} units")
+    for idx, c in enumerate(report.cells_evaluated, start=1):
+        age_s = f"{c.median_channel_age_months:.1f}m" if c.median_channel_age_months is not None else "n/a"
+        print(
+            f"  #{idx} [{c.openness_score:5.1f}/100] ({c.verdict:<17}) {c.cell_id:<22} | "
+            f"100K+={c.ammo_100k_count:2d} ({c.unique_100k_channels} ch) | medViews={c.median_views:9,.0f} | "
+            f"medAge={age_s:<6} | <=12m={c.young_channel_pct_12m:4.0f}%"
+        )
+    return 0
+
+
+def _cmd_yt_diagnose(args: argparse.Namespace) -> int:
+    result = diagnose_channel_ladder(
+        videos_published=args.videos,
+        max_impressions_single=args.max_imp,
+        avg_impressions_per_video=args.avg_imp,
+        subs=args.subs,
+        watch_hours=args.hours,
+        max_video_views=args.max_views,
+        ctr_pct=args.ctr,
+        retention_pct=args.retention,
+        sub_rate_pct=args.sub_rate,
+    )
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="tiktok_trend_radar_bot",
@@ -292,6 +354,35 @@ def build_parser() -> argparse.ArgumentParser:
     p_upg.add_argument("--rank", type=int, default=1, help="Thứ hạng cơ hội trong Top (1-based)")
     p_upg.add_argument("--out-dir", default=str(OUTPUT_ROOT))
     p_upg.set_defaults(func=_cmd_upgrade)
+
+    p_ytm = sub.add_parser(
+        "yt-niche-scan",
+        help="Quét Ma trận Cửa Mở YouTube Long-Form chuẩn @anongvn (<=12th, 150K-600K, >=8 vid 100K, >=2 kênh)",
+    )
+    p_ytm.add_argument("--seeds", default=str(DEFAULT_YT_MATRIX_SEEDS_PATH))
+    p_ytm.add_argument("--cells", default="", help="Lọc cell_id cách nhau dấu phẩy (vd: tam_ly_nhat,tam_ly_tay_ban_nha)")
+    p_ytm.add_argument("--max-cells", type=int, default=4, help="Giới hạn số ô quét mặc định để tiết kiệm quota (4 ô ~408 units)")
+    p_ytm.add_argument("--all-cells", action="store_true", help="Quét toàn bộ các ô trong yt_niche_matrix_seeds.json")
+    p_ytm.add_argument("--days-back", type=int, default=365)
+    p_ytm.add_argument("--queries-per-cell", type=int, default=1)
+    p_ytm.add_argument("--date", default="")
+    p_ytm.add_argument("--out-dir", default=str(OUTPUT_ROOT))
+    p_ytm.set_defaults(func=_cmd_yt_niche_scan)
+
+    p_ytd = sub.add_parser(
+        "yt-diagnose",
+        help="Chẩn đoán kênh YouTube theo Thang 3 Cấp & Cổng 10/20 video của @anongvn",
+    )
+    p_ytd.add_argument("--videos", type=int, required=True, help="Số video đã đăng")
+    p_ytd.add_argument("--max-imp", type=int, required=True, help="Lượt hiển thị cao nhất của 1 video")
+    p_ytd.add_argument("--avg-imp", type=float, required=True, help="Trung bình lượt hiển thị / video")
+    p_ytd.add_argument("--subs", type=int, required=True, help="Tổng số người đăng ký hiện tại")
+    p_ytd.add_argument("--hours", type=float, default=0.0, help="Tổng giờ xem công khai")
+    p_ytd.add_argument("--max-views", type=int, default=0, help="Lượt xem cao nhất của 1 video")
+    p_ytd.add_argument("--ctr", type=float, default=None, help="CTR trung bình (%)")
+    p_ytd.add_argument("--retention", type=float, default=None, help="Tỷ lệ xem trung bình (%)")
+    p_ytd.add_argument("--sub-rate", type=float, default=None, help="Tỷ lệ chuyển đổi sub (%)")
+    p_ytd.set_defaults(func=_cmd_yt_diagnose)
 
     return parser
 

@@ -231,3 +231,95 @@ def test_language_filter_keeps_vn_en_and_blocks_hindi_tamil_malayalam() -> None:
     assert not score_trend_item(tamil_item, language_filter="all").is_noise
 
 
+def test_youtube_niche_matrix_open_door_vs_old_channel_trap() -> None:
+    from tiktok_trend_radar_bot.youtube_niche_matrix import (
+        NicheCellSeed,
+        NicheVideoSample,
+        compute_title_jaccard,
+        diagnose_channel_ladder,
+        evaluate_niche_cell,
+    )
+
+    open_seed = NicheCellSeed(
+        cell_id="tam_ly_nhat",
+        topic="Tâm lý học Nhật",
+        market="JP",
+        language="ja",
+        native_queries=["人の特徴 心理学"],
+    )
+    open_samples = [
+        NicheVideoSample(
+            video_id=f"jp{i}",
+            title=f"Quiet people psychology #{i}",
+            url=f"https://www.youtube.com/watch?v=jp{i}",
+            channel_id=f"ch_jp_{i}",
+            channel_title=f"JP Psych {i}",
+            published_at="2026-11-01T00:00:00Z",
+            duration_sec=620,
+            views=220000 + i * 25000,
+            channel_age_months=2.5 + (i * 0.4),
+            channel_subs=12000,
+            view_to_sub_ratio=round((220000 + i * 25000) / 12000, 2),
+        )
+        for i in range(10)
+    ]
+    res_open = evaluate_niche_cell(open_seed, open_samples)
+    assert res_open.verdict == "GO_SUPER_OPEN"
+    assert res_open.passed_ammo_gate
+    assert res_open.passed_open_door_gate
+    assert res_open.passed_no_dead_niche_gate
+    assert res_open.passed_sweet_spot_views
+    assert res_open.instant_open_3m_test
+    assert res_open.openness_score >= 85.0
+
+    # Old-channel closed trap (like Horror: 80m median age, 2.5M views, 0% <= 12m)
+    trap_seed = NicheCellSeed(
+        cell_id="kinh_di_trap",
+        topic="Kinh dị",
+        market="EN",
+        language="en",
+        native_queries=["horror story"],
+    )
+    trap_samples = [
+        NicheVideoSample(
+            video_id=f"hr{i}",
+            title=f"Scary story #{i}",
+            url=f"https://www.youtube.com/watch?v=hr{i}",
+            channel_id=f"ch_hr_{i}",
+            channel_title=f"Old Horror {i}",
+            published_at="2026-10-01T00:00:00Z",
+            duration_sec=900,
+            views=2500000,
+            channel_age_months=80.0,
+            channel_subs=1800000,
+            view_to_sub_ratio=1.39,
+        )
+        for i in range(10)
+    ]
+    res_trap = evaluate_niche_cell(trap_seed, trap_samples)
+    assert res_trap.verdict == "TRAP_OLD_CHANNELS"
+    assert res_trap.median_views_band == "TRAP_OVER_1500K"
+    assert any("KÊNH GIÀ" in w for w in res_trap.warnings)
+
+    # Jaccard & 3-Level Channel Ladder diagnostics
+    jac = compute_title_jaccard(
+        "5 quiet habits of highly intelligent people",
+        "7 quiet habits of intelligent people alone",
+    )
+    assert jac >= 0.4
+
+    diag_c0 = diagnose_channel_ladder(
+        videos_published=10,
+        max_impressions_single=320,
+        avg_impressions_per_video=180,
+        subs=4,
+        watch_hours=12,
+        ctr_pct=3.1,
+        retention_pct=24.0,
+    )
+    assert diag_c0["channel_level"] == "CAP_0_ACTIVE_MAIL"
+    assert "FAIL_WRONG_MARKET" in diag_c0["market_gate_10vid"]
+    assert any("ĐỔI MAIL" in a for a in diag_c0["recommended_actions"])
+
+
+

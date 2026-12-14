@@ -304,5 +304,17 @@ def render_upgrade_blueprint_markdown(bp: UpgradeBlueprint) -> str:
     for ck in bp.rubric_checklist:
         lines.append(f"- {ck}")
 
+    if bp.archetype in ("stickman_what_if_story", "faceless_explainer_3d_2d", "pov_history_cinema_ai"):
+        lines.extend(
+            [
+                "",
+                "## 6. Chuẩn Bổ sung Nếu Triển khai Video Dài YouTube `16:9` (Playbook `@anongvn`)",
+                "",
+                "- **30 giây đầu chuẩn `21` đối thủ triệu view:** Có chữ neo ngay giây `0`, tối đa `1` lần đổi hình giây `0–10` và `4` lần giây `10–30`, vào thẳng giọng (không dạo nhạc trước), hình hiện đúng con số/đồ vật vừa nói, không ghép ảnh nhỏ trên nền mờ.",
+                "- **Ăn cột đề xuất bên phải & SEO:** Giữ độ giống tiêu đề `Jaccard 0.20–0.50` với video thắng trong cùng thị trường và luôn tải kèm file `.srt` khi đăng YouTube.",
+                "- **Thang 3 Cấp & Kỷ luật cắt lỗ:** `Cấp 0 > 500 imp` (`10` clip chưa qua → đổi mail) → `Cấp 1 >= 100 sub` (`7/10` clip cùng 1 tiểu tuyến bé; `10` clip chưa qua → đổi tuyến) → `Cấp 2: 1.000 sub + 4.000 giờ` (cổng dừng cứng video `#20` nếu chưa có clip `> 50K` view; chắc 1 kênh BKT trước khi nhân bản).",
+            ]
+        )
+
     lines.append("")
     return "\n".join(lines)

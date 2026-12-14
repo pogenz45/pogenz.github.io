@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-14",
+  "methodology": "An Ong (@anongvn) & ShopAPI Open-Door YouTube Long-Form Niche Matrix (150K-600K sweet spot, <=12m young channels >=25%, >=8 videos >=100K, >=2 distinct channels, long-form >=4 min)",
+  "cells": [
+    {
+      "cell_id": "tam_ly_nhat",
+      "topic": "Tâm lý học hành vi",
+      "market": "JP",
+      "language": "ja",
+      "native_queries": [
+        "人の特徴 心理学",
+        "な人の心理 脳科学",
+        "一人が好きな人 心理"
+      ],
+      "recommended_studio": "cinematic_3d_story_bot / stickman_video_bot (16:9 JP Long-Form)",
+      "notes": "Ô mở nhất được @anongvn đo thực tế (17/17 kênh thắng dưới 5.3 tháng tuổi)"
+    },
+    {
+      "cell_id": "khac_ky_nhat",
+      "topic": "Khắc kỷ & Lối sống tuổi già",
+      "market": "JP",
+      "language": "ja",
+      "native_queries": [
+        "老後 習慣 豊か 暮らし",
+        "ストア派 哲学 生き方",
+        "60代 習慣 手放す"
+      ],
+      "recommended_studio": "cinematic_3d_story_bot / dark_finance_bot (16:9 JP Long-Form)",
+      "notes": "Tuyến phụ mạnh trên đội kênh @anongvn (暮らしのたたみ方)"
+    },
+    {
+      "cell_id": "tam_ly_tay_ban_nha",
+      "topic": "Tâm lý học hành vi",
+      "market": "ES",
+      "language": "es",
+      "native_queries": [
+        "psicologia personas inteligentes habitos",
+        "psicologia oscura comportamiento humano",
+        "personas que prefieren estar solas psicologia"
+      ],
+      "recommended_studio": "cinematic_3d_story_bot / stickman_video_bot (16:9 ES Long-Form)",
+      "notes": "Top 4 bảng đồ thị trường @anongvn (7/9 kênh trẻ, trung vị ~773K)"
+    },
+    {
+      "cell_id": "tam_ly_han",
+      "topic": "Tâm lý học hành vi",
+      "market": "KR",
+      "language": "ko",
+      "native_queries": [
+        "심리학 특징 인간관계",
+        "혼자 있는 사람 심리 특징",
+        "조용한 사람 심리"
+      ],
+      "recommended_studio": "cinematic_3d_story_bot / stickman_video_bot (16:9 KR Long-Form)",
+      "notes": "Top 8 bảng thị trường @anongvn (trung vị ~356K, 6/10 kênh trẻ)"
+    },
+    {
+      "cell_id": "tam_ly_y",
+      "topic": "Tâm lý học hành vi",
+      "market": "IT",
+      "language": "it",
+      "native_queries": [
+        "psicologia persone intelligenti abitudini",
+        "psicologia stare da soli comportamento"
+      ],
+      "recommended_studio": "cinematic_3d_story_bot / stickman_video_bot (16:9 IT Long-Form)",
+      "notes": "Top 3 bảng thị trường @anongvn"
+    },
+    {
+      "cell_id": "tam_ly_anh",
+      "topic": "Tâm lý học & Khắc kỷ",
+      "market": "EN",
+      "language": "en",
+      "native_queries": [
+        "psychology of quiet people habits",
+        "life as you get older psychology lessons",
+        "stoic habits people who prefer being alone"
+      ],
+      "recommended_studio": "stickman_video_bot / cinematic_3d_story_bot (16:9 EN Long-Form)",
+      "notes": "View lớn nhưng kiểm tra kỹ độ mở kênh trẻ"
+    },
+    {
+      "cell_id": "lich_su_ke_chuyen_en",
+      "topic": "Lịch sử Kể chuyện 3D / Ricks Style",
+      "market": "EN",
+      "language": "en",
+      "native_queries": [
+        "history stories explained animation",
+        "untold history documentary story",
+        "weird history facts explained"
+      ],
+      "recommended_studio": "cinematic_3d_story_bot (16:9 Three.js 3D + 2D Ricks-Style)",
+      "notes": "Kiểm chứng độ mở cho xưởng cinematic_3d_story_bot 10-20 phút"
+    },
+    {
+      "cell_id": "kinh_di_anh_control",
+      "topic": "Kinh dị (Ô Đối chứng Cái Bẫy Kênh Già)",
+      "market": "EN",
+      "language": "en",
+      "native_queries": [
+        "true scary horror stories animated",
+        "creepy true stories animation"
+      ],
+      "recommended_studio": "Control Benchmark (thường bị gắn cảnh báo TRAP_OLD_CHANNELS)",
+      "notes": "Ô đối chứng theo bài học Ngày 1 của @anongvn (tuổi kênh trung vị ~80 tháng)"
+    }
+  ]
+}
