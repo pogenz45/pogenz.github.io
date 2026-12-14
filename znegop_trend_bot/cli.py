@@ -14,6 +14,7 @@ from tiktok_trend_radar_bot.schemas import DailyRadarReport
 from znegop_trend_bot.config import (
     DAILY_AUTO_RUN_TIME,
     DAILY_LIMIT,
+    DEFAULT_SELECTION_MODE,
     DEFAULT_TTS_RATE,
     DEFAULT_TTS_VOICE,
     FLOW_IMAGE_MODEL,
@@ -71,17 +72,18 @@ def _cmd_doctor(_args: argparse.Namespace) -> int:
         "timezone": TIMEZONE,
         "daily_schedule": {
             "auto_run_time": DAILY_AUTO_RUN_TIME,
+            "default_mode": DEFAULT_SELECTION_MODE,
             "daily_limit": DAILY_LIMIT,
             "slots": SLOT_SCHEDULE_TIMES,
             "published_live_today": state.published_count_for_date(today),
             "remaining_live_today": state.remaining_live_quota(today, DAILY_LIMIT),
         },
         "models": {
+            "production_mode": "100% Google Flow Ultra (cả 2 slot Sáng 09:00 & Tối 20:00 — không dựng local)",
             "google_flow_image": FLOW_IMAGE_MODEL,
             "google_flow_video_primary": f"{FLOW_VIDEO_PRIMARY_MODEL} (720p, 10s)",
             "google_flow_video_fallback": f"{FLOW_VIDEO_FALLBACK_MODEL} (8s)",
             "forbidden_flow_models": sorted(FORBIDDEN_FLOW_MODELS),
-            "local_tts_voice": f"{DEFAULT_TTS_VOICE} ({DEFAULT_TTS_RATE})",
         },
         "checks": {
             "latest_radar_json": latest_radar,
@@ -145,10 +147,13 @@ def _execute_plan_today(
     radar_json_arg: str,
     out_root: Path,
     ignore_used: bool = False,
+    replan: bool = False,
 ) -> DailyZnegopPlan:
     radar_path = Path(radar_json_arg) if radar_json_arg else find_radar_json(run_date, RADAR_OUTPUT_ROOT)
     report = DailyRadarReport.load_json(radar_path)
     state = ZnegopStateStore()
+    if replan:
+        state.release_unpublished_planned_for_date(run_date)
     selected = select_daily_two_trends(
         report,
         state,
@@ -203,6 +208,7 @@ def _cmd_plan_today(args: argparse.Namespace) -> int:
         radar_json_arg=args.radar_json,
         out_root=out_root,
         ignore_used=args.ignore_used,
+        replan=args.replan,
     )
     _, plan_json_path, plan_md_path = _daily_plan_paths(run_date, out_root)
     print(f"Saved Daily Plan JSON: {plan_json_path}")
@@ -305,6 +311,7 @@ def _cmd_run_daily(args: argparse.Namespace) -> int:
             radar_json_arg=args.radar_json,
             out_root=out_root,
             ignore_used=args.ignore_used,
+            replan=args.replan,
         )
 
     render_results: list[dict[str, Any]] = []
@@ -372,7 +379,7 @@ def _cmd_history(args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="znegop_trend_bot",
-        description="Bot độc lập đọc Radar -> chọn 2 kịch bản/ngày (Nano Banana 3.0 + Remotion $0) -> hẹn đăng @znegop.studio (tiktok_3) Sáng 09:00 & Tối 20:00",
+        description="Bot độc lập đọc Radar -> chọn 2 kịch bản/ngày 100% Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite) -> hẹn đăng @znegop.studio (tiktok_3) Sáng 09:00 & Tối 20:00",
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
@@ -384,22 +391,23 @@ def build_parser() -> argparse.ArgumentParser:
     p_st.add_argument("--out-root", default=str(OUTPUT_ROOT))
     p_st.set_defaults(func=_cmd_slot_status)
 
-    p_plan = sub.add_parser("plan-today", help="Đọc Radar mới nhất -> chọn 2 trend & xuất kịch bản + Prompt Nano Banana 3.0")
+    p_plan = sub.add_parser("plan-today", help="Đọc Radar mới nhất -> chọn 2 trend & xuất 2 bộ Prompt Google Flow Ultra (Nano Banana 3.0)")
     p_plan.add_argument("--date", default="", help="YYYY-MM-DD (mặc định hôm nay)")
-    p_plan.add_argument("--mode", choices=["hybrid", "local_only", "flow_only"], default="hybrid")
+    p_plan.add_argument("--mode", choices=["flow_only", "hybrid", "local_only"], default=DEFAULT_SELECTION_MODE)
     p_plan.add_argument("--radar-json", default="", help="Đường dẫn file daily_radar_YYYY-MM-DD.json cụ thể")
     p_plan.add_argument("--out-root", default=str(OUTPUT_ROOT))
+    p_plan.add_argument("--replan", action="store_true", help="Giải phóng kế hoạch chưa đăng live trong ngày để lập lại kế hoạch mới")
     p_plan.add_argument("--ignore-used", action="store_true", help="Bỏ qua lịch sử URL đã dùng (chỉ dùng để test)")
     p_plan.set_defaults(func=_cmd_plan_today)
 
-    p_ren = sub.add_parser("render-local", help="Render slot cục bộ $0 (Remotion v4) thành MP4 1080x1920")
+    p_ren = sub.add_parser("render-local", help="[Legacy tùy chọn] Render slot cục bộ Remotion v4 (mặc định bot dựng 100% bằng Google Flow)")
     p_ren.add_argument("--date", default="")
     p_ren.add_argument("--slot", choices=["morning", "evening", "all"], default="all")
     p_ren.add_argument("--out-root", default=str(OUTPUT_ROOT))
     p_ren.set_defaults(func=_cmd_render_local)
 
     p_ing = sub.add_parser("ingest-flow", help="Ghép các clip 720p từ Google Flow Ultra (Nano Banana 3.0) thành Clean Master 1080x1920 -14 LUFS")
-    p_ing.add_argument("slot_dir", help="Thư mục slot, vd: output/znegop_videos/2026-12-14/evening_...")
+    p_ing.add_argument("slot_dir", help="Thư mục slot, vd: output/znegop_videos/2026-12-14/morning_...")
     p_ing.add_argument("--clips", nargs="*", default=[], help="Danh sách file MP4 (bỏ trống sẽ tự quét flow_raw/*.mp4)")
     p_ing.add_argument("--trim-overlap", type=float, default=0.3, help="Cắt overlap đầu clip 2+ (0.3s cho timelapse, 0.0 cho hội thoại)")
     p_ing.set_defaults(func=_cmd_ingest_flow)
@@ -412,9 +420,9 @@ def build_parser() -> argparse.ArgumentParser:
     p_pub.add_argument("--force", action="store_true")
     p_pub.set_defaults(func=_cmd_publish)
 
-    p_run = sub.add_parser("run-daily", help="Chạy trọn chu trình 07:45 (plan-today -> render-local -> publish DRY-RUN mặc định)")
+    p_run = sub.add_parser("run-daily", help="Chạy trọn chu trình 07:45 (mặc định flow_only: xuất 2 Prompt Kit Nano Banana 3.0 -> publish DRY-RUN khi đã có MP4)")
     p_run.add_argument("--date", default="")
-    p_run.add_argument("--mode", choices=["hybrid", "local_only", "flow_only"], default="hybrid")
+    p_run.add_argument("--mode", choices=["flow_only", "hybrid", "local_only"], default=DEFAULT_SELECTION_MODE)
     p_run.add_argument("--radar-json", default="")
     p_run.add_argument("--out-root", default=str(OUTPUT_ROOT))
     p_run.add_argument("--replan", action="store_true", help="Lập lại kế hoạch dù đã có daily_plan.json hôm nay")

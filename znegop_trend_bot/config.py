@@ -34,6 +34,7 @@ FORBIDDEN_OTHER_CHANNELS = frozenset(
 TIMEZONE = "Asia/Ho_Chi_Minh"
 DAILY_AUTO_RUN_TIME = "07:45"
 DAILY_LIMIT = 2
+DEFAULT_SELECTION_MODE = "flow_only"  # 100% Google Flow Ultra (Nano Banana 3.0) cho cả 2 slot 09:00 & 20:00
 SLOT_SCHEDULE_TIMES: dict[str, str] = {
     "morning": "09:00",
     "evening": "20:00",

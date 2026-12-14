@@ -3,24 +3,25 @@ trigger: model_decision
 description: >-
   Quy chuẩn vận hành độc lập 100% cho nhánh `znegop_trend_bot/` (`Bot_znegop_trend_studio`)
   và kênh TikTok `tiktok_3` (`@znegop.studio`): đọc báo cáo Radar 07:30, chọn 2 kịch bản/ngày
-  lúc 07:45 (Remotion cục bộ $0 + Google Flow Ultra dùng Nano Banana 3.0 & Omni 1.2 Flash /
-  Veo 3.1 - Lite), hẹn đăng Zernio Sáng 09:00 & Tối 20:00, mặc định DRY-RUN an toàn.
+  lúc 07:45 (100% Google Flow Ultra `flow_only` dùng Nano Banana 3.0 & Omni 1.2 Flash /
+  Veo 3.1 - Lite cho cả 2 slot Sáng 09:00 & Tối 20:00), hẹn đăng Zernio mặc định DRY-RUN an toàn.
 ---
 
 # Quy chuẩn Vận hành & Hẹn Đăng 2 Bài/Ngày cho `@znegop.studio` (`znegop-trend-auto-publish`)
 
-> **Phiên bản:** `v1.0` (`2026-12-14`)  
+> **Phiên bản:** `v1.1` (Cập nhật `2026-12-14` theo chỉ thị trực tiếp của chủ kênh: chuyển mặc định sang **`flow_only` — dựng 100% bằng Google Flow Ultra cho cả 2 slot Sáng `09:00` & Tối `20:00`**, không dựng nhánh local Remotion nữa; giữ nguyên 100% hàng rào cách ly và khóa kênh `v1.0`)  
 > **Nguyên tắc Cách ly 100% (Additive & Zero-Impact):** Rule này **CHỈ** áp dụng cho nhánh **`znegop_trend_bot/`**, thư mục `output/znegop_videos/` và kênh TikTok **`tiktok_3` (`@znegop.studio`)**. Tuyệt đối không chỉnh sửa hoặc can thiệp tới `emulator_bot/`, `custom_video_bot/`, `stickman_video_bot/`, `stickman_motion_bot/`, `dark_finance_bot/`, `cinematic_3d_story_bot/`, `uploader_bot/`, `publisher/`, `mit_family_uploader_bot/` hay `.agents/rules/tiktok-content-rules.md`.
 
 ---
 
 ## 1. Cấu hình Khóa Cứng theo Chỉ thị Chủ kênh
 1. **Kênh mục tiêu duy nhất:** `tiktok_3` (**`@znegop.studio`**) qua Zernio. Mọi yêu cầu nhắm tới kênh khác bị chặn cứng trong `znegop_trend_bot/publisher_bridge.py`.
-2. **Lịch vận hành hằng ngày (`Asia/Ho_Chi_Minh`):**
+2. **Lịch vận hành hằng ngày (`Asia/Ho_Chi_Minh`) — 100% Google Flow Ultra (`flow_only`):**
    - **`07:30`:** `AI_Video_TikTok_TrendRadar_Daily` quét báo cáo Radar Lớp 1.
-   - **`07:45`:** `AI_Video_TikTok_ZnegopTrend_Daily` chạy `znegop_trend_bot` chọn 2 kịch bản không trùng:
-     - **Slot Sáng (`09:00`):** Ưu tiên nhánh dựng cục bộ `$0` (`local_remotion`, giọng `vi-VN-NamMinhNeural` `+14%`) để tự render ngay lúc `07:45` và hẹn giờ Zernio `09:00`.
-     - **Slot Tối (`20:00`):** Ưu tiên nhánh **Google Flow Ultra** (xuất sẵn Prompt Kit dùng **`Nano Banana 3.0`** + **`Omni 1.2 Flash` `720p 10s` / `Veo 3.1 - Lite` `8s`**) để chủ kênh duyệt gen trong ngày, ghép `ingest-flow` và hẹn giờ Zernio `20:00`.
+   - **`07:45`:** `AI_Video_TikTok_ZnegopTrend_Daily` chạy `znegop_trend_bot` (`--mode flow_only`) chọn 2 kịch bản không trùng (khác định dạng/kênh nguồn) để dựng **100% bằng Google Flow Ultra**:
+     - **Slot Sáng (`09:00`):** Xuất bộ Prompt Kit Google Flow Ultra (`Nano Banana 3.0` + `Omni 1.2 Flash` `720p 10s` / `Veo 3.1 - Lite` `8s`) cho xu hướng #1 → gen trên Flow khi chủ kênh xác nhận → ghép `ingest-flow` và hẹn giờ Zernio `09:00`.
+     - **Slot Tối (`20:00`):** Xuất bộ Prompt Kit Google Flow Ultra (`Nano Banana 3.0` + `Omni 1.2 Flash` `720p 10s` / `Veo 3.1 - Lite` `8s`) cho xu hướng #2 (khác định dạng) → gen trên Flow khi chủ kênh xác nhận → ghép `ingest-flow` và hẹn giờ Zernio `20:00`.
+   - Không tự dựng nhánh local Remotion nữa (chỉ giữ lệnh `render-local` ở mức legacy tùy chọn nếu chủ kênh chủ động gọi lại).
 3. **Khóa Model Google Flow Ultra:**
    - Ảnh / Keyframe / DNA Lock: bắt buộc **`Nano Banana 3.0`** (cấm dùng lại `Nano Banana 2.1`).
    - Video: **`Omni 1.2 Flash`** (`720p`, `10s`) hoặc **`Veo 3.1 - Lite`** (`8s`) — **CẤM `Omni 1.1 Flash`**.

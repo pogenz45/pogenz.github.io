@@ -6,7 +6,7 @@ from typing import Literal
 
 from tiktok_trend_radar_bot.schemas import DailyRadarReport, ScoredTrend, TikTokVerificationEntry
 
-from .config import FLOW_ARCHETYPES, LOCAL_CODE_ARCHETYPES, RADAR_OUTPUT_ROOT
+from .config import DEFAULT_SELECTION_MODE, FLOW_ARCHETYPES, LOCAL_CODE_ARCHETYPES, RADAR_OUTPUT_ROOT
 from .schemas import EngineTrack, SelectionMode, SlotName
 from .state import ZnegopStateStore, load_external_stickman_titles_readonly
 
@@ -101,17 +101,17 @@ def select_daily_two_trends(
     report: DailyRadarReport,
     state: ZnegopStateStore,
     *,
-    mode: SelectionMode = "hybrid",
+    mode: SelectionMode = DEFAULT_SELECTION_MODE,  # type: ignore[assignment]
     ignore_used: bool = False,
 ) -> list[SelectedSlotCandidate]:
     """
-    Pick 2 diverse high-viral candidates from DailyRadarReport:
+    Pick 2 diverse high-viral candidates from DailyRadarReport (default: `flow_only` — 100% Google Flow Ultra):
     - Morning (09:00):
-      * hybrid / local_only -> best Local Code Engine ($0) candidate (ready to auto-render at 07:45)
-      * flow_only -> best Google Flow Ultra (Nano Banana 3.0) candidate
+      * flow_only (default) -> best Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite) candidate
+      * hybrid / local_only (legacy optional) -> best Local Code Engine ($0) candidate
     - Evening (20:00):
-      * hybrid / flow_only -> best Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite) candidate
-      * local_only -> second diverse Local Code Engine ($0) candidate
+      * flow_only (default) / hybrid -> second diverse Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite) candidate
+      * local_only (legacy optional) -> second diverse Local Code Engine ($0) candidate
     """
     pool = sorted(
         [op for op in report.top_opportunities if not op.is_noise],

@@ -1,6 +1,6 @@
 param(
-    [ValidateSet("hybrid", "local_only", "flow_only")]
-    [string]$Mode = "hybrid",
+    [ValidateSet("flow_only", "hybrid", "local_only")]
+    [string]$Mode = "flow_only",
     [switch]$Live,
     [int]$NetworkWaitSeconds = 45
 )

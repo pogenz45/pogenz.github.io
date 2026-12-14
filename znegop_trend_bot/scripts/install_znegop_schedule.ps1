@@ -1,8 +1,8 @@
 param(
     [string]$TaskName = "AI_Video_TikTok_ZnegopTrend_Daily",
     [string[]]$Times = @("07:45"),
-    [ValidateSet("hybrid", "local_only", "flow_only")]
-    [string]$Mode = "hybrid",
+    [ValidateSet("flow_only", "hybrid", "local_only")]
+    [string]$Mode = "flow_only",
     [switch]$Live
 )
 
@@ -32,7 +32,7 @@ Register-ScheduledTask `
     -Action $Action `
     -Trigger $Triggers `
     -Settings $Settings `
-    -Description "Bot doc lap @znegop.studio (tiktok_3): doc Radar 07:30 -> chon 2 kich ban (Remotion $0 + Google Flow Nano Banana 3.0) -> hen dang Sang 09:00 & Toi 20:00 [$modeDesc]." `
+    -Description "Bot doc lap @znegop.studio (tiktok_3): doc Radar 07:30 -> chon 2 kich ban 100% Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite) -> hen dang Sang 09:00 & Toi 20:00 [$modeDesc]." `
     -Force | Out-Null
 
 Write-Output "Da dang ky lich Windows Task Scheduler '$TaskName' luc $($Times -join ', ') [Mode=$Mode | Live=$Live]"

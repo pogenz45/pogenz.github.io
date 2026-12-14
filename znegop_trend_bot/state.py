@@ -78,6 +78,56 @@ class ZnegopStateStore:
     def remaining_live_quota(self, date_str: str, daily_limit: int = DAILY_LIMIT) -> int:
         return max(0, daily_limit - self.published_count_for_date(date_str))
 
+    def release_unpublished_planned_for_date(self, date_str: str) -> list[str]:
+        """Release source URLs & slugs that were ONLY planned on `date_str` and never published live."""
+        day_planned = self.data.get("daily_planned", {}).get(date_str)
+        if not isinstance(day_planned, dict) or not day_planned:
+            return []
+
+        published_slugs = {
+            str(x.get("slug") or "")
+            for x in self.data.get("daily_published", {}).get(date_str, [])
+            if isinstance(x, dict)
+        }
+        other_day_urls: set[str] = set()
+        for d_key, slots_map in self.data.get("daily_planned", {}).items():
+            if d_key == date_str or not isinstance(slots_map, dict):
+                continue
+            for meta in slots_map.values():
+                if isinstance(meta, dict) and meta.get("source_url"):
+                    other_day_urls.add(str(meta["source_url"]))
+
+        released_urls: list[str] = []
+        remaining_slots: dict[str, Any] = {}
+        for slot_name, meta in day_planned.items():
+            if not isinstance(meta, dict):
+                continue
+            slug = str(meta.get("slug") or "")
+            url = str(meta.get("source_url") or "")
+            if slug and slug in published_slugs:
+                remaining_slots[slot_name] = meta
+                continue
+            if url and url not in other_day_urls and url in self.data.get("used_source_urls", []):
+                self.data["used_source_urls"] = [u for u in self.data["used_source_urls"] if u != url]
+                released_urls.append(url)
+            if slug and slug in self.data.get("used_slugs", []):
+                self.data["used_slugs"] = [s for s in self.data["used_slugs"] if s != slug]
+
+        if remaining_slots:
+            self.data["daily_planned"][date_str] = remaining_slots
+        else:
+            self.data.get("daily_planned", {}).pop(date_str, None)
+        self.save()
+        if released_urls:
+            self.append_history(
+                {
+                    "action": "RELEASED_UNPUBLISHED_PLAN",
+                    "date": date_str,
+                    "released_urls": released_urls,
+                }
+            )
+        return released_urls
+
     def mark_planned(self, date_str: str, slot: str, slug: str, source_url: str, engine_track: str) -> None:
         if source_url and source_url not in self.data["used_source_urls"]:
             self.data["used_source_urls"].append(source_url)

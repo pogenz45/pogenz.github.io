@@ -10,7 +10,8 @@ from custom_video_bot.schemas import CustomVideoBrief
 from tiktok_trend_radar_bot.schemas import DailyRadarReport, ScoreBreakdown, ScoredTrend, TrendItem
 
 from znegop_trend_bot.auditor import audit_znegop_episode
-from znegop_trend_bot.config import FLOW_IMAGE_MODEL, ZNEGOP_CHANNEL_KEY
+from znegop_trend_bot.cli import build_parser
+from znegop_trend_bot.config import DEFAULT_SELECTION_MODE, FLOW_IMAGE_MODEL, ZNEGOP_CHANNEL_KEY
 from znegop_trend_bot.publisher_bridge import validate_znegop_channels, write_znegop_publish_manifest
 from znegop_trend_bot.script_studio import build_episode_plan
 from znegop_trend_bot.selector import select_daily_two_trends
@@ -68,10 +69,26 @@ def _make_sample_report() -> DailyRadarReport:
         recommended_skill=".agents/skills/faceless-tech-explainer-video/SKILL.md",
         score=ScoreBreakdown(total_score=79.6, outlier_ratio=10.88, views_per_hour=1021288.0),
     )
+    op4 = ScoredTrend(
+        item=TrendItem(
+            item_id="yt_api:pov1",
+            source="youtube_api",
+            market="GLOBAL",
+            title="POV Waking Up in Ancient City AI Cinema",
+            url="https://www.youtube.com/shorts/povtest",
+            author_name="Cinema AI Lab",
+            views=420000,
+        ),
+        archetype="pov_history_cinema_ai",
+        archetype_label="POV Historical / Cinematic AI Short Film",
+        recommended_studio="Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash)",
+        recommended_skill=".agents/skills/znegop-trend-auto-studio/SKILL.md",
+        score=ScoreBreakdown(total_score=80.1, breakout_ratio=120.0, views_per_hour=3200.0),
+    )
     return DailyRadarReport(
         generated_at="2026-12-14 07:30:02",
         run_date="2026-12-14",
-        top_opportunities=[op2, op3, op1],
+        top_opportunities=[op2, op4, op3, op1],
     )
 
 
@@ -80,6 +97,45 @@ def test_channel_lock_enforces_only_tiktok_3() -> None:
     for bad in ("yt_main", "yt_stickman", "tiktok_1", "tiktok_2", "tiktok_mit_family"):
         with pytest.raises(ValueError):
             validate_znegop_channels([bad])
+
+
+def test_default_mode_is_flow_only_for_both_slots(tmp_path: Path) -> None:
+    assert DEFAULT_SELECTION_MODE == "flow_only"
+    parser = build_parser()
+    assert parser.parse_args(["plan-today"]).mode == "flow_only"
+    assert parser.parse_args(["run-daily"]).mode == "flow_only"
+
+    report = _make_sample_report()
+    state = ZnegopStateStore(state_path=tmp_path / "state.json", history_path=tmp_path / "history.jsonl")
+
+    picks = select_daily_two_trends(report, state)
+    assert len(picks) == 2
+    assert picks[0].slot == "morning"
+    assert picks[0].engine_track == "google_flow_ultra"
+    assert picks[1].slot == "evening"
+    assert picks[1].engine_track == "google_flow_ultra"
+    assert picks[0].scored.item.url != picks[1].scored.item.url
+    assert picks[0].scored.archetype != picks[1].scored.archetype
+
+    date_dir = tmp_path / "2026-12-14"
+    for pick in picks:
+        ep = build_episode_plan(pick, run_date="2026-12-14", date_output_dir=date_dir)
+        assert ep.flow_kit is not None
+        assert ep.flow_kit.image_model == FLOW_IMAGE_MODEL == "Nano Banana 3.0"
+        assert ep.status == "PENDING_FLOW_GEN"
+        assert ep.rubric is not None and ep.rubric.passed and ep.rubric.total_score >= 85
+
+
+def test_release_unpublished_planned_keeps_live_published(tmp_path: Path) -> None:
+    state = ZnegopStateStore(state_path=tmp_path / "state.json", history_path=tmp_path / "history.jsonl")
+    state.mark_planned("2026-12-14", "morning", "m_slug", "https://example.com/m", "local_remotion")
+    state.mark_planned("2026-12-14", "evening", "e_slug", "https://example.com/e", "google_flow_ultra")
+    state.mark_published("2026-12-14", "evening", "e_slug", "sha_e", "2026-12-14T20:00:00", live=True)
+
+    released = state.release_unpublished_planned_for_date("2026-12-14")
+    assert released == ["https://example.com/m"]
+    assert not state.is_source_used("https://example.com/m")
+    assert state.is_source_used("https://example.com/e")
 
 
 def test_hybrid_selection_picks_local_morning_and_flow_evening(tmp_path: Path) -> None:

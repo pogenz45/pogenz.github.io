@@ -1,0 +1,44 @@
+{
+  "criteria": [
+    {
+      "name": "1. Hook 0–3s & 2-Tier Visual Anchor",
+      "max_score": 25,
+      "score": 21,
+      "notes": "2-tier=True, câu mở 23 từ."
+    },
+    {
+      "name": "2. Giá trị & 5 Trục Beat-the-Original",
+      "max_score": 20,
+      "score": 20,
+      "notes": "5 trục nâng cấp, 4 nhịp."
+    },
+    {
+      "name": "3. Cấu trúc Pattern Interrupt / Flow Chain",
+      "max_score": 20,
+      "score": 20,
+      "notes": "Track=google_flow_ultra."
+    },
+    {
+      "name": "4. Kỹ thuật Safe Zone, Model chuẩn & Audio",
+      "max_score": 15,
+      "score": 15,
+      "notes": "Image=Nano Banana 3.0, Voice=Native ASMR / Flow Audio (-14 LUFS)."
+    },
+    {
+      "name": "5. Poll (1) vs (2), Caption & Hashtag sạch",
+      "max_score": 20,
+      "score": 17,
+      "notes": "5 hashtag sạch, caption 26 từ."
+    }
+  ],
+  "total_score": 93,
+  "fatal_errors": [],
+  "checks": {
+    "has_two_tier_hook": true,
+    "has_5_axes_upgrade": true,
+    "clean_tiktok_caption": true,
+    "clean_4_5_hashtags": true,
+    "model_compliance": true
+  },
+  "passed": true
+}

@@ -580,30 +580,66 @@ def _build_flow_kit_and_content(
             ),
         ]
     else:
-        # ai_daily_life_family or pov_history_cinema_ai
+        # ai_daily_life_family or pov_history_cinema_ai (100% original Vietnamese cinematic adaptation, zero copyrighted IP)
         is_pov = arch == "pov_history_cinema_ai"
-        title_vi = (
-            f"POV Điện ảnh AI (lấy cảm hứng {views_label} view): {clean_title[:42]}"
-            if is_pov
-            else f"Micro-Story AI Đời thường Việt hóa ({views_label} view): {clean_title[:36]}"
-        )
-        hook_top = "GÓC NHÌN POV KHÔNG THỂ RỜI MẮT" if is_pov else "TÌNH HUỐNG AI ĐỜI THẬT QUÁ CẢM ĐỘNG"
-        hook_bottom = "DỰNG BẰNG NANO BANANA 3.0 + OMNI 1.2 FLASH"
-        poll_cta = (
-            "Tập sau bạn muốn xuyên không về (1) Thăng Long năm 1010 hay (2) Sài Gòn thập niên 1960?"
-            if is_pov
-            else "Xem xong bạn chấm cái kết này (1) 10 điểm quá ấm lòng hay (2) Muốn có Phần 2 bất ngờ hơn?"
-        )
-        caption = (
-            f"Thử góc nhìn POV siêu thật lấy cảm hứng từ {clean_title[:32]} — tập sau bạn chọn (1) hay (2)?"
-            if is_pov
-            else f"Một khoảnh khắc nhỏ nhưng chạm tim người xem — bạn chọn (1) hay (2) cho tập tiếp theo?"
-        )
-        dna_lock = (
-            "WORLD & CHARACTER DNA LOCK (Nano Banana 3.0): Vertical 9:16 photorealistic cinematic framing, "
-            "ZERO text banners or watermarks baked in video, natural Vietnamese lighting & skin/fur micro-details, "
-            "single consistent protagonist appearance & wardrobe locked via Nano Banana 3.0 reference sheet across all 4 scenes."
-        )
+        if is_pov:
+            title_vi = "POV Điện ảnh AI: Xuyên không về đêm hội đèn lồng Thăng Long 1010"
+            hook_top = "GÓC NHÌN POV KHÔNG THỂ RỜI MẮT"
+            hook_bottom = "XUYÊN KHÔNG ĐÊM LỄ HỘI ĐÈN LỒNG THĂNG LONG"
+            poll_cta = "Tập sau bạn muốn xuyên không về (1) Thăng Long năm 1010 hay (2) Sài Gòn thập niên 1960?"
+            caption = "Cảm giác tỉnh dậy giữa đêm hội đèn lồng Thăng Long cổ bằng góc nhìn POV siêu thật — tập sau bạn chọn (1) hay (2)?"
+            dna_lock = (
+                "WORLD & POV CINEMA DNA LOCK (Nano Banana 3.0): Vertical 9:16 photorealistic 35mm cinema POV framing, "
+                "ZERO text banners or watermarks baked in video, authentic 11th-century Thang Long ancient Vietnamese citadel "
+                "wooden streets glowing with warm handmade silk lanterns on wet rain-slicked cobblestones, misty moonlight, "
+                "strictly locked single first-person explorer perspective (traditional embroidered sleeve & hand-held brass lantern) "
+                "consistent across all 4 scenes."
+            )
+            scene_1_kf = (
+                f"[Nano Banana 3.0 — DNA Reference + Scene 1 Opening Hook] Photorealistic 9:16 vertical first-person POV cinematic shot: "
+                f"waking up in a misty ancient Vietnamese imperial lane at twilight, wooden gates opening to hundreds of floating warm amber lanterns "
+                f"reflected in rain puddles, crisp dramatic chiaroscuro depth of field. {dna_lock}"
+            )
+            scene_2_kf = (
+                "[Nano Banana 3.0 — Scene 2 Escalation] Exact same locked POV lighting, rain-slicked stone street and lantern palette from Scene 1. "
+                "Walking past bustling night-market stalls with handcrafted clay pottery, steaming noodle broth rising into cool night air, and passing royal guards with glowing torches, vertical 9:16."
+            )
+            scene_3_kf = (
+                "[Nano Banana 3.0 — Scene 3 Twist / Cinematic Peak] Exact same locked world & golden-amber lantern palette. "
+                "Stepping onto a stone bridge overlooking the river as a massive illuminated golden dragon lantern boat glides silently through river mist under starry skies, jaw-dropping awe reveal, vertical 9:16."
+            )
+            scene_4_kf = (
+                "[Nano Banana 3.0 — Scene 4 Warm Resolution / Cliffhanger] Exact same locked world DNA. "
+                "Releasing a glowing sky lantern from the bridge as it rises into a sea of golden lights over the ancient citadel roofs, mysterious silhouette of an ancient bronze bell tower ahead inviting Part 2, clean 9:16."
+            )
+        else:
+            title_vi = f"Micro-Story AI Đời thường Việt hóa ({views_label} view): {clean_title[:36]}"
+            hook_top = "TÌNH HUỐNG AI ĐỜI THẬT QUÁ CẢM ĐỘNG"
+            hook_bottom = "DỰNG BẰNG NANO BANANA 3.0 + OMNI 1.2 FLASH"
+            poll_cta = "Xem xong bạn chấm cái kết này (1) 10 điểm quá ấm lòng hay (2) Muốn có Phần 2 bất ngờ hơn?"
+            caption = "Một khoảnh khắc nhỏ nhưng chạm tim người xem — bạn chọn (1) hay (2) cho tập tiếp theo?"
+            dna_lock = (
+                "WORLD & CHARACTER DNA LOCK (Nano Banana 3.0): Vertical 9:16 photorealistic cinematic framing, "
+                "ZERO text banners or watermarks baked in video, natural Vietnamese lighting & skin/fur micro-details, "
+                "single consistent protagonist appearance & wardrobe locked via Nano Banana 3.0 reference sheet across all 4 scenes."
+            )
+            scene_1_kf = (
+                f"[Nano Banana 3.0 — DNA Reference + Scene 1 Opening Hook] Photorealistic 9:16 vertical cinematic frame "
+                f"set in a vivid authentic Vietnamese neighborhood at rainy dusk: warm glowing doorway contrast, "
+                f"expressive protagonist eyes with immediate emotional hook, shallow depth of field. {dna_lock}"
+            )
+            scene_2_kf = (
+                "[Nano Banana 3.0 — Scene 2 Escalation] Same locked protagonist & wardrobe DNA from Scene 1. "
+                "Action escalates into an unexpected heartfelt obstacle/discovery with strong light-and-shadow contrast, vertical 9:16."
+            )
+            scene_3_kf = (
+                "[Nano Banana 3.0 — Scene 3 Twist / Emotional Peak] Exact same locked protagonist & environment DNA. "
+                "Warm golden rim light breaking through, dramatic touching reveal that flips expectation, vertical 9:16."
+            )
+            scene_4_kf = (
+                "[Nano Banana 3.0 — Scene 4 Warm Resolution / Cliffhanger] Exact same locked protagonist DNA. "
+                "Cozy satisfying resolution or open cliffhanger glance toward camera inviting Part 2, clean 9:16."
+            )
         scenes = [
             FlowScenePrompt(
                 scene_index=1,
@@ -611,18 +647,13 @@ def _build_flow_kit_and_content(
                 keyframe_model=FLOW_IMAGE_MODEL,
                 video_model=FLOW_VIDEO_PRIMARY_MODEL,
                 fallback_video_model=FLOW_VIDEO_FALLBACK_MODEL,
-                keyframe_prompt=(
-                    f"[Nano Banana 3.0 — DNA Reference + Scene 1 Opening Hook] Photorealistic 9:16 vertical cinematic frame "
-                    f"reimagining '{clean_title}' in a vivid authentic Vietnamese neighborhood/historical setting. "
-                    f"Immediate emotional tension in first frame (rainy evening street / glowing warm doorway contrast), "
-                    f"expressive eyes, shallow depth of field. {dna_lock}"
-                ),
+                keyframe_prompt=scene_1_kf,
                 video_prompt=(
-                    "00:00-00:02: Instant emotional/visual hook — camera pushes gently in on protagonist facing immediate conflict/wonder; "
-                    "00:02-00:09: Smooth realistic micro-expressions and natural movement, zero morphing; "
-                    "00:09-00:10: Clean cut point on eye-contact beat. Natural ambient SFX + authentic crisp sound, NO distracting overlay text."
+                    "00:00-00:02: Instant emotional/visual hook — camera pushes gently in on immediate wonder/tension; "
+                    "00:02-00:09: Smooth realistic micro-expressions and natural cinematic movement, zero morphing; "
+                    "00:09-00:10: Clean cut point on focal beat. Natural ambient SFX + authentic crisp sound, NO distracting overlay text."
                 ),
-                camera_and_anchors="Handheld subtle 35mm cinema lens, locked protagonist face & outfit DNA from Nano Banana 3.0.",
+                camera_and_anchors="Handheld subtle 35mm cinema lens, locked world & subject DNA from Nano Banana 3.0.",
                 audio_cue="Ambient rain/street footsteps, crisp natural foley, emotional subtle silence beat.",
                 chain_instruction="Tạo bộ ảnh khóa DNA bằng Nano Banana 3.0 trước -> dùng ảnh Scene 1 làm Start Frame cho Omni 1.2 Flash (720p, 10s).",
             ),
@@ -632,16 +663,13 @@ def _build_flow_kit_and_content(
                 keyframe_model=FLOW_IMAGE_MODEL,
                 video_model=FLOW_VIDEO_PRIMARY_MODEL,
                 fallback_video_model=FLOW_VIDEO_FALLBACK_MODEL,
-                keyframe_prompt=(
-                    f"[Nano Banana 3.0 — Scene 2 Escalation] Same locked protagonist & wardrobe DNA from Scene 1. "
-                    f"Action escalates into an unexpected obstacle/discovery with strong light-and-shadow contrast, vertical 9:16."
-                ),
+                keyframe_prompt=scene_2_kf,
                 video_prompt=(
                     "Continue smoothly from Scene 1 visual world. Escalating action beat with clear physical interaction "
-                    "(hand reaching, door opening, or sudden weather/crowd shift) creating Pattern Interrupt before 45% mark. Natural audio."
+                    "(hand reaching, doorway opening, or dynamic crowd/atmosphere shift) creating Pattern Interrupt before 45% mark. Natural audio."
                 ),
-                camera_and_anchors="Medium close-up 50mm lens, consistent lighting temperature & wardrobe lock.",
-                audio_cue="Door creak, footsteps, clear natural dialogue/reaction sound.",
+                camera_and_anchors="Medium close-up 50mm lens, consistent lighting temperature & DNA lock.",
+                audio_cue="Wood creak, footsteps, warm street murmur / natural reaction sound.",
                 chain_instruction="Nạp ảnh DNA Nano Banana 3.0 + khung hình tham chiếu Scene 2 -> gen Omni 1.2 Flash 10s (dự phòng Veo 3.1 - Lite 8s).",
             ),
             FlowScenePrompt(
@@ -650,16 +678,13 @@ def _build_flow_kit_and_content(
                 keyframe_model=FLOW_IMAGE_MODEL,
                 video_model=FLOW_VIDEO_PRIMARY_MODEL,
                 fallback_video_model=FLOW_VIDEO_FALLBACK_MODEL,
-                keyframe_prompt=(
-                    f"[Nano Banana 3.0 — Scene 3 Twist / Emotional Peak] Exact same locked protagonist & environment DNA. "
-                    f"Warm golden rim light breaking through, dramatic surprise reveal that flips expectation, vertical 9:16."
-                ),
+                keyframe_prompt=scene_3_kf,
                 video_prompt=(
-                    "00:00-00:01: Brief 0.4s tense quiet beat; 00:01-00:08: Heartwarming or jaw-dropping reveal payoff with crisp realistic reaction; "
-                    "00:08-00:10: Hold emotional hero shot cleanly inside TikTok Safe Zone (subject centered y=30-65%)."
+                    "00:00-00:01: Brief 0.4s tense quiet beat; 00:01-00:08: Heartwarming or jaw-dropping reveal payoff with crisp realistic atmosphere; "
+                    "00:08-00:10: Hold hero shot cleanly inside TikTok Safe Zone (subject centered y=30-65%)."
                 ),
-                camera_and_anchors="Slow dolly-in close-up, eyes centered in upper-middle Safe Zone.",
-                audio_cue="0.4s breath/silence beat -> warm emotional swell or crisp punchline reaction.",
+                camera_and_anchors="Slow dolly-in shot, hero focal point centered in upper-middle Safe Zone.",
+                audio_cue="0.4s quiet beat -> warm cinematic ambient swell, gentle river/drum resonance.",
                 chain_instruction="Gen bằng Omni 1.2 Flash 10s; tải toàn bộ ảnh Nano Banana 3.0 & video 720p về flow_raw/ rồi xóa sạch phiên trên Flow.",
             ),
             FlowScenePrompt(
@@ -668,12 +693,9 @@ def _build_flow_kit_and_content(
                 keyframe_model=FLOW_IMAGE_MODEL,
                 video_model=FLOW_VIDEO_FALLBACK_MODEL,
                 fallback_video_model=FLOW_VIDEO_PRIMARY_MODEL,
-                keyframe_prompt=(
-                    f"[Nano Banana 3.0 — Scene 4 Warm Resolution / Cliffhanger] Exact same locked protagonist DNA. "
-                    f"Cozy satisfying resolution or open cliffhanger glance toward camera inviting Part 2, clean 9:16."
-                ),
+                keyframe_prompt=scene_4_kf,
                 video_prompt=(
-                    "Gentle cinematic pull-back revealing full warm scene as protagonist smiles or glances toward next mystery; "
+                    "Gentle cinematic pull-back revealing full glowing warm scene; "
                     "steady final 2 seconds clean for TikTok end-screen viewing. Natural ambient sound."
                 ),
                 camera_and_anchors="Smooth slow pull-back 35mm, clean bottom 25% & right 18% Safe Zone.",

@@ -137,7 +137,7 @@ class DailyZnegopPlan(BaseModel):
     run_date: str
     generated_at: str
     radar_source_path: str
-    mode: SelectionMode = "hybrid"
+    mode: SelectionMode = "flow_only"
     channel_key: str = "tiktok_3"
     channel_handle: str = "@znegop.studio"
     daily_limit: int = 2

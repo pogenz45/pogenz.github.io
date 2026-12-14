@@ -1,8 +1,8 @@
 {
   "run_date": "2026-12-14",
-  "generated_at": "2026-12-14 08:44:00",
+  "generated_at": "2026-12-14 09:05:50",
   "radar_source_path": "D:\\Project\\AI_video_tiktok\\output\\tiktok_trend_radar\\daily_radar_2026-12-14.json",
-  "mode": "hybrid",
+  "mode": "flow_only",
   "channel_key": "tiktok_3",
   "channel_handle": "@znegop.studio",
   "daily_limit": 2,
@@ -11,211 +11,7 @@
       "slot": "morning",
       "scheduled_time": "09:00",
       "scheduled_at_iso": "2026-12-14T09:00:00",
-      "slug": "morning_what_if_you_were_born_in_indonesia_s",
-      "engine_track": "local_remotion",
-      "status": "DRY_RUN_READY",
-      "source_item_id": "yt_api:J3PewuWvMIw",
-      "source_title": "What If You Were Born in Indonesia? 🇮🇩 #shorts #viral #indonesia #animation",
-      "source_url": "https://www.youtube.com/watch?v=J3PewuWvMIw",
-      "source_platform": "youtube_api",
-      "source_author": "Stick Verse",
-      "source_archetype": "stickman_what_if_story",
-      "source_archetype_label": "Stickman What-If / Survival / History Storytelling",
-      "radar_score": 85.2,
-      "vn_saturation_level": "unknown",
-      "title_vi": "Giả thuyết gây sốc 169 nghìn view: What If You Were Born in Indonesia? 🇮🇩",
-      "hook_top_pill": "GIẢ THUYẾT ĐANG GÂY BÃO TOÀN CẦU",
-      "hook_bottom_pill": "NẾU CHUYỆN NÀY XẢY RA THẬT TRONG 24 GIỜ?",
-      "tiktok_caption": "Bóc tách giả thuyết What If You Were Born in Indonesia? 🇮🇩 đang đạt 169 nghìn view — bạn chọn (1) hay (2)?",
-      "hashtags": [
-        "giathuyet",
-        "khamphakhoahoc",
-        "tuongtuong",
-        "kechuyen60s",
-        "znegopstudio"
-      ],
-      "comment_poll_cta": "Nếu được chọn ngay lúc này, bạn chọn (1) Trải nghiệm thử 24 giờ hay (2) Từ chối tuyệt đối?",
-      "voice_profile": "vi-VN-NamMinhNeural (+14%)",
-      "upgrade_matrix_5_axes": [
-        {
-          "axis": "1. Siết Hook 0–3s (Chặn lướt ngay cả khi tắt tiếng)",
-          "original_gap": "Bản gốc thường mất 2–3 giây đầu để nhập đề hoặc thiếu chữ neo/mỏ neo thị giác cho người tắt tiếng.",
-          "better_version_plan": "0.0–2.5s: Đập thẳng con số/giới hạn sốc ('10x phản xạ', '72 giờ phòng trắng', '1 triệu/bước') + Cover Poster 0.20s."
-        },
-        {
-          "axis": "2. Nâng cấp Hình ảnh, Khóa DNA & Safe Zone",
-          "original_gap": "Dễ biến dạng nhân vật/bối cảnh giữa các cảnh hoặc bị đè Safe Zone TikTok (mép phải 18%, đáy 25%).",
-          "better_version_plan": "Chèn 0.42s khoảng lặng tuyệt đối ngay trước cú Twist ở cảnh 5 (1.45x payoff) để đẩy tỷ lệ xem hết. Giữ sạch vùng an toàn TikTok (mép phải >= 18%, đáy >= 25%), độ phân giải chuẩn 9:16."
-        },
-        {
-          "axis": "3. Kịch bản, Twist & Bản địa hóa Chống trùng lặp",
-          "original_gap": "Bản gốc thường là clip AI ngắn cụt 8–10s thiếu cú ngoặt (Twist) hoặc chưa bản địa hóa đúng ngữ cảnh Việt Nam.",
-          "better_version_plan": "Không copy nguyên bản: đổi bối cảnh/nhân vật sang ngữ cảnh mới, thêm Pattern Interrupt trước mốc 45% và cài 1 cú Twist ở 20% cuối."
-        },
-        {
-          "axis": "4. Âm thanh & Nhịp dựng (-14 LUFS)",
-          "original_gap": "Bản gốc thường âm lượng không đều, nhạc nền át thoại/ASMR hoặc nhịp nghỉ chậm gây tụt retention.",
-          "better_version_plan": "Chuẩn hóa âm lượng -14 LUFS; nếu có thuyết minh dùng giọng Nam miền Nam `vi-VN-NamMinhNeural` (+14%) hoặc giữ ASMR thuần sắc nét."
-        },
-        {
-          "axis": "5. Khai thác Comment gốc thành Phễu Tương tác",
-          "original_gap": "Bản gốc kết cụt, bỏ lỡ đòn bẩy kéo Comment/Save tự nhiên ở 3 giây cuối.",
-          "better_version_plan": "Cài CTA cụ thể 1 chạm: Nếu là bạn, bạn chọn (1) Nhận năng lực nhưng mất ký ức hay (2) Từ chối? Bình luận nhiều like nhất làm ngay Phần 2! + dùng đúng 4–5 hashtag ngách sạch (cấm #xuhuong/#viral/#fyp)."
-        }
-      ],
-      "script_beats": [
-        {
-          "index": 1,
-          "label": "Hook 0-3s",
-          "card_style": "hook_release",
-          "banner_top": "GIẢ THUYẾT ĐANG GÂY BÃO TOÀN CẦU",
-          "banner_bottom": "NẾU CHUYỆN NÀY XẢY RA THẬT TRONG 24 GIỜ?",
-          "card_title": "What If You Were Born in Indonesia? 🇮🇩",
-          "card_subtitle": "Đạt 169 nghìn lượt xem vì đánh trúng trí tò mò",
-          "callout_badge": "BREAKOUT 17X",
-          "bullets": [
-            "Hơn 169 nghìn người đã dừng lại vì câu hỏi mở đầu cực gắt",
-            "Đừng vội chọn phe trước khi biết cái giá thật ở cuối clip"
-          ],
-          "red_flash": false,
-          "narration": "Một câu hỏi giả định trong What If You Were Born in Indonesia? 🇮🇩 vừa thu về 169 nghìn lượt xem vì quá cuốn. Thoạt nghe tưởng đơn giản, nhưng hậu quả sau hai mươi bốn giờ lại đảo lộn mọi dự đoán.",
-          "sfx_cue": "whoosh_pop"
-        },
-        {
-          "index": 2,
-          "label": "3 Cấp leo thang",
-          "card_style": "comparison",
-          "banner_top": "GIỜ ĐẦU TIÊN VS SAU 24 GIỜ",
-          "banner_bottom": "CÀNG VỀ SAU CÀNG KHÓ LƯỜNG",
-          "card_title": "DIỄN BIẾN LEO THANG 3 GIAI ĐOẠN",
-          "card_subtitle": "Từ phấn khích sang áp lực cực đại",
-          "callout_badge": "PATTERN INTERRUPT",
-          "bullets": [
-            "Giờ thứ 1 -> Cảm giác mới lạ, mọi thứ đều nằm trong tầm kiểm soát",
-            "Giờ thứ 12 -> Quy luật cũ phá vỡ, hệ quả dây chuyền bắt đầu lộ rõ",
-            "Giờ thứ 24 -> Xuất hiện biến số không ai lường trước được"
-          ],
-          "red_flash": true,
-          "narration": "Ở giờ đầu tiên, đa số đều nghĩ mình sẽ thích nghi cực nhanh và tận dụng lợi thế. Nhưng sang giờ thứ mười hai, hiệu ứng dây chuyền bùng phát khiến mọi tính toán ban đầu sụp đổ.",
-          "sfx_cue": "glitch_alert"
-        },
-        {
-          "index": 3,
-          "label": "Góc nhìn dữ liệu",
-          "card_style": "game_grid",
-          "banner_top": "4 SỰ THẬT ÍT NGƯỜI BIẾT",
-          "banner_bottom": "PHÂN TÍCH THEO GÓC NHÌN KHOA HỌC",
-          "card_title": "ĐIỀU GÌ THỰC SỰ XẢY RA?",
-          "card_subtitle": "Đối chiếu dữ liệu thực tế & tâm lý",
-          "callout_badge": "DATA PROOF",
-          "bullets": [
-            "1. Ngưỡng chịu đựng|Cơ thể và tâm lý đều có giới hạn cứng",
-            "2. Chi phí ẩn|Mỗi lợi thế lớn đều đi kèm cái giá tương xứng",
-            "3. Hiệu ứng đám đông|Xã hội phản ứng nhanh hơn ta nghĩ",
-            "4. Cú ngoặt cuối|Lựa chọn an toàn nhất chưa chắc là đúng nhất"
-          ],
-          "red_flash": false,
-          "narration": "Nếu đặt lên bàn cân thực tế, có bốn rào cản lớn nhất: giới hạn thích nghi sinh học, cái giá ẩn đi kèm, phản ứng dây chuyền của đám đông và một cú ngoặt đảo ngược toàn bộ lợi thế ban đầu.",
-          "sfx_cue": "tick_pop"
-        },
-        {
-          "index": 4,
-          "label": "Cú ngoặt & Bài học",
-          "card_style": "steps_guide",
-          "banner_top": "CÁI GIÁ THẬT Ở PHÚT CUỐI",
-          "banner_bottom": "BẠN CÓ CÒN MUỐN ĐÁNH ĐỔI KHÔNG?",
-          "card_title": "3 ĐIỀU KHIẾN 80% NGƯỜI ĐỔI Ý",
-          "card_subtitle": "Góc nhìn bất ngờ ở đoạn kết",
-          "callout_badge": "PLOT TWIST",
-          "bullets": [
-            "1. Lợi thế ban đầu biến thành áp lực liên tục không lối thoát",
-            "2. Không thể quay lại trạng thái bình thường như trước",
-            "3. Người thắng cuộc là người biết dừng đúng lúc"
-          ],
-          "red_flash": false,
-          "narration": "Cú ngoặt lớn nhất là khi bạn nhận ra thứ tưởng là siêu lợi thế lại trở thành chiếc lồng khóa chặt chính mình. Đó là lý do gần tám mươi phần trăm người xem đã đổi lựa chọn ở giây cuối.",
-          "sfx_cue": "chime_soft"
-        },
-        {
-          "index": 5,
-          "label": "Comment Poll CTA",
-          "card_style": "comment_cta",
-          "banner_top": "TỚI LƯỢT BẠN QUYẾT ĐỊNH",
-          "banner_bottom": "CHỌN SỐ 1 HOẶC 2 BÊN DƯỚI",
-          "card_title": "BẠN CHỌN PHE NÀO?",
-          "card_subtitle": "Bình luận nhiều like nhất làm ngay Phần 2",
-          "callout_badge": "POLL (1) VS (2)",
-          "bullets": [
-            "(1) Dám thử trải nghiệm 24 giờ cho biết",
-            "(2) Từ chối tuyệt đối để giữ cuộc sống bình thường"
-          ],
-          "red_flash": false,
-          "narration": "Nếu được chọn ngay lúc này, bạn chọn (1) Trải nghiệm thử 24 giờ hay (2) Từ chối tuyệt đối? Bình luận số bạn chọn để mình làm tiếp Phần hai trên Znegop Studio nhé!",
-          "sfx_cue": "outro_hit"
-        }
-      ],
-      "flow_kit": null,
-      "rubric": {
-        "criteria": [
-          {
-            "name": "1. Hook 0–3s & 2-Tier Visual Anchor",
-            "max_score": 25,
-            "score": 25,
-            "notes": "2-tier=True, câu mở 13 từ."
-          },
-          {
-            "name": "2. Giá trị & 5 Trục Beat-the-Original",
-            "max_score": 20,
-            "score": 20,
-            "notes": "5 trục nâng cấp, 5 nhịp."
-          },
-          {
-            "name": "3. Cấu trúc Pattern Interrupt / Flow Chain",
-            "max_score": 20,
-            "score": 20,
-            "notes": "Track=local_remotion."
-          },
-          {
-            "name": "4. Kỹ thuật Safe Zone, Model chuẩn & Audio",
-            "max_score": 15,
-            "score": 15,
-            "notes": "Image=Remotion v4, Voice=vi-VN-NamMinhNeural (+14%)."
-          },
-          {
-            "name": "5. Poll (1) vs (2), Caption & Hashtag sạch",
-            "max_score": 20,
-            "score": 20,
-            "notes": "5 hashtag sạch, caption 23 từ."
-          }
-        ],
-        "total_score": 100,
-        "fatal_errors": [],
-        "checks": {
-          "has_two_tier_hook": true,
-          "has_5_axes_upgrade": true,
-          "clean_tiktok_caption": true,
-          "clean_4_5_hashtags": true,
-          "model_compliance": true
-        },
-        "passed": true
-      },
-      "output_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_what_if_you_were_born_in_indonesia_s",
-      "brief_json_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_what_if_you_were_born_in_indonesia_s\\brief.json",
-      "flow_prompts_md_path": "",
-      "video_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_what_if_you_were_born_in_indonesia_s\\morning_what_if_you_were_born_in_indonesia_s.mp4",
-      "video_sha256": "b72f3e965b038be43a36a5aed78c12ab6d035660de80c075e515da0ea65208cd",
-      "manifest_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_what_if_you_were_born_in_indonesia_s\\publish_manifest.json",
-      "extra": {
-        "selection_reason": "Slot Sáng (09:00) — Tự động dựng cục bộ $0 (Remotion v4) ngay lúc 07:45",
-        "custom_video_bot_rubric_score": 98,
-        "custom_video_bot_rubric_passed": true
-      }
-    },
-    {
-      "slot": "evening",
-      "scheduled_time": "20:00",
-      "scheduled_at_iso": "2026-12-14T20:00:00",
-      "slug": "evening_abandoned_farmhouse_to_dream_home_re",
+      "slug": "morning_abandoned_farmhouse_to_dream_home_re",
       "engine_track": "google_flow_ultra",
       "status": "PENDING_FLOW_GEN",
       "source_item_id": "yt_api:3hQEkWxjRpk",
@@ -434,15 +230,249 @@
         },
         "passed": true
       },
-      "output_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\evening_abandoned_farmhouse_to_dream_home_re",
+      "output_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_abandoned_farmhouse_to_dream_home_re",
       "brief_json_path": "",
-      "flow_prompts_md_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\evening_abandoned_farmhouse_to_dream_home_re\\flow_prompts.md",
+      "flow_prompts_md_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_abandoned_farmhouse_to_dream_home_re\\flow_prompts.md",
       "video_path": "",
       "video_sha256": "",
       "manifest_path": "",
       "extra": {
-        "selection_reason": "Slot Tối (20:00) — Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite)",
-        "flow_raw_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\evening_abandoned_farmhouse_to_dream_home_re\\flow_raw"
+        "selection_reason": "Slot Sáng (09:00) — Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite)",
+        "flow_raw_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\morning_abandoned_farmhouse_to_dream_home_re\\flow_raw"
+      }
+    },
+    {
+      "slot": "evening",
+      "scheduled_time": "20:00",
+      "scheduled_at_iso": "2026-12-14T20:00:00",
+      "slug": "evening_the_wildest_ai_film_trailer_you_ll_s",
+      "engine_track": "google_flow_ultra",
+      "status": "PENDING_FLOW_GEN",
+      "source_item_id": "yt_rss:ELwBuZq2dbo",
+      "source_title": "The Wildest AI Film Trailer You'll See Today: Terminator Dragon (HappyWan)",
+      "source_url": "https://www.youtube.com/watch?v=ELwBuZq2dbo",
+      "source_platform": "youtube_rss",
+      "source_author": "@theoreticallymedia",
+      "source_archetype": "pov_history_cinema_ai",
+      "source_archetype_label": "POV History / Cinematic AI Micro-Story",
+      "radar_score": 75.1,
+      "vn_saturation_level": "unknown",
+      "title_vi": "POV Điện ảnh AI: Xuyên không về đêm hội đèn lồng Thăng Long 1010",
+      "hook_top_pill": "GÓC NHÌN POV KHÔNG THỂ RỜI MẮT",
+      "hook_bottom_pill": "XUYÊN KHÔNG ĐÊM LỄ HỘI ĐÈN LỒNG THĂNG LONG",
+      "tiktok_caption": "Cảm giác tỉnh dậy giữa đêm hội đèn lồng Thăng Long cổ bằng góc nhìn POV siêu thật — tập sau bạn chọn (1) hay (2)?",
+      "hashtags": [
+        "lichsupov",
+        "dienanhai",
+        "khamphalichsu",
+        "kechuyen3d",
+        "znegopstudio"
+      ],
+      "comment_poll_cta": "Tập sau bạn muốn xuyên không về (1) Thăng Long năm 1010 hay (2) Sài Gòn thập niên 1960?",
+      "voice_profile": "Native ASMR / Flow Audio (-14 LUFS)",
+      "upgrade_matrix_5_axes": [
+        {
+          "axis": "1. Siết Hook 0–3s (Chặn lướt ngay cả khi tắt tiếng)",
+          "original_gap": "Bản gốc thường mất 2–3 giây đầu để nhập đề hoặc thiếu chữ neo/mỏ neo thị giác cho người tắt tiếng.",
+          "better_version_plan": "0.0–3.0s: Banner 2 tầng Trắng/Đỏ rõ lợi ích hoặc khung hình tương phản cao ngay giây 0 — không rào đón chào hỏi."
+        },
+        {
+          "axis": "2. Nâng cấp Hình ảnh, Khóa DNA & Safe Zone",
+          "original_gap": "Dễ biến dạng nhân vật/bối cảnh giữa các cảnh hoặc bị đè Safe Zone TikTok (mép phải 18%, đáy 25%).",
+          "better_version_plan": "Bắt buộc có 1 cú Pattern Interrupt trước mốc 45% thời lượng (đổi góc nhìn, thẻ Split VS, hoặc Red Flash). Giữ sạch vùng an toàn TikTok (mép phải >= 18%, đáy >= 25%), độ phân giải chuẩn 9:16."
+        },
+        {
+          "axis": "3. Kịch bản, Twist & Bản địa hóa Chống trùng lặp",
+          "original_gap": "Bản gốc thường là clip AI ngắn cụt 8–10s thiếu cú ngoặt (Twist) hoặc chưa bản địa hóa đúng ngữ cảnh Việt Nam.",
+          "better_version_plan": "Không copy nguyên bản: đổi bối cảnh/nhân vật sang ngữ cảnh mới, thêm Pattern Interrupt trước mốc 45% và cài 1 cú Twist ở 20% cuối."
+        },
+        {
+          "axis": "4. Âm thanh & Nhịp dựng (-14 LUFS)",
+          "original_gap": "Bản gốc thường âm lượng không đều, nhạc nền át thoại/ASMR hoặc nhịp nghỉ chậm gây tụt retention.",
+          "better_version_plan": "Chuẩn hóa âm lượng -14 LUFS; nếu có thuyết minh dùng giọng Nam miền Nam `vi-VN-NamMinhNeural` (+14%) hoặc giữ ASMR thuần sắc nét."
+        },
+        {
+          "axis": "5. Khai thác Comment gốc thành Phễu Tương tác",
+          "original_gap": "Bản gốc kết cụt, bỏ lỡ đòn bẩy kéo Comment/Save tự nhiên ở 3 giây cuối.",
+          "better_version_plan": "Cài CTA cụ thể 1 chạm: Bạn chọn phương án (1) ... hay (2) ...? Comment số bạn chọn để mình làm tiếp Phần 2! + dùng đúng 4–5 hashtag ngách sạch (cấm #xuhuong/#viral/#fyp)."
+        }
+      ],
+      "script_beats": [
+        {
+          "index": 1,
+          "label": "Cảnh 1 (0-10s)",
+          "card_style": "flow_scene",
+          "banner_top": "GÓC NHÌN POV KHÔNG THỂ RỜI MẮT",
+          "banner_bottom": "XUYÊN KHÔNG ĐÊM LỄ HỘI ĐÈN LỒNG THĂNG LONG",
+          "card_title": "Mở cảnh xung đột / tò mò ngay 2 giây đầu",
+          "card_subtitle": "",
+          "callout_badge": "",
+          "bullets": [],
+          "red_flash": false,
+          "narration": "Cảnh 1 vào thẳng tình huống tạo cảm xúc ngay từ frame đầu tiên, khóa mặt và bối cảnh bằng Nano Banana 3.0.",
+          "sfx_cue": "ambient_hook"
+        },
+        {
+          "index": 2,
+          "label": "Cảnh 2 (10-20s)",
+          "card_style": "flow_scene",
+          "banner_top": "",
+          "banner_bottom": "",
+          "card_title": "Leo thang tình huống & Pattern Interrupt",
+          "card_subtitle": "",
+          "callout_badge": "",
+          "bullets": [],
+          "red_flash": false,
+          "narration": "Cảnh 2 đẩy mâu thuẫn hoặc bước ngoặt thị giác trước mốc 45% thời lượng, giữ nguyên DNA nhân vật.",
+          "sfx_cue": "tension_shift"
+        },
+        {
+          "index": 3,
+          "label": "Cảnh 3 (20-30s)",
+          "card_style": "flow_scene",
+          "banner_top": "",
+          "banner_bottom": "",
+          "card_title": "Cao trào bất ngờ & Đảo ngược kỳ vọng",
+          "card_subtitle": "",
+          "callout_badge": "",
+          "bullets": [],
+          "red_flash": false,
+          "narration": "Cảnh 3 chèn 0.4 giây tĩnh lặng rồi bung cú ngoặt cảm xúc rõ nét, đặt chủ thể trong Safe Zone giữa khung.",
+          "sfx_cue": "emotional_payoff"
+        },
+        {
+          "index": 4,
+          "label": "Cảnh 4 (30-38s)",
+          "card_style": "flow_scene",
+          "banner_top": "",
+          "banner_bottom": "",
+          "card_title": "Khép màn & Gợi mở Phần 2",
+          "card_subtitle": "",
+          "callout_badge": "",
+          "bullets": [],
+          "red_flash": false,
+          "narration": "Cảnh 4 lùi máy nhẹ khép khung hình đẹp, giữ 2 giây cuối sạch để dẫn người xem xuống Poll bình luận.",
+          "sfx_cue": "warm_outro"
+        }
+      ],
+      "flow_kit": {
+        "image_model": "Nano Banana 3.0",
+        "video_primary_model": "Omni 1.2 Flash",
+        "video_fallback_model": "Veo 3.1 - Lite",
+        "forbidden_models": [
+          "Omni 1.1 Flash",
+          "Nano Banana 2.1"
+        ],
+        "aspect_ratio": "9:16",
+        "target_duration_sec": 38,
+        "workflow_style": "Nano Banana 3.0 Character/World DNA Lock + Multi-Scene Omni 1.2 Flash / Veo 3.1 - Lite",
+        "dna_lock_sheet": "WORLD & POV CINEMA DNA LOCK (Nano Banana 3.0): Vertical 9:16 photorealistic 35mm cinema POV framing, ZERO text banners or watermarks baked in video, authentic 11th-century Thang Long ancient Vietnamese citadel wooden streets glowing with warm handmade silk lanterns on wet rain-slicked cobblestones, misty moonlight, strictly locked single first-person explorer perspective (traditional embroidered sleeve & hand-held brass lantern) consistent across all 4 scenes.",
+        "cleanup_rule": ".agents/rules/google-flow-download-cleanup.md (tải đủ keyframe + video 720p, ffprobe pass, xóa đúng phiên trên Flow)",
+        "scenes": [
+          {
+            "scene_index": 1,
+            "duration_sec": 10,
+            "keyframe_model": "Nano Banana 3.0",
+            "video_model": "Omni 1.2 Flash",
+            "fallback_video_model": "Veo 3.1 - Lite",
+            "keyframe_prompt": "[Nano Banana 3.0 — DNA Reference + Scene 1 Opening Hook] Photorealistic 9:16 vertical first-person POV cinematic shot: waking up in a misty ancient Vietnamese imperial lane at twilight, wooden gates opening to hundreds of floating warm amber lanterns reflected in rain puddles, crisp dramatic chiaroscuro depth of field. WORLD & POV CINEMA DNA LOCK (Nano Banana 3.0): Vertical 9:16 photorealistic 35mm cinema POV framing, ZERO text banners or watermarks baked in video, authentic 11th-century Thang Long ancient Vietnamese citadel wooden streets glowing with warm handmade silk lanterns on wet rain-slicked cobblestones, misty moonlight, strictly locked single first-person explorer perspective (traditional embroidered sleeve & hand-held brass lantern) consistent across all 4 scenes.",
+            "video_prompt": "00:00-00:02: Instant emotional/visual hook — camera pushes gently in on immediate wonder/tension; 00:02-00:09: Smooth realistic micro-expressions and natural cinematic movement, zero morphing; 00:09-00:10: Clean cut point on focal beat. Natural ambient SFX + authentic crisp sound, NO distracting overlay text.",
+            "camera_and_anchors": "Handheld subtle 35mm cinema lens, locked world & subject DNA from Nano Banana 3.0.",
+            "audio_cue": "Ambient rain/street footsteps, crisp natural foley, emotional subtle silence beat.",
+            "chain_instruction": "Tạo bộ ảnh khóa DNA bằng Nano Banana 3.0 trước -> dùng ảnh Scene 1 làm Start Frame cho Omni 1.2 Flash (720p, 10s)."
+          },
+          {
+            "scene_index": 2,
+            "duration_sec": 10,
+            "keyframe_model": "Nano Banana 3.0",
+            "video_model": "Omni 1.2 Flash",
+            "fallback_video_model": "Veo 3.1 - Lite",
+            "keyframe_prompt": "[Nano Banana 3.0 — Scene 2 Escalation] Exact same locked POV lighting, rain-slicked stone street and lantern palette from Scene 1. Walking past bustling night-market stalls with handcrafted clay pottery, steaming noodle broth rising into cool night air, and passing royal guards with glowing torches, vertical 9:16.",
+            "video_prompt": "Continue smoothly from Scene 1 visual world. Escalating action beat with clear physical interaction (hand reaching, doorway opening, or dynamic crowd/atmosphere shift) creating Pattern Interrupt before 45% mark. Natural audio.",
+            "camera_and_anchors": "Medium close-up 50mm lens, consistent lighting temperature & DNA lock.",
+            "audio_cue": "Wood creak, footsteps, warm street murmur / natural reaction sound.",
+            "chain_instruction": "Nạp ảnh DNA Nano Banana 3.0 + khung hình tham chiếu Scene 2 -> gen Omni 1.2 Flash 10s (dự phòng Veo 3.1 - Lite 8s)."
+          },
+          {
+            "scene_index": 3,
+            "duration_sec": 10,
+            "keyframe_model": "Nano Banana 3.0",
+            "video_model": "Omni 1.2 Flash",
+            "fallback_video_model": "Veo 3.1 - Lite",
+            "keyframe_prompt": "[Nano Banana 3.0 — Scene 3 Twist / Cinematic Peak] Exact same locked world & golden-amber lantern palette. Stepping onto a stone bridge overlooking the river as a massive illuminated golden dragon lantern boat glides silently through river mist under starry skies, jaw-dropping awe reveal, vertical 9:16.",
+            "video_prompt": "00:00-00:01: Brief 0.4s tense quiet beat; 00:01-00:08: Heartwarming or jaw-dropping reveal payoff with crisp realistic atmosphere; 00:08-00:10: Hold hero shot cleanly inside TikTok Safe Zone (subject centered y=30-65%).",
+            "camera_and_anchors": "Slow dolly-in shot, hero focal point centered in upper-middle Safe Zone.",
+            "audio_cue": "0.4s quiet beat -> warm cinematic ambient swell, gentle river/drum resonance.",
+            "chain_instruction": "Gen bằng Omni 1.2 Flash 10s; tải toàn bộ ảnh Nano Banana 3.0 & video 720p về flow_raw/ rồi xóa sạch phiên trên Flow."
+          },
+          {
+            "scene_index": 4,
+            "duration_sec": 8,
+            "keyframe_model": "Nano Banana 3.0",
+            "video_model": "Veo 3.1 - Lite",
+            "fallback_video_model": "Omni 1.2 Flash",
+            "keyframe_prompt": "[Nano Banana 3.0 — Scene 4 Warm Resolution / Cliffhanger] Exact same locked world DNA. Releasing a glowing sky lantern from the bridge as it rises into a sea of golden lights over the ancient citadel roofs, mysterious silhouette of an ancient bronze bell tower ahead inviting Part 2, clean 9:16.",
+            "video_prompt": "Gentle cinematic pull-back revealing full glowing warm scene; steady final 2 seconds clean for TikTok end-screen viewing. Natural ambient sound.",
+            "camera_and_anchors": "Smooth slow pull-back 35mm, clean bottom 25% & right 18% Safe Zone.",
+            "audio_cue": "Soft warm ambient resolve, natural soundscape.",
+            "chain_instruction": "Gen Veo 3.1 - Lite 8s (hoặc Omni 1.2 Flash 10s) -> chạy `ingest-flow` ghép audio-safe `-14 LUFS`."
+          }
+        ],
+        "post_process_note": "Sau khi tải 4 clip 720p về flow_raw/, chạy `python -m znegop_trend_bot.cli ingest-flow <slot_dir> --trim-overlap 0.0` để nối đa cảnh giữ nguyên âm thanh gốc (-14 LUFS) chuẩn 1080x1920 H.264."
+      },
+      "rubric": {
+        "criteria": [
+          {
+            "name": "1. Hook 0–3s & 2-Tier Visual Anchor",
+            "max_score": 25,
+            "score": 21,
+            "notes": "2-tier=True, câu mở 23 từ."
+          },
+          {
+            "name": "2. Giá trị & 5 Trục Beat-the-Original",
+            "max_score": 20,
+            "score": 20,
+            "notes": "5 trục nâng cấp, 4 nhịp."
+          },
+          {
+            "name": "3. Cấu trúc Pattern Interrupt / Flow Chain",
+            "max_score": 20,
+            "score": 20,
+            "notes": "Track=google_flow_ultra."
+          },
+          {
+            "name": "4. Kỹ thuật Safe Zone, Model chuẩn & Audio",
+            "max_score": 15,
+            "score": 15,
+            "notes": "Image=Nano Banana 3.0, Voice=Native ASMR / Flow Audio (-14 LUFS)."
+          },
+          {
+            "name": "5. Poll (1) vs (2), Caption & Hashtag sạch",
+            "max_score": 20,
+            "score": 17,
+            "notes": "5 hashtag sạch, caption 26 từ."
+          }
+        ],
+        "total_score": 93,
+        "fatal_errors": [],
+        "checks": {
+          "has_two_tier_hook": true,
+          "has_5_axes_upgrade": true,
+          "clean_tiktok_caption": true,
+          "clean_4_5_hashtags": true,
+          "model_compliance": true
+        },
+        "passed": true
+      },
+      "output_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\evening_the_wildest_ai_film_trailer_you_ll_s",
+      "brief_json_path": "",
+      "flow_prompts_md_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\evening_the_wildest_ai_film_trailer_you_ll_s\\flow_prompts.md",
+      "video_path": "",
+      "video_sha256": "",
+      "manifest_path": "",
+      "extra": {
+        "selection_reason": "Slot Tối (20:00) — Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite, khác định dạng/kênh)",
+        "flow_raw_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-14\\evening_the_wildest_ai_film_trailer_you_ll_s\\flow_raw"
       }
     }
   ]
