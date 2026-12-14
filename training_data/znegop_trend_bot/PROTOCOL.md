@@ -17,11 +17,14 @@ Tài liệu này định nghĩa quy chuẩn vận hành cho nhánh độc lập 
    - Chọn đúng **2 kịch bản dễ lên trend nhất** với 2 định dạng/kênh nguồn khác nhau (chế độ mặc định **`flow_only` — dựng 100% bằng Google Flow Ultra**, không dựng nhánh local Remotion):
      - **Slot Sáng (`09:00`, `google_flow_ultra`):** Tự xuất **Google Flow Production Kit** dùng **`Nano Banana 3.0`** + **`Omni 1.2 Flash`** (`720p`, `10s`) / **`Veo 3.1 - Lite`** (`8s`) vào `flow_prompts.md` + thư mục `flow_raw/`, chấm QA Gate `>= 80/100`.
      - **Slot Tối (`20:00`, `google_flow_ultra`):** Tự xuất **Google Flow Production Kit** cho định dạng thứ 2 (khác archetype & tác giả) dùng **`Nano Banana 3.0`** + **`Omni 1.2 Flash`** (`720p`, `10s`) / **`Veo 3.1 - Lite`** (`8s`) (cấm tuyệt đối `Omni 1.1 Flash` và `Nano Banana 2.1`).
-3. **Hoàn thiện 2 Slot Google Flow Ultra (`Nano Banana 3.0`) trước giờ hẹn đăng (`09:00` & `20:00`):**
-   - Mở `Bot_znegop_trend_studio` để duyệt nhanh 2 bộ kịch bản/prompt và ra lệnh gen trên `flow.google.com` qua `browser` subagent (tuân thủ nghiêm `.agents/rules/google-flow-download-cleanup.md`: tải toàn bộ ảnh keyframe + video `720p` gốc về `flow_raw/`, xác minh `ffprobe`, rồi tự động xóa sạch tài sản vừa tạo của phiên đó khỏi Google Flow).
-   - Chạy `ingest-flow` cho từng slot để ghép FFmpeg `1080×1920` `H.264` `-14 LUFS` (giữ nguyên âm thanh ASMR/thoại gốc) → chạy `publish` để hẹn đăng lúc **`09:00`** & **`20:00`**.
-4. **Chế độ An toàn Mặc định (`DRY-RUN`):**
-   - Mọi lệnh CLI & lịch Windows ban đầu mặc định chạy **`DRY-RUN`** (`dry_run: true` trong `publish_manifest.json`) để chủ kênh kiểm tra chất lượng 2 video đầu tiên trước khi bật cờ `--live` / `-Live` hẹn đăng công khai thật lên `@znegop.studio` (`tiktok_3`).
+3. **`07:55` (Antigravity Scheduled Automation **`Znegop Daily 100% Google Flow Studio`** — Tự động khép kín 100%):**
+   - Tự kiểm tra `slot-status` (bỏ qua an toàn nếu hôm nay đã đăng đủ `2/2` bài live), tự chạy bổ sung Radar/Plan nếu cần.
+   - Mở `browser` subagent (`Model: "flash"`) vào `flow.google.com` tạo 1 dự án sạch tách biệt → gen **Slot Sáng (`09:00`)** + **Slot Tối (`20:00`)** bằng **`Nano Banana 3`** (`9:16`, `x1`) + **`Omni 1.2 Flash`** (`720p`, `10s`) / **`Veo 3.1 - Lite`** (`8s`) (cấm `4K`, cấm `Nano Banana 2.1` & `Omni 1.1 Flash`).
+   - Chạy `stage-flow --stitch` để copy & kiểm tra `ffprobe` toàn bộ ảnh keyframe + video `720p`, ghép Clean Master `1080×1920` `-14 LUFS` & xuất `qa_contact_sheet.png`, sau đó xóa sạch 100% tài sản phiên khỏi Google Flow (`0` mục còn lại).
+   - Chạy `publish --live` hẹn đăng thật lên duy nhất **`tiktok_3` (`@znegop.studio`)** lúc `09:00` (tự lùi `+15` phút nếu đã quá `09:00`) & `20:00` qua Zernio, rồi commit & push thành phẩm `< 100 MB` lên Git.
+4. **An toàn chống lặp & chống vượt CAPTCHA:**
+   - Bộ sinh kịch bản trong `script_studio.py` tự động đổi bối cảnh theo chủ đề Radar & URL hash (Hồ cá Koi mini, Nhà đá ven biển, Làng tuyết trong lọ thủy tinh, Nhà tre giữa ruộng lúa, Trà thất Zen, Cabin rừng thông, POV Sài Gòn 1960 / Hội An thế kỷ 17 / Huế thế kỷ 19 / Thăng Long 1010, Micro-Story mèo con / gia đình Việt) — không lặp khung cảnh cũ giữa các ngày.
+   - Nếu Google Flow yêu cầu đăng nhập lại hoặc gặp CAPTCHA, bot dừng ngay lập tức và báo chủ kênh thao tác trực tiếp.
 
 ---
 

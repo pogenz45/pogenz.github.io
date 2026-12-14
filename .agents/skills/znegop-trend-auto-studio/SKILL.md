@@ -30,14 +30,14 @@ Kỹ năng vận hành độc lập 100% cho nhánh **`znegop_trend_bot/`** và 
    D:\Project\AI_video_tiktok\.venv\Scripts\python.exe -m znegop_trend_bot.cli run-daily --mode flow_only
    ```
    - **Slot Sáng (`09:00`) & Slot Tối (`20:00`):** Tự chọn 2 xu hướng nổi bật khác định dạng/kênh nguồn, chấm QA Gate (`>= 80/100`), xuất sẵn 2 bộ Prompt **Google Flow Ultra** dùng **`Nano Banana 3.0`** + **`Omni 1.2 Flash`** (`720p`, `10s`) / **`Veo 3.1 - Lite`** (`8s`) (cấm `Omni 1.1 Flash` & `Nano Banana 2.1`).
-3. **Khi chủ kênh duyệt tạo video trên Google Flow Ultra (`Nano Banana 3.0`):**
-   - Gen ảnh Keyframe / DNA Lock bằng **`Nano Banana 3.0`**, gen video bằng **`Omni 1.2 Flash`** (`720p`, `10s`) hoặc **`Veo 3.1 - Lite`** (`8s`).
-   - Tuân thủ bắt buộc `.agents/rules/google-flow-download-cleanup.md`: tải toàn bộ ảnh keyframe + video `720p` gốc về `output/znegop_videos/<date>/<slot_slug>/flow_raw/`, xác minh `ffprobe`, rồi tự động xóa đúng các ảnh và video vừa tạo của phiên đó khỏi Google Flow.
-   - Ghép Clean Master `1080×1920` `-14 LUFS` (giữ âm thanh gốc):
+3. **Sản xuất tự động trên Google Flow Ultra (`Nano Banana 3` + `Omni 1.2 Flash` / `Veo 3.1 - Lite`) — chạy tự động `07:55` hằng ngày qua Automation `Znegop Daily 100% Google Flow Studio`:**
+   - Gen ảnh Keyframe / DNA Lock bằng **`Nano Banana 3`** (`9:16`, `x1`), gen video bằng **`Omni 1.2 Flash`** (`720p`, `10s`) hoặc **`Veo 3.1 - Lite`** (`720p`, `8s`) — CẤM tải `4K`.
+   - Chạy `stage-flow --stitch` để copy toàn bộ ảnh keyframe & video `720p` vào `frames/` và `flow_raw/`, xác minh `ffprobe` đạt 100%, ghép Clean Master `1080×1920` `-14 LUFS` và xuất `qa_contact_sheet.png`:
      ```powershell
-     D:\Project\AI_video_tiktok\.venv\Scripts\python.exe -m znegop_trend_bot.cli ingest-flow output/znegop_videos/YYYY-MM-DD/morning_<slug> --trim-overlap 0.3
-     D:\Project\AI_video_tiktok\.venv\Scripts\python.exe -m znegop_trend_bot.cli ingest-flow output/znegop_videos/YYYY-MM-DD/evening_<slug> --trim-overlap 0.0
+     D:\Project\AI_video_tiktok\.venv\Scripts\python.exe -m znegop_trend_bot.cli stage-flow output/znegop_videos/YYYY-MM-DD/morning_<slug> --frames <f1> ... --clips <c1> ... --trim-overlap 0.3 --stitch
+     D:\Project\AI_video_tiktok\.venv\Scripts\python.exe -m znegop_trend_bot.cli stage-flow output/znegop_videos/YYYY-MM-DD/evening_<slug> --frames <f1> ... --clips <c1> ... --trim-overlap 0.0 --stitch
      ```
+   - Ngay khi `stage-flow` báo `verified_ok: true`, bắt buộc xóa sạch toàn bộ ảnh & video của phiên đó khỏi thư viện Google Flow (`0` mục còn lại) theo `.agents/rules/google-flow-download-cleanup.md`.
 4. **Kiểm tra & Hẹn đăng lên `@znegop.studio` (`tiktok_3`):**
-   - Mặc định chạy `publish` (`DRY-RUN`). Chỉ truyền `--live` khi chủ kênh đã duyệt video và cho phép hẹn lịch thật (`09:00` & `20:00` qua Zernio).
+   - Trong chu trình tự động `07:55` (đã được chủ kênh ủy quyền `2026-12-14`) hoặc khi chủ kênh duyệt thủ công, chạy `publish --live` để hẹn đăng thật lên duy nhất `tiktok_3` (`@znegop.studio`) khung `09:00` & `20:00` qua Zernio.
    - **Cấm tuyệt đối:** Không gửi sang `yt_main`, `yt_stickman`, `tiktok_1`, `tiktok_2` hay `@mit.family.vlog`; không in secret `.env`.

@@ -32,7 +32,7 @@ from znegop_trend_bot.config import (
     find_project_python,
     find_publisher_python,
 )
-from znegop_trend_bot.production import ingest_flow_clips, render_local_episode
+from znegop_trend_bot.production import ingest_flow_clips, render_local_episode, stage_flow_assets
 from znegop_trend_bot.publisher_bridge import check_tiktok3_ready, publish_znegop_episode
 from znegop_trend_bot.schemas import DailyZnegopPlan, ZnegopEpisodePlan
 from znegop_trend_bot.script_studio import build_episode_plan, render_daily_plan_markdown
@@ -246,6 +246,24 @@ def _cmd_render_local(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_stage_flow(args: argparse.Namespace) -> int:
+    ep_dir = Path(args.slot_dir)
+    frames = [Path(f) for f in args.frames]
+    clips = [Path(c) for c in args.clips]
+    res = stage_flow_assets(
+        ep_dir,
+        frame_paths=frames,
+        clip_paths=clips,
+        trim_overlap_sec=args.trim_overlap,
+        stitch=args.stitch,
+    )
+    date_dir = ep_dir.parent
+    if args.stitch and (date_dir / "daily_plan.json").exists():
+        _refresh_daily_plan_from_slots(date_dir.name, date_dir.parent)
+    print(json.dumps(res, ensure_ascii=False, indent=2))
+    return 0
+
+
 def _cmd_ingest_flow(args: argparse.Namespace) -> int:
     ep_dir = Path(args.slot_dir)
     clips = [Path(c) for c in args.clips] if args.clips else None
@@ -405,6 +423,17 @@ def build_parser() -> argparse.ArgumentParser:
     p_ren.add_argument("--slot", choices=["morning", "evening", "all"], default="all")
     p_ren.add_argument("--out-root", default=str(OUTPUT_ROOT))
     p_ren.set_defaults(func=_cmd_render_local)
+
+    p_stg = sub.add_parser(
+        "stage-flow",
+        help="Copy & xác minh ffprobe ảnh keyframe + clip 720p tải từ Google Flow (tùy chọn --stitch ghép Clean Master + QA sheet)",
+    )
+    p_stg.add_argument("slot_dir", help="Thư mục slot, vd: output/znegop_videos/2026-12-15/morning_...")
+    p_stg.add_argument("--frames", nargs="*", default=[], help="Danh sách đường dẫn ảnh keyframe đã tải")
+    p_stg.add_argument("--clips", nargs="+", required=True, help="Danh sách đường dẫn clip MP4 720p theo đúng thứ tự cảnh")
+    p_stg.add_argument("--trim-overlap", type=float, default=0.3, help="Cắt overlap đầu clip 2+ (0.3s cho timelapse, 0.0 cho POV/story)")
+    p_stg.add_argument("--stitch", action="store_true", help="Ghép ngay thành Clean Master 1080x1920 -14 LUFS và xuất qa_contact_sheet.png")
+    p_stg.set_defaults(func=_cmd_stage_flow)
 
     p_ing = sub.add_parser("ingest-flow", help="Ghép các clip 720p từ Google Flow Ultra (Nano Banana 3.0) thành Clean Master 1080x1920 -14 LUFS")
     p_ing.add_argument("slot_dir", help="Thư mục slot, vd: output/znegop_videos/2026-12-14/morning_...")

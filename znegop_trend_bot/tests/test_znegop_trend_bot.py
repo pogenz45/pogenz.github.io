@@ -185,6 +185,75 @@ def test_episode_plans_pass_qa_and_use_nano_banana_3_0(tmp_path: Path) -> None:
     assert any("Nano Banana 3.0" in err for err in bad_audit.fatal_errors)
 
 
+def test_dynamic_flow_themes_do_not_repeat_across_different_trends(tmp_path: Path) -> None:
+    state = ZnegopStateStore(state_path=tmp_path / "state.json", history_path=tmp_path / "history.jsonl")
+    op_pond = ScoredTrend(
+        item=TrendItem(
+            item_id="yt_api:pond1",
+            source="youtube_api",
+            market="GLOBAL",
+            title="Building a Miniature Fish Pond",
+            url="https://www.youtube.com/watch?v=pondtest",
+            author_name="Sano Creator Shorts",
+            views=11861558,
+        ),
+        archetype="miniature_asmr_timelapse",
+        archetype_label="AI Miniature Construction ASMR / Timelapse",
+        recommended_studio="Google Flow Ultra",
+        recommended_skill=".agents/skills/ai-miniature-construction-asmr/SKILL.md",
+        score=ScoreBreakdown(total_score=84.0),
+    )
+    op_coast = ScoredTrend(
+        item=TrendItem(
+            item_id="yt_api:coast1",
+            source="youtube_api",
+            market="GLOBAL",
+            title="Abandoned Coastal Cottage to Dream Home!",
+            url="https://www.youtube.com/shorts/coasttest",
+            author_name="Mono Build",
+            views=61483,
+        ),
+        archetype="miniature_asmr_timelapse",
+        archetype_label="AI Miniature Construction ASMR / Timelapse",
+        recommended_studio="Google Flow Ultra",
+        recommended_skill=".agents/skills/ai-miniature-construction-asmr/SKILL.md",
+        score=ScoreBreakdown(total_score=80.0),
+    )
+    op_cat = ScoredTrend(
+        item=TrendItem(
+            item_id="yt_api:cat1",
+            source="youtube_api",
+            market="GLOBAL",
+            title="The Tiny Gift That Made Mom Cry Kitten",
+            url="https://www.youtube.com/shorts/cattest",
+            author_name="Shadow Paws",
+            views=183328,
+        ),
+        archetype="ai_daily_life_family",
+        archetype_label="AI Daily Life / Emotional Micro-Story",
+        recommended_studio="Google Flow Ultra",
+        recommended_skill=".agents/skills/ai-daily-life-family-video/SKILL.md",
+        score=ScoreBreakdown(total_score=78.0),
+    )
+    report = DailyRadarReport(
+        generated_at="2026-12-15 07:30:00",
+        run_date="2026-12-15",
+        top_opportunities=[op_pond, op_coast, op_cat],
+    )
+    picks = select_daily_two_trends(report, state, mode="flow_only")
+    assert len(picks) == 2
+    date_dir = tmp_path / "2026-12-15"
+    ep1 = build_episode_plan(picks[0], run_date="2026-12-15", date_output_dir=date_dir)
+    ep2 = build_episode_plan(picks[1], run_date="2026-12-15", date_output_dir=date_dir)
+
+    assert "Koi" in ep1.title_vi or "hồ cá" in ep1.title_vi.lower()
+    assert "mèo con" in ep2.title_vi.lower()
+    assert ep1.flow_kit is not None and ep2.flow_kit is not None
+    assert ep1.flow_kit.dna_lock_sheet != ep2.flow_kit.dna_lock_sheet
+    assert ep1.rubric is not None and ep1.rubric.passed and ep1.rubric.total_score >= 95
+    assert ep2.rubric is not None and ep2.rubric.passed and ep2.rubric.total_score >= 95
+
+
 def test_publish_manifest_is_locked_to_tiktok_3_and_dry_run_default(tmp_path: Path) -> None:
     report = _make_sample_report()
     state = ZnegopStateStore(state_path=tmp_path / "state.json", history_path=tmp_path / "history.jsonl")

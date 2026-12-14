@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import os
 from pathlib import Path
+import shutil
 import subprocess
 from typing import Any
 
@@ -190,3 +191,88 @@ def ingest_flow_clips(
         "manifest_path": str(manifest_path),
         "probe": probe,
     }
+
+
+def stage_flow_assets(
+    ep_dir: Path,
+    *,
+    frame_paths: list[Path],
+    clip_paths: list[Path],
+    trim_overlap_sec: float = 0.3,
+    stitch: bool = True,
+) -> dict[str, Any]:
+    """
+    Copy downloaded Google Flow keyframe images & 720p clips into `<ep_dir>/frames/` and `<ep_dir>/flow_raw/`,
+    strictly verify integrity (`> 0 bytes` & `ffprobe` pass on every clip), optionally stitch Clean Master
+    1080x1920 -14 LUFS and render `qa_contact_sheet.png`.
+    Safe for unattended scheduled automation (all verification happens BEFORE deleting media on Flow).
+    """
+    frames_dir = ep_dir / "frames"
+    raw_dir = ep_dir / "flow_raw"
+    frames_dir.mkdir(parents=True, exist_ok=True)
+    raw_dir.mkdir(parents=True, exist_ok=True)
+
+    staged_frames: list[dict[str, Any]] = []
+    for idx, src in enumerate(frame_paths, start=1):
+        if not src.exists() or src.stat().st_size <= 0:
+            raise FileNotFoundError(f"Ảnh keyframe không tồn tại hoặc 0 bytes: {src}")
+        ext = src.suffix.lower() or ".jpg"
+        dst = frames_dir / f"frame_{idx:02d}{ext}"
+        shutil.copy2(src, dst)
+        if not dst.exists() or dst.stat().st_size <= 0:
+            raise IOError(f"Copy ảnh keyframe thất bại: {dst}")
+        staged_frames.append({"path": str(dst), "size_bytes": dst.stat().st_size})
+
+    staged_clips: list[dict[str, Any]] = []
+    copied_clip_paths: list[Path] = []
+    for idx, src in enumerate(clip_paths, start=1):
+        if not src.exists() or src.stat().st_size <= 0:
+            raise FileNotFoundError(f"Clip video 720p không tồn tại hoặc 0 bytes: {src}")
+        dst = raw_dir / f"scene_{idx:02d}.mp4"
+        shutil.copy2(src, dst)
+        probe = probe_video_ffprobe(dst)
+        if not probe.get("ok"):
+            raise ValueError(f"Clip video không đạt chuẩn ffprobe: {dst} -> {probe}")
+        copied_clip_paths.append(dst)
+        staged_clips.append({"path": str(dst), "probe": probe})
+
+    result: dict[str, Any] = {
+        "verified_ok": True,
+        "ep_dir": str(ep_dir),
+        "frames_count": len(staged_frames),
+        "clips_count": len(staged_clips),
+        "staged_frames": staged_frames,
+        "staged_clips": staged_clips,
+    }
+
+    if stitch and copied_clip_paths:
+        stitched = ingest_flow_clips(ep_dir, copied_clip_paths, trim_overlap_sec=trim_overlap_sec)
+        result["stitched"] = stitched
+        ffmpeg = find_ffmpeg()
+        master_mp4 = Path(stitched["video_path"])
+        qa_png = ep_dir / "qa_contact_sheet.png"
+        if ffmpeg and master_mp4.exists():
+            dur = float(stitched.get("probe", {}).get("duration_sec") or 38.0)
+            step = max(2.0, round(dur / 8.0, 2))
+            subprocess.run(
+                [
+                    ffmpeg,
+                    "-y",
+                    "-i",
+                    str(master_mp4),
+                    "-vf",
+                    f"fps=1/{step},scale=270:480,tile=4x2",
+                    "-frames:v",
+                    "1",
+                    str(qa_png),
+                ],
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                check=False,
+            )
+            if qa_png.exists() and qa_png.stat().st_size > 0:
+                result["qa_contact_sheet"] = str(qa_png)
+
+    return result
