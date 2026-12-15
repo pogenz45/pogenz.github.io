@@ -116,6 +116,531 @@
         "tiktok_2",
         "yt_stickman"
       ]
+    },
+    "what_if_never_sleep": {
+      "uid": "what_if_never_sleep",
+      "produced_at": "2026-12-05T08:37:47+07:00",
+      "slug": "what_if_never_sleep",
+      "title": "Điều gì xảy ra nếu bạn không bao giờ cần ngủ nữa?",
+      "style_id": "S3_RETRO_TV",
+      "archetype": "what_if",
+      "source": "bank",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_never_sleep\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_explainer_sunk_cost": {
+      "uid": "gen_explainer_sunk_cost",
+      "produced_at": "2026-12-05T20:01:57+07:00",
+      "slug": "explainer_sunk_cost_trap",
+      "title": "Hiệu ứng chi phí chìm: lý do 90% người biết sai vẫn cố đâm đầu!",
+      "style_id": "S2_MINIMAL_WHITEBOARD",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_sunk_cost_trap\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_prehistoric_first_money": {
+      "uid": "gen_prehistoric_first_money",
+      "produced_at": "2026-12-06T11:47:15+07:00",
+      "slug": "prehistoric_first_rock_money",
+      "title": "Cách viên đá đầu tiên biến thành tiền và cú lạm phát thời hang động!",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_rock_money\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_survival_3am_blackout": {
+      "uid": "gen_survival_3am_blackout",
+      "produced_at": "2026-12-06T20:04:14+07:00",
+      "slug": "survival_3am_city_blackout",
+      "title": "Quy tắc sinh tồn lúc 3 giờ sáng nếu cả thành phố mất điện toàn cầu!",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\survival_3am_city_blackout\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "what_if_read_minds_10m": {
+      "uid": "what_if_read_minds_10m",
+      "produced_at": "2026-12-07T08:40:17+07:00",
+      "slug": "what_if_read_minds_10m",
+      "title": "Điều gì xảy ra nếu bạn nghe được suy nghĩ mọi người trong 10 mét?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "bank",
+      "rubric_score": 100,
+      "video_path": "D:/Project/AI_video_tiktok/output/stickman_videos/what_if_read_minds_10m/final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_explainer_dopamine_trap": {
+      "uid": "gen_explainer_dopamine_trap",
+      "produced_at": "2026-12-07T12:02:41+07:00",
+      "slug": "explainer_dopamine_trap",
+      "title": "Vì sao lướt điện thoại 2 tiếng không chán nhưng học 10 phút đã buồn ngủ?",
+      "style_id": "S3_RETRO_TV",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_dopamine_trap\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "combo_prehistoric_satire_first_alarm_rooster": {
+      "uid": "combo_prehistoric_satire_first_alarm_rooster",
+      "produced_at": "2026-12-07T17:32:56+07:00",
+      "slug": "combo_prehistoric_satire_first_alarm_rooster",
+      "title": "Gã tiền sử đầu tiên nuôi gà gáy 5 giờ sáng đã làm cả hang mất ngủ ra sao?",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_alarm_rooster\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_survival_elevator_floor": {
+      "uid": "gen_survival_elevator_floor",
+      "produced_at": "2026-12-07T21:03:38+07:00",
+      "slug": "survival_secret_elevator_floor",
+      "title": "Điều gì xảy ra nếu thang máy dừng ở tầng không có trên bảng nút?",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\survival_secret_elevator_floor\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "what_if_1_million_per_step": {
+      "uid": "what_if_1_million_per_step",
+      "produced_at": "2026-12-08T08:33:33+07:00",
+      "slug": "what_if_1_million_per_step",
+      "title": "Điều gì xảy ra nếu mỗi bước chân được 1 triệu nhưng cấm dừng lại?",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "what_if",
+      "source": "bank",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_1_million_per_step\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "combo_explainer_parkinson_law": {
+      "uid": "combo_explainer_parkinson_law",
+      "produced_at": "2026-12-08T12:05:17+07:00",
+      "slug": "combo_explainer_parkinson_law",
+      "title": "Định luật Parkinson: vì sao càng nhiều thời gian bạn làm càng chậm?",
+      "style_id": "S8_MATH_STAGE",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_explainer_parkinson_law\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "combo_prehistoric_satire_first_fake_guru": {
+      "uid": "combo_prehistoric_satire_first_fake_guru",
+      "produced_at": "2026-12-08T13:17:58+07:00",
+      "slug": "combo_prehistoric_satire_first_fake_guru",
+      "title": "Chuyên gia đầu tiên thời hang động bán bí kíp săn voi dù chưa từng ra khỏi hang!",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_fake_guru\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "combo_survival_clock_empty_city_message": {
+      "uid": "combo_survival_clock_empty_city_message",
+      "produced_at": "2026-12-08T21:02:07+07:00",
+      "slug": "combo_survival_clock_empty_city_message",
+      "title": "Sáng thức dậy cả thành phố biến mất chỉ còn mình bạn và 1 tin nhắn lạ!",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_survival_clock_empty_city_message\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_what_if_freeze_time_age": {
+      "uid": "gen_what_if_freeze_time_age",
+      "produced_at": "2026-12-09T08:41:33+07:00",
+      "slug": "what_if_freeze_time_still_age",
+      "title": "Điều gì xảy ra nếu bạn dừng thời gian được nhưng bản thân vẫn già đi?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_freeze_time_still_age\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "combo_explainer_80_20_money": {
+      "uid": "combo_explainer_80_20_money",
+      "produced_at": "2026-12-09T12:07:39+07:00",
+      "slug": "combo_explainer_80_20_money",
+      "title": "Tại sao 80% người thu nhập cao vẫn hết tiền vào cuối tháng?",
+      "style_id": "S8_MATH_STAGE",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_explainer_80_20_money\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "prehistoric_first_job_part2": {
+      "uid": "prehistoric_first_job_part2",
+      "produced_at": "2026-12-09T17:34:14+07:00",
+      "slug": "prehistoric_first_job_part2",
+      "title": "Phần 2: 30 ngày sau khi Công việc đầu tiên của loài người và cách sếp !",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_job_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "survival_death_clock_42y_part2": {
+      "uid": "survival_death_clock_42y_part2",
+      "produced_at": "2026-12-09T21:02:47+07:00",
+      "slug": "survival_death_clock_42y_part2",
+      "title": "Phần 2: 30 ngày sau khi trên đầu mọi người hiện đồng hồ đếm ngược tuổi!",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\survival_death_clock_42y_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_what_if_lie_beep": {
+      "uid": "gen_what_if_lie_beep",
+      "produced_at": "2026-12-10T08:41:34+07:00",
+      "slug": "what_if_every_lie_beeps",
+      "title": "Điều gì xảy ra nếu mỗi lời nói dối đều phát tiếng bíp cực to?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_every_lie_beeps\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "explainer_pareto_4_percent_part2": {
+      "uid": "explainer_pareto_4_percent_part2",
+      "produced_at": "2026-12-10T12:02:04+07:00",
+      "slug": "explainer_pareto_4_percent_part2",
+      "title": "Phần 2: 30 ngày sau khi Quy luật 4% kỳ lạ: vì sao 4 việc nhỏ gánh 2/3 !",
+      "style_id": "S2_MINIMAL_WHITEBOARD",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_pareto_4_percent_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_prehistoric_first_monday_part2": {
+      "uid": "gen_prehistoric_first_monday_part2",
+      "produced_at": "2026-12-10T17:33:02+07:00",
+      "slug": "prehistoric_first_monday_meeting_part2",
+      "title": "Phần 2: 30 ngày sau khi Cách người tiền sử phát minh ra cuộc họp sáng !",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_monday_meeting_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_survival_3am_blackout_part2": {
+      "uid": "gen_survival_3am_blackout_part2",
+      "produced_at": "2026-12-10T21:02:20+07:00",
+      "slug": "survival_3am_city_blackout_part2",
+      "title": "Phần 2: 30 ngày sau khi Quy tắc sinh tồn lúc 3 giờ sáng nếu cả thành p!",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\survival_3am_city_blackout_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_what_if_hp_bar": {
+      "uid": "gen_what_if_hp_bar",
+      "produced_at": "2026-12-11T08:33:27+07:00",
+      "slug": "what_if_hp_bar_above_head",
+      "title": "Điều gì xảy ra nếu trên đầu ai cũng có thanh máu như trong game?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_hp_bar_above_head\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_explainer_2_minute_rule_part2": {
+      "uid": "gen_explainer_2_minute_rule_part2",
+      "produced_at": "2026-12-11T12:02:01+07:00",
+      "slug": "explainer_2_minute_rule_part2",
+      "title": "Phần 2: 30 ngày sau khi Quy luật 2 phút của não bộ: cách trị dứt điểm !",
+      "style_id": "S2_MINIMAL_WHITEBOARD",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_2_minute_rule_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_prehistoric_first_money_part2": {
+      "uid": "gen_prehistoric_first_money_part2",
+      "produced_at": "2026-12-11T17:33:25+07:00",
+      "slug": "prehistoric_first_rock_money_part2",
+      "title": "Phần 2: 30 ngày sau khi Cách viên đá đầu tiên biến thành tiền và cú lạ!",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_rock_money_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_survival_elevator_floor_part2": {
+      "uid": "gen_survival_elevator_floor_part2",
+      "produced_at": "2026-12-11T21:02:52+07:00",
+      "slug": "survival_secret_elevator_floor_part2",
+      "title": "Phần 2: 30 ngày sau khi thang máy dừng ở tầng không có trên bảng nút!",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\survival_secret_elevator_floor_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_what_if_save_load": {
+      "uid": "gen_what_if_save_load",
+      "produced_at": "2026-12-12T08:41:22+07:00",
+      "slug": "what_if_real_life_save_load",
+      "title": "Điều gì xảy ra nếu đời thật có nút Save và Load lại như chơi game?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_real_life_save_load\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_explainer_sunk_cost_part2": {
+      "uid": "gen_explainer_sunk_cost_part2",
+      "produced_at": "2026-12-12T12:01:58+07:00",
+      "slug": "explainer_sunk_cost_trap_part2",
+      "title": "Phần 2: 30 ngày sau khi Hiệu ứng chi phí chìm: lý do 90% người biết sa!",
+      "style_id": "S2_MINIMAL_WHITEBOARD",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_sunk_cost_trap_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "combo_prehistoric_satire_first_alarm_rooster_part2": {
+      "uid": "combo_prehistoric_satire_first_alarm_rooster_part2",
+      "produced_at": "2026-12-12T17:33:47+07:00",
+      "slug": "combo_prehistoric_satire_first_alarm_rooster_part2",
+      "title": "Phần 2: 30 ngày sau khi Gã tiền sử đầu tiên nuôi gà gáy 5 giờ sáng đã !",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_alarm_rooster_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "combo_survival_clock_empty_city_message_part2": {
+      "uid": "combo_survival_clock_empty_city_message_part2",
+      "produced_at": "2026-12-12T21:02:13+07:00",
+      "slug": "combo_survival_clock_empty_city_message_part2",
+      "title": "Phần 2: 30 ngày sau khi Sáng thức dậy cả thành phố biến mất chỉ còn mì!",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_survival_clock_empty_city_message_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "combo_what_if_double_money_daily": {
+      "uid": "combo_what_if_double_money_daily",
+      "produced_at": "2026-12-13T08:33:54+07:00",
+      "slug": "combo_what_if_double_money_daily",
+      "title": "Điều gì xảy ra nếu mỗi ngày tài khoản nhân đôi nhưng bạn phải tiêu sạch?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_what_if_double_money_daily\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "gen_explainer_dopamine_trap_part2": {
+      "uid": "gen_explainer_dopamine_trap_part2",
+      "produced_at": "2026-12-13T12:11:02+07:00",
+      "slug": "explainer_dopamine_trap_part2",
+      "title": "Phần 2: 30 ngày sau khi Vì sao lướt điện thoại 2 tiếng không chán nhưn!",
+      "style_id": "S3_RETRO_TV",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_dopamine_trap_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "combo_prehistoric_satire_first_fake_guru_part2": {
+      "uid": "combo_prehistoric_satire_first_fake_guru_part2",
+      "produced_at": "2026-12-13T17:33:04+07:00",
+      "slug": "combo_prehistoric_satire_first_fake_guru_part2",
+      "title": "Phần 2: 30 ngày sau khi Chuyên gia đầu tiên thời hang động bán bí kíp !",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_fake_guru_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "matrix_survival_clock_telepathy_lose_memory": {
+      "uid": "matrix_survival_clock_telepathy_lose_memory",
+      "produced_at": "2026-12-13T21:04:19+07:00",
+      "slug": "matrix_survival_clock_telepathy_lose_memory",
+      "title": "Điều gì xảy ra nếu bạn nghe được suy nghĩ thật trong bán kính 5 mét, nhưng mất 1 ký ức?",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\matrix_survival_clock_telepathy_lose_memory\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "combo_what_if_invisible_1_hour": {
+      "uid": "combo_what_if_invisible_1_hour",
+      "produced_at": "2026-12-14T08:33:20+07:00",
+      "slug": "combo_what_if_invisible_1_hour",
+      "title": "Điều gì xảy ra nếu bạn tàng hình đúng 1 tiếng mỗi ngày nhưng không chọn được giờ?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_what_if_invisible_1_hour\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "combo_explainer_zeigarnik_open_loop": {
+      "uid": "combo_explainer_zeigarnik_open_loop",
+      "produced_at": "2026-12-14T17:33:42+07:00",
+      "slug": "combo_explainer_zeigarnik_open_loop",
+      "title": "Hiệu ứng Zeigarnik: vì sao việc làm dở khiến bạn mất ngủ cả đêm?",
+      "style_id": "S8_MATH_STAGE",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_explainer_zeigarnik_open_loop\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    "combo_prehistoric_satire_first_rent_landlord": {
+      "uid": "combo_prehistoric_satire_first_rent_landlord",
+      "produced_at": "2026-12-15T08:32:19+07:00",
+      "slug": "combo_prehistoric_satire_first_rent_landlord",
+      "title": "Kẻ tiền sử đầu tiên vẽ vạch đá nhận chủ hang rồi thu tiền thuê cả bộ lạc!",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_rent_landlord\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
     }
   },
   "history": [
@@ -231,6 +756,531 @@
       "source": "bank",
       "rubric_score": 100,
       "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_1_sec_equals_10\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "what_if_never_sleep",
+      "produced_at": "2026-12-05T08:37:47+07:00",
+      "slug": "what_if_never_sleep",
+      "title": "Điều gì xảy ra nếu bạn không bao giờ cần ngủ nữa?",
+      "style_id": "S3_RETRO_TV",
+      "archetype": "what_if",
+      "source": "bank",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_never_sleep\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_explainer_sunk_cost",
+      "produced_at": "2026-12-05T20:01:57+07:00",
+      "slug": "explainer_sunk_cost_trap",
+      "title": "Hiệu ứng chi phí chìm: lý do 90% người biết sai vẫn cố đâm đầu!",
+      "style_id": "S2_MINIMAL_WHITEBOARD",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_sunk_cost_trap\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_prehistoric_first_money",
+      "produced_at": "2026-12-06T11:47:15+07:00",
+      "slug": "prehistoric_first_rock_money",
+      "title": "Cách viên đá đầu tiên biến thành tiền và cú lạm phát thời hang động!",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_rock_money\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_survival_3am_blackout",
+      "produced_at": "2026-12-06T20:04:14+07:00",
+      "slug": "survival_3am_city_blackout",
+      "title": "Quy tắc sinh tồn lúc 3 giờ sáng nếu cả thành phố mất điện toàn cầu!",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\survival_3am_city_blackout\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "what_if_read_minds_10m",
+      "produced_at": "2026-12-07T08:40:17+07:00",
+      "slug": "what_if_read_minds_10m",
+      "title": "Điều gì xảy ra nếu bạn nghe được suy nghĩ mọi người trong 10 mét?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "bank",
+      "rubric_score": 100,
+      "video_path": "D:/Project/AI_video_tiktok/output/stickman_videos/what_if_read_minds_10m/final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_explainer_dopamine_trap",
+      "produced_at": "2026-12-07T12:02:41+07:00",
+      "slug": "explainer_dopamine_trap",
+      "title": "Vì sao lướt điện thoại 2 tiếng không chán nhưng học 10 phút đã buồn ngủ?",
+      "style_id": "S3_RETRO_TV",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_dopamine_trap\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "combo_prehistoric_satire_first_alarm_rooster",
+      "produced_at": "2026-12-07T17:32:56+07:00",
+      "slug": "combo_prehistoric_satire_first_alarm_rooster",
+      "title": "Gã tiền sử đầu tiên nuôi gà gáy 5 giờ sáng đã làm cả hang mất ngủ ra sao?",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_alarm_rooster\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_survival_elevator_floor",
+      "produced_at": "2026-12-07T21:03:38+07:00",
+      "slug": "survival_secret_elevator_floor",
+      "title": "Điều gì xảy ra nếu thang máy dừng ở tầng không có trên bảng nút?",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\survival_secret_elevator_floor\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "what_if_1_million_per_step",
+      "produced_at": "2026-12-08T08:33:33+07:00",
+      "slug": "what_if_1_million_per_step",
+      "title": "Điều gì xảy ra nếu mỗi bước chân được 1 triệu nhưng cấm dừng lại?",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "what_if",
+      "source": "bank",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_1_million_per_step\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "combo_explainer_parkinson_law",
+      "produced_at": "2026-12-08T12:05:17+07:00",
+      "slug": "combo_explainer_parkinson_law",
+      "title": "Định luật Parkinson: vì sao càng nhiều thời gian bạn làm càng chậm?",
+      "style_id": "S8_MATH_STAGE",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_explainer_parkinson_law\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "combo_prehistoric_satire_first_fake_guru",
+      "produced_at": "2026-12-08T13:17:58+07:00",
+      "slug": "combo_prehistoric_satire_first_fake_guru",
+      "title": "Chuyên gia đầu tiên thời hang động bán bí kíp săn voi dù chưa từng ra khỏi hang!",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_fake_guru\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "combo_survival_clock_empty_city_message",
+      "produced_at": "2026-12-08T21:02:07+07:00",
+      "slug": "combo_survival_clock_empty_city_message",
+      "title": "Sáng thức dậy cả thành phố biến mất chỉ còn mình bạn và 1 tin nhắn lạ!",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_survival_clock_empty_city_message\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_what_if_freeze_time_age",
+      "produced_at": "2026-12-09T08:41:33+07:00",
+      "slug": "what_if_freeze_time_still_age",
+      "title": "Điều gì xảy ra nếu bạn dừng thời gian được nhưng bản thân vẫn già đi?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_freeze_time_still_age\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "combo_explainer_80_20_money",
+      "produced_at": "2026-12-09T12:07:39+07:00",
+      "slug": "combo_explainer_80_20_money",
+      "title": "Tại sao 80% người thu nhập cao vẫn hết tiền vào cuối tháng?",
+      "style_id": "S8_MATH_STAGE",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_explainer_80_20_money\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "prehistoric_first_job_part2",
+      "produced_at": "2026-12-09T17:34:14+07:00",
+      "slug": "prehistoric_first_job_part2",
+      "title": "Phần 2: 30 ngày sau khi Công việc đầu tiên của loài người và cách sếp !",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_job_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "survival_death_clock_42y_part2",
+      "produced_at": "2026-12-09T21:02:47+07:00",
+      "slug": "survival_death_clock_42y_part2",
+      "title": "Phần 2: 30 ngày sau khi trên đầu mọi người hiện đồng hồ đếm ngược tuổi!",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\survival_death_clock_42y_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_what_if_lie_beep",
+      "produced_at": "2026-12-10T08:41:34+07:00",
+      "slug": "what_if_every_lie_beeps",
+      "title": "Điều gì xảy ra nếu mỗi lời nói dối đều phát tiếng bíp cực to?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_every_lie_beeps\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "explainer_pareto_4_percent_part2",
+      "produced_at": "2026-12-10T12:02:04+07:00",
+      "slug": "explainer_pareto_4_percent_part2",
+      "title": "Phần 2: 30 ngày sau khi Quy luật 4% kỳ lạ: vì sao 4 việc nhỏ gánh 2/3 !",
+      "style_id": "S2_MINIMAL_WHITEBOARD",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_pareto_4_percent_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_prehistoric_first_monday_part2",
+      "produced_at": "2026-12-10T17:33:02+07:00",
+      "slug": "prehistoric_first_monday_meeting_part2",
+      "title": "Phần 2: 30 ngày sau khi Cách người tiền sử phát minh ra cuộc họp sáng !",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_monday_meeting_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_survival_3am_blackout_part2",
+      "produced_at": "2026-12-10T21:02:20+07:00",
+      "slug": "survival_3am_city_blackout_part2",
+      "title": "Phần 2: 30 ngày sau khi Quy tắc sinh tồn lúc 3 giờ sáng nếu cả thành p!",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\survival_3am_city_blackout_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_what_if_hp_bar",
+      "produced_at": "2026-12-11T08:33:27+07:00",
+      "slug": "what_if_hp_bar_above_head",
+      "title": "Điều gì xảy ra nếu trên đầu ai cũng có thanh máu như trong game?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_hp_bar_above_head\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_explainer_2_minute_rule_part2",
+      "produced_at": "2026-12-11T12:02:01+07:00",
+      "slug": "explainer_2_minute_rule_part2",
+      "title": "Phần 2: 30 ngày sau khi Quy luật 2 phút của não bộ: cách trị dứt điểm !",
+      "style_id": "S2_MINIMAL_WHITEBOARD",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_2_minute_rule_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_prehistoric_first_money_part2",
+      "produced_at": "2026-12-11T17:33:25+07:00",
+      "slug": "prehistoric_first_rock_money_part2",
+      "title": "Phần 2: 30 ngày sau khi Cách viên đá đầu tiên biến thành tiền và cú lạ!",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\prehistoric_first_rock_money_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_survival_elevator_floor_part2",
+      "produced_at": "2026-12-11T21:02:52+07:00",
+      "slug": "survival_secret_elevator_floor_part2",
+      "title": "Phần 2: 30 ngày sau khi thang máy dừng ở tầng không có trên bảng nút!",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\survival_secret_elevator_floor_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_what_if_save_load",
+      "produced_at": "2026-12-12T08:41:22+07:00",
+      "slug": "what_if_real_life_save_load",
+      "title": "Điều gì xảy ra nếu đời thật có nút Save và Load lại như chơi game?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_real_life_save_load\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_explainer_sunk_cost_part2",
+      "produced_at": "2026-12-12T12:01:58+07:00",
+      "slug": "explainer_sunk_cost_trap_part2",
+      "title": "Phần 2: 30 ngày sau khi Hiệu ứng chi phí chìm: lý do 90% người biết sa!",
+      "style_id": "S2_MINIMAL_WHITEBOARD",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_sunk_cost_trap_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "combo_prehistoric_satire_first_alarm_rooster_part2",
+      "produced_at": "2026-12-12T17:33:47+07:00",
+      "slug": "combo_prehistoric_satire_first_alarm_rooster_part2",
+      "title": "Phần 2: 30 ngày sau khi Gã tiền sử đầu tiên nuôi gà gáy 5 giờ sáng đã !",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_alarm_rooster_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "combo_survival_clock_empty_city_message_part2",
+      "produced_at": "2026-12-12T21:02:13+07:00",
+      "slug": "combo_survival_clock_empty_city_message_part2",
+      "title": "Phần 2: 30 ngày sau khi Sáng thức dậy cả thành phố biến mất chỉ còn mì!",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_survival_clock_empty_city_message_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "combo_what_if_double_money_daily",
+      "produced_at": "2026-12-13T08:33:54+07:00",
+      "slug": "combo_what_if_double_money_daily",
+      "title": "Điều gì xảy ra nếu mỗi ngày tài khoản nhân đôi nhưng bạn phải tiêu sạch?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_what_if_double_money_daily\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "gen_explainer_dopamine_trap_part2",
+      "produced_at": "2026-12-13T12:11:02+07:00",
+      "slug": "explainer_dopamine_trap_part2",
+      "title": "Phần 2: 30 ngày sau khi Vì sao lướt điện thoại 2 tiếng không chán nhưn!",
+      "style_id": "S3_RETRO_TV",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\explainer_dopamine_trap_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "combo_prehistoric_satire_first_fake_guru_part2",
+      "produced_at": "2026-12-13T17:33:04+07:00",
+      "slug": "combo_prehistoric_satire_first_fake_guru_part2",
+      "title": "Phần 2: 30 ngày sau khi Chuyên gia đầu tiên thời hang động bán bí kíp !",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 95,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_fake_guru_part2\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "matrix_survival_clock_telepathy_lose_memory",
+      "produced_at": "2026-12-13T21:04:19+07:00",
+      "slug": "matrix_survival_clock_telepathy_lose_memory",
+      "title": "Điều gì xảy ra nếu bạn nghe được suy nghĩ thật trong bán kính 5 mét, nhưng mất 1 ký ức?",
+      "style_id": "S4_SURVIVAL_CLOCK",
+      "archetype": "survival_clock",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\matrix_survival_clock_telepathy_lose_memory\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "combo_what_if_invisible_1_hour",
+      "produced_at": "2026-12-14T08:33:20+07:00",
+      "slug": "combo_what_if_invisible_1_hour",
+      "title": "Điều gì xảy ra nếu bạn tàng hình đúng 1 tiếng mỗi ngày nhưng không chọn được giờ?",
+      "style_id": "S1_IFVERSE_NOIR",
+      "archetype": "what_if",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_what_if_invisible_1_hour\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "combo_explainer_zeigarnik_open_loop",
+      "produced_at": "2026-12-14T17:33:42+07:00",
+      "slug": "combo_explainer_zeigarnik_open_loop",
+      "title": "Hiệu ứng Zeigarnik: vì sao việc làm dở khiến bạn mất ngủ cả đêm?",
+      "style_id": "S8_MATH_STAGE",
+      "archetype": "explainer",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_explainer_zeigarnik_open_loop\\final_video.mp4",
+      "target_channels": [
+        "tiktok_2",
+        "yt_stickman"
+      ]
+    },
+    {
+      "uid": "combo_prehistoric_satire_first_rent_landlord",
+      "produced_at": "2026-12-15T08:32:19+07:00",
+      "slug": "combo_prehistoric_satire_first_rent_landlord",
+      "title": "Kẻ tiền sử đầu tiên vẽ vạch đá nhận chủ hang rồi thu tiền thuê cả bộ lạc!",
+      "style_id": "S5_PREHISTORIC_CAVE",
+      "archetype": "prehistoric_satire",
+      "source": "auto_generated",
+      "rubric_score": 100,
+      "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_prehistoric_satire_first_rent_landlord\\final_video.mp4",
       "target_channels": [
         "tiktok_2",
         "yt_stickman"

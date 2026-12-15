@@ -1,0 +1,62 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_what_if_invisible_1_hour\\final_video.mp4",
+  "title": "Điều gì xảy ra nếu bạn tàng hình đúng 1 tiếng mỗi ngày nhưng không chọn được giờ? #shorts",
+  "description": "Điều gì xảy ra nếu bạn tàng hình đúng 1 tiếng mỗi ngày nhưng không chọn được giờ?\n\nBạn chọn (1) Vẫn nhận cho vui hay (2) Quá nguy hiểm bỏ qua? Gõ 1 hoặc 2 — phe đông hơn có Phần 2!\n#stickmanwhatif #hoathinhnguoique #tanghinh #dieugixayraneu #khampha #shorts",
+  "caption": "Điều gì xảy ra nếu bạn tàng hình đúng 1 tiếng mỗi ngày nhưng không chọn được giờ? Bạn chọn (1) Vẫn nhận cho vui hay (2) Quá nguy hiểm bỏ qua? Gõ 1 hoặc 2 — phe đông hơn có Phần 2!",
+  "hashtags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "tanghinh",
+    "dieugixayraneu",
+    "khampha"
+  ],
+  "tags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "tanghinh",
+    "dieugixayraneu",
+    "khampha",
+    "stickman",
+    "whatif",
+    "shorts"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_what_if_invisible_1_hour\\cover_9x16.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-14T09:03:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "channel_overrides": {
+    "tiktok_2": {
+      "caption": "Điều gì xảy ra nếu bạn tàng hình đúng 1 tiếng mỗi ngày nhưng không chọn được giờ? Bạn chọn (1) Vẫn nhận cho vui hay (2) Quá nguy hiểm bỏ qua? Gõ 1 hoặc 2 — phe đông hơn có Phần 2!",
+      "hashtags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "tanghinh",
+        "dieugixayraneu",
+        "khampha"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-14T09:03:00"
+    },
+    "yt_stickman": {
+      "title": "Điều gì xảy ra nếu bạn tàng hình đúng 1 tiếng mỗi ngày nhưng không chọn được giờ? #shorts",
+      "description": "Điều gì xảy ra nếu bạn tàng hình đúng 1 tiếng mỗi ngày nhưng không chọn được giờ?\n\nBạn chọn (1) Vẫn nhận cho vui hay (2) Quá nguy hiểm bỏ qua? Gõ 1 hoặc 2 — phe đông hơn có Phần 2!\n#stickmanwhatif #hoathinhnguoique #tanghinh #dieugixayraneu #khampha #shorts",
+      "tags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "tanghinh",
+        "dieugixayraneu",
+        "khampha",
+        "stickman",
+        "whatif",
+        "shorts"
+      ],
+      "scheduled_at": "2026-12-14T09:03:00"
+    }
+  }
+}

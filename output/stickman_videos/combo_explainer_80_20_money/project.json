@@ -1,0 +1,213 @@
+{
+  "slug": "combo_explainer_80_20_money",
+  "title": "Tại sao 80% người thu nhập cao vẫn hết tiền vào cuối tháng?",
+  "premise": "bẫy lạm phát lối sống khiến tăng lương bao nhiêu vẫn cháy túi",
+  "story_archetype": "explainer",
+  "style_id": "S8_MATH_STAGE",
+  "ratio": "9:16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "fps": 30,
+  "series_tag": "PART 1",
+  "character": {
+    "name": "Pi",
+    "hoodie_color": [
+      46,
+      134,
+      171
+    ],
+    "glow_eyes": true,
+    "white_gloves": false,
+    "accessory": "hoodie",
+    "expression_default": "focused"
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "role": "hook",
+      "headline": "LƯƠNG CAO VẪN HẾT?",
+      "narration": "Tại sao 80% người thu nhập cao vẫn hết tiền vào cuối tháng?",
+      "caption": "LƯƠNG CAO VẪN HẾT?\nBẪY LỐI SỐNG",
+      "pose": "shocked",
+      "prop": "bar_chart",
+      "prop_label": "BẪY LỐI SỐNG",
+      "sub_badge": "PART 1",
+      "camera_motion": "push_in",
+      "sfx": "impact_boom",
+      "emotion": "intense",
+      "duration_hint": 5.2,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist crisp vector stickman observer (Pi) in Manim pi-blue (#2E86AB) with glowing cyan eyes (#58C4DD), smooth vector silhouette, zero line wobble.\n[2. STYLE LOCK] Manim / 3Blue1Brown mathematical explainer stage (inspired by cth9191/animate MIT), flat near-black stage (#0E0E10), faint cyan coordinate number plane (#29ABCA), strict color-coded math variables (#FC6255 red, #83C167 green, #F7D96F yellow), smooth 1s sigmoid motion, zero grain or textures.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'bar_chart' (BẪY LỐI SỐNG) matching mood 'intense', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.2s. Protagonist performs pose 'shocked' with camera movement 'push_in'. Narrative beat: Tại sao 80% người thu nhập cao vẫn hết tiền vào cuối tháng?",
+      "beat_type": "start",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "lương"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 2,
+      "role": "setup",
+      "headline": "GÓC NHÌN ĐẦU TIÊN",
+      "narration": "Lúc lương mười triệu bạn sống gọn trong chín triệu và nghĩ lên hai mươi triệu sẽ dư nửa tháng.",
+      "caption": "Giai đoạn đầu tiên\nmọi thứ cực kỳ suôn sẻ!",
+      "pose": "idle_confident",
+      "prop": "lightbulb",
+      "prop_label": "CẤP 1",
+      "sub_badge": "CẤP 1",
+      "camera_motion": "push_in",
+      "sfx": "ding",
+      "emotion": "smug",
+      "duration_hint": 5.4,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist crisp vector stickman observer (Pi) in Manim pi-blue (#2E86AB) with glowing cyan eyes (#58C4DD), smooth vector silhouette, zero line wobble.\n[2. STYLE LOCK] Manim / 3Blue1Brown mathematical explainer stage (inspired by cth9191/animate MIT), flat near-black stage (#0E0E10), faint cyan coordinate number plane (#29ABCA), strict color-coded math variables (#FC6255 red, #83C167 green, #F7D96F yellow), smooth 1s sigmoid motion, zero grain or textures.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightbulb' (CẤP 1) matching mood 'smug', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.4s. Protagonist performs pose 'idle_confident' with camera movement 'push_in'. Narrative beat: Lúc lương mười triệu bạn sống gọn trong chín triệu và nghĩ lên hai mươi triệu sẽ dư nửa tháng.",
+      "beat_type": "build",
+      "transition_out": "callback",
+      "focus_keywords": [],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 3,
+      "role": "escalation",
+      "headline": "BƯỚC NHẢY LỚN",
+      "narration": "Nhưng vừa tăng lương là đổi điện thoại, đổi quán cà phê, đổi phòng trọ xịn hơn ngay lập tức.",
+      "caption": "Mọi thứ leo thang nhanh\nngoài sức tưởng tượng!",
+      "pose": "pointing",
+      "prop": "bar_chart",
+      "prop_label": "CẤP 2",
+      "sub_badge": "CẤP 2",
+      "camera_motion": "pan_right",
+      "sfx": "whoosh",
+      "emotion": "focused",
+      "duration_hint": 5.6,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist crisp vector stickman observer (Pi) in Manim pi-blue (#2E86AB) with glowing cyan eyes (#58C4DD), smooth vector silhouette, zero line wobble.\n[2. STYLE LOCK] Manim / 3Blue1Brown mathematical explainer stage (inspired by cth9191/animate MIT), flat near-black stage (#0E0E10), faint cyan coordinate number plane (#29ABCA), strict color-coded math variables (#FC6255 red, #83C167 green, #F7D96F yellow), smooth 1s sigmoid motion, zero grain or textures.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'bar_chart' (CẤP 2) matching mood 'focused', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.6s. Protagonist performs pose 'pointing' with camera movement 'pan_right'. Narrative beat: Nhưng vừa tăng lương là đổi điện thoại, đổi quán cà phê, đổi phòng trọ xịn hơn ngay lập tức.",
+      "beat_type": "journey",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "thang",
+        "nhanh",
+        "ngoài",
+        "tưởng"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 4,
+      "role": "climax",
+      "headline": "CÁI GIÁ THẬT SỰ",
+      "narration": "Chi tiêu luôn âm thầm chạy đuổi kịp thu nhập theo hiệu ứng lạm phát lối sống.",
+      "caption": "Cái giá thật sự bắt đầu\nlộ diện không kịp trở tay!",
+      "pose": "running",
+      "prop": "lightning",
+      "prop_label": "CẢNH BÁO",
+      "sub_badge": "MẶT TRÁI",
+      "camera_motion": "shake",
+      "sfx": "riser",
+      "emotion": "worried",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist crisp vector stickman observer (Pi) in Manim pi-blue (#2E86AB) with glowing cyan eyes (#58C4DD), smooth vector silhouette, zero line wobble.\n[2. STYLE LOCK] Manim / 3Blue1Brown mathematical explainer stage (inspired by cth9191/animate MIT), flat near-black stage (#0E0E10), faint cyan coordinate number plane (#29ABCA), strict color-coded math variables (#FC6255 red, #83C167 green, #F7D96F yellow), smooth 1s sigmoid motion, zero grain or textures.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightning' (CẢNH BÁO) matching mood 'worried', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'running' with camera movement 'shake'. Narrative beat: Chi tiêu luôn âm thầm chạy đuổi kịp thu nhập theo hiệu ứng lạm phát lối sống.",
+      "beat_type": "change",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "không"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 5,
+      "role": "twist",
+      "headline": "CÚ NGOẶT CUỐI",
+      "narration": "Cách thoát duy nhất là trích tự động hai mươi phần trăm sang tài khoản riêng ngay giây phút vừa nhận lương, trước khi tiêu đồng đầu tiên!",
+      "caption": "Cú ngoặt cuối cùng\nkhông ai đoán trước được!",
+      "pose": "shocked",
+      "prop": "aura_rings",
+      "prop_label": "PLOT TWIST",
+      "sub_badge": "BẤT NGỜ",
+      "camera_motion": "shake",
+      "sfx": "impact_boom",
+      "emotion": "shocked",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist crisp vector stickman observer (Pi) in Manim pi-blue (#2E86AB) with glowing cyan eyes (#58C4DD), smooth vector silhouette, zero line wobble.\n[2. STYLE LOCK] Manim / 3Blue1Brown mathematical explainer stage (inspired by cth9191/animate MIT), flat near-black stage (#0E0E10), faint cyan coordinate number plane (#29ABCA), strict color-coded math variables (#FC6255 red, #83C167 green, #F7D96F yellow), smooth 1s sigmoid motion, zero grain or textures.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'aura_rings' (PLOT TWIST) matching mood 'shocked', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'shocked' with camera movement 'shake'. Narrative beat: Cách thoát duy nhất là trích tự động hai mươi phần trăm sang tài khoản riêng ngay giây phút vừa nhận lương, trước khi tiêu đồng đầu tiên!",
+      "beat_type": "turn",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "ngoặt",
+        "không",
+        "trước"
+      ],
+      "silence_lead_sec": 0.42
+    },
+    {
+      "shot_id": 6,
+      "role": "cliffhanger",
+      "headline": "BẠN CHỌN GÌ?",
+      "narration": "Nếu rơi vào tình huống này, bạn chọn số 1 đúng y chang tôi hay số 2 tôi giữ tiền rất chắc? Bình luận ngay bên dưới nhé!",
+      "caption": "1: Đúng y chang tôi\n2: Tôi giữ tiền rất chắc",
+      "pose": "standing_cliff",
+      "prop": "cliffhanger_card",
+      "prop_label": "COMMENT 1 HAY 2",
+      "sub_badge": "POLL NHANH",
+      "camera_motion": "pull_out",
+      "sfx": "pop",
+      "emotion": "focused",
+      "duration_hint": 5.6,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist crisp vector stickman observer (Pi) in Manim pi-blue (#2E86AB) with glowing cyan eyes (#58C4DD), smooth vector silhouette, zero line wobble.\n[2. STYLE LOCK] Manim / 3Blue1Brown mathematical explainer stage (inspired by cth9191/animate MIT), flat near-black stage (#0E0E10), faint cyan coordinate number plane (#29ABCA), strict color-coded math variables (#FC6255 red, #83C167 green, #F7D96F yellow), smooth 1s sigmoid motion, zero grain or textures.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'cliffhanger_card' (COMMENT 1 HAY 2) matching mood 'focused', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.6s. Protagonist performs pose 'standing_cliff' with camera movement 'pull_out'. Narrative beat: Nếu rơi vào tình huống này, bạn chọn số 1 đúng y chang tôi hay số 2 tôi giữ tiền rất chắc? Bình luận ngay bên dưới nhé!",
+      "beat_type": "title_loop",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "1",
+        "chang",
+        "2"
+      ],
+      "silence_lead_sec": 0.0
+    }
+  ],
+  "thumbnail_headline": "LƯƠNG CAO VẪN HẾT?",
+  "thumbnail_subline": "BẪY LỐI SỐNG",
+  "title_variants": [
+    "Sự thật ít ai nói về bẫy lạm phát lối sống khiến tăng lương bao nhiêu vẫn cháy túi",
+    "Điều gì xảy ra khi bạn hiểu đúng bẫy lạm phát lối sống khiến tăng lương bao nhiêu vẫn cháy túi?",
+    "Đừng bỏ qua quy luật này của bẫy lạm phát lối sống khiến tăng lương bao nhiêu vẫn cháy túi",
+    "Giải thích bẫy lạm phát lối sống khiến tăng lương bao nhiêu vẫn cháy túi siêu dễ hiểu bằng hoạt hình người que",
+    "3 cấp độ của bẫy lạm phát lối sống khiến tăng lương bao nhiêu vẫn cháy túi khiến 90% người mới bất ngờ"
+  ],
+  "hashtags": [
+    "#stickmanwhatif",
+    "#hoathinhnguoique",
+    "#taichinhcanhan",
+    "#dieugixayraneu",
+    "#khampha"
+  ],
+  "description": "Tại sao 80% người thu nhập cao vẫn hết tiền vào cuối tháng?\n\nBạn chọn hướng nào: (1) Đúng y chang tôi hay (2) Tôi giữ tiền rất chắc? Bình luận số của bạn nhé!\n#stickmanwhatif #hoathinhnguoique #taichinhcanhan #dieugixayraneu #khampha",
+  "pinned_comment": "Bạn chọn hướng nào: (1) Đúng y chang tôi hay (2) Tôi giữ tiền rất chắc? Bình luận số của bạn nhé!",
+  "created_at": "2026-12-09 12:00",
+  "story_format": "F6_PROCESS_LOOP",
+  "validation_brief": {
+    "pre_script_locked": true,
+    "title_thumb_promise": "LƯƠNG CAO VẪN HẾT? (BẪY LỐI SỐNG) -> Tại sao 80% người thu nhập cao vẫn hết tiền vào cuối tháng?",
+    "curiosity_gap_hook": "LƯƠNG CAO VẪN HẾT? BẪY LỐI SỐNG",
+    "demand_pillar": "explainer",
+    "story_format": "F6_PROCESS_LOOP",
+    "fact_check_required": true,
+    "open_loops": [
+      "Mở vòng lặp 0–3s: LƯƠNG CAO VẪN HẾT? sẽ dẫn tới cái giá nào?",
+      "Giữ chân tới cú ngoặt: CÚ NGOẶT CUỐI"
+    ],
+    "retention_blueprint": {
+      "hook_0_3s": "Chốt xung đột + số cụ thể ngay 3 giây đầu",
+      "silence_before_twist_sec": 0.42,
+      "word_boundary_sync": true,
+      "callback_loop": "Khung kết phản chiếu khung mở đầu đã biến đổi (The End Is The Start Changed)",
+      "longform_45s_reset": "Nếu mở rộng bản YouTube 16:9 dài > 90s, bắt buộc đổi cấp độ/bối cảnh mỗi 45s + bản duyệt 720p từng đoạn"
+    }
+  },
+  "color_semantic_meaning": "Vàng #F7D96F = kết quả/đáp án; Đỏ #FC6255 = biến số 1; Xanh lá #83C167 = biến số 2; Xanh dương #2E86AB = nhân vật quan sát",
+  "the_one_constant": "Nhân vật Pi giữ mỏ neo vị trí & nhận diện xuyên suốt mọi cú chuyển cảnh",
+  "silence_before_twist": true,
+  "end_mirrors_start": true
+}

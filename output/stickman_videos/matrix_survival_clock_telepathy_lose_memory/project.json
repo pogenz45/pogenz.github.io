@@ -1,0 +1,212 @@
+{
+  "slug": "matrix_survival_clock_telepathy_lose_memory",
+  "title": "Điều gì xảy ra nếu bạn nghe được suy nghĩ thật trong bán kính 5 mét, nhưng mất 1 ký ức?",
+  "premise": "nghe được suy nghĩ thật trong bán kính 5 mét kèm cái giá mất 1 ký ức",
+  "story_archetype": "survival_clock",
+  "style_id": "S4_SURVIVAL_CLOCK",
+  "ratio": "9:16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "fps": 30,
+  "series_tag": "PART 1",
+  "character": {
+    "name": "Zero",
+    "hoodie_color": null,
+    "glow_eyes": false,
+    "white_gloves": true,
+    "accessory": "none",
+    "expression_default": "worried"
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "role": "hook",
+      "headline": "ĐỌC SUY NGHĨ 5M.",
+      "narration": "Điều gì xảy ra nếu từ hôm nay bạn nghe được suy nghĩ thật trong bán kính 5 mét, nhưng đi kèm một điều kiện cực kỳ đánh đổi?",
+      "caption": "ĐỌC SUY NGHĨ 5M.\nNhưng mất 1 ký ức!",
+      "pose": "aura_powerup",
+      "prop": "brain_iq",
+      "prop_label": "MẤT 1 KÝ ỨC",
+      "sub_badge": "PART 1",
+      "camera_motion": "push_in",
+      "sfx": "impact_boom",
+      "emotion": "intense",
+      "duration_hint": 5.5,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] White-headed black stick figure (Zero) with compact rounded white cartoon gloves, unclothed clean black stick limbs, high-contrast silhouette.\n[2. STYLE LOCK] Stark sunset-crimson and deep shadow 2D survival thriller animation, gritty urban rooftop lighting, glowing red digital HUD accents, restrained cel shadows, tense framing.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'brain_iq' (MẤT 1 KÝ ỨC) matching mood 'intense', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.5s. Protagonist performs pose 'aura_powerup' with camera movement 'push_in'. Narrative beat: Điều gì xảy ra nếu từ hôm nay bạn nghe được suy nghĩ thật trong bán kính 5 mét, nhưng đi kèm một điều kiện cực kỳ đánh đổi?",
+      "beat_type": "start",
+      "transition_out": "cut",
+      "focus_keywords": [
+        "5m",
+        "nhưng",
+        "1"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 2,
+      "role": "setup",
+      "headline": "TUẦN ĐẦU BÙNG NỔ",
+      "narration": "Bạn biết ngay ai thật lòng, ai đang nói xấu sau lưng và chốt mọi thương vụ cực kỳ dễ dàng.",
+      "caption": "Tuần đầu tiên mọi thứ\ndễ dàng ngoài sức tưởng tượng!",
+      "pose": "celebrating",
+      "prop": "lightbulb",
+      "prop_label": "LỢI THẾ X10",
+      "sub_badge": "SIÊU LỢI THẾ",
+      "camera_motion": "push_in",
+      "sfx": "ding",
+      "emotion": "smug",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] White-headed black stick figure (Zero) with compact rounded white cartoon gloves, unclothed clean black stick limbs, high-contrast silhouette.\n[2. STYLE LOCK] Stark sunset-crimson and deep shadow 2D survival thriller animation, gritty urban rooftop lighting, glowing red digital HUD accents, restrained cel shadows, tense framing.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightbulb' (LỢI THẾ X10) matching mood 'smug', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'celebrating' with camera movement 'push_in'. Narrative beat: Bạn biết ngay ai thật lòng, ai đang nói xấu sau lưng và chốt mọi thương vụ cực kỳ dễ dàng.",
+      "beat_type": "build",
+      "transition_out": "cut",
+      "focus_keywords": [
+        "ngoài",
+        "tưởng",
+        "tượng"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 3,
+      "role": "escalation",
+      "headline": "LẠM DỤNG QUYỀN NĂNG",
+      "narration": "Thấy quá tiện lợi, bạn bắt đầu dùng nó cho cả những việc nhỏ nhất mỗi ngày mà quên mất quy tắc giới hạn ban đầu.",
+      "caption": "Dùng liên tục mỗi ngày\nquên sạch luật giới hạn!",
+      "pose": "running",
+      "prop": "bar_chart",
+      "prop_label": "QUÁ NGƯỠNG",
+      "sub_badge": "THÁNG THỨ 2",
+      "camera_motion": "pan_right",
+      "sfx": "whoosh",
+      "emotion": "worried",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] White-headed black stick figure (Zero) with compact rounded white cartoon gloves, unclothed clean black stick limbs, high-contrast silhouette.\n[2. STYLE LOCK] Stark sunset-crimson and deep shadow 2D survival thriller animation, gritty urban rooftop lighting, glowing red digital HUD accents, restrained cel shadows, tense framing.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'bar_chart' (QUÁ NGƯỠNG) matching mood 'worried', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'running' with camera movement 'pan_right'. Narrative beat: Thấy quá tiện lợi, bạn bắt đầu dùng nó cho cả những việc nhỏ nhất mỗi ngày mà quên mất quy tắc giới hạn ban đầu.",
+      "beat_type": "journey",
+      "transition_out": "cut",
+      "focus_keywords": [
+        "quyền"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 4,
+      "role": "climax",
+      "headline": "CÁI GIÁ ĐẮT ĐỎ",
+      "narration": "Nhưng mỗi lần kích hoạt, bạn tự động quên sạch một ký ức ngẫu nhiên rất quan trọng trong quá khứ.",
+      "caption": "Cái giá thật lộ diện:\nMẤT 1 KÝ ỨC!",
+      "pose": "pointing",
+      "prop": "lightning",
+      "prop_label": "MẤT 1 KÝ ỨC",
+      "sub_badge": "MẶT TRÁI",
+      "camera_motion": "shake",
+      "sfx": "riser",
+      "emotion": "worried",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] White-headed black stick figure (Zero) with compact rounded white cartoon gloves, unclothed clean black stick limbs, high-contrast silhouette.\n[2. STYLE LOCK] Stark sunset-crimson and deep shadow 2D survival thriller animation, gritty urban rooftop lighting, glowing red digital HUD accents, restrained cel shadows, tense framing.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightning' (MẤT 1 KÝ ỨC) matching mood 'worried', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'pointing' with camera movement 'shake'. Narrative beat: Nhưng mỗi lần kích hoạt, bạn tự động quên sạch một ký ức ngẫu nhiên rất quan trọng trong quá khứ.",
+      "beat_type": "change",
+      "transition_out": "cut",
+      "focus_keywords": [
+        "1"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 5,
+      "role": "twist",
+      "headline": "CÚ NGOẶT NGHẸT THỞ",
+      "narration": "Một ngày bạn đứng trên đỉnh giàu sang, nhìn tấm ảnh gia đình trên bàn mà không tài nào nhớ nổi tên họ!",
+      "caption": "Cú ngoặt phút chót\nkhông kịp trở tay!",
+      "pose": "shocked",
+      "prop": "aura_rings",
+      "prop_label": "BẤT NGỜ!",
+      "sub_badge": "PLOT TWIST",
+      "camera_motion": "shake",
+      "sfx": "impact_boom",
+      "emotion": "shocked",
+      "duration_hint": 6.0,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] White-headed black stick figure (Zero) with compact rounded white cartoon gloves, unclothed clean black stick limbs, high-contrast silhouette.\n[2. STYLE LOCK] Stark sunset-crimson and deep shadow 2D survival thriller animation, gritty urban rooftop lighting, glowing red digital HUD accents, restrained cel shadows, tense framing.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'aura_rings' (BẤT NGỜ!) matching mood 'shocked', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.0s. Protagonist performs pose 'shocked' with camera movement 'shake'. Narrative beat: Một ngày bạn đứng trên đỉnh giàu sang, nhìn tấm ảnh gia đình trên bàn mà không tài nào nhớ nổi tên họ!",
+      "beat_type": "turn",
+      "transition_out": "cut",
+      "focus_keywords": [
+        "ngoặt",
+        "nghẹt",
+        "không"
+      ],
+      "silence_lead_sec": 0.42
+    },
+    {
+      "shot_id": 6,
+      "role": "cliffhanger",
+      "headline": "BẠN CÓ ĐỔI KHÔNG?",
+      "narration": "Nếu là bạn, bạn chọn số 1 vẫn dùng hạn chế hay số 2 không đánh đổi ký ức? Bình luận ngay để mình làm Phần 2 nha!",
+      "caption": "1: Vẫn dùng hạn chế\n2: Không đánh đổi ký ức",
+      "pose": "standing_cliff",
+      "prop": "cliffhanger_card",
+      "prop_label": "COMMENT 1 HAY 2",
+      "sub_badge": "PHẦN 2?",
+      "camera_motion": "pull_out",
+      "sfx": "pop",
+      "emotion": "focused",
+      "duration_hint": 5.6,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] White-headed black stick figure (Zero) with compact rounded white cartoon gloves, unclothed clean black stick limbs, high-contrast silhouette.\n[2. STYLE LOCK] Stark sunset-crimson and deep shadow 2D survival thriller animation, gritty urban rooftop lighting, glowing red digital HUD accents, restrained cel shadows, tense framing.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'cliffhanger_card' (COMMENT 1 HAY 2) matching mood 'focused', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.6s. Protagonist performs pose 'standing_cliff' with camera movement 'pull_out'. Narrative beat: Nếu là bạn, bạn chọn số 1 vẫn dùng hạn chế hay số 2 không đánh đổi ký ức? Bình luận ngay để mình làm Phần 2 nha!",
+      "beat_type": "title_loop",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "không",
+        "1",
+        "2"
+      ],
+      "silence_lead_sec": 0.0
+    }
+  ],
+  "thumbnail_headline": "ĐỌC SUY NGHĨ 5M.",
+  "thumbnail_subline": "NHƯNG MẤT 1 KÝ ỨC",
+  "title_variants": [
+    "Sự thật ít ai nói về nghe được suy nghĩ thật trong bán kính 5 mét kèm cái giá mất 1 ký ức",
+    "Điều gì xảy ra khi bạn hiểu đúng nghe được suy nghĩ thật trong bán kính 5 mét kèm cái giá mất 1 ký ức?",
+    "Đừng bỏ qua quy luật này của nghe được suy nghĩ thật trong bán kính 5 mét kèm cái giá mất 1 ký ức",
+    "Giải thích nghe được suy nghĩ thật trong bán kính 5 mét kèm cái giá mất 1 ký ức siêu dễ hiểu bằng hoạt hình người que",
+    "3 cấp độ của nghe được suy nghĩ thật trong bán kính 5 mét kèm cái giá mất 1 ký ức khiến 90% người mới bất ngờ"
+  ],
+  "hashtags": [
+    "#stickmanwhatif",
+    "#hoathinhnguoique",
+    "#docsuynghi",
+    "#dieugixayraneu",
+    "#khampha"
+  ],
+  "description": "Điều gì xảy ra nếu bạn nghe được suy nghĩ thật trong bán kính 5 mét, nhưng mất 1 ký ức?\n\nNếu là bạn: (1) Vẫn dùng hạn chế hay (2) Không đánh đổi ký ức? Chọn 1 hoặc 2 bên dưới!\n#stickmanwhatif #hoathinhnguoique #docsuynghi #dieugixayraneu #khampha",
+  "pinned_comment": "Nếu là bạn: (1) Vẫn dùng hạn chế hay (2) Không đánh đổi ký ức? Chọn 1 hoặc 2 bên dưới!",
+  "created_at": "2026-12-13 21:00",
+  "story_format": "F4_MISSION_DEADLINE",
+  "validation_brief": {
+    "pre_script_locked": true,
+    "title_thumb_promise": "ĐỌC SUY NGHĨ 5M. (NHƯNG MẤT 1 KÝ ỨC) -> Điều gì xảy ra nếu bạn nghe được suy nghĩ thật trong bán kính 5 mét, nhưng mất 1 ký ức?",
+    "curiosity_gap_hook": "ĐỌC SUY NGHĨ 5M. Nhưng mất 1 ký ức!",
+    "demand_pillar": "survival_clock",
+    "story_format": "F4_MISSION_DEADLINE",
+    "fact_check_required": false,
+    "open_loops": [
+      "Mở vòng lặp 0–3s: ĐỌC SUY NGHĨ 5M. sẽ dẫn tới cái giá nào?",
+      "Giữ chân tới cú ngoặt: CÚ NGOẶT NGHẸT THỞ"
+    ],
+    "retention_blueprint": {
+      "hook_0_3s": "Chốt xung đột + số cụ thể ngay 3 giây đầu",
+      "silence_before_twist_sec": 0.42,
+      "word_boundary_sync": true,
+      "callback_loop": "Khung kết phản chiếu khung mở đầu đã biến đổi (The End Is The Start Changed)",
+      "longform_45s_reset": "Nếu mở rộng bản YouTube 16:9 dài > 90s, bắt buộc đổi cấp độ/bối cảnh mỗi 45s + bản duyệt 720p từng đoạn"
+    }
+  },
+  "color_semantic_meaning": "Đỏ thẫm #EF4444 = thời gian sinh tử & mối đe dọa trực diện",
+  "the_one_constant": "Nhân vật Zero giữ mỏ neo vị trí & nhận diện xuyên suốt mọi cú chuyển cảnh",
+  "silence_before_twist": true,
+  "end_mirrors_start": true
+}

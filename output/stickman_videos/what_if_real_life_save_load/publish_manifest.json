@@ -1,0 +1,62 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_real_life_save_load\\final_video.mp4",
+  "title": "Điều gì xảy ra nếu đời thật có nút Save và Load lại như chơi game? #shorts",
+  "description": "Điều gì xảy ra nếu đời thật có nút Save và Load lại như chơi game?\n\nCó 1 ô Save duy nhất bạn đặt ở năm mấy tuổi?\n#stickmanwhatif #hoathinhnguoique #saveload #dieugixayraneu #khampha #shorts",
+  "caption": "Điều gì xảy ra nếu đời thật có nút Save và Load lại như chơi game? Có 1 ô Save duy nhất bạn đặt ở năm mấy tuổi?",
+  "hashtags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "saveload",
+    "dieugixayraneu",
+    "khampha"
+  ],
+  "tags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "saveload",
+    "dieugixayraneu",
+    "khampha",
+    "stickman",
+    "whatif",
+    "shorts"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_real_life_save_load\\cover_9x16.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-12T09:11:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "channel_overrides": {
+    "tiktok_2": {
+      "caption": "Điều gì xảy ra nếu đời thật có nút Save và Load lại như chơi game? Có 1 ô Save duy nhất bạn đặt ở năm mấy tuổi?",
+      "hashtags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "saveload",
+        "dieugixayraneu",
+        "khampha"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-12T09:11:00"
+    },
+    "yt_stickman": {
+      "title": "Điều gì xảy ra nếu đời thật có nút Save và Load lại như chơi game? #shorts",
+      "description": "Điều gì xảy ra nếu đời thật có nút Save và Load lại như chơi game?\n\nCó 1 ô Save duy nhất bạn đặt ở năm mấy tuổi?\n#stickmanwhatif #hoathinhnguoique #saveload #dieugixayraneu #khampha #shorts",
+      "tags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "saveload",
+        "dieugixayraneu",
+        "khampha",
+        "stickman",
+        "whatif",
+        "shorts"
+      ],
+      "scheduled_at": "2026-12-12T09:11:00"
+    }
+  }
+}

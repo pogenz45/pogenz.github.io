@@ -1,0 +1,62 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_explainer_zeigarnik_open_loop\\final_video.mp4",
+  "title": "Hiệu ứng Zeigarnik: vì sao việc làm dở khiến bạn mất ngủ cả đêm? #shorts",
+  "description": "Hiệu ứng Zeigarnik: vì sao việc làm dở khiến bạn mất ngủ cả đêm?\n\nBạn chọn hướng nào: (1) Hay thức đêm nghĩ việc hay (2) Đặt lưng 5 phút là ngủ? Bình luận số của bạn nhé!\n#stickmanwhatif #hoathinhnguoique #tamlyhoc #dieugixayraneu #khampha #shorts",
+  "caption": "Hiệu ứng Zeigarnik: vì sao việc làm dở khiến bạn mất ngủ cả đêm? Bạn chọn hướng nào: (1) Hay thức đêm nghĩ việc hay (2) Đặt lưng 5 phút là ngủ? Bình luận số của bạn nhé!",
+  "hashtags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "tamlyhoc",
+    "dieugixayraneu",
+    "khampha"
+  ],
+  "tags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "tamlyhoc",
+    "dieugixayraneu",
+    "khampha",
+    "stickman",
+    "whatif",
+    "shorts"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_explainer_zeigarnik_open_loop\\cover_9x16.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-14T18:03:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "channel_overrides": {
+    "tiktok_2": {
+      "caption": "Hiệu ứng Zeigarnik: vì sao việc làm dở khiến bạn mất ngủ cả đêm? Bạn chọn hướng nào: (1) Hay thức đêm nghĩ việc hay (2) Đặt lưng 5 phút là ngủ? Bình luận số của bạn nhé!",
+      "hashtags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "tamlyhoc",
+        "dieugixayraneu",
+        "khampha"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-14T18:03:00"
+    },
+    "yt_stickman": {
+      "title": "Hiệu ứng Zeigarnik: vì sao việc làm dở khiến bạn mất ngủ cả đêm? #shorts",
+      "description": "Hiệu ứng Zeigarnik: vì sao việc làm dở khiến bạn mất ngủ cả đêm?\n\nBạn chọn hướng nào: (1) Hay thức đêm nghĩ việc hay (2) Đặt lưng 5 phút là ngủ? Bình luận số của bạn nhé!\n#stickmanwhatif #hoathinhnguoique #tamlyhoc #dieugixayraneu #khampha #shorts",
+      "tags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "tamlyhoc",
+        "dieugixayraneu",
+        "khampha",
+        "stickman",
+        "whatif",
+        "shorts"
+      ],
+      "scheduled_at": "2026-12-14T18:03:00"
+    }
+  }
+}

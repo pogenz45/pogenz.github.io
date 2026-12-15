@@ -1,0 +1,215 @@
+{
+  "slug": "what_if_every_lie_beeps",
+  "title": "Điều gì xảy ra nếu mỗi lời nói dối đều phát tiếng bíp cực to?",
+  "premise": "mỗi lần ai đó nói dối đều phát ra tiếng bíp vang khắp phòng",
+  "story_archetype": "what_if",
+  "style_id": "S1_IFVERSE_NOIR",
+  "ratio": "9:16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "fps": 30,
+  "series_tag": "PART 1",
+  "character": {
+    "name": "Kai",
+    "hoodie_color": [
+      245,
+      124,
+      0
+    ],
+    "glow_eyes": true,
+    "white_gloves": false,
+    "accessory": "hoodie",
+    "expression_default": "focused"
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "role": "hook",
+      "headline": "BÍP! NÓI DỐI.",
+      "narration": "Điều gì xảy ra nếu từ sáng nay, hễ ai mở miệng nói dối một chữ thôi là một tiếng bíp cực lớn lập tức vang lên ngay trên đầu họ?",
+      "caption": "Nói dối đúng 1 chữ\ntiếng BÍP vang khắp phòng!",
+      "pose": "shocked",
+      "prop": "lightning",
+      "prop_label": "BÍP!!",
+      "sub_badge": "PART 1",
+      "camera_motion": "shake",
+      "sfx": "impact_boom",
+      "emotion": "shocked",
+      "duration_hint": 5.6,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightning' (BÍP!!) matching mood 'shocked', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.6s. Protagonist performs pose 'shocked' with camera movement 'shake'. Narrative beat: Điều gì xảy ra nếu từ sáng nay, hễ ai mở miệng nói dối một chữ thôi là một tiếng bíp cực lớn lập tức vang lên ngay trên đầu họ?",
+      "beat_type": "start",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "1",
+        "tiếng",
+        "phòng"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 2,
+      "role": "setup",
+      "headline": "PHÚT ĐẦU TIÊN",
+      "narration": "Phút đầu tiên cả công ty nổ tung vì tiếng bíp. Người bảo em đang trên đường tới bị bíp, sếp bảo cuối năm tăng lương cũng bị bíp vang hành lang.",
+      "caption": "'Em sắp tới rồi' -> BÍP!\n'Cuối năm tăng lương' -> BÍP!",
+      "pose": "pointing",
+      "prop": "speed_meter",
+      "prop_label": "100 BÍP / PHÚT",
+      "sub_badge": "HỖN LOẠN NHẸ",
+      "camera_motion": "pan_right",
+      "sfx": "countdown_tick",
+      "emotion": "smug",
+      "duration_hint": 6.0,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'speed_meter' (100 BÍP / PHÚT) matching mood 'smug', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.0s. Protagonist performs pose 'pointing' with camera movement 'pan_right'. Narrative beat: Phút đầu tiên cả công ty nổ tung vì tiếng bíp. Người bảo em đang trên đường tới bị bíp, sếp bảo cuối năm tăng lương cũng bị bíp vang hành lang.",
+      "beat_type": "build",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "lương"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 3,
+      "role": "escalation",
+      "headline": "TUẦN THỨ 1",
+      "narration": "Một tuần sau, lừa đảo và quảng cáo nổ biến mất hoàn toàn. Nhưng các bữa tiệc gia đình và buổi hẹn hò cũng im phăng phắc vì không ai dám khen xã giao nữa.",
+      "caption": "Hết sạch lừa đảo.\nNhưng ai cũng ngại mở miệng!",
+      "pose": "thinking",
+      "prop": "bar_chart",
+      "prop_label": "IM LẶNG",
+      "sub_badge": "SỰ THẬT PHŨ",
+      "camera_motion": "push_in",
+      "sfx": "whoosh",
+      "emotion": "worried",
+      "duration_hint": 6.2,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'bar_chart' (IM LẶNG) matching mood 'worried', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.2s. Protagonist performs pose 'thinking' with camera movement 'push_in'. Narrative beat: Một tuần sau, lừa đảo và quảng cáo nổ biến mất hoàn toàn. Nhưng các bữa tiệc gia đình và buổi hẹn hò cũng im phăng phắc vì không ai dám khen xã giao nữa.",
+      "beat_type": "journey",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "1",
+        "nhưng",
+        "miệng"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 4,
+      "role": "climax",
+      "headline": "NGHỆ THUẬT LÁCH LUẬT",
+      "narration": "Con người nhanh chóng thích nghi bằng cách nói nửa sự thật để không kêu bíp. Luật sư và chuyên gia giao tiếp trở thành nghề đắt giá nhất hành tinh.",
+      "caption": "Nói nửa sự thật\nđể máy không kêu bíp!",
+      "pose": "aura_powerup",
+      "prop": "brain_iq",
+      "prop_label": "LÁCH LUẬT",
+      "sub_badge": "TIẾN HÓA",
+      "camera_motion": "push_in",
+      "sfx": "ding",
+      "emotion": "smug",
+      "duration_hint": 6.0,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'brain_iq' (LÁCH LUẬT) matching mood 'smug', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.0s. Protagonist performs pose 'aura_powerup' with camera movement 'push_in'. Narrative beat: Con người nhanh chóng thích nghi bằng cách nói nửa sự thật để không kêu bíp. Luật sư và chuyên gia giao tiếp trở thành nghề đắt giá nhất hành tinh.",
+      "beat_type": "change",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "thuật",
+        "không"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 5,
+      "role": "twist",
+      "headline": "CÂU HỎI ĐÁNG SỢ",
+      "narration": "Cho tới một đêm bạn soi gương và tự nhủ với chính mình rằng tôi đang rất ổn, thì tiếng bíp lớn nhất đời lại vang lên ngay trên đầu bạn!",
+      "caption": "Tự nhủ 'Mình rất ổn'\nvà tiếng BÍP vang lên!",
+      "pose": "shocked",
+      "prop": "aura_rings",
+      "prop_label": "BÍP!!",
+      "sub_badge": "CÚ NGOẶT",
+      "camera_motion": "shake",
+      "sfx": "riser",
+      "emotion": "shocked",
+      "duration_hint": 6.2,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'aura_rings' (BÍP!!) matching mood 'shocked', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.2s. Protagonist performs pose 'shocked' with camera movement 'shake'. Narrative beat: Cho tới một đêm bạn soi gương và tự nhủ với chính mình rằng tôi đang rất ổn, thì tiếng bíp lớn nhất đời lại vang lên ngay trên đầu bạn!",
+      "beat_type": "turn",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "tiếng"
+      ],
+      "silence_lead_sec": 0.42
+    },
+    {
+      "shot_id": 6,
+      "role": "cliffhanger",
+      "headline": "BẠN TRỤ ĐƯỢC KHÔNG?",
+      "narration": "Nếu thế giới thật sự có tiếng bíp nói dối, bạn sống tốt hơn hay gặp rắc rối ngay trong ngày đầu? Bình luận số 1 hoặc 2 nha!",
+      "caption": "1: Sống cực kỳ khỏe\n2: Gặp rắc rối ngay phút đầu",
+      "pose": "standing_cliff",
+      "prop": "cliffhanger_card",
+      "prop_label": "COMMENT 1 HAY 2",
+      "sub_badge": "BẠN CHỌN GÌ?",
+      "camera_motion": "pull_out",
+      "sfx": "pop",
+      "emotion": "focused",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'cliffhanger_card' (COMMENT 1 HAY 2) matching mood 'focused', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'standing_cliff' with camera movement 'pull_out'. Narrative beat: Nếu thế giới thật sự có tiếng bíp nói dối, bạn sống tốt hơn hay gặp rắc rối ngay trong ngày đầu? Bình luận số 1 hoặc 2 nha!",
+      "beat_type": "title_loop",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "không",
+        "1",
+        "2"
+      ],
+      "silence_lead_sec": 0.0
+    }
+  ],
+  "thumbnail_headline": "BÍP! NÓI DỐI.",
+  "thumbnail_subline": "KHÔNG AI GIẤU ĐƯỢC",
+  "title_variants": [
+    "Điều gì xảy ra nếu mỗi lần ai đó nói dối đều phát ra tiếng bíp vang khắp phòng?",
+    "Sự thật rợn người nếu mỗi lần ai đó nói dối đều phát ra tiếng bíp vang khắp phòng",
+    "Nếu mỗi lần ai đó nói dối đều phát ra tiếng bíp vang khắp phòng — 3 cấp độ bạn chưa từng nghĩ tới (PART 1)",
+    "Tại sao bạn sẽ hối hận nếu mỗi lần ai đó nói dối đều phát ra tiếng bíp vang khắp phòng?",
+    "Giả định cực hạn: mỗi lần ai đó nói dối đều phát ra tiếng bíp vang khắp phòng sẽ thay đổi cuộc đời bạn ra sao?"
+  ],
+  "hashtags": [
+    "#stickmanwhatif",
+    "#hoathinhnguoique",
+    "#noidoi",
+    "#dieugixayraneu",
+    "#tamly"
+  ],
+  "description": "Điều gì xảy ra nếu mỗi lời nói dối đều phát tiếng bíp cực to?\n\nBạn chọn (1) Sống cực kỳ khỏe hay (2) Gặp rắc rối ngay phút đầu? Gõ 1 hoặc 2 — phe đông hơn có Phần 2!\n#stickmanwhatif #hoathinhnguoique #noidoi #dieugixayraneu #tamly",
+  "pinned_comment": "Bạn chọn (1) Sống cực kỳ khỏe hay (2) Gặp rắc rối ngay phút đầu? Gõ 1 hoặc 2 — phe đông hơn có Phần 2!",
+  "created_at": "2026-12-10 08:30",
+  "story_format": "F5_FIXED_HERO_JOURNEY",
+  "validation_brief": {
+    "pre_script_locked": true,
+    "title_thumb_promise": "BÍP! NÓI DỐI. (KHÔNG AI GIẤU ĐƯỢC) -> Điều gì xảy ra nếu mỗi lời nói dối đều phát tiếng bíp cực to?",
+    "curiosity_gap_hook": "Nói dối đúng 1 chữ tiếng BÍP vang khắp phòng!",
+    "demand_pillar": "what_if",
+    "story_format": "F5_FIXED_HERO_JOURNEY",
+    "fact_check_required": false,
+    "open_loops": [
+      "Mở vòng lặp 0–3s: BÍP! NÓI DỐI. sẽ dẫn tới cái giá nào?",
+      "Giữ chân tới cú ngoặt: CÂU HỎI ĐÁNG SỢ"
+    ],
+    "retention_blueprint": {
+      "hook_0_3s": "Chốt xung đột + số cụ thể ngay 3 giây đầu",
+      "silence_before_twist_sec": 0.42,
+      "word_boundary_sync": true,
+      "callback_loop": "Khung kết phản chiếu khung mở đầu đã biến đổi (The End Is The Start Changed)",
+      "longform_45s_reset": "Nếu mở rộng bản YouTube 16:9 dài > 90s, bắt buộc đổi cấp độ/bối cảnh mỗi 45s + bản duyệt 720p từng đoạn"
+    }
+  },
+  "color_semantic_meaning": "Vàng #FFD600 = năng lực đột biến & điểm bùng nổ cao trào",
+  "the_one_constant": "Nhân vật Kai giữ mỏ neo vị trí & nhận diện xuyên suốt mọi cú chuyển cảnh",
+  "silence_before_twist": true,
+  "end_mirrors_start": true
+}

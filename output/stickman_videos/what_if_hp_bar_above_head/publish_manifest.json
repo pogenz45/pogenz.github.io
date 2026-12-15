@@ -1,0 +1,62 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_hp_bar_above_head\\final_video.mp4",
+  "title": "Điều gì xảy ra nếu trên đầu ai cũng có thanh máu như trong game? #shorts",
+  "description": "Điều gì xảy ra nếu trên đầu ai cũng có thanh máu như trong game?\n\nThanh máu hiện tại của bạn còn bao nhiêu %? Bình luận!\n#stickmanwhatif #hoathinhnguoique #thanhmau #dieugixayraneu #khampha #shorts",
+  "caption": "Điều gì xảy ra nếu trên đầu ai cũng có thanh máu như trong game? Thanh máu hiện tại của bạn còn bao nhiêu %? Bình luận!",
+  "hashtags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "thanhmau",
+    "dieugixayraneu",
+    "khampha"
+  ],
+  "tags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "thanhmau",
+    "dieugixayraneu",
+    "khampha",
+    "stickman",
+    "whatif",
+    "shorts"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\what_if_hp_bar_above_head\\cover_9x16.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-11T09:03:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "channel_overrides": {
+    "tiktok_2": {
+      "caption": "Điều gì xảy ra nếu trên đầu ai cũng có thanh máu như trong game? Thanh máu hiện tại của bạn còn bao nhiêu %? Bình luận!",
+      "hashtags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "thanhmau",
+        "dieugixayraneu",
+        "khampha"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-11T09:03:00"
+    },
+    "yt_stickman": {
+      "title": "Điều gì xảy ra nếu trên đầu ai cũng có thanh máu như trong game? #shorts",
+      "description": "Điều gì xảy ra nếu trên đầu ai cũng có thanh máu như trong game?\n\nThanh máu hiện tại của bạn còn bao nhiêu %? Bình luận!\n#stickmanwhatif #hoathinhnguoique #thanhmau #dieugixayraneu #khampha #shorts",
+      "tags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "thanhmau",
+        "dieugixayraneu",
+        "khampha",
+        "stickman",
+        "whatif",
+        "shorts"
+      ],
+      "scheduled_at": "2026-12-11T09:03:00"
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "slot": "morning",
+  "scheduled_time": "09:00",
+  "scheduled_at_iso": "2026-12-15T09:00:00",
+  "slug": "morning_building_a_miniature_fish_pond",
+  "engine_track": "google_flow_ultra",
+  "status": "PENDING_FLOW_GEN",
+  "source_item_id": "yt_api:s_leNUiEvG8",
+  "source_title": "Building a Miniature Fish Pond 🐠💦",
+  "source_url": "https://www.youtube.com/watch?v=s_leNUiEvG8",
+  "source_platform": "youtube_api",
+  "source_author": "Sano Creator Shorts ",
+  "source_archetype": "miniature_asmr_timelapse",
+  "source_archetype_label": "AI Miniature Construction ASMR / Timelapse",
+  "radar_score": 79.2,
+  "vn_saturation_level": "unknown",
+  "title_vi": "Xây hồ cá Koi mini & thác tre ASMR siêu mượt (Nano Banana 3.0)",
+  "hook_top_pill": "TỪ HỐ ĐẤT KHÔ → HỒ CÁ KOI MINI",
+  "hook_bottom_pill": "XÂY DỰNG ASMR SIÊU MƯỢT TỪNG VIÊN ĐÁ",
+  "tiktok_caption": "Xây hồ cá Koi mini ống tre tự rót nước trong 40s ASMR — tập sau xây (1) Hồ thủy sinh thác nước hay (2) Nhà gỗ ven suối?",
+  "hashtags": [
+    "mohinhmini",
+    "xaydungmini",
+    "timelapseai",
+    "asmrthugian",
+    "znegopstudio"
+  ],
+  "comment_poll_cta": "Tập sau bạn muốn mình xây (1) Hồ thủy sinh thác nước hay (2) Nhà gỗ ven suối mini?",
+  "voice_profile": "Native ASMR / Flow Audio (-14 LUFS)",
+  "upgrade_matrix_5_axes": [
+    {
+      "axis": "1. Siết Hook 0–3s (Chặn lướt ngay cả khi tắt tiếng)",
+      "original_gap": "Bản gốc thường mất 2–3 giây đầu để nhập đề hoặc thiếu chữ neo/mỏ neo thị giác cho người tắt tiếng.",
+      "better_version_plan": "0.0–1.5s: Mở ngay khung cảnh đổ nát/trống trơn đối lập mạnh với công trình cuối (Before vs After flash 0.4s)."
+    },
+    {
+      "axis": "2. Nâng cấp Hình ảnh, Khóa DNA & Safe Zone",
+      "original_gap": "Dễ biến dạng nhân vật/bối cảnh giữa các cảnh hoặc bị đè Safe Zone TikTok (mép phải 18%, đáy 25%).",
+      "better_version_plan": "Khóa góc máy tĩnh 45° + 2–3 mỏ neo vật lý cố định (cây nhỏ, tảng đá, dòng suối) để khung hình siêu mượt không rung. Giữ sạch vùng an toàn TikTok (mép phải >= 18%, đáy >= 25%), độ phân giải chuẩn 9:16."
+    },
+    {
+      "axis": "3. Kịch bản, Twist & Bản địa hóa Chống trùng lặp",
+      "original_gap": "Bản gốc thường là clip AI ngắn cụt 8–10s thiếu cú ngoặt (Twist) hoặc chưa bản địa hóa đúng ngữ cảnh Việt Nam.",
+      "better_version_plan": "Không copy nguyên bản: đổi bối cảnh/nhân vật sang ngữ cảnh mới, thêm Pattern Interrupt trước mốc 45% và cài 1 cú Twist ở 20% cuối."
+    },
+    {
+      "axis": "4. Âm thanh & Nhịp dựng (-14 LUFS)",
+      "original_gap": "Bản gốc thường âm lượng không đều, nhạc nền át thoại/ASMR hoặc nhịp nghỉ chậm gây tụt retention.",
+      "better_version_plan": "Chuẩn hóa âm lượng -14 LUFS; nếu có thuyết minh dùng giọng Nam miền Nam `vi-VN-NamMinhNeural` (+14%) hoặc giữ ASMR thuần sắc nét."
+    },
+    {
+      "axis": "5. Khai thác Comment gốc thành Phễu Tương tác",
+      "original_gap": "Bản gốc kết cụt, bỏ lỡ đòn bẩy kéo Comment/Save tự nhiên ở 3 giây cuối.",
+      "better_version_plan": "Cài CTA cụ thể 1 chạm: Tập sau bạn muốn mình xây (1) Nhà gỗ bên suối hay (2) Hầm trú ẩn dưới lòng đất? Comment số 1 hoặc 2! + dùng đúng 4–5 hashtag ngách sạch (cấm #xuhuong/#viral/#fyp)."
+    }
+  ],
+  "script_beats": [
+    {
+      "index": 1,
+      "label": "Cảnh 1 (0-10s)",
+      "card_style": "flow_scene",
+      "banner_top": "TỪ HỐ ĐẤT KHÔ → HỒ CÁ KOI MINI",
+      "banner_bottom": "XÂY DỰNG ASMR SIÊU MƯỢT TỪNG VIÊN ĐÁ",
+      "card_title": "Dọn sạch hiện trạng & Khóa góc máy 45°",
+      "card_subtitle": "",
+      "callout_badge": "",
+      "bullets": [],
+      "red_flash": false,
+      "narration": "Dọn sạch hiện trạng ban đầu trong khung hình tĩnh 45 độ, âm thanh ASMR sắc nét.",
+      "sfx_cue": "asmr_sweep_stone"
+    },
+    {
+      "index": 2,
+      "label": "Cảnh 2 (10-20s)",
+      "card_style": "flow_scene",
+      "banner_top": "",
+      "banner_bottom": "",
+      "card_title": "Dựng móng & Kết cấu chính từng nhịp 1 giây",
+      "card_subtitle": "",
+      "callout_badge": "",
+      "bullets": [],
+      "red_flash": false,
+      "narration": "Thi công kết cấu móng và khung chính siêu khít theo nhịp ASMR đều tay.",
+      "sfx_cue": "asmr_brick_mortar"
+    },
+    {
+      "index": 3,
+      "label": "Cảnh 3 (20-30s)",
+      "card_style": "flow_scene",
+      "banner_top": "",
+      "banner_bottom": "",
+      "card_title": "Hoàn thiện vỏ tường, mái & chi tiết khóa màu",
+      "card_subtitle": "",
+      "callout_badge": "",
+      "bullets": [],
+      "red_flash": false,
+      "narration": "Hoàn thiện bề mặt và mái đồng nhất 100% màu sắc với khung hình đích.",
+      "sfx_cue": "asmr_plaster_wood"
+    },
+    {
+      "index": 4,
+      "label": "Cảnh 4 (30-40s)",
+      "card_style": "flow_scene",
+      "banner_top": "",
+      "banner_bottom": "",
+      "card_title": "Tiểu cảnh, ánh đèn hoàng hôn & Chốt Poll",
+      "card_subtitle": "",
+      "callout_badge": "",
+      "bullets": [],
+      "red_flash": false,
+      "narration": "Hoàn thiện cảnh quan, ánh sáng hoàng hôn ấm áp và giữ 2 giây sạch cuối clip.",
+      "sfx_cue": "asmr_water_switch"
+    }
+  ],
+  "flow_kit": {
+    "image_model": "Nano Banana 3.0",
+    "video_primary_model": "Omni 1.2 Flash",
+    "video_fallback_model": "Veo 3.1 - Lite",
+    "forbidden_models": [
+      "Omni 1.1 Flash",
+      "Nano Banana 2.1"
+    ],
+    "aspect_ratio": "9:16",
+    "target_duration_sec": 39,
+    "workflow_style": "Reverse-Keyframe 5-Frame Lock (C -> B2 -> B1 -> A2 -> A1) + 4 Start/End Videos [mini_koi_pond]",
+    "dna_lock_sheet": "DIORAMA / ARCHITECTURE DNA LOCK (Nano Banana 3.0 — mini_koi_pond): Fixed 45-degree studio macro tripod camera, vertical 9:16, 3 immutable anchors (left mossy bonsai maple, right river stone ledge, warm natural morning sunlight at 35 degrees), strictly locked grey river-slate & natural bamboo palette, ZERO text or watermarks.",
+    "cleanup_rule": ".agents/rules/google-flow-download-cleanup.md (tải đủ keyframe + video 720p, ffprobe pass, xóa đúng phiên trên Flow)",
+    "scenes": [
+      {
+        "scene_index": 1,
+        "duration_sec": 10,
+        "keyframe_model": "Nano Banana 3.0",
+        "video_model": "Omni 1.2 Flash",
+        "fallback_video_model": "Veo 3.1 - Lite",
+        "keyframe_prompt": "[Nano Banana 3.0 — KEYFRAME C (Final Dream State FIRST) + KEYFRAME A1 (Before Ruin) & A2 (Cleared Base)] STEP 1 (KF C): Ultra-photorealistic 9:16 vertical architectural macro photograph of a completed handcrafted miniature natural stone koi pond in a serene tabletop garden: crystal-clear water with 4 vivid orange-and-white miniature koi fish swimming, a tiny bamboo shishi-odoshi water-tipping fountain pouring sparkling water, lush emerald moss and pebbles, warm glowing miniature stone lantern at twilight. DIORAMA / ARCHITECTURE DNA LOCK (Nano Banana 3.0 — mini_koi_pond): Fixed 45-degree studio macro tripod camera, vertical 9:16, 3 immutable anchors (left mossy bonsai maple, right river stone ledge, warm natural morning sunlight at 35 degrees), strictly locked grey river-slate & natural bamboo palette, ZERO text or watermarks. || STEP 4 (KF A2 from B1): Same locked 45-degree tripod camera and anchors: cleanly excavated dry pit with compacted smooth gravel base ready for bricklaying, spotless edges, no bricks, no mortar, no hands or tools. || STEP 5 (KF A1 from A2): Same locked 45-degree tripod camera and anchors: neglected cracked dry mud patch covered in tangled dead weeds, dry leaves, and broken twigs before cleanup.",
+        "video_prompt": "Start Frame = Keyframe A1 -> End Frame = Keyframe A2. 00:00-00:02: Crisp locked 45-degree reveal of neglected dry weed patch; 00:02-00:09: Fast smooth timelapse cleanup — weeds pulled, dry twigs cleared, pit excavated neatly and gravel leveled by subtle timelapse tools; 00:09-00:10: Clean pause on spotless gravel pit, zero hands in frame. Pure crisp ASMR (soil digging, gravel raking, brushing), NO music, NO voice.",
+        "camera_and_anchors": "Fixed 45-degree studio macro tripod camera, vertical 9:16, 3 immutable anchors (left mossy bonsai maple, right river stone ledge, warm natural morning sunlight at 35 degrees), strictly locked grey river-slate & natural bamboo palette, ZERO text or watermarks.",
+        "audio_cue": "Pure tactile cleanup & site-prep ASMR only, NO BGM, NO voice.",
+        "chain_instruction": "Tạo ngược 5 Keyframe bằng Nano Banana 3 (C -> B2 -> B1 -> A2 -> A1, mỗi ảnh gắn ảnh trước làm tham chiếu khóa 100% góc máy) -> Video 1 nối A1 -> A2 bằng Start/End Frame."
+      },
+      {
+        "scene_index": 2,
+        "duration_sec": 10,
+        "keyframe_model": "Nano Banana 3.0",
+        "video_model": "Omni 1.2 Flash",
+        "fallback_video_model": "Veo 3.1 - Lite",
+        "keyframe_prompt": "[Nano Banana 3.0 — KEYFRAME B1 (Structural Frame — attach KF B2/C as reference)] Same locked 45-degree tripod camera and anchors: mid-construction miniature pond with fresh wet grey mortar and neat stacked tiny river bricks forming curved pond walls and waterfall steps, raw masonry stage, no cement lining or bamboo fountain yet.",
+        "video_prompt": "Start Frame = Keyframe A2 -> End Frame = Keyframe B1. Locked 45-degree macro timelapse. 00:00-00:09: Smooth rhythmic miniature masonry — wet mortar scooped cleanly, tiny grey bricks and river stones clicked neatly row by row into curved pond walls and waterfall steps; 00:09-00:10: Clean pause on raw masonry walls, zero tools in frame. Pure tactile ASMR (wet trowel scrape, crisp tiny brick taps), NO music, NO voice.",
+        "camera_and_anchors": "Exact same locked 45° tripod & 3 anchors as Keyframe C; zero zoom or pan drift.",
+        "audio_cue": "Pure tactile masonry/framing ASMR only, NO BGM, NO voice.",
+        "chain_instruction": "Video 2 gắn Start Frame = Keyframe A2, End Frame = Keyframe B1 trên Omni 1.2 Flash (720p, 10s)."
+      },
+      {
+        "scene_index": 3,
+        "duration_sec": 10,
+        "keyframe_model": "Nano Banana 3.0",
+        "video_model": "Omni 1.2 Flash",
+        "fallback_video_model": "Veo 3.1 - Lite",
+        "keyframe_prompt": "[Nano Banana 3.0 — KEYFRAME B2 (Finished Shell — attach KF C as reference)] Same locked 45-degree tripod camera and bonsai/stone anchors: dry completed stone-walled miniature pond basin with smooth grey waterproof cement lining and installed bamboo fountain spout, NO water yet, NO fish, NO lantern glow, warm afternoon daylight.",
+        "video_prompt": "Start Frame = Keyframe B1 -> End Frame = Keyframe B2. Locked 45-degree macro timelapse. 00:00-00:09: Smooth grey cement plaster gliding across inner pond walls, tiny pebbles placed along rim, miniature bamboo shishi-odoshi fountain assembled cleanly with zero drift; 00:09-00:10: Clean pause on dry completed pond basin. Pure tactile ASMR (plaster glide, bamboo click, pebble taps), NO music, NO voice.",
+        "camera_and_anchors": "Exact same locked 45° tripod & palette match with Keyframe C.",
+        "audio_cue": "Pure crisp plastering/roofing/finishing ASMR only, NO BGM, NO voice.",
+        "chain_instruction": "Video 3 gắn Start Frame = Keyframe B1, End Frame = Keyframe B2 trên Omni 1.2 Flash (720p, 10s)."
+      },
+      {
+        "scene_index": 4,
+        "duration_sec": 10,
+        "keyframe_model": "Nano Banana 3.0",
+        "video_model": "Omni 1.2 Flash",
+        "fallback_video_model": "Veo 3.1 - Lite",
+        "keyframe_prompt": "[Nano Banana 3.0 — KEYFRAME C (Final Dream Sanctuary — reuse exact KF C generated first)] Ultra-photorealistic 9:16 vertical architectural macro photograph of a completed handcrafted miniature natural stone koi pond in a serene tabletop garden: crystal-clear water with 4 vivid orange-and-white miniature koi fish swimming, a tiny bamboo shishi-odoshi water-tipping fountain pouring sparkling water, lush emerald moss and pebbles, warm glowing miniature stone lantern at twilight.",
+        "video_prompt": "Start Frame = Keyframe B2 -> End Frame = Keyframe C. Locked 45-degree macro timelapse. 00:00-00:06: Lush green moss tucked around stones, crystal-clear water poured steadily filling the pond as bamboo fountain tips and splashes smoothly; 00:06-00:10: Vibrant miniature koi fish glide through crystal ripples while golden twilight lantern glows softly; hold serene hero frame 00:08-00:10. Pure soothing ASMR (water pouring, bamboo clack, gentle splash), NO music, NO voice.",
+        "camera_and_anchors": "Exact same locked 45° tripod; golden twilight payoff at 00:07-00:10.",
+        "audio_cue": "Pure soothing finishing, water/lantern ASMR only, NO BGM, NO voice.",
+        "chain_instruction": "Video 4 gắn Start Frame = Keyframe B2, End Frame = Keyframe C gốc -> tải đủ 5 ảnh + 4 video 720p, chạy stage-flow --stitch."
+      }
+    ],
+    "post_process_note": "Sau khi tải 5 ảnh keyframe + 4 clip 720p về máy, chạy `python -m znegop_trend_bot.cli stage-flow <slot_dir> --frames ... --clips ... --trim-overlap 0.3 --stitch` để xác minh ffprobe, ghép 1080x1920 H.264 -14 LUFS và xuất QA sheet."
+  },
+  "rubric": {
+    "criteria": [
+      {
+        "name": "1. Hook 0–3s & 2-Tier Visual Anchor",
+        "max_score": 25,
+        "score": 25,
+        "notes": "2-tier=True, câu mở 17 từ."
+      },
+      {
+        "name": "2. Giá trị & 5 Trục Beat-the-Original",
+        "max_score": 20,
+        "score": 20,
+        "notes": "5 trục nâng cấp, 4 nhịp."
+      },
+      {
+        "name": "3. Cấu trúc Pattern Interrupt / Flow Chain",
+        "max_score": 20,
+        "score": 20,
+        "notes": "Track=google_flow_ultra."
+      },
+      {
+        "name": "4. Kỹ thuật Safe Zone, Model chuẩn & Audio",
+        "max_score": 15,
+        "score": 15,
+        "notes": "Image=Nano Banana 3.0, Voice=Native ASMR / Flow Audio (-14 LUFS)."
+      },
+      {
+        "name": "5. Poll (1) vs (2), Caption & Hashtag sạch",
+        "max_score": 20,
+        "score": 17,
+        "notes": "5 hashtag sạch, caption 29 từ."
+      }
+    ],
+    "total_score": 97,
+    "fatal_errors": [],
+    "checks": {
+      "has_two_tier_hook": true,
+      "has_5_axes_upgrade": true,
+      "clean_tiktok_caption": true,
+      "clean_4_5_hashtags": true,
+      "model_compliance": true
+    },
+    "passed": true
+  },
+  "output_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-15\\morning_building_a_miniature_fish_pond",
+  "brief_json_path": "",
+  "flow_prompts_md_path": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-15\\morning_building_a_miniature_fish_pond\\flow_prompts.md",
+  "video_path": "",
+  "video_sha256": "",
+  "manifest_path": "",
+  "extra": {
+    "selection_reason": "Slot Sáng (09:00) — Google Flow Ultra (Nano Banana 3.0 + Omni 1.2 Flash / Veo 3.1 - Lite)",
+    "flow_raw_dir": "D:\\Project\\AI_video_tiktok\\output\\znegop_videos\\2026-12-15\\morning_building_a_miniature_fish_pond\\flow_raw"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "slug": "what_if_hp_bar_above_head",
+  "title": "Điều gì xảy ra nếu trên đầu ai cũng có thanh máu như trong game?",
+  "premise": "trên đầu mọi người hiện thanh máu phần trăm giống hệt nhân vật game",
+  "story_archetype": "what_if",
+  "style_id": "S1_IFVERSE_NOIR",
+  "ratio": "9:16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "fps": 30,
+  "series_tag": "PART 1",
+  "character": {
+    "name": "Kai",
+    "hoodie_color": [
+      245,
+      124,
+      0
+    ],
+    "glow_eyes": true,
+    "white_gloves": false,
+    "accessory": "hoodie",
+    "expression_default": "focused"
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "role": "hook",
+      "headline": "THANH MÁU 100%.",
+      "narration": "Điều gì xảy ra nếu sáng mai thức dậy, trên đầu tất cả mọi người đều hiện một thanh máu xanh đỏ giống hệt nhân vật trong game?",
+      "caption": "Trên đầu mọi người\nhiện thanh máu như game!",
+      "pose": "aura_powerup",
+      "prop": "bar_chart",
+      "prop_label": "HP 100%",
+      "sub_badge": "PART 1",
+      "camera_motion": "push_in",
+      "sfx": "impact_boom",
+      "emotion": "intense",
+      "duration_hint": 5.5,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'bar_chart' (HP 100%) matching mood 'intense', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.5s. Protagonist performs pose 'aura_powerup' with camera movement 'push_in'. Narrative beat: Điều gì xảy ra nếu sáng mai thức dậy, trên đầu tất cả mọi người đều hiện một thanh máu xanh đỏ giống hệt nhân vật trong game?",
+      "beat_type": "start",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "thanh",
+        "100%",
+        "người"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 2,
+      "role": "setup",
+      "headline": "THỨC KHUYA TỤT MÁU",
+      "narration": "Bạn lập tức thấy rõ những thứ bào mòn sức khỏe mình nhất: thức tới hai giờ sáng tụt năm phần trăm, uống nước ngọt đá lạnh nhấp nháy vàng.",
+      "caption": "Thức tới 2 giờ sáng\nthanh máu tụt ngay 5%!",
+      "pose": "working_laptop",
+      "prop": "speed_meter",
+      "prop_label": "-5% HP",
+      "sub_badge": "PHÁT HIỆN ĐẦU",
+      "camera_motion": "push_in",
+      "sfx": "countdown_tick",
+      "emotion": "worried",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'speed_meter' (-5% HP) matching mood 'worried', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'working_laptop' with camera movement 'push_in'. Narrative beat: Bạn lập tức thấy rõ những thứ bào mòn sức khỏe mình nhất: thức tới hai giờ sáng tụt năm phần trăm, uống nước ngọt đá lạnh nhấp nháy vàng.",
+      "beat_type": "build",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "khuya",
+        "2",
+        "thanh",
+        "5%"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 3,
+      "role": "escalation",
+      "headline": "Y HỌC BÙNG NỔ",
+      "narration": "Không ai còn bỏ qua bệnh âm thầm nữa. Hễ thanh máu tụt bất thường về bảy mươi phần trăm là bác sĩ phát hiện sớm ngay từ ngày đầu.",
+      "caption": "Tụt về 70% là phát hiện\nbệnh sớm ngay lập tức!",
+      "pose": "pointing",
+      "prop": "lightbulb",
+      "prop_label": "CẢNH BÁO SỚM",
+      "sub_badge": "LỢI ÍCH LỚN",
+      "camera_motion": "pan_right",
+      "sfx": "ding",
+      "emotion": "focused",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightbulb' (CẢNH BÁO SỚM) matching mood 'focused', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'pointing' with camera movement 'pan_right'. Narrative beat: Không ai còn bỏ qua bệnh âm thầm nữa. Hễ thanh máu tụt bất thường về bảy mươi phần trăm là bác sĩ phát hiện sớm ngay từ ngày đầu.",
+      "beat_type": "journey",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "70%"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 4,
+      "role": "climax",
+      "headline": "MẶT TỐI XÃ HỘI",
+      "narration": "Nhưng công ty bảo hiểm và nhà tuyển dụng bắt đầu nhìn thẳng lên đầu bạn để chấm điểm. Ai thanh máu dưới tám mươi phần trăm lập tức bị tăng phí gấp đôi.",
+      "caption": "Dưới 80% thanh máu\nbị từ chối ngay từ cửa!",
+      "pose": "running",
+      "prop": "lightning",
+      "prop_label": "PHÂN BIỆT",
+      "sub_badge": "CÁI GIÁ THẬT",
+      "camera_motion": "shake",
+      "sfx": "whoosh",
+      "emotion": "worried",
+      "duration_hint": 6.0,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightning' (PHÂN BIỆT) matching mood 'worried', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.0s. Protagonist performs pose 'running' with camera movement 'shake'. Narrative beat: Nhưng công ty bảo hiểm và nhà tuyển dụng bắt đầu nhìn thẳng lên đầu bạn để chấm điểm. Ai thanh máu dưới tám mươi phần trăm lập tức bị tăng phí gấp đôi.",
+      "beat_type": "change",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "80%",
+        "thanh"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 5,
+      "role": "twist",
+      "headline": "THANH MÁU 999%",
+      "narration": "Một hôm đang đi trên phố, bạn lướt qua một ông lão ăn mặc rất bình thường, nhưng thanh máu trên đầu ông ấy sáng màu tím rực ghi chín trăm chín mươi chín phần trăm!",
+      "caption": "Ông lão bình thường\nnhưng thanh máu 999% màu tím!",
+      "pose": "shocked",
+      "prop": "aura_rings",
+      "prop_label": "HP 999%",
+      "sub_badge": "CÚ NGOẶT",
+      "camera_motion": "push_in",
+      "sfx": "riser",
+      "emotion": "shocked",
+      "duration_hint": 6.4,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'aura_rings' (HP 999%) matching mood 'shocked', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~6.4s. Protagonist performs pose 'shocked' with camera movement 'push_in'. Narrative beat: Một hôm đang đi trên phố, bạn lướt qua một ông lão ăn mặc rất bình thường, nhưng thanh máu trên đầu ông ấy sáng màu tím rực ghi chín trăm chín mươi chín phần trăm!",
+      "beat_type": "turn",
+      "transition_out": "match_position",
+      "focus_keywords": [
+        "thanh",
+        "999%",
+        "thường",
+        "nhưng"
+      ],
+      "silence_lead_sec": 0.42
+    },
+    {
+      "shot_id": 6,
+      "role": "cliffhanger",
+      "headline": "PHẦN 2?",
+      "narration": "Theo bạn hiện giờ thanh máu của chính mình đang còn bao nhiêu phần trăm? Bình luận con số của bạn và số 1 để xem tiếp Phần 2 nha!",
+      "caption": "Thanh máu hiện tại của bạn\ncòn bao nhiêu %? Bình luận!",
+      "pose": "standing_cliff",
+      "prop": "cliffhanger_card",
+      "prop_label": "COMMENT % HP",
+      "sub_badge": "BẠN NGHĨ SAO?",
+      "camera_motion": "pull_out",
+      "sfx": "pop",
+      "emotion": "focused",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist jet-black 2D stickman protagonist (Kai) with crisp glowing white oval eyes, wearing an oversized matte orange hoodie with articulated sleeves, clean bold ink silhouette, zero facial clutter.\n[2. STYLE LOCK] Amber Noir & midnight cinematic 2D stickman animation style (inspired by Ifverse), deep dark navy-charcoal backdrops, dramatic rim lighting in golden yellow and warm amber, subtle floating dust particles, 24fps crisp motion.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'cliffhanger_card' (COMMENT % HP) matching mood 'focused', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'standing_cliff' with camera movement 'pull_out'. Narrative beat: Theo bạn hiện giờ thanh máu của chính mình đang còn bao nhiêu phần trăm? Bình luận con số của bạn và số 1 để xem tiếp Phần 2 nha!",
+      "beat_type": "title_loop",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "2",
+        "thanh",
+        "nhiêu"
+      ],
+      "silence_lead_sec": 0.0
+    }
+  ],
+  "thumbnail_headline": "THANH MÁU 100%.",
+  "thumbnail_subline": "NHƯ TRONG GAME!",
+  "title_variants": [
+    "Điều gì xảy ra nếu trên đầu mọi người hiện thanh máu phần trăm giống hệt nhân vật game?",
+    "Sự thật rợn người nếu trên đầu mọi người hiện thanh máu phần trăm giống hệt nhân vật game",
+    "Nếu trên đầu mọi người hiện thanh máu phần trăm giống hệt nhân vật game — 3 cấp độ bạn chưa từng nghĩ tới (PART 1)",
+    "Tại sao bạn sẽ hối hận nếu trên đầu mọi người hiện thanh máu phần trăm giống hệt nhân vật game?",
+    "Giả định cực hạn: trên đầu mọi người hiện thanh máu phần trăm giống hệt nhân vật game sẽ thay đổi cuộc đời bạn ra sao?"
+  ],
+  "hashtags": [
+    "#stickmanwhatif",
+    "#hoathinhnguoique",
+    "#thanhmau",
+    "#dieugixayraneu",
+    "#khampha"
+  ],
+  "description": "Điều gì xảy ra nếu trên đầu ai cũng có thanh máu như trong game?\n\nThanh máu hiện tại của bạn còn bao nhiêu %? Bình luận!\n#stickmanwhatif #hoathinhnguoique #thanhmau #dieugixayraneu #khampha",
+  "pinned_comment": "Thanh máu hiện tại của bạn còn bao nhiêu %? Bình luận!",
+  "created_at": "2026-12-11 08:30",
+  "story_format": "F5_FIXED_HERO_JOURNEY",
+  "validation_brief": {
+    "pre_script_locked": true,
+    "title_thumb_promise": "THANH MÁU 100%. (NHƯ TRONG GAME!) -> Điều gì xảy ra nếu trên đầu ai cũng có thanh máu như trong game?",
+    "curiosity_gap_hook": "Trên đầu mọi người hiện thanh máu như game!",
+    "demand_pillar": "what_if",
+    "story_format": "F5_FIXED_HERO_JOURNEY",
+    "fact_check_required": false,
+    "open_loops": [
+      "Mở vòng lặp 0–3s: THANH MÁU 100%. sẽ dẫn tới cái giá nào?",
+      "Giữ chân tới cú ngoặt: THANH MÁU 999%"
+    ],
+    "retention_blueprint": {
+      "hook_0_3s": "Chốt xung đột + số cụ thể ngay 3 giây đầu",
+      "silence_before_twist_sec": 0.42,
+      "word_boundary_sync": true,
+      "callback_loop": "Khung kết phản chiếu khung mở đầu đã biến đổi (The End Is The Start Changed)",
+      "longform_45s_reset": "Nếu mở rộng bản YouTube 16:9 dài > 90s, bắt buộc đổi cấp độ/bối cảnh mỗi 45s + bản duyệt 720p từng đoạn"
+    }
+  },
+  "color_semantic_meaning": "Vàng #FFD600 = năng lực đột biến & điểm bùng nổ cao trào",
+  "the_one_constant": "Nhân vật Kai giữ mỏ neo vị trí & nhận diện xuyên suốt mọi cú chuyển cảnh",
+  "silence_before_twist": true,
+  "end_mirrors_start": true
+}

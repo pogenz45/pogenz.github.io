@@ -1,0 +1,62 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_explainer_80_20_money\\final_video.mp4",
+  "title": "Tại sao 80% người thu nhập cao vẫn hết tiền vào cuối tháng? #shorts",
+  "description": "Tại sao 80% người thu nhập cao vẫn hết tiền vào cuối tháng?\n\nBạn chọn hướng nào: (1) Đúng y chang tôi hay (2) Tôi giữ tiền rất chắc? Bình luận số của bạn nhé!\n#stickmanwhatif #hoathinhnguoique #taichinhcanhan #dieugixayraneu #khampha #shorts",
+  "caption": "Tại sao 80% người thu nhập cao vẫn hết tiền vào cuối tháng? Bạn chọn hướng nào: (1) Đúng y chang tôi hay (2) Tôi giữ tiền rất chắc? Bình luận số của bạn nhé!",
+  "hashtags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "taichinhcanhan",
+    "dieugixayraneu",
+    "khampha"
+  ],
+  "tags": [
+    "stickmanwhatif",
+    "hoathinhnguoique",
+    "taichinhcanhan",
+    "dieugixayraneu",
+    "khampha",
+    "stickman",
+    "whatif",
+    "shorts"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\stickman_videos\\combo_explainer_80_20_money\\cover_9x16.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-09T12:37:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": true,
+  "normalize_video": false,
+  "target_channels": [
+    "tiktok_2",
+    "yt_stickman"
+  ],
+  "channel_overrides": {
+    "tiktok_2": {
+      "caption": "Tại sao 80% người thu nhập cao vẫn hết tiền vào cuối tháng? Bạn chọn hướng nào: (1) Đúng y chang tôi hay (2) Tôi giữ tiền rất chắc? Bình luận số của bạn nhé!",
+      "hashtags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "taichinhcanhan",
+        "dieugixayraneu",
+        "khampha"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-09T12:37:00"
+    },
+    "yt_stickman": {
+      "title": "Tại sao 80% người thu nhập cao vẫn hết tiền vào cuối tháng? #shorts",
+      "description": "Tại sao 80% người thu nhập cao vẫn hết tiền vào cuối tháng?\n\nBạn chọn hướng nào: (1) Đúng y chang tôi hay (2) Tôi giữ tiền rất chắc? Bình luận số của bạn nhé!\n#stickmanwhatif #hoathinhnguoique #taichinhcanhan #dieugixayraneu #khampha #shorts",
+      "tags": [
+        "stickmanwhatif",
+        "hoathinhnguoique",
+        "taichinhcanhan",
+        "dieugixayraneu",
+        "khampha",
+        "stickman",
+        "whatif",
+        "shorts"
+      ],
+      "scheduled_at": "2026-12-09T12:37:00"
+    }
+  }
+}

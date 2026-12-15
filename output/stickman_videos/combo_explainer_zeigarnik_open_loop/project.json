@@ -1,0 +1,213 @@
+{
+  "slug": "combo_explainer_zeigarnik_open_loop",
+  "title": "Hiệu ứng Zeigarnik: vì sao việc làm dở khiến bạn mất ngủ cả đêm?",
+  "premise": "não bộ ghi nhớ việc bỏ dở gấp đôi việc đã hoàn thành",
+  "story_archetype": "explainer",
+  "style_id": "S8_MATH_STAGE",
+  "ratio": "9:16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "fps": 30,
+  "series_tag": "PART 1",
+  "character": {
+    "name": "Pi",
+    "hoodie_color": [
+      46,
+      134,
+      171
+    ],
+    "glow_eyes": true,
+    "white_gloves": false,
+    "accessory": "hoodie",
+    "expression_default": "focused"
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "role": "hook",
+      "headline": "TẠI SAO KHÓ NGỦ?",
+      "narration": "Hiệu ứng Zeigarnik: vì sao việc làm dở khiến bạn mất ngủ cả đêm?",
+      "caption": "TẠI SAO KHÓ NGỦ?\nHIỆU ỨNG ZEIGARNIK",
+      "pose": "shocked",
+      "prop": "brain_iq",
+      "prop_label": "HIỆU ỨNG ZEIGA",
+      "sub_badge": "PART 1",
+      "camera_motion": "push_in",
+      "sfx": "impact_boom",
+      "emotion": "intense",
+      "duration_hint": 5.2,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist crisp vector stickman observer (Pi) in Manim pi-blue (#2E86AB) with glowing cyan eyes (#58C4DD), smooth vector silhouette, zero line wobble.\n[2. STYLE LOCK] Manim / 3Blue1Brown mathematical explainer stage (inspired by cth9191/animate MIT), flat near-black stage (#0E0E10), faint cyan coordinate number plane (#29ABCA), strict color-coded math variables (#FC6255 red, #83C167 green, #F7D96F yellow), smooth 1s sigmoid motion, zero grain or textures.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'brain_iq' (HIỆU ỨNG ZEIGA) matching mood 'intense', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.2s. Protagonist performs pose 'shocked' with camera movement 'push_in'. Narrative beat: Hiệu ứng Zeigarnik: vì sao việc làm dở khiến bạn mất ngủ cả đêm?",
+      "beat_type": "start",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "zeigarnik"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 2,
+      "role": "setup",
+      "headline": "GÓC NHÌN ĐẦU TIÊN",
+      "narration": "Một nhà tâm lý nhận ra nhân viên phục vụ nhớ cực rõ bàn chưa thanh toán, nhưng vừa tính tiền xong là quên sạch trong năm giây.",
+      "caption": "Giai đoạn đầu tiên\nmọi thứ cực kỳ suôn sẻ!",
+      "pose": "idle_confident",
+      "prop": "lightbulb",
+      "prop_label": "CẤP 1",
+      "sub_badge": "CẤP 1",
+      "camera_motion": "push_in",
+      "sfx": "ding",
+      "emotion": "smug",
+      "duration_hint": 5.4,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist crisp vector stickman observer (Pi) in Manim pi-blue (#2E86AB) with glowing cyan eyes (#58C4DD), smooth vector silhouette, zero line wobble.\n[2. STYLE LOCK] Manim / 3Blue1Brown mathematical explainer stage (inspired by cth9191/animate MIT), flat near-black stage (#0E0E10), faint cyan coordinate number plane (#29ABCA), strict color-coded math variables (#FC6255 red, #83C167 green, #F7D96F yellow), smooth 1s sigmoid motion, zero grain or textures.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightbulb' (CẤP 1) matching mood 'smug', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.4s. Protagonist performs pose 'idle_confident' with camera movement 'push_in'. Narrative beat: Một nhà tâm lý nhận ra nhân viên phục vụ nhớ cực rõ bàn chưa thanh toán, nhưng vừa tính tiền xong là quên sạch trong năm giây.",
+      "beat_type": "build",
+      "transition_out": "callback",
+      "focus_keywords": [],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 3,
+      "role": "escalation",
+      "headline": "BƯỚC NHẢY LỚN",
+      "narration": "Não bộ coi mỗi việc dang dở như một tab đang mở ngốn RAM liên tục, nên cứ nằm xuống là suy nghĩ lại ùa về.",
+      "caption": "Mọi thứ leo thang nhanh\nngoài sức tưởng tượng!",
+      "pose": "pointing",
+      "prop": "brain_iq",
+      "prop_label": "CẤP 2",
+      "sub_badge": "CẤP 2",
+      "camera_motion": "pan_right",
+      "sfx": "whoosh",
+      "emotion": "focused",
+      "duration_hint": 5.6,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist crisp vector stickman observer (Pi) in Manim pi-blue (#2E86AB) with glowing cyan eyes (#58C4DD), smooth vector silhouette, zero line wobble.\n[2. STYLE LOCK] Manim / 3Blue1Brown mathematical explainer stage (inspired by cth9191/animate MIT), flat near-black stage (#0E0E10), faint cyan coordinate number plane (#29ABCA), strict color-coded math variables (#FC6255 red, #83C167 green, #F7D96F yellow), smooth 1s sigmoid motion, zero grain or textures.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'brain_iq' (CẤP 2) matching mood 'focused', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.6s. Protagonist performs pose 'pointing' with camera movement 'pan_right'. Narrative beat: Não bộ coi mỗi việc dang dở như một tab đang mở ngốn RAM liên tục, nên cứ nằm xuống là suy nghĩ lại ùa về.",
+      "beat_type": "journey",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "thang",
+        "nhanh",
+        "ngoài",
+        "tưởng"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 4,
+      "role": "climax",
+      "headline": "CÁI GIÁ THẬT SỰ",
+      "narration": "Càng cố ép mình quên đi để ngủ, não lại càng bật báo động sợ bạn đánh rơi nhiệm vụ đó vào sáng mai.",
+      "caption": "Cái giá thật sự bắt đầu\nlộ diện không kịp trở tay!",
+      "pose": "running",
+      "prop": "lightning",
+      "prop_label": "CẢNH BÁO",
+      "sub_badge": "MẶT TRÁI",
+      "camera_motion": "shake",
+      "sfx": "riser",
+      "emotion": "worried",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist crisp vector stickman observer (Pi) in Manim pi-blue (#2E86AB) with glowing cyan eyes (#58C4DD), smooth vector silhouette, zero line wobble.\n[2. STYLE LOCK] Manim / 3Blue1Brown mathematical explainer stage (inspired by cth9191/animate MIT), flat near-black stage (#0E0E10), faint cyan coordinate number plane (#29ABCA), strict color-coded math variables (#FC6255 red, #83C167 green, #F7D96F yellow), smooth 1s sigmoid motion, zero grain or textures.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'lightning' (CẢNH BÁO) matching mood 'worried', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'running' with camera movement 'shake'. Narrative beat: Càng cố ép mình quên đi để ngủ, não lại càng bật báo động sợ bạn đánh rơi nhiệm vụ đó vào sáng mai.",
+      "beat_type": "change",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "không"
+      ],
+      "silence_lead_sec": 0.0
+    },
+    {
+      "shot_id": 5,
+      "role": "twist",
+      "headline": "CÚ NGOẶT CUỐI",
+      "narration": "Mẹo cực đơn giản: viết đúng ba việc còn dở ra giấy trước khi tắt đèn — não nhận tín hiệu đã lưu ổ cứng và cho bạn ngủ sâu ngay!",
+      "caption": "Cú ngoặt cuối cùng\nkhông ai đoán trước được!",
+      "pose": "shocked",
+      "prop": "aura_rings",
+      "prop_label": "PLOT TWIST",
+      "sub_badge": "BẤT NGỜ",
+      "camera_motion": "shake",
+      "sfx": "impact_boom",
+      "emotion": "shocked",
+      "duration_hint": 5.8,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist crisp vector stickman observer (Pi) in Manim pi-blue (#2E86AB) with glowing cyan eyes (#58C4DD), smooth vector silhouette, zero line wobble.\n[2. STYLE LOCK] Manim / 3Blue1Brown mathematical explainer stage (inspired by cth9191/animate MIT), flat near-black stage (#0E0E10), faint cyan coordinate number plane (#29ABCA), strict color-coded math variables (#FC6255 red, #83C167 green, #F7D96F yellow), smooth 1s sigmoid motion, zero grain or textures.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'aura_rings' (PLOT TWIST) matching mood 'shocked', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.8s. Protagonist performs pose 'shocked' with camera movement 'shake'. Narrative beat: Mẹo cực đơn giản: viết đúng ba việc còn dở ra giấy trước khi tắt đèn — não nhận tín hiệu đã lưu ổ cứng và cho bạn ngủ sâu ngay!",
+      "beat_type": "turn",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "ngoặt",
+        "không",
+        "trước"
+      ],
+      "silence_lead_sec": 0.42
+    },
+    {
+      "shot_id": 6,
+      "role": "cliffhanger",
+      "headline": "BẠN CHỌN GÌ?",
+      "narration": "Nếu rơi vào tình huống này, bạn chọn số 1 hay thức đêm nghĩ việc hay số 2 đặt lưng 5 phút là ngủ? Bình luận ngay bên dưới nhé!",
+      "caption": "1: Hay thức đêm nghĩ việc\n2: Đặt lưng 5 phút là ngủ",
+      "pose": "standing_cliff",
+      "prop": "cliffhanger_card",
+      "prop_label": "COMMENT 1 HAY 2",
+      "sub_badge": "POLL NHANH",
+      "camera_motion": "pull_out",
+      "sfx": "pop",
+      "emotion": "focused",
+      "duration_hint": 5.6,
+      "custom_image_path": null,
+      "model_a_prompt": "[1. CHARACTER LOCK] Minimalist crisp vector stickman observer (Pi) in Manim pi-blue (#2E86AB) with glowing cyan eyes (#58C4DD), smooth vector silhouette, zero line wobble.\n[2. STYLE LOCK] Manim / 3Blue1Brown mathematical explainer stage (inspired by cth9191/animate MIT), flat near-black stage (#0E0E10), faint cyan coordinate number plane (#29ABCA), strict color-coded math variables (#FC6255 red, #83C167 green, #F7D96F yellow), smooth 1s sigmoid motion, zero grain or textures.\n[3. ENVIRONMENT & PROP] Scene focuses on prop 'cliffhanger_card' (COMMENT 1 HAY 2) matching mood 'focused', ratio 9:16, no burnt-in gibberish text.\n[4. TIMED ACTION & CAMERA] Duration ~5.6s. Protagonist performs pose 'standing_cliff' with camera movement 'pull_out'. Narrative beat: Nếu rơi vào tình huống này, bạn chọn số 1 hay thức đêm nghĩ việc hay số 2 đặt lưng 5 phút là ngủ? Bình luận ngay bên dưới nhé!",
+      "beat_type": "title_loop",
+      "transition_out": "callback",
+      "focus_keywords": [
+        "1",
+        "2",
+        "5"
+      ],
+      "silence_lead_sec": 0.0
+    }
+  ],
+  "thumbnail_headline": "TẠI SAO KHÓ NGỦ?",
+  "thumbnail_subline": "HIỆU ỨNG ZEIGARNIK",
+  "title_variants": [
+    "Sự thật ít ai nói về não bộ ghi nhớ việc bỏ dở gấp đôi việc đã hoàn thành",
+    "Điều gì xảy ra khi bạn hiểu đúng não bộ ghi nhớ việc bỏ dở gấp đôi việc đã hoàn thành?",
+    "Đừng bỏ qua quy luật này của não bộ ghi nhớ việc bỏ dở gấp đôi việc đã hoàn thành",
+    "Giải thích não bộ ghi nhớ việc bỏ dở gấp đôi việc đã hoàn thành siêu dễ hiểu bằng hoạt hình người que",
+    "3 cấp độ của não bộ ghi nhớ việc bỏ dở gấp đôi việc đã hoàn thành khiến 90% người mới bất ngờ"
+  ],
+  "hashtags": [
+    "#stickmanwhatif",
+    "#hoathinhnguoique",
+    "#tamlyhoc",
+    "#dieugixayraneu",
+    "#khampha"
+  ],
+  "description": "Hiệu ứng Zeigarnik: vì sao việc làm dở khiến bạn mất ngủ cả đêm?\n\nBạn chọn hướng nào: (1) Hay thức đêm nghĩ việc hay (2) Đặt lưng 5 phút là ngủ? Bình luận số của bạn nhé!\n#stickmanwhatif #hoathinhnguoique #tamlyhoc #dieugixayraneu #khampha",
+  "pinned_comment": "Bạn chọn hướng nào: (1) Hay thức đêm nghĩ việc hay (2) Đặt lưng 5 phút là ngủ? Bình luận số của bạn nhé!",
+  "created_at": "2026-12-14 17:30",
+  "story_format": "F6_PROCESS_LOOP",
+  "validation_brief": {
+    "pre_script_locked": true,
+    "title_thumb_promise": "TẠI SAO KHÓ NGỦ? (HIỆU ỨNG ZEIGARNIK) -> Hiệu ứng Zeigarnik: vì sao việc làm dở khiến bạn mất ngủ cả đêm?",
+    "curiosity_gap_hook": "TẠI SAO KHÓ NGỦ? HIỆU ỨNG ZEIGARNIK",
+    "demand_pillar": "explainer",
+    "story_format": "F6_PROCESS_LOOP",
+    "fact_check_required": true,
+    "open_loops": [
+      "Mở vòng lặp 0–3s: TẠI SAO KHÓ NGỦ? sẽ dẫn tới cái giá nào?",
+      "Giữ chân tới cú ngoặt: CÚ NGOẶT CUỐI"
+    ],
+    "retention_blueprint": {
+      "hook_0_3s": "Chốt xung đột + số cụ thể ngay 3 giây đầu",
+      "silence_before_twist_sec": 0.42,
+      "word_boundary_sync": true,
+      "callback_loop": "Khung kết phản chiếu khung mở đầu đã biến đổi (The End Is The Start Changed)",
+      "longform_45s_reset": "Nếu mở rộng bản YouTube 16:9 dài > 90s, bắt buộc đổi cấp độ/bối cảnh mỗi 45s + bản duyệt 720p từng đoạn"
+    }
+  },
+  "color_semantic_meaning": "Vàng #F7D96F = kết quả/đáp án; Đỏ #FC6255 = biến số 1; Xanh lá #83C167 = biến số 2; Xanh dương #2E86AB = nhân vật quan sát",
+  "the_one_constant": "Nhân vật Pi giữ mỏ neo vị trí & nhận diện xuyên suốt mọi cú chuyển cảnh",
+  "silence_before_twist": true,
+  "end_mirrors_start": true
+}
