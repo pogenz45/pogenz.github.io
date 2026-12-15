@@ -1,0 +1,47 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_guide_pick_turnip_driver_snapdragon_tier\\muaz_editorial_guide_pick_turnip_driver_snapdragon_tier.mp4",
+  "title": "Cách chọn đúng bản Turnip Driver cho Snapdragon 870, 8 Gen 2, 8 Gen 3 & Elite #shorts",
+  "description": "Cách chọn đúng bản Turnip Driver cho từng đời Snapdragon để khỏi văng game\n\n#turnipdriver #snapdragon #gialapandroid #adreno #androidgaming",
+  "caption": "Cài Turnip mới nhất mà vẫn văng game? Lưu ngay bảng chọn đúng bản theo từng đời Snapdragon!",
+  "hashtags": [
+    "turnipdriver",
+    "snapdragon",
+    "gialapandroid",
+    "adreno",
+    "androidgaming"
+  ],
+  "tags": [
+    "turnipdriver",
+    "snapdragon",
+    "gialapandroid",
+    "adreno",
+    "androidgaming",
+    "shorts",
+    "gialap",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_guide_pick_turnip_driver_snapdragon_tier\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-10T22:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": false,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Cài Turnip mới nhất mà vẫn văng game? Lưu ngay bảng chọn đúng bản theo từng đời Snapdragon!",
+      "hashtags": [
+        "turnipdriver",
+        "snapdragon",
+        "gialapandroid",
+        "adreno",
+        "androidgaming"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-10T22:00:00"
+    }
+  }
+}

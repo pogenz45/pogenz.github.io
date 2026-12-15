@@ -1,0 +1,47 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_head_to_head_cooler_vs_bare_phone_emulation\\muaz_editorial_head_to_head_cooler_vs_bare_phone_emulation.mp4",
+  "title": "Chơi giả lập trần máy vs gắn sò lạnh tản nhiệt: chênh lệch FPS sau 20 phút #shorts",
+  "description": "Chơi giả lập trần máy vs gắn sò lạnh tản nhiệt: khác biệt FPS sau 20 phút!\n\n#solanhtannhiet #gialapandroid #tannhietdienthoai #androidgaming #toiuufps",
+  "caption": "Chip mạnh mà chơi giả lập 15 phút vẫn tụt FPS? Xem ngay sự khác biệt khi gắn sò lạnh tản nhiệt!",
+  "hashtags": [
+    "solanhtannhiet",
+    "gialapandroid",
+    "tannhietdienthoai",
+    "androidgaming",
+    "toiuufps"
+  ],
+  "tags": [
+    "solanhtannhiet",
+    "gialapandroid",
+    "tannhietdienthoai",
+    "androidgaming",
+    "toiuufps",
+    "shorts",
+    "gialap",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_head_to_head_cooler_vs_bare_phone_emulation\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-12T22:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": false,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Chip mạnh mà chơi giả lập 15 phút vẫn tụt FPS? Xem ngay sự khác biệt khi gắn sò lạnh tản nhiệt!",
+      "hashtags": [
+        "solanhtannhiet",
+        "gialapandroid",
+        "tannhietdienthoai",
+        "androidgaming",
+        "toiuufps"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-12T22:00:00"
+    }
+  }
+}

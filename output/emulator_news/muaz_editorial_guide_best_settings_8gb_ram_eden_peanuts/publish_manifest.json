@@ -1,0 +1,47 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_guide_best_settings_8gb_ram_eden_peanuts\\muaz_editorial_guide_best_settings_8gb_ram_eden_peanuts.mp4",
+  "title": "Cài đặt giả lập Switch cho điện thoại 8 GB RAM hết văng game (Eden & Peanuts) #shorts",
+  "description": "Bộ cài đặt cứu cánh cho máy 8 GB RAM chơi Eden & Peanuts Native không văng\n\n#ram8gb #gialapswitch #peanutsnative #edenemulator #gialapandroid",
+  "caption": "Máy 8 GB RAM cứ vào game Switch 5 phút là tự văng? Lưu ngay bộ setting giảm RAM này nhé!",
+  "hashtags": [
+    "ram8gb",
+    "gialapswitch",
+    "peanutsnative",
+    "edenemulator",
+    "gialapandroid"
+  ],
+  "tags": [
+    "ram8gb",
+    "gialapswitch",
+    "peanutsnative",
+    "edenemulator",
+    "gialapandroid",
+    "shorts",
+    "gialap",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_guide_best_settings_8gb_ram_eden_peanuts\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-12T14:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": false,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Máy 8 GB RAM cứ vào game Switch 5 phút là tự văng? Lưu ngay bộ setting giảm RAM này nhé!",
+      "hashtags": [
+        "ram8gb",
+        "gialapswitch",
+        "peanutsnative",
+        "edenemulator",
+        "gialapandroid"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-12T14:00:00"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_cloud_gaming_vs_local_emulation_android\\muaz_editorial_cloud_gaming_vs_local_emulation_android.mp4",
+  "title": "Giả lập PC trên Android vs Cloud Gaming: Cách nào đáng chơi hơn năm 2026? #shorts",
+  "description": "Chơi Game PC trên Android: Tự chạy giả lập offline hay dùng Cloud Gaming?\n\n#gamepcandroid #cloudgaming #winlator #gamenative #androidgaming",
+  "caption": "Tự cài Winlator/GameNative chạy offline hay thuê Cloud Gaming cho nhẹ máy? Xem bảng so sánh 40 giây chốt ngay!",
+  "hashtags": [
+    "gamepcandroid",
+    "cloudgaming",
+    "winlator",
+    "gamenative",
+    "androidgaming"
+  ],
+  "tags": [
+    "gamepcandroid",
+    "cloudgaming",
+    "winlator",
+    "gamenative",
+    "androidgaming",
+    "shorts",
+    "gialap",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_cloud_gaming_vs_local_emulation_android\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-11T14:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": false,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Tự cài Winlator/GameNative chạy offline hay thuê Cloud Gaming cho nhẹ máy? Xem bảng so sánh 40 giây chốt ngay!",
+      "hashtags": [
+        "gamepcandroid",
+        "cloudgaming",
+        "winlator",
+        "gamenative",
+        "androidgaming"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-11T14:00:00"
+    }
+  }
+}

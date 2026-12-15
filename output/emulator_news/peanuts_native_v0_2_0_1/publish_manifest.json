@@ -1,0 +1,47 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\peanuts_native_v0_2_0_1\\peanuts_native_v0_2_0_1.mp4",
+  "title": "Peanuts Native v0.2.0-1: Nâng cấp đồ họa & mở rộng hỗ trợ chip #shorts",
+  "description": "Tổng hợp nhanh bản cập nhật Peanuts Native 0.2.0 - Peanut Butter (Android (Switch AOT)).\nNguồn chính thức đã xác minh: https://github.com/igawa6/peanuts-native/releases/tag/v0.2.0-1\n\n#peanutsnative #gialapandroid #switchandroid #gamemobile #aot",
+  "caption": "Những điểm đáng chú ý trên Peanuts Native v0.2.0-1: lưu lại check trước khi cài!",
+  "hashtags": [
+    "peanutsnative",
+    "gialapandroid",
+    "switchandroid",
+    "gamemobile",
+    "aot"
+  ],
+  "tags": [
+    "peanutsnative",
+    "gialapandroid",
+    "switchandroid",
+    "gamemobile",
+    "aot",
+    "shorts",
+    "gialap",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\peanuts_native_v0_2_0_1\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-11T22:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": false,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Những điểm đáng chú ý trên Peanuts Native v0.2.0-1: lưu lại check trước khi cài!",
+      "hashtags": [
+        "peanutsnative",
+        "gialapandroid",
+        "switchandroid",
+        "gamemobile",
+        "aot"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-11T22:00:00"
+    }
+  }
+}

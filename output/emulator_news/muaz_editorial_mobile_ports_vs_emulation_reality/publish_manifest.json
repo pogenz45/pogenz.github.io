@@ -1,0 +1,47 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_mobile_ports_vs_emulation_reality\\muaz_editorial_mobile_ports_vs_emulation_reality.mp4",
+  "title": "Game PC/Console Port lên Android & iOS vs Giả lập: Khác biệt cốt lõi ở đâu? #shorts",
+  "description": "Game PC/Console Port chính chủ lên Mobile vs Chạy qua Giả lập: Khác biệt nằm ở đâu?\n\n#androidport #iosport #gialapandroid #gamemobile #gamepcandroid",
+  "caption": "Cùng một tựa game PC nhưng bản Port Android/iOS lúc nào cũng nhẹ hơn bản chạy giả lập rất nhiều — xem 45 giây hiểu ngay lý do!",
+  "hashtags": [
+    "androidport",
+    "iosport",
+    "gialapandroid",
+    "gamemobile",
+    "gamepcandroid"
+  ],
+  "tags": [
+    "androidport",
+    "iosport",
+    "gialapandroid",
+    "gamemobile",
+    "gamepcandroid",
+    "shorts",
+    "gialap",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_mobile_ports_vs_emulation_reality\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-10T14:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": false,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Cùng một tựa game PC nhưng bản Port Android/iOS lúc nào cũng nhẹ hơn bản chạy giả lập rất nhiều — xem 45 giây hiểu ngay lý do!",
+      "hashtags": [
+        "androidport",
+        "iosport",
+        "gialapandroid",
+        "gamemobile",
+        "gamepcandroid"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-10T14:00:00"
+    }
+  }
+}

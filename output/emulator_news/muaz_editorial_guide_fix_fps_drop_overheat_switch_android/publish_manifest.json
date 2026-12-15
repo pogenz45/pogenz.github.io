@@ -1,0 +1,47 @@
+{
+  "video_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_guide_fix_fps_drop_overheat_switch_android\\muaz_editorial_guide_fix_fps_drop_overheat_switch_android.mp4",
+  "title": "3 cài đặt fix tụt FPS và nóng máy khi chơi giả lập Switch trên Android #shorts",
+  "description": "3 cài đặt fix tụt FPS & nóng máy khi chơi giả lập Switch trên Android\n\n#gialapswitch #fixlagandroid #gialapandroid #toiuufps #androidgaming",
+  "caption": "Chơi giả lập Switch 10 phút là tụt FPS vì nóng máy? Lưu ngay 3 nút chỉnh chuẩn này nhé!",
+  "hashtags": [
+    "gialapswitch",
+    "fixlagandroid",
+    "gialapandroid",
+    "toiuufps",
+    "androidgaming"
+  ],
+  "tags": [
+    "gialapswitch",
+    "fixlagandroid",
+    "gialapandroid",
+    "toiuufps",
+    "androidgaming",
+    "shorts",
+    "gialap",
+    "emulator"
+  ],
+  "thumbnail_path": "D:\\Project\\AI_video_tiktok\\output\\emulator_news\\muaz_editorial_guide_fix_fps_drop_overheat_switch_android\\cover_poster.png",
+  "video_cover_timestamp_ms": 60,
+  "scheduled_at": "2026-12-09T22:00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "is_ai_generated": false,
+  "normalize_video": false,
+  "target_channels": [
+    "yt_main",
+    "tiktok_1"
+  ],
+  "channel_overrides": {
+    "tiktok_1": {
+      "caption": "Chơi giả lập Switch 10 phút là tụt FPS vì nóng máy? Lưu ngay 3 nút chỉnh chuẩn này nhé!",
+      "hashtags": [
+        "gialapswitch",
+        "fixlagandroid",
+        "gialapandroid",
+        "toiuufps",
+        "androidgaming"
+      ],
+      "video_cover_timestamp_ms": 60,
+      "scheduled_at": "2026-12-09T22:00:00"
+    }
+  }
+}
