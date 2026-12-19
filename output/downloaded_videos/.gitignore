@@ -1,0 +1,4 @@
+# Ignore downloaded third-party media to keep Git repository lean
+*
+!.gitignore
+!.gitkeep
