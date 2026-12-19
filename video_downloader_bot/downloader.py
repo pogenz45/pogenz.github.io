@@ -294,9 +294,15 @@ def download_single(
     try:
         with yt_dlp.YoutubeDL(ydl_opts) as ydl:
             if opts.use_archive and not use_native_archive:
-                # Thread-safe archive check before downloading
+                # Thread-safe archive check before downloading (single extract, no double webpage fetch)
                 probe = ydl.extract_info(link.url, download=False)
-                if probe and not probe.get("entries"):
+                if probe is None:
+                    return DownloadResult(
+                        url=link.url,
+                        platform=link.platform,
+                        status="skipped",
+                    )
+                if not probe.get("entries"):
                     archive_key = f"{str(probe.get('extractor_key', '')).lower()} {probe.get('id', '')}".strip()
                     with _ARCHIVE_LOCK:
                         archived = _load_archive_ids(opts.archive_file)
@@ -308,8 +314,9 @@ def download_single(
                             title=probe.get("title"),
                             video_id=probe.get("id"),
                         )
-
-            info = ydl.extract_info(link.url, download=True)
+                info = ydl.process_ie_result(probe, download=True)
+            else:
+                info = ydl.extract_info(link.url, download=True)
 
         if info is None:
             return DownloadResult(
